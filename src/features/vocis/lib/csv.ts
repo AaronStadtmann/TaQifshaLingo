@@ -38,12 +38,26 @@ export interface ExportRow {
   to: string;
   pos: PartOfSpeech;
   topic: string;
+  /** nur für den ausführlichen Export (eigene Wörter) */
+  example?: { de: string; gj: string; st: string; to: string };
+  note?: string;
 }
 
-/** Tabelle → CSV mit Semikolon und BOM (öffnet sich in Excel und Numbers direkt richtig) */
-export function toCsv(rows: ExportRow[]): string {
-  const data = rows.map((r) => [r.de, r.gj, r.st, r.to, POS_LABEL[r.pos], r.topic]);
-  return BOM + Papa.unparse({ fields: [...EXPORT_HEADERS], data }, { delimiter: ';', newline: '\r\n' }) + '\r\n';
+/**
+ * Tabelle → CSV mit Semikolon und BOM (öffnet sich in Excel und Numbers direkt richtig).
+ * `full`: zusätzlich Beispielsatz und Notiz (gleiche Spalten wie die Import-Vorlage),
+ * damit eigene Wörter beim Sichern nichts verlieren.
+ */
+export function toCsv(rows: ExportRow[], opts: { full?: boolean } = {}): string {
+  const fields: string[] = opts.full ? [...IMPORT_HEADERS] : [...EXPORT_HEADERS];
+  const data = rows.map((r) => {
+    const base = [r.de, r.gj, r.st, r.to, POS_LABEL[r.pos], r.topic];
+    if (!opts.full) return base;
+    const ex = r.example;
+    return [...base, ex?.de ?? '', ex?.gj ?? '', ex?.st ?? '', ex?.to ?? '', r.note ?? ''];
+  });
+  // escapeFormulae: Zellen wie „=…“ werden in Excel nicht als Formel ausgeführt
+  return BOM + Papa.unparse({ fields, data }, { delimiter: ';', newline: '\r\n', escapeFormulae: true }) + '\r\n';
 }
 
 /**
