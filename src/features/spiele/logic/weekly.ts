@@ -39,6 +39,17 @@ export function challengeForWeek(week: string, list: readonly Challenge[] = CHAL
   return list[i];
 }
 
+/** Herausforderungen, die mit den vorhandenen Inhalten machbar sind */
+export function availableChallenges(proverbCount: number): Challenge[] {
+  return proverbCount >= 3 ? CHALLENGES : CHALLENGES.filter((c) => c.gameId !== 'sprichwort-puzzle');
+}
+
+/** Die Herausforderung dieser Woche, falls sie zu diesem Spiel gehört (nur dann zählt der Fortschritt) */
+export function challengeForGame(week: string, gameId: GameId, list: readonly Challenge[] = CHALLENGES): Challenge | undefined {
+  const c = challengeForWeek(week, list);
+  return c.gameId === gameId ? c : undefined;
+}
+
 export interface WeeklyStatus {
   progress: number;
   done: boolean;

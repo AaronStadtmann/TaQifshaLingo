@@ -49,8 +49,21 @@ export function memoryScore(moves: number, seconds: number): number {
   return Math.max(10, 100 - movePenalty - timePenalty);
 }
 
-/** Punkte im Wortbaumeister: 10 pro fehlerfrei gebautem Wort */
+/** Punkte im Wortbaumeister: 10 pro fehlerfrei gebautem Wort, 5 nach Fehlversuch, 0 mit Lösung gezeigt */
 export const BUILD_POINTS = 10;
+export const BUILD_ROUNDS = 8;
+
+export function buildPoints(mistakes: number, revealed: boolean): number {
+  if (revealed) return 0;
+  return mistakes === 0 ? BUILD_POINTS : BUILD_POINTS / 2;
+}
+
+/** Sekunden pro Spiel */
+export const BLITZ_SECONDS = 60;
+export const BLITZ_BONUS_SECONDS = 2;
+export const DIALECT_SECONDS = 45;
+export const CAFE_SECONDS = 90;
+export const PROVERB_ROUNDS = 5;
 
 /** m:ss */
 export function formatClock(ms: number): string {

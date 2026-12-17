@@ -3,6 +3,7 @@
  * und Bedeutungen als Auswahl anbieten.
  */
 import type { ProverbRef } from '@/content';
+import type { DialectKey } from '@/content/schema';
 import { fold } from '@/lib/text';
 import { shuffle } from '@/lib/random';
 
@@ -77,14 +78,44 @@ export function isPuzzle(parts: readonly string[]): boolean {
   return parts.length >= 2;
 }
 
-/** Bedeutungen zur Auswahl: richtige + bis zu 2 andere (verschieden), gemischt */
+/** Gleiches Sprichwort (steht manchmal in zwei Themen)? */
+function sameProverb(a: ProverbRef, b: ProverbRef): boolean {
+  return a.id === b.id || fold(a.gj) === fold(b.gj) || fold(a.st) === fold(b.st);
+}
+
+/**
+ * Sprichwörter für eine Runde: verschieden (auch über Themen hinweg), in der eingestellten Form
+ * mindestens zwei Teile.
+ */
+export function pickProverbs(all: readonly ProverbRef[], n: number, dialect: DialectKey): ProverbRef[] {
+  const out: ProverbRef[] = [];
+  for (const p of shuffle(all)) {
+    if (out.length >= n) break;
+    if (out.some((q) => sameProverb(p, q))) continue;
+    if (!isPuzzle(splitProverb(p[dialect]))) continue;
+    out.push(p);
+  }
+  return out;
+}
+
+/** Wie viele verschiedene Sprichwörter gibt es? */
+export function distinctProverbCount(all: readonly ProverbRef[]): number {
+  const out: ProverbRef[] = [];
+  for (const p of all) if (!out.some((q) => sameProverb(p, q))) out.push(p);
+  return out.length;
+}
+
+/**
+ * Bedeutungen zur Auswahl: richtige + bis zu n-1 andere, gemischt.
+ * Andere Bedeutungen desselben Sprichworts (aus einem anderen Thema) sind keine falschen Antworten.
+ */
 export function meaningOptions(target: ProverbRef, all: readonly ProverbRef[], n = 3): string[] {
   const seen = new Set([fold(target.meaning)]);
   const others: string[] = [];
   for (const p of shuffle(all)) {
     if (others.length >= n - 1) break;
     const k = fold(p.meaning);
-    if (p.id === target.id || seen.has(k)) continue;
+    if (sameProverb(p, target) || seen.has(k)) continue;
     seen.add(k);
     others.push(p.meaning);
   }

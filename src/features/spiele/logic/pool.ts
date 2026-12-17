@@ -20,6 +20,15 @@ export function isGameWord(w: WordRef, dialect: DialectKey): boolean {
   return w[dialect].trim().length <= MAX_FORM_LENGTH && w.de.trim().length <= MAX_DE_LENGTH;
 }
 
+/** Vergleichsschlüssel für deutsche Bedeutungen: ohne Artikel, ohne Klammern, ohne Sonderzeichen („das Brot“ = „Brot“) */
+export function germanKey(de: string): string {
+  return fold(
+    de
+      .replace(/\([^)]*\)/g, ' ')
+      .replace(/^\s*(der|die|das|ein|eine|einen)\s+/i, ''),
+  );
+}
+
 export interface PoolInput {
   words: readonly WordRef[];
   /** Wort-IDs mit Karteikarte (Schlüssel in `srs`) */
@@ -104,7 +113,7 @@ export function pickDistinct(
   for (const list of [shuffle(primary), shuffle(backup)]) {
     for (const w of list) {
       if (out.length >= n) return out;
-      const kd = fold(w.de);
+      const kd = germanKey(w.de);
       const ks = fold(w[dialect]);
       if (ids.has(w.id) || de.has(kd) || sq.has(ks) || !accept(w)) continue;
       ids.add(w.id);
@@ -121,10 +130,10 @@ export function pickDistinct(
  * nie dieselbe Bedeutung oder dieselbe albanische Form.
  */
 export function pickOptions(target: WordRef, candidates: readonly WordRef[], n: number, dialect: DialectKey): WordRef[] {
-  const tDe = fold(target.de);
+  const tDe = germanKey(target.de);
   const tSq = fold(target[dialect]);
   const seen = new Set<string>([tDe]);
-  const ok = (w: WordRef) => w.id !== target.id && fold(w[dialect]) !== tSq && !seen.has(fold(w.de));
+  const ok = (w: WordRef) => w.id !== target.id && fold(w[dialect]) !== tSq && !seen.has(germanKey(w.de));
   const out: WordRef[] = [];
   const mixed = shuffle(candidates);
   for (const samePos of [true, false]) {
@@ -132,7 +141,7 @@ export function pickOptions(target: WordRef, candidates: readonly WordRef[], n: 
       if (out.length >= n) return out;
       if (samePos && w.pos !== target.pos) continue;
       if (!ok(w)) continue;
-      seen.add(fold(w.de));
+      seen.add(germanKey(w.de));
       out.push(w);
     }
   }

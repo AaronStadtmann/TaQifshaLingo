@@ -6,7 +6,7 @@ import type { WordRef } from '@/content';
 import type { DialectKey } from '@/content/schema';
 import { fold } from '@/lib/text';
 import { shuffle } from '@/lib/random';
-import { MAX_FORM_LENGTH } from './pool';
+import { germanKey, MAX_FORM_LENGTH } from './pool';
 
 export type MenuIcon =
   | 'coffee'
@@ -52,7 +52,7 @@ const GERMAN_RULES: [RegExp, MenuIcon][] = [
   [/milch|joghurt|ayran|kefir/, 'milk'],
   [/bier/, 'beer'],
   [/wein|raki|rakija|schnaps/, 'wine'],
-  [/burek|börek|pite|pita|flija|blätterteig|gebäck|croissant|kipferl|pastete/, 'pastry'],
+  [/burek|börek|byrek|pite|pita|flija|blätterteig|gebäck|croissant|kipferl|pastete/, 'pastry'],
   [/brot|brötchen|fladen|somun|pogača|semmel/, 'bread'],
   [/kuchen|torte|baklava|bakllava|tulumba|kadaif|dessert|nachtisch|süßspeise|trileçe|halva|pudding/, 'cake'],
   [/keks|plätzchen/, 'cookie'],
@@ -75,7 +75,7 @@ const GERMAN_RULES: [RegExp, MenuIcon][] = [
   [/zucker|honig|süßigkeit|bonbon|schokolade/, 'sweets'],
   [/sandwich|toast/, 'sandwich'],
   [/burger/, 'burger'],
-  [/reis|pilaf|nudel|pasta|spaghetti|mais/, 'pot'],
+  [/reis|pilaf|nudel|pasta|spaghetti|mais|tavë|tave|ofengericht/, 'pot'],
   [/käse|quark|butter|sahne|kajmak|ajvar|oliven/, 'plate'],
 ];
 
@@ -107,7 +107,7 @@ export function cafeItems(words: readonly WordRef[], dialect: DialectKey, topicI
   const seen = new Set<string>();
   const out: MenuItem[] = [];
   const push = (w: WordRef, icon: MenuIcon) => {
-    const kd = fold(w.de);
+    const kd = germanKey(w.de);
     const ks = fold(w[dialect]);
     if (seen.has(kd) || seen.has(`sq:${ks}`)) return;
     seen.add(kd);
@@ -155,8 +155,9 @@ interface Template {
 /** Wie Gäste bestellen ({X} = großgeschrieben am Satzanfang) */
 export const ORDER_TEMPLATES: Template[] = [
   { gj: '{X}, të lutem!', st: '{X}, të lutem!', to: '{X}, të lutem!' },
-  { gj: 'A ki {x}?', st: 'A ke {x}?', to: 'A ke {x}?' },
+  { gj: 'A ki {x}?', st: 'A ke {x}?', to: 'A ke {x}, mor?' },
   { gj: '{X}, ju lutem.', st: '{X}, ju lutem.', to: '{X}, ju lutem.' },
+  { gj: 'Për mue {x}.', st: 'Për mua {x}.', to: 'Për mua {x}.' },
 ];
 
 const capitalize = (s: string) => s.charAt(0).toLocaleUpperCase('sq') + s.slice(1);
@@ -173,18 +174,34 @@ export interface BacaLine {
   de: string;
 }
 
-/** Baca spricht Gjakova */
+/** Baca spricht Gjakova, egal welche Form abgefragt wird */
 export const BACA_HAPPY: BacaLine[] = [
-  { sq: 'Faleminderit, djalë!', de: 'Danke, Junge!' },
   { sq: 'Aferim!', de: 'Bravo!' },
   { sq: 'Bujrum!', de: 'Bitte schön!' },
   { sq: 'Shum mirë!', de: 'Sehr gut!' },
+  { sq: "T'lumtë!", de: 'Gut gemacht!' },
+  { sq: 'Faleminderit, djalë!', de: 'Danke, Junge!' },
 ];
 
 export const BACA_OOPS: BacaLine[] = [
   { sq: 'Jo, bre, jo!', de: 'Nein, Mensch, nein!' },
   { sq: 'Kqyr mirë!', de: 'Schau genau hin!' },
-  { sq: "S'ka gajle, tjetri!", de: 'Macht nichts, der Nächste!' },
+  { sq: "S'ka gajle!", de: 'Halb so wild!' },
 ];
 
 export const BACA_WELCOME: BacaLine = { sq: 'Mirë se erdhe!', de: 'Willkommen!' };
+
+/** Kurzer Name für die Kachel: ohne Artikel und ohne Erklärung in Klammern („die Flija (Schichtgericht)“ → „Flija“) */
+export function menuLabel(de: string): string {
+  const s = de
+    .replace(/\s*\([^)]*\)\s*/g, ' ')
+    .replace(/^(der|die|das|ein|eine|einen)\s+/i, '')
+    .trim();
+  return s ? s.charAt(0).toLocaleUpperCase('de') + s.slice(1) : de;
+}
+
+/** Nächste Zeile aus einer Liste, nie zweimal dieselbe hintereinander */
+export function nextLine(list: readonly BacaLine[], prev: BacaLine | undefined, rnd: () => number = Math.random): BacaLine {
+  const options = list.length > 1 ? list.filter((l) => l !== prev) : list;
+  return options[Math.floor(rnd() * options.length)];
+}

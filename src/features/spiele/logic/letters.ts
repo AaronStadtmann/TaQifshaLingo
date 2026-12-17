@@ -8,6 +8,7 @@ import type { DialectKey } from '@/content/schema';
 import type { WordRef } from '@/content';
 import { fold } from '@/lib/text';
 import { shuffle } from '@/lib/random';
+import { germanKey } from './pool';
 
 export const DIGRAPHS = ['dh', 'gj', 'll', 'nj', 'rr', 'sh', 'th', 'xh', 'zh'] as const;
 const DIGRAPH_SET = new Set<string>(DIGRAPHS);
@@ -92,17 +93,37 @@ export function pickBuildWords(
     for (const w of shuffle(list)) {
       if (out.length >= n) return out;
       const key = fold(w[dialect]);
-      if (seen.has(key) || seen.has(`de:${fold(w.de)}`) || !test(w[dialect])) continue;
+      if (seen.has(key) || seen.has(`de:${germanKey(w.de)}`) || !test(w[dialect])) continue;
       seen.add(key);
-      seen.add(`de:${fold(w.de)}`);
+      seen.add(`de:${germanKey(w.de)}`);
       out.push(w);
     }
   }
   return out;
 }
 
-/** Was getippte Taste → welche freie Kachel? Erst exakte Buchstaben, sonst ein Digraph mit diesem Anfang. */
+/**
+ * Welche freie Kachel passt zur getippten Taste? Erst der exakte Buchstabe, dann ë/ç für e/c,
+ * dann ein Digraph mit diesem Anfang (s → sh).
+ */
 export function tileForKey(key: string, free: readonly Tile[]): Tile | undefined {
   const k = key.toLowerCase();
-  return free.find((t) => t.text === k) ?? free.find((t) => t.text.length === 2 && t.text[0] === k);
+  if (k.length !== 1) return undefined;
+  return (
+    free.find((t) => t.text === k) ??
+    free.find((t) => t.text.length === 1 && fold(t.text) === fold(k)) ??
+    free.find((t) => t.text.length === 2 && t.text[0] === k)
+  );
+}
+
+/** Text aus gelegten Kacheln und festen Zeichen zusammensetzen */
+export function assemble(units: readonly LetterUnit[], placed: readonly string[]): string {
+  let i = 0;
+  return units.map((u) => (u.fixed ? u.text : (placed[i++] ?? ''))).join('');
+}
+
+/** Ist das gebaute Wort richtig? (Vergleich der Kacheltexte, Groß/Klein egal) */
+export function isBuiltCorrectly(units: readonly LetterUnit[], placed: readonly string[]): boolean {
+  const want = units.filter((u) => !u.fixed).map((u) => u.text);
+  return want.length === placed.length && want.every((t, i) => t === placed[i]);
 }
