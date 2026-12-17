@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-offline
+versionen/*.zip
+*.log
+.DS_Store
+test-results
+screenshots

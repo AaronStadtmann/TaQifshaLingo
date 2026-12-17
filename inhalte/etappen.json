@@ -1,0 +1,14 @@
+{
+  "stages": [
+    { "id": "etappe-01", "number": 1, "level": 1, "title": "Erste Schritte", "description": "Begrüße andere, stell deine Familie vor und sei ein guter Gast.", "illustration": "oda", "topics": ["begruessung", "familie", "gastfreundschaft"] },
+    { "id": "etappe-02", "number": 2, "level": 1, "title": "Im Café und auf dem Markt", "description": "Bestell deinen Makiato, iss gut und kauf im Basar ein.", "illustration": "kafe", "topics": ["cafe", "essen", "einkaufen"] },
+    { "id": "etappe-03", "number": 3, "level": 1, "title": "Durch den Tag", "description": "Erzähl von deinem Alltag, sag die Uhrzeit und finde den Weg.", "illustration": "sahat-kulla", "topics": ["alltag", "uhrzeit", "wege"] },
+    { "id": "etappe-04", "number": 4, "level": 1, "title": "Gestern und morgen", "description": "Sprich über das, was war, und über das, was kommt.", "illustration": "ura", "topics": ["vergangenheit", "plaene"] },
+    { "id": "etappe-05", "number": 5, "level": 2, "title": "Erzählen", "description": "Erzähl Geschichten und Anekdoten und benutze alle Zeitformen.", "illustration": "libri", "topics": ["erzaehlen", "anekdoten", "zeitformen"] },
+    { "id": "etappe-06", "number": 6, "level": 2, "title": "Menschen", "description": "Sprich über Gefühle, Charakter und das Miteinander.", "illustration": "basar", "topics": ["gefuehle", "charakter", "zwischenmenschliches"] },
+    { "id": "etappe-07", "number": 7, "level": 2, "title": "Arbeit und Alltag", "description": "Beruf, Ausbildung und ein gut organisierter Tag.", "illustration": "filigran", "topics": ["arbeit", "ausbildung", "alltagsorganisation"] },
+    { "id": "etappe-08", "number": 8, "level": 2, "title": "Tradition und Werte", "description": "Besa, Familie, Feste: was in Gjakova zählt.", "illustration": "qeleshe", "topics": ["tradition", "werte"] },
+    { "id": "etappe-09", "number": 9, "level": 2, "title": "Redensarten und Humor", "description": "Redewendungen, Sprichwörter und Witze wie ein Einheimischer.", "illustration": "bjeshket", "topics": ["redewendungen", "sprichwoerter", "humor"] },
+    { "id": "etappe-10", "number": 10, "level": 2, "title": "Mitreden", "description": "Meinung bilden, debattieren, über Gesellschaft, Wirtschaft und Politik sprechen.", "illustration": "sheshi", "topics": ["meinungsbildung", "debattieren", "gesellschaft", "wirtschaft-politik"] }
+  ]
+}
