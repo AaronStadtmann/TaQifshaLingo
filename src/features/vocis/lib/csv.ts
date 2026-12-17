@@ -164,6 +164,8 @@ export interface ParseOptions {
   defaultTopicId: string;
   /** Wortart, wenn die Spalte leer ist */
   defaultPos?: PartOfSpeech;
+  /** Spalte „Thema“ nicht auswerten (Skript: alle Zeilen kommen in ein festes Thema) */
+  ignoreTopicColumn?: boolean;
 }
 
 function normTopic(s: string): string {
@@ -236,7 +238,7 @@ export function parseWordsCsv(input: string, opts: ParseOptions): ParseResult {
       warnings.push(`Keine Wortart angegeben, ich nehme „${POS_LABEL[pos]}“.`);
     }
 
-    const topicText = get(row, 'topic');
+    const topicText = opts.ignoreTopicColumn ? '' : get(row, 'topic');
     let topicId = opts.defaultTopicId;
     if (topicText) {
       const found = matchTopic(topicText, opts.topics ?? []);
