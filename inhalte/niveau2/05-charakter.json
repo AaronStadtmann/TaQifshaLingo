@@ -1,0 +1,993 @@
+{
+  "id": "charakter",
+  "level": 2,
+  "order": 5,
+  "title": "Charakter",
+  "titleSq": "Karakteri",
+  "description": "Du beschreibst Charakter und Aussehen von Menschen, steigerst Adjektive und erfährst, was im Kosovo als guter Charakter gilt.",
+  "icon": "user",
+  "words": [
+    {
+      "id": "charakter-001",
+      "de": "Charakter",
+      "gj": "karakter",
+      "st": "karakter",
+      "to": "karakter",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Er hat einen starken Charakter.",
+        "gj": "Ai ka karakter t'fortë.",
+        "st": "Ai ka karakter të fortë.",
+        "to": "Ai ka karakter të fortë."
+      },
+      "coach": "„Karakter“ verstehst du sofort. Wenn jemand im Kosovo sagt „ka karakter“, meint er: Dieser Mensch steht zu dem, was er sagt.",
+      "register": "neutral"
+    },
+    {
+      "id": "charakter-002",
+      "de": "fleißig",
+      "gj": "punëtor",
+      "st": "punëtor",
+      "to": "punëtor",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Sie ist sehr fleißig, sie arbeitet auch samstags.",
+        "gj": "Ajo osht shum punëtore, punon edhe t'shtunën.",
+        "st": "Ajo është shumë punëtore, punon edhe të shtunën.",
+        "to": "Ajo është shumë punëtore, punon edhe të shtunën."
+      },
+      "coach": "„Punëtor“ heißt auch Arbeiter, als Adjektiv fleißig. Es hat kein i davor, für Frauen sagst du „punëtore“. Ein großes Lob, vor allem von Eltern und Schwiegereltern.",
+      "register": "neutral",
+      "alt": { "st": ["i zellshëm"], "to": ["i zellshëm"] }
+    },
+    {
+      "id": "charakter-003",
+      "de": "faul",
+      "gj": "dembel",
+      "st": "përtac",
+      "to": "dembel",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Steh auf, sei nicht so faul!",
+        "gj": "Çohu, mos ji kaq dembel!",
+        "st": "Ngrihu, mos ji kaq përtac!",
+        "to": "Ngrihu, mor, mos ji kaq dembel!"
+      },
+      "coach": "„Dembel“ kommt aus dem Türkischen und ist im Kosovo wie in Albanien das Alltagswort. „Përtac“ steht eher im Schulbuch. Halb im Scherz sagt man es gern zu Geschwistern.",
+      "register": "locker",
+      "alt": { "gj": ["përtac"], "st": ["dembel"], "to": ["përtac"] }
+    },
+    {
+      "id": "charakter-004",
+      "de": "ehrlich",
+      "gj": "i ndershëm",
+      "st": "i ndershëm",
+      "to": "i ndershëm",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Er ist ein ehrlicher Verkäufer.",
+        "gj": "Ai osht shitës i ndershëm.",
+        "st": "Ai është shitës i ndershëm.",
+        "to": "Ai është shitës i ndershëm."
+      },
+      "coach": "Darin steckt „nder“, die Ehre: Ehrlich heißt wörtlich „mit Ehre“. Für Frauen sagst du „e ndershme“.",
+      "register": "neutral"
+    },
+    {
+      "id": "charakter-005",
+      "de": "großzügig",
+      "gj": "bujar",
+      "st": "bujar",
+      "to": "bujar",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Unser Onkel ist sehr großzügig.",
+        "gj": "Daja jonë osht shum bujar.",
+        "st": "Daja ynë është shumë bujar.",
+        "to": "Daja ynë është shumë bujar."
+      },
+      "coach": "„Bujar“ ist auch ein beliebter Männername. Großzügig sein, etwa beim Bezahlen im Café, gilt im Kosovo als echte Tugend. Für Frauen: „bujare“.",
+      "register": "neutral",
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "charakter-006",
+      "de": "geizig",
+      "gj": "koprrac",
+      "st": "koprrac",
+      "to": "koprrac",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Sei nicht geizig, lad uns auf einen Kaffee ein!",
+        "gj": "Mos ji koprrac, na qeras ni kafe!",
+        "st": "Mos ji koprrac, na qeras një kafe!",
+        "to": "Mos ji koprrac, mor, na qeras një kafe!"
+      },
+      "coach": "Im Ernst ist „koprrac“ fast eine Beleidigung, denn Großzügigkeit zählt viel. Unter Freunden ist es eine Neckerei, wenn jemand die Rechnung nicht zahlen will.",
+      "pron": "rr stark gerollt wie im Bayerischen.",
+      "register": "locker"
+    },
+    {
+      "id": "charakter-007",
+      "de": "stur",
+      "gj": "kokfortë",
+      "st": "kokëfortë",
+      "to": "kokëfortë",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Er ist stur, er hört nie zu.",
+        "gj": "Osht kokfortë, kurrë s'ndigjon.",
+        "st": "Është kokëfortë, nuk dëgjon kurrë.",
+        "to": "Është kokëfortë, s'dëgjon kurrë."
+      },
+      "coach": "Wörtlich „harter Kopf“: koka (Kopf) und i fortë (hart). Es bleibt für Männer und Frauen gleich. Im Kosovo hörst du für Trotzköpfe auch „inatçi“.",
+      "register": "locker",
+      "alt": { "gj": ["kokëfortë", "kokfort"] }
+    },
+    {
+      "id": "charakter-008",
+      "de": "schüchtern",
+      "gj": "i turpshëm",
+      "st": "i turpshëm",
+      "to": "i turpshëm",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Der Kleine ist schüchtern vor Gästen.",
+        "gj": "I vogli osht i turpshëm para mysafirëve.",
+        "st": "I vogli është i turpshëm para mysafirëve.",
+        "to": "Çuni i vogël është i turpshëm para mysafirëve."
+      },
+      "coach": "Kommt von „turp“ (Scham). „Turp!“ allein heißt „Schäm dich!“, das hörst du oft von Omas. Ein schüchternes Mädchen ist „e turpshme“.",
+      "register": "neutral",
+      "alt": { "st": ["i ndrojtur"], "to": ["i ndrojtur"] }
+    },
+    {
+      "id": "charakter-009",
+      "de": "mutig, tapfer",
+      "gj": "trim",
+      "st": "i guximshëm",
+      "to": "trim",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Bravo, du warst sehr mutig beim Zahnarzt!",
+        "gj": "Bravo, ke kon shum trim te dentisti!",
+        "st": "Bravo, ke qenë shumë i guximshëm te dentisti!",
+        "to": "Bravo, ke qenë shumë trim te dentisti!"
+      },
+      "coach": "„Trim“ ist das Lieblingswort der alten Heldenlieder und überall verständlich, „i guximshëm“ klingt eher nach Zeitung. Zu einem Mädchen sagst du „trime“.",
+      "register": "neutral",
+      "alt": { "gj": ["i guximshëm"], "st": ["trim"], "to": ["i guximshëm"] }
+    },
+    {
+      "id": "charakter-010",
+      "de": "klug",
+      "gj": "i mençur",
+      "st": "i zgjuar",
+      "to": "i zgjuar",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Deine Tochter ist sehr klug.",
+        "gj": "Çika jote osht shum e mençur.",
+        "st": "Vajza jote është shumë e zgjuar.",
+        "to": "Çupa jote është shumë e zgjuar."
+      },
+      "coach": "Im Kosovo sagt man für klug meist „i mençur“, in Albanien eher „i zgjuar“. Beide versteht jeder. Eselsbrücke: „mendja“ ist der Verstand.",
+      "pron": "ç wie tsch in „Tschüss“.",
+      "register": "neutral",
+      "alt": { "gj": ["i zgjuar"], "st": ["i mençur"], "to": ["i mençur"] }
+    },
+    {
+      "id": "charakter-011",
+      "de": "witzig, Spaßvogel",
+      "gj": "shakaxhi",
+      "st": "hokatar",
+      "to": "shakaxhi",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Mein Onkel ist ein Spaßvogel, er macht immer Witze.",
+        "gj": "Axha osht shakaxhi, gjithmon bon shaka.",
+        "st": "Xhaxhai është hokatar, gjithmonë bën shaka.",
+        "to": "Xhaxhi është shakaxhi, gjithmonë bën shaka."
+      },
+      "coach": "Von „shaka“ (Scherz) mit der türkischen Endung -xhi, wie bei „kafexhi“ (Cafébesitzer). „Bon shaka“ heißt „er macht Witze“, und „Po bëj shaka!“ rettet dich, wenn ein Spruch falsch ankommt.",
+      "pron": "xh wie dsch in „Dschungel“.",
+      "register": "locker",
+      "alt": { "st": ["shakaxhi"] }
+    },
+    {
+      "id": "charakter-012",
+      "de": "ruhig",
+      "gj": "i qetë",
+      "st": "i qetë",
+      "to": "i qetë",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Bleib ruhig, alles wird gut gehen.",
+        "gj": "Rri i qetë, krejt ka me shku mirë.",
+        "st": "Rri i qetë, gjithçka do të shkojë mirë.",
+        "to": "Rri i qetë, mor, gjithçka do shkojë mirë."
+      },
+      "coach": "„Rri i qetë!“ hörst du ständig: beim Streit, im Verkehr, vor Prüfungen. Zu einer Frau sagst du „Rri e qetë!“.",
+      "pron": "q wie weiches tj, im Kosovo fast wie tsch.",
+      "register": "neutral",
+      "alt": { "gj": ["i qet"] }
+    },
+    {
+      "id": "charakter-013",
+      "de": "nervig, lästig",
+      "gj": "i mërzitshëm",
+      "st": "i bezdisshëm",
+      "to": "i bezdisshëm",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Es reicht, du bist heute so nervig!",
+        "gj": "Boll ma, je shum i mërzitshëm sot!",
+        "st": "Mjaft më, je shumë i bezdisshëm sot!",
+        "to": "Mjaft, mor, je shumë i bezdisshëm sot!"
+      },
+      "coach": "Im Kosovo hörst du oft „Mos m'mërzit!“ (Nerv mich nicht!) und „Boll ma!“ (Jetzt reicht's!). In Albanien sagt man für nervig eher „i bezdisshëm“. Nur unter Freunden, sonst klingt es grob.",
+      "register": "locker",
+      "alt": { "gj": ["i bezdisshëm"], "st": ["bezdisës"], "to": ["bezdisës"] }
+    },
+    {
+      "id": "charakter-014",
+      "de": "lieb, nett, freundlich",
+      "gj": "i dashtun",
+      "st": "i dashur",
+      "to": "i dashur",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Deine Mutter ist so lieb.",
+        "gj": "Nana jote osht shum e dashtun.",
+        "st": "Nëna jote është shumë e dashur.",
+        "to": "Nëna jote është shumë e dashur."
+      },
+      "coach": "Typisch gegisch: -un statt -ur, also „i dashtun“ statt „i dashur“. Es heißt lieb, nett und auch geliebt. Mit „e dashtuna“ ist oft die Freundin, also die Partnerin, gemeint.",
+      "register": "neutral",
+      "alt": { "gj": ["i dashur"] }
+    },
+    {
+      "id": "charakter-015",
+      "de": "respektvoll",
+      "gj": "i respektueshëm",
+      "st": "i respektueshëm",
+      "to": "i respektueshëm",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Er ist immer respektvoll zu seinen Eltern.",
+        "gj": "Ai gjithmon osht i respektueshëm me prindërit.",
+        "st": "Ai është gjithmonë i respektueshëm ndaj prindërve.",
+        "to": "Ai është gjithmonë i respektueshëm me prindërit."
+      },
+      "coach": "Respekt vor Eltern und Älteren gehört im Kosovo zu den wichtigsten Eigenschaften überhaupt. Mit „respekt“ (Respekt) und „me respektue“ (respektieren) hast du gleich die ganze Wortfamilie.",
+      "register": "neutral"
+    },
+    {
+      "id": "charakter-016",
+      "de": "eingebildet, arrogant",
+      "gj": "mendjemadh",
+      "st": "mendjemadh",
+      "to": "mendjemadh",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Seit er Geld hat, ist er eingebildet geworden.",
+        "gj": "Prej se ka pare, osht bo mendjemadh.",
+        "st": "Që kur ka para, është bërë mendjemadh.",
+        "to": "Që kur ka para, është bërë mendjemadh."
+      },
+      "coach": "Wörtlich „großer Verstand“, gemeint ist aber: hält sich für etwas Besseres. Eselsbrücke: Der Kopf ist zu groß geworden. Für Frauen: „mendjemadhe“.",
+      "register": "neutral"
+    },
+    {
+      "id": "charakter-017",
+      "de": "schlecht, böse",
+      "gj": "i keq",
+      "st": "i keq",
+      "to": "i keq",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Er ist kein schlechter Mensch, nur müde.",
+        "gj": "S'osht njeri i keq, veç i lodhun.",
+        "st": "Nuk është njeri i keq, vetëm i lodhur.",
+        "to": "S'është njeri i keq, vetëm i lodhur."
+      },
+      "coach": "Für Frauen heißt es „e keqe“. Gesteigert: ma i keq (schlechter), ma i keqi (der Schlimmste). „Veç“ ist das Kosovo-Wort für „nur“.",
+      "pron": "q wie weiches tj: „kej“ mit tj am Ende.",
+      "register": "neutral"
+    },
+    {
+      "id": "charakter-018",
+      "de": "groß (Körpergröße)",
+      "gj": "i gjatë",
+      "st": "i gjatë",
+      "to": "i gjatë",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Mein Bruder ist sehr groß.",
+        "gj": "Vllau osht shum i gjatë.",
+        "st": "Vëllai është shumë i gjatë.",
+        "to": "Vëllai është shumë i gjatë."
+      },
+      "coach": "Für die Körpergröße sagst du „i gjatë“ (lang), nicht „i madh“. „I madh“ heißt bei Menschen eher älter oder erwachsen. Für Frauen: „e gjatë“.",
+      "pron": "gj wie weiches dj, im Kosovo fast wie dsch.",
+      "register": "neutral",
+      "alt": { "gj": ["i gjat"] }
+    },
+    {
+      "id": "charakter-019",
+      "de": "klein (Körpergröße)",
+      "gj": "i shkurt",
+      "st": "i shkurtër",
+      "to": "i shkurtër",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Er ist klein, aber sehr stark.",
+        "gj": "Ai osht i shkurt, po shum i fortë.",
+        "st": "Ai është i shkurtër, por shumë i fortë.",
+        "to": "Ai është i shkurtër, por shumë i fortë."
+      },
+      "coach": "Wörtlich „kurz“, das Gegenteil von „i gjatë“. „I vogël“ (klein) sagst du eher zu Kindern und Dingen. Und merk dir: „po“ heißt im Kosovo auch „aber“.",
+      "register": "neutral",
+      "alt": { "gj": ["i shkurtër", "i shkurtë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "charakter-020",
+      "de": "Haare",
+      "gj": "flokë",
+      "st": "flokë",
+      "to": "flokë",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Sie hat sich heute die Haare schneiden lassen.",
+        "gj": "Sot i ka pre flokët.",
+        "st": "Sot i ka prerë flokët.",
+        "to": "Sot i ka prerë flokët."
+      },
+      "coach": "„Flokë“ steht fast immer in der Mehrzahl, wie die deutschen „Haare“. Beim Friseur in Gjakova sagst du: „Du me i pre flokët.“ Gegisch kurz „pre“, im Standard „prerë“.",
+      "register": "neutral",
+      "alt": { "gj": ["flok"] }
+    },
+    {
+      "id": "charakter-021",
+      "de": "Auge, Augen",
+      "gj": "sy",
+      "st": "sy",
+      "to": "sy",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Er hat blaue Augen.",
+        "gj": "Ai ka sy t'kaltër.",
+        "st": "Ai ka sy të kaltër.",
+        "to": "Ai ka sy blu."
+      },
+      "coach": "„Sy“ ist Einzahl und Mehrzahl zugleich, „sytë“ sind die Augen. Blau heißt im Kosovo meist „i kaltër“, in Tirana hörst du oft „blu“.",
+      "pron": "y wie ü in „über“.",
+      "register": "neutral"
+    },
+    {
+      "id": "charakter-022",
+      "de": "Er/Sie ist ein guter Mensch.",
+      "gj": "Osht njeri i mirë.",
+      "st": "Është njeri i mirë.",
+      "to": "Është njeri i mirë.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Frag Arben, er ist ein guter Mensch.",
+        "gj": "Pyete Arbenin, osht njeri i mirë.",
+        "st": "Pyete Arbenin, është njeri i mirë.",
+        "to": "Pyete Arbenin, është njeri i mirë."
+      },
+      "coach": "Das schönste Alltagslob. „Njeri“ heißt Mensch, nicht nur Mann, darum passt der Satz für Männer und Frauen ohne Änderung.",
+      "register": "neutral",
+      "alt": { "gj": ["Osht njeri i mir.", "Asht njeri i mirë."] }
+    },
+    {
+      "id": "charakter-023",
+      "de": "ein Ehrenmann (wörtl. guter Mann)",
+      "gj": "burrë i mirë",
+      "st": "burrë i mirë",
+      "to": "burrë i mirë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Sein Vater war ein Ehrenmann.",
+        "gj": "Baba i tij ka kon burrë i mirë.",
+        "st": "Babai i tij ka qenë burrë i mirë.",
+        "to": "Babai i tij ka qenë burrë i mirë."
+      },
+      "coach": "„Burrë“ heißt hier mehr als Mann: jemand mit Ehre, der sein Wort hält. „Ai osht burrë!“ ist im Kosovo ein großes Kompliment, besonders aus dem Mund von Älteren.",
+      "pron": "rr stark gerollt, ë am Ende fast stumm: „burr“.",
+      "register": "neutral",
+      "alt": { "gj": ["burr i mirë"] }
+    },
+    {
+      "id": "charakter-024",
+      "de": "gutherzig, mit Herz",
+      "gj": "zemërbardhë",
+      "st": "zemërbardhë",
+      "to": "zemërbardhë",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Oma ist eine gutherzige Frau.",
+        "gj": "Gjyshja osht grue zemërbardhë.",
+        "st": "Gjyshja është grua zemërbardhë.",
+        "to": "Gjyshja është grua zemërbardhë."
+      },
+      "coach": "Wörtlich „weißes Herz“: zemër (Herz) und bardhë (weiß). Das Gegenteil ist „zemërzi“, schwarzes Herz. Bleibt für Männer und Frauen gleich.",
+      "pron": "ë in „zemër“ wie das e in „Bitte“.",
+      "register": "neutral",
+      "alt": { "gj": ["zemërbardh"] }
+    },
+    {
+      "id": "charakter-025",
+      "de": "besser",
+      "gj": "ma i mirë",
+      "st": "më i mirë",
+      "to": "më i mirë",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Er ist besser als sein Bruder.",
+        "gj": "Ai osht ma i mirë se vllau i tij.",
+        "st": "Ai është më i mirë se vëllai i tij.",
+        "to": "Ai është më i mirë se vëllai i tij."
+      },
+      "coach": "In Gjakova und im ganzen Kosovo heißt „mehr“ einfach „ma“, im Standard „më“. Für „als“ nimmst du „se“: ma i mirë se ti.",
+      "register": "neutral",
+      "alt": { "gj": ["ma i mir"] }
+    },
+    {
+      "id": "charakter-026",
+      "de": "der Beste",
+      "gj": "ma i miri",
+      "st": "më i miri",
+      "to": "më i miri",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Für mich ist Opa der Beste.",
+        "gj": "Për mue, gjyshi osht ma i miri.",
+        "st": "Për mua, gjyshi është më i miri.",
+        "to": "Për mua, gjyshi është më i miri."
+      },
+      "coach": "Den Superlativ machst du mit der bestimmten Form: i miri, e mira. „Je ma i miri!“ sagst du, wenn dir jemand hilft, zu einer Frau „Je ma e mira!“.",
+      "register": "neutral"
+    },
+    {
+      "id": "charakter-027",
+      "de": "Ehre",
+      "gj": "nder",
+      "st": "nder",
+      "to": "nder",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Die Ehre ist wichtiger als Geld.",
+        "gj": "Nderi osht ma i rëndësishëm se paret.",
+        "st": "Nderi është më i rëndësishëm se paratë.",
+        "to": "Nderi është më i rëndësishëm se paratë."
+      },
+      "coach": "„Nderi“ ist ein Grundwert: Wer ehrlich ist und sein Wort hält, hat Ehre. Davon kommt „i ndershëm“ (ehrlich). „Pare“ für Geld sagt man im Kosovo, im Standard „para“.",
+      "register": "neutral"
+    },
+    {
+      "id": "charakter-028",
+      "de": "Ehrenhaftigkeit, Mannhaftigkeit",
+      "gj": "burrni",
+      "st": "burrëri",
+      "to": "burrëri",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Einem Gast zu helfen ist eine Frage der Ehre.",
+        "gj": "Me i ndihmue mikut osht burrni.",
+        "st": "T'i ndihmosh mikut është burrëri.",
+        "to": "T'i ndihmosh mikut është burrëri."
+      },
+      "coach": "Burrnia meint nicht Muskeln, sondern Haltung: Wort halten, Gäste ehren, Schwächeren helfen. Gegisch -ni statt -ëri, wie bei Shqipni statt Shqipëri.",
+      "register": "formell",
+      "alt": { "gj": ["burrëri"] }
+    },
+    {
+      "id": "charakter-029",
+      "de": "sein Wort halten",
+      "gj": "me e mbajt fjalën",
+      "st": "ta mbash fjalën",
+      "to": "ta mbash fjalën",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Er hält immer sein Wort.",
+        "gj": "Ai gjithmon e mban fjalën.",
+        "st": "Ai gjithmonë e mban fjalën.",
+        "to": "Ai gjithmonë e mban fjalën."
+      },
+      "coach": "Wer sein Wort hält, hat im Kosovo Ansehen, ob arm oder reich. „Ta jap fjalën!“ heißt: Ich gebe dir mein Wort.",
+      "register": "neutral",
+      "alt": { "gj": ["me e majt fjalën", "me e mbajtë fjalën"] }
+    },
+    {
+      "id": "charakter-030",
+      "de": "die Älteren (respektvoll)",
+      "gj": "ma t'mdhajt",
+      "st": "më të mëdhenjtë",
+      "to": "më të mëdhenjtë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Wir respektieren immer die Älteren.",
+        "gj": "Na gjithmon i respektojmë ma t'mdhajt.",
+        "st": "Ne gjithmonë i respektojmë më të mëdhenjtë.",
+        "to": "Ne gjithmonë i respektojmë më të mëdhenjtë."
+      },
+      "coach": "So sprichst du über Eltern, Großeltern und alle, die älter sind als du. Kommen sie ins Zimmer, stehst du auf und lässt sie zuerst reden.",
+      "register": "neutral",
+      "alt": { "gj": ["ma të mëdhenjtë", "ma t'mëdhajt", "ma të mdhajt"] },
+      "tags": ["pruefen"]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "charakter-s01",
+      "de": "Er ist ein sehr ehrlicher Mensch.",
+      "gj": "Ai osht njeri shum i ndershëm.",
+      "st": "Ai është njeri shumë i ndershëm.",
+      "to": "Ai është njeri shumë i ndershëm."
+    },
+    {
+      "id": "charakter-s02",
+      "de": "Meine Schwester ist größer als ich.",
+      "gj": "Motra ime osht ma e gjatë se unë.",
+      "st": "Motra ime është më e gjatë se unë.",
+      "to": "Motra ime është më e gjatë se unë.",
+      "note": "Komparativ: ma (Gjakova) / më (Standard) + Adjektiv + se."
+    },
+    {
+      "id": "charakter-s03",
+      "de": "Sie ist das klügste Mädchen der Klasse.",
+      "gj": "Ajo osht çika ma e mençur n'klasë.",
+      "st": "Ajo është vajza më e zgjuar në klasë.",
+      "to": "Ajo është çupa më e zgjuar në klasë.",
+      "note": "Steht ein bestimmtes Nomen davor, bleibt das Adjektiv im Superlativ unbestimmt: çika ma e mençur."
+    },
+    {
+      "id": "charakter-s04",
+      "de": "Opa hat immer sein Wort gehalten.",
+      "gj": "Gjyshi gjithmon e ka mbajt fjalën.",
+      "st": "Gjyshi gjithmonë e ka mbajtur fjalën.",
+      "to": "Gjyshi gjithmonë e ka mbajtur fjalën.",
+      "note": "Gegisches Partizip „mbajt“, im Standard „mbajtur“."
+    },
+    {
+      "id": "charakter-s05",
+      "de": "Sei nicht so stur!",
+      "gj": "Mos ji kaq kokfortë!",
+      "st": "Mos ji kaq kokëfortë!",
+      "to": "Mos ji kaq kokëfortë, mor!"
+    },
+    {
+      "id": "charakter-s06",
+      "de": "Der Nachbar ist großzügig, aber etwas eingebildet.",
+      "gj": "Komshiu osht bujar, po pak mendjemadh.",
+      "st": "Fqinji është bujar, por pak mendjemadh.",
+      "to": "Komshiu është bujar, por pak mendjemadh.",
+      "note": "„po“ heißt im Kosovo auch „aber“ (Standard: por)."
+    },
+    {
+      "id": "charakter-s07",
+      "de": "Sie ist eine gutherzige Frau.",
+      "gj": "Ajo osht grue zemërbardhë.",
+      "st": "Ajo është grua zemërbardhë.",
+      "to": "Ajo është grua zemërbardhë."
+    },
+    {
+      "id": "charakter-s08",
+      "de": "Bleib ruhig, er ist kein schlechter Mensch.",
+      "gj": "Rri i qetë, s'osht njeri i keq.",
+      "st": "Rri i qetë, nuk është njeri i keq.",
+      "to": "Rri i qetë, mor, s'është njeri i keq."
+    },
+    {
+      "id": "charakter-s09",
+      "de": "Er ist nicht faul, er ist müde.",
+      "gj": "S'osht dembel, osht i lodhun.",
+      "st": "Nuk është përtac, është i lodhur.",
+      "to": "S'është dembel, është i lodhur.",
+      "note": "Gegisch -un statt -ur: i lodhun, i dashtun."
+    },
+    {
+      "id": "charakter-s10",
+      "de": "Das ist der beste Mensch, den ich kenne.",
+      "gj": "Ky osht njeriu ma i mirë që e njoh.",
+      "st": "Ky është njeriu më i mirë që njoh.",
+      "to": "Ky është njeriu më i mirë që njoh."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "charakter-c01",
+      "de": "Arben ist größer als Besnik.",
+      "gj": { "text": "Arbeni osht ___ i gjatë se Besniku.", "answer": "ma", "distractors": ["më", "shum"] },
+      "st": { "text": "Arbeni është ___ i gjatë se Besniku.", "answer": "më", "distractors": ["ma", "shumë"] },
+      "to": { "text": "Arbeni është ___ i gjatë se Besniku.", "answer": "më", "distractors": ["ma", "shumë"] },
+      "explanation": "Den Komparativ bildet man in Gjakova mit „ma“, im Standard und im Süden mit „më“. „Shum/shumë“ hieße nur „sehr“."
+    },
+    {
+      "id": "charakter-c02",
+      "de": "Drita ist ein gutes Mädchen.",
+      "gj": { "text": "Drita osht ni çikë ___ mirë.", "answer": "e", "distractors": ["i", "të"] },
+      "st": { "text": "Drita është një vajzë ___ mirë.", "answer": "e", "distractors": ["i", "të"] },
+      "to": { "text": "Drita është një çupë ___ mirë.", "answer": "e", "distractors": ["i", "të"] },
+      "explanation": "Richtig ist „e“, weil çikë/vajzë weiblich ist und im Nominativ steht. Männlich wäre es „i mirë“."
+    },
+    {
+      "id": "charakter-c03",
+      "de": "Ich habe einen ehrlichen Freund.",
+      "gj": { "text": "Kam ni shok ___ ndershëm.", "answer": "të", "distractors": ["i", "e"] },
+      "st": { "text": "Kam një shok ___ ndershëm.", "answer": "të", "distractors": ["i", "e"] },
+      "to": { "text": "Kam një shok ___ ndershëm.", "answer": "të", "distractors": ["i", "e"] },
+      "explanation": "Nach „kam“ steht das Nomen im Akkusativ. Bei unbestimmtem Nomen (ni/një) wird der Artikel „i“ dann zu „të“, in Gjakova oft „t'“ gesprochen."
+    },
+    {
+      "id": "charakter-c04",
+      "de": "Meine Schwester ist größer als ich.",
+      "gj": { "text": "Motra osht ma e gjatë ___ unë.", "answer": "se", "distractors": ["si", "me"] },
+      "st": { "text": "Motra është më e gjatë ___ unë.", "answer": "se", "distractors": ["si", "me"] },
+      "to": { "text": "Motra është më e gjatë ___ unë.", "answer": "se", "distractors": ["si", "me"] },
+      "explanation": "Nach dem Komparativ heißt „als“ immer „se“. „Si“ bedeutet „wie“ und passt nur bei Gleichheit."
+    },
+    {
+      "id": "charakter-c05",
+      "de": "Dieser Junge ist der Beste in der Klasse.",
+      "gj": { "text": "Ky djalë osht ma i ___ n'klasë.", "answer": "miri", "distractors": ["mirë", "mira"] },
+      "st": { "text": "Ky djalë është më i ___ në klasë.", "answer": "miri", "distractors": ["mirë", "mira"] },
+      "to": { "text": "Ky çun është më i ___ në klasë.", "answer": "miri", "distractors": ["mirë", "mira"] },
+      "explanation": "Im Superlativ ohne Nomen steht das Adjektiv in der bestimmten Form: i miri (männlich), e mira (weiblich). „Ma i mirë“ hieße nur „besser“."
+    },
+    {
+      "id": "charakter-c06",
+      "de": "Sei nicht faul, steh auf und hilf mit!",
+      "gj": { "text": "Mos ji ___, çohu e ndihmo!", "answer": "dembel", "distractors": ["punëtor", "trim"] },
+      "st": { "text": "Mos ji ___, ngrihu e ndihmo!", "answer": "përtac", "distractors": ["punëtor", "trim"] },
+      "to": { "text": "Mos ji ___, mor, ngrihu e ndihmo!", "answer": "dembel", "distractors": ["punëtor", "trim"] },
+      "explanation": "Faul heißt im Alltag „dembel“ (aus dem Türkischen), im Schulbuch-Standard „përtac“. „Punëtor“ wäre das Gegenteil, fleißig."
+    },
+    {
+      "id": "charakter-c07",
+      "de": "Er hält immer sein Wort.",
+      "gj": { "text": "Ai gjithmon e mban ___.", "answer": "fjalën", "distractors": ["gojën", "dorën"] },
+      "st": { "text": "Ai gjithmonë e mban ___.", "answer": "fjalën", "distractors": ["gojën", "dorën"] },
+      "to": { "text": "Ai gjithmonë e mban ___.", "answer": "fjalën", "distractors": ["gojën", "dorën"] },
+      "explanation": "„E mban fjalën“ heißt wörtlich „er hält das Wort“, also: er hält sein Versprechen. „Fjalën“ ist der bestimmte Akkusativ von „fjalë“."
+    },
+    {
+      "id": "charakter-c08",
+      "de": "Der neue Kollege ist sehr nett, er hilft allen.",
+      "gj": { "text": "Kolegu i ri osht shum i ___, u ndihmon t'gjithve.", "answer": "dashtun", "distractors": ["mërzitshëm", "keq"] },
+      "st": { "text": "Kolegu i ri është shumë i ___, u ndihmon të gjithëve.", "answer": "dashur", "distractors": ["bezdisshëm", "keq"] },
+      "to": { "text": "Kolegu i ri është shumë i ___, u ndihmon të gjithëve.", "answer": "dashur", "distractors": ["bezdisshëm", "keq"] },
+      "explanation": "Wer allen hilft, ist lieb: gegisch „i dashtun“ mit -un, im Standard „i dashur“ mit -ur."
+    },
+    {
+      "id": "charakter-c09",
+      "de": "Er bezahlt nie den Kaffee, er ist sehr geizig.",
+      "gj": { "text": "S'e paguan kurrë kafen, osht shum ___.", "answer": "koprrac", "distractors": ["bujar", "trim"] },
+      "st": { "text": "Nuk e paguan kurrë kafenë, është shumë ___.", "answer": "koprrac", "distractors": ["bujar", "trim"] },
+      "to": { "text": "S'e paguan kurrë kafenë, është shumë ___.", "answer": "koprrac", "distractors": ["bujar", "trim"] },
+      "explanation": "Wer nie zahlt, ist „koprrac“ (geizig). „Bujar“ ist das Gegenteil, großzügig."
+    },
+    {
+      "id": "charakter-c10",
+      "de": "Er hat keine Angst, er ist sehr mutig.",
+      "gj": { "text": "S'ka frikë, osht shum ___.", "answer": "trim", "distractors": ["dembel", "koprrac"] },
+      "st": { "text": "Nuk ka frikë, është shumë ___.", "answer": "trim", "distractors": ["dembel", "koprrac"] },
+      "to": { "text": "S'ka frikë, është shumë ___.", "answer": "trim", "distractors": ["dembel", "koprrac"] },
+      "explanation": "Wer keine Angst hat, ist „trim“ (mutig). Das Wort hat keinen Artikel und gilt überall, im Standard auch „i guximshëm“."
+    }
+  ],
+  "dialog": {
+    "title": "Der neue Kollege",
+    "setting": "Mittagspause in einem Café beim Uhrturm. Deine Freundin Drita will alles über euren neuen Kollegen wissen.",
+    "lines": [
+      {
+        "speaker": "Drita",
+        "de": "Hast du den neuen Kollegen schon kennengelernt?",
+        "gj": "A e ke njoft kolegun e ri?",
+        "st": "A e ke njohur kolegun e ri?",
+        "to": "E ke njohur kolegun e ri, moj?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ja, gestern. Er heißt Valon und ist sehr nett.",
+        "gj": "Po, dje. Quhet Valon dhe osht shum i dashtun.",
+        "st": "Po, dje. Quhet Valon dhe është shumë i dashur.",
+        "to": "Po, dje. Quhet Valon dhe është shumë i dashur."
+      },
+      {
+        "speaker": "Drita",
+        "de": "Wie sieht er aus? Ist er groß?",
+        "gj": "Qysh duket? A osht i gjatë?",
+        "st": "Si duket? A është i gjatë?",
+        "to": "Si duket, moj? Është i gjatë?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ja, größer als Arben. Er hat blaue Augen und ein schönes Lächeln.",
+        "gj": "Po, ma i gjatë se Arbeni. Ka sy t'kaltër dhe buzëqeshje t'bukur.",
+        "st": "Po, më i gjatë se Arbeni. Ka sy të kaltër dhe buzëqeshje të bukur.",
+        "to": "Po, më i gjatë se Arbeni. Ka sy blu dhe buzëqeshje të bukur."
+      },
+      {
+        "speaker": "Drita",
+        "de": "Und wie ist er als Mensch? Doch nicht etwa eingebildet?",
+        "gj": "Po qysh osht si njeri? Mos osht mendjemadh?",
+        "st": "Po si është si njeri? Mos është mendjemadh?",
+        "to": "Po si është si njeri? Mos është mendjemadh?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Überhaupt nicht. Er ist ruhig, etwas schüchtern, aber sehr fleißig.",
+        "gj": "Jo bre, hiç. Osht i qetë, pak i turpshëm, po shum punëtor.",
+        "st": "Jo, aspak. Është i qetë, pak i turpshëm, por shumë punëtor.",
+        "to": "Jo, moj, aspak. Është i qetë, pak i turpshëm, por shumë punëtor."
+      },
+      {
+        "speaker": "Drita",
+        "de": "Fleißiger als Besnik? Der ist doch so faul!",
+        "gj": "Ma punëtor se Besniku? Ai osht kaq dembel!",
+        "st": "Më punëtor se Besniku? Ai është kaq përtac!",
+        "to": "Më punëtor se Besniku? Ai është kaq dembel!"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Viel fleißiger! Heute hat er allen im Büro geholfen.",
+        "gj": "Shum ma punëtor! Sot u ka ndihmue t'gjithve n'zyrë.",
+        "st": "Shumë më punëtor! Sot u ka ndihmuar të gjithëve në zyrë.",
+        "to": "Shumë më punëtor! Sot u ka ndihmuar të gjithëve në zyrë."
+      },
+      {
+        "speaker": "Drita",
+        "de": "Ich glaube, er ist ein guter Mensch.",
+        "gj": "M'duket se osht njeri i mirë.",
+        "st": "Më duket se është njeri i mirë.",
+        "to": "Më duket se është njeri i mirë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ja, er hat ein gutes Herz, und witzig ist er auch. Wir haben viel gelacht.",
+        "gj": "Po, osht zemërbardhë, edhe shakaxhi. Kemi qesh shum.",
+        "st": "Po, është zemërbardhë, edhe hokatar. Kemi qeshur shumë.",
+        "to": "Po, është zemërbardhë, edhe shakaxhi. Kemi qeshur shumë."
+      },
+      {
+        "speaker": "Drita",
+        "de": "Dann lad ihn morgen zum Kaffee ein!",
+        "gj": "Hajt atherë, ftoje nesër për kafe!",
+        "st": "Atëherë ftoje nesër për kafe!",
+        "to": "Atëherë ftoje nesër për kafe, moj!"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Gute Idee! Aber du musst nett sein, nicht nervig.",
+        "gj": "Ide e mirë! Po ti duhet me kon e dashtun, jo e mërzitshme.",
+        "st": "Ide e mirë! Por ti duhet të jesh e dashur, jo e bezdisshme.",
+        "to": "Ide e mirë! Por ti duhet të jesh e dashur, jo e bezdisshme."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Adjektive: i, e, të und die Steigerung mit ma / më",
+    "intro": "Albanische Adjektive stehen meist hinter dem Nomen. Die meisten haben einen kleinen Artikel davor (i, e, të), der sich nach Geschlecht, Zahl und Fall des Nomens richtet. Einige wie trim, bujar oder punëtor kommen ohne Artikel aus.",
+    "sections": [
+      {
+        "heading": "Männlich, weiblich, Mehrzahl",
+        "text": "Im Nominativ steht **i** bei männlichen und **e** bei weiblichen Nomen, in der Mehrzahl **të**. In Gjakova wird **të** vor dem Adjektiv meist zu **t'** verkürzt. Das Adjektiv selbst ändert sich manchmal: i keq → e keqe, i ndershëm → e ndershme, in der Mehrzahl të mirë (männlich) / të mira (weiblich).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ein guter Mann", "ni burrë i mirë", "një burrë i mirë", "një burrë i mirë"],
+            ["eine gute Frau", "ni grue e mirë", "një grua e mirë", "një grua e mirë"],
+            ["ein ehrliches Mädchen", "ni çikë e ndershme", "një vajzë e ndershme", "një çupë e ndershme"],
+            ["gute Männer", "burra t'mirë", "burra të mirë", "burra të mirë"],
+            ["gute Frauen", "gra t'mira", "gra të mira", "gra të mira"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Er ist ein ruhiger Junge, sie ist ein ruhiges Mädchen.",
+            "gj": "Ai osht djalë i qetë, ajo osht çikë e qetë.",
+            "st": "Ai është djalë i qetë, ajo është vajzë e qetë.",
+            "to": "Ai është çun i qetë, ajo është çupë e qetë."
+          }
+        ],
+        "tip": "Ohne Artikel bleiben zum Beispiel trim, bujar, punëtor, dembel, mendjemadh und zemërbardhë. Für Frauen hängst du meist ein -e an: trime, bujare, punëtore."
+      },
+      {
+        "heading": "Als Objekt wird i zu të oder e",
+        "text": "Steht das Nomen als Objekt im Akkusativ, ändert sich der Artikel des Adjektivs: Beim unbestimmten Nomen (ni/një) wird er zu **të**, beim bestimmten Nomen zu **e**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Er ist ein guter Freund.", "Osht shok i mirë.", "Është shok i mirë.", "Është shok i mirë."],
+            ["Ich habe einen guten Freund.", "Kam ni shok t'mirë.", "Kam një shok të mirë.", "Kam një shok të mirë."],
+            ["Ich habe eine gute Freundin.", "Kam ni shoqe t'mirë.", "Kam një shoqe të mirë.", "Kam një shoqe të mirë."],
+            ["Ich habe den neuen Kollegen gesehen.", "E pash kolegun e ri.", "E pashë kolegun e ri.", "E pashë kolegun e ri."]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Wir haben einen neuen Kollegen, sehr nett.",
+            "gj": "Kemi ni koleg t'ri, shum t'dashtun.",
+            "st": "Kemi një koleg të ri, shumë të dashur.",
+            "to": "Kemi një koleg të ri, shumë të dashur."
+          }
+        ],
+        "tip": "Merksatz: „Kam ni shok t'mirë.“ Nach „kam“ (ich habe) und einem unbestimmten Nomen kommt fast immer të."
+      },
+      {
+        "heading": "Steigerung: ma / më … se",
+        "text": "Den Komparativ bildest du mit **ma** (Gjakova) oder **më** (Standard, Tosk) vor dem Adjektiv, „als“ heißt **se**. Für den Superlativ nimmst du die bestimmte Form: **ma i miri** (der Beste), **ma e mira** (die Beste). Steht ein bestimmtes Nomen davor, bleibt das Adjektiv unbestimmt: njeriu ma i mirë (der beste Mensch).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["gut", "i mirë", "i mirë", "i mirë"],
+            ["sehr gut", "shum i mirë", "shumë i mirë", "shumë i mirë"],
+            ["besser", "ma i mirë", "më i mirë", "më i mirë"],
+            ["der Beste / die Beste", "ma i miri / ma e mira", "më i miri / më e mira", "më i miri / më e mira"],
+            ["der beste Mensch", "njeriu ma i mirë", "njeriu më i mirë", "njeriu më i mirë"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Arben ist größer als Besnik.",
+            "gj": "Arbeni osht ma i gjatë se Besniku.",
+            "st": "Arbeni është më i gjatë se Besniku.",
+            "to": "Arbeni është më i gjatë se Besniku."
+          },
+          {
+            "de": "Sie ist die Klügste in der Familie.",
+            "gj": "Ajo osht ma e mençura n'familje.",
+            "st": "Ajo është më e zgjuara në familje.",
+            "to": "Ajo është më e zgjuara në familje."
+          }
+        ],
+        "tip": "Hörst du „ma“ statt „më“, spricht jemand aus dem Kosovo oder Nordalbanien. Vorsicht: „ma“ ist auch die Kurzform für „mir es“, wie in „Ma jep!“ (Gib es mir!)."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Was im Kosovo ein guter Mensch ist",
+    "intro": "Wenn man im Kosovo über jemanden spricht, geht es selten ums Aussehen und oft um den Charakter: Ist er ehrlich, hält er sein Wort, hat er Respekt?",
+    "sections": [
+      {
+        "heading": "Ehre und das gegebene Wort",
+        "text": "**Nderi** (die Ehre) und **besa** (das gegebene Ehrenwort) sind alte Grundwerte der albanischen Kultur. Wer sein Wort hält, gilt als verlässlich, auch wenn er arm ist. Wer es bricht, verliert viel Ansehen.",
+        "tip": "„Ta jap besën“ heißt: Ich gebe dir mein Ehrenwort. Das sagt man nicht leichtfertig."
+      },
+      {
+        "heading": "Respekt vor den Älteren",
+        "text": "Ältere Menschen werden mit großem Respekt behandelt. Jüngere stehen auf, wenn ein Älterer den Raum betritt, bieten ihm den besten Platz an und fallen ihm nicht ins Wort. Ältere Männer spricht man oft mit **baca** an, ältere Frauen mit **nana** oder **teta**."
+      },
+      {
+        "heading": "Burrnia: Haltung statt Muskeln",
+        "text": "**Burrnia** (Standard: burrëria) heißt wörtlich Mannhaftigkeit, gemeint ist Ehrenhaftigkeit: Wort halten, Gäste ehren, Schwächeren helfen, im Streit ruhig bleiben. Dazu gehört die Gastfreundschaft (**mikpritja**): Ein Gast bekommt das Beste, was das Haus hat. Gelobt werden so Männer wie Frauen, als „njeri i mirë“ oder „grue e mirë“.",
+        "tip": "Das größte Lob ist kein Wort über Schönheit, sondern ein schlichtes „Osht njeri i mirë.“"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Baca Ismet, ein guter Mensch",
+    "paragraphs": [
+      {
+        "de": "In der Çarshia e Madhe in Gjakova hat Baca Ismet einen kleinen Laden. Er ist inzwischen alt, aber jeden Morgen öffnet er seinen Laden als Erster.",
+        "gj": "N'Çarshinë e Madhe n'Gjakovë, Baca Ismet ka ni dyqan t'vogël. Tash osht plak, po çdo mëngjes e çel dyqanin i pari.",
+        "st": "Në Çarshinë e Madhe në Gjakovë, Baca Ismet ka një dyqan të vogël. Tani është plak, por çdo mëngjes e hap dyqanin i pari.",
+        "to": "Në Çarshinë e Madhe në Gjakovë, Baca Ismet ka një dyqan të vogël. Tani është plak, por çdo mëngjes e hap dyqanin i pari."
+      },
+      {
+        "de": "Alle im Basar kennen ihn. Sie sagen: „Ismet ist ein ehrlicher Mann, er hat nie gelogen.“",
+        "gj": "Krejt n'çarshi e njohin. Thonë: „Ismeti osht burrë i ndershëm, kurrë s'ka rrejt.“",
+        "st": "Të gjithë në çarshi e njohin. Thonë: „Ismeti është burrë i ndershëm, nuk ka gënjyer kurrë.“",
+        "to": "Të gjithë në çarshi e njohin. Thonë: „Ismeti është burrë i ndershëm, s'ka gënjyer kurrë.“"
+      },
+      {
+        "de": "Wenn ein junger Mann keine Arbeit hat, hilft er ihm. Wenn jemand kein Geld hat, gibt er ihm, was er braucht, und sagt: „Du bezahlst, wenn du hast.“ Deshalb sagen alle, dass er ein gutes Herz hat.",
+        "gj": "Kur ni djalë i ri s'ka punë, ai i ndihmon. Kur dikush s'ka pare, ia jep çka i duhet e i thotë: „E paguan kur t'kesh.“ Prandaj krejt thonë që osht zemërbardhë.",
+        "st": "Kur një djalë i ri nuk ka punë, ai i ndihmon. Kur dikush nuk ka para, ia jep çfarë i duhet dhe i thotë: „E paguan kur të kesh.“ Prandaj të gjithë thonë se është zemërbardhë.",
+        "to": "Kur një çun i ri s'ka punë, ai i ndihmon. Kur dikush s'ka para, ia jep ç'i duhet dhe i thotë: „E paguan kur të kesh.“ Prandaj të gjithë thonë se është zemërbardhë."
+      },
+      {
+        "de": "Baca Ismet ist auch ein bisschen stur. Wenn du deinen Tee bezahlen willst, lässt er es auf keinen Fall zu: „Bei mir bist du Gast!“",
+        "gj": "Baca Ismet osht edhe pak kokfortë. Nëse don me pagu çajin, s'të lë kurrsesi: „Te unë je mik!“",
+        "st": "Baca Ismet është edhe pak kokëfortë. Nëse do të paguash çajin, nuk të lë kurrsesi: „Tek unë je mik!“",
+        "to": "Baca Ismet është edhe pak kokëfortë. Po të duash të paguash çajin, s'të lë kurrsesi: „Tek unë je mik!“"
+      },
+      {
+        "de": "Die Jüngeren im Basar respektieren ihn sehr. Wenn er kommt, stehen sie auf. Sie sagen: „So muss ein Mensch sein: fleißig, ruhig und ehrlich.“",
+        "gj": "Të rinjtë n'çarshi e respektojnë shum. Kur vjen ai, çohen n'kambë. Thonë: „Kështu duhet me kon njeriu: punëtor, i qetë dhe i ndershëm.“",
+        "st": "Të rinjtë në çarshi e respektojnë shumë. Kur vjen ai, ngrihen në këmbë. Thonë: „Kështu duhet të jetë njeriu: punëtor, i qetë dhe i ndershëm.“",
+        "to": "Të rinjtë në çarshi e respektojnë shumë. Kur vjen ai, ngrihen në këmbë. Thonë: „Kështu duhet të jetë njeriu: punëtor, i qetë dhe i ndershëm.“"
+      }
+    ],
+    "questions": [
+      {
+        "de": "Wo hat Baca Ismet seinen Laden?",
+        "options": ["In der Çarshia e Madhe in Gjakova", "In einem Einkaufszentrum in Prishtina", "Am Busbahnhof"],
+        "answer": 0
+      },
+      {
+        "de": "Was sagt er zu Leuten ohne Geld?",
+        "options": ["Komm nie wieder.", "Du bezahlst, wenn du hast.", "Heute ist alles gratis."],
+        "answer": 1
+      },
+      {
+        "de": "Warum darfst du bei ihm den Tee nicht bezahlen?",
+        "options": ["Weil der Tee schlecht ist", "Weil du bei ihm Gast bist", "Weil er geizig ist"],
+        "answer": 1
+      },
+      {
+        "de": "Was machen die Jüngeren, wenn er kommt?",
+        "options": ["Sie gehen weg.", "Sie stehen auf.", "Sie lachen über ihn."],
+        "answer": 1
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Welche Eigenschaft schätzt du an einem Freund am meisten?",
+      "gj": "Cilën cilësi e çmon ma shum te ni shok?",
+      "st": "Cilën cilësi e çmon më shumë te një shok?",
+      "to": "Cilën cilësi e çmon më shumë te një shok?"
+    },
+    {
+      "de": "Bist du eher ruhig oder eher ein Spaßvogel?",
+      "gj": "A je ma shum i qetë apo shakaxhi?",
+      "st": "A je më shumë i qetë apo hokatar?",
+      "to": "Je më shumë i qetë apo shakaxhi?"
+    },
+    {
+      "de": "Was bedeutet es für dich, sein Wort zu halten?",
+      "gj": "Çka don me thanë për ty me e mbajt fjalën?",
+      "st": "Çfarë do të thotë për ty ta mbash fjalën?",
+      "to": "Ç'do të thotë për ty ta mbash fjalën?"
+    },
+    {
+      "de": "Ist Respekt vor Älteren heute noch so wichtig wie früher?",
+      "gj": "A osht respekti për ma t'mdhajt sot aq i rëndësishëm sa ma herët?",
+      "st": "A është respekti për më të mëdhenjtë sot po aq i rëndësishëm sa më parë?",
+      "to": "Është respekti për më të mëdhenjtë sot po aq i rëndësishëm sa më parë?"
+    },
+    {
+      "de": "Beschreib einen Menschen, den du bewunderst.",
+      "gj": "Përshkruaj ni njeri që e admiron.",
+      "st": "Përshkruaj një njeri që e admiron.",
+      "to": "Përshkruaj një njeri që e admiron."
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "charakter-p01",
+      "gj": "Shko me t'mirët, që t'bohesh si ata.",
+      "st": "Shko me të mirët, që të bëhesh si ata.",
+      "to": "Shko me të mirët, që të bëhesh si ata.",
+      "literal": "Geh mit den Guten, damit du wirst wie sie.",
+      "meaning": "Gute Gesellschaft färbt ab.",
+      "german": "Sag mir, mit wem du gehst, und ich sage dir, wer du bist."
+    },
+    {
+      "id": "charakter-p02",
+      "gj": "Fjala e ambël e nxjerr gjarprin prej vrimës.",
+      "st": "Fjala e ëmbël e nxjerr gjarprin nga vrima.",
+      "to": "Fjala e ëmbël e nxjerr gjarprin nga vrima.",
+      "literal": "Das süße Wort holt die Schlange aus dem Loch.",
+      "meaning": "Mit Freundlichkeit erreichst du mehr als mit Härte.",
+      "german": "Mit Speck fängt man Mäuse.",
+      "note": "„Ambël“ ist die gegische Form von „ëmbël“ (süß)."
+    }
+  ]
+}

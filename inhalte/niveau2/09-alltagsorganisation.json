@@ -1,0 +1,985 @@
+{
+  "id": "alltagsorganisation",
+  "level": 2,
+  "order": 9,
+  "title": "Alltagsorganisation",
+  "titleSq": "Organizimi i ditës",
+  "description": "Du regelst Termine, Papiere, Rechnungen und Reparaturen und sprichst mit „wenn“ und „würde“ über Pläne.",
+  "icon": "list-checks",
+  "words": [
+    {
+      "id": "alltagsorganisation-001",
+      "de": "Termin",
+      "gj": "termin",
+      "st": "takim",
+      "to": "takim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Morgen habe ich um zehn einen Termin.",
+        "gj": "Nesër kam termin n'ora dhjet.",
+        "st": "Nesër kam një takim në orën dhjetë.",
+        "to": "Nesër kam një takim në dhjetë."
+      },
+      "coach": "„Termin“ kennst du schon aus dem Deutschen, und im Kosovo sagt man es genauso. In Albanien hörst du eher „takim“, das heißt eigentlich Treffen.",
+      "register": "neutral",
+      "alt": { "gj": ["termini"], "st": ["termin"] }
+    },
+    {
+      "id": "alltagsorganisation-002",
+      "de": "Kalender",
+      "gj": "kalendar",
+      "st": "kalendar",
+      "to": "kalendar",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ich trage es gleich in den Handykalender ein.",
+        "gj": "Po e shënoj menjiherë n'kalendarin e telefonit.",
+        "st": "Po e shënoj menjëherë në kalendarin e telefonit.",
+        "to": "Po e shënoj menjëherë në kalendarin e telefonit."
+      },
+      "coach": "Achtung, kalendAr mit a, nicht mit e wie im Deutschen. „E shënoj n'kalendar“ heißt: Ich trag's ein.",
+      "register": "neutral"
+    },
+    {
+      "id": "alltagsorganisation-003",
+      "de": "erledigen",
+      "gj": "me kry",
+      "st": "të kryesh",
+      "to": "të kryesh",
+      "pos": "verb",
+      "example": {
+        "de": "Heute muss ich in der Stadt ein paar Sachen erledigen.",
+        "gj": "Sot duhet me i kry ca punë n'qytet.",
+        "st": "Sot duhet të kryej ca punë në qytet.",
+        "to": "Sot duhet të bëj ca punë në qytet."
+      },
+      "coach": "„Me i kry punët“ heißt: die Erledigungen machen, also Bank, Post, Komuna. Im Süden sagt man dafür oft einfach „bëj ca punë“.",
+      "register": "neutral",
+      "alt": { "gj": ["me krye"] }
+    },
+    {
+      "id": "alltagsorganisation-004",
+      "de": "abschließen, fertig werden",
+      "gj": "me përfundu",
+      "st": "të përfundosh",
+      "to": "të mbarosh",
+      "pos": "verb",
+      "example": {
+        "de": "Wenn ich bei der Bank fertig bin, rufe ich dich an.",
+        "gj": "Kur t'përfundoj n'bank, të marr n'telefon.",
+        "st": "Kur të përfundoj në bankë, të marr në telefon.",
+        "to": "Kur të mbaroj në bankë, të marr në telefon."
+      },
+      "coach": "„Me përfundu“ klingt etwas förmlicher als „me kry“. Im Süden Albaniens hörst du meist „mbaroj“: „Mbarova!“ heißt „Fertig!“.",
+      "register": "neutral",
+      "alt": { "gj": ["me përfundue", "me perfundu"], "to": ["të përfundosh"] }
+    },
+    {
+      "id": "alltagsorganisation-005",
+      "de": "regeln, in Ordnung bringen",
+      "gj": "me rregullu",
+      "st": "të rregullosh",
+      "to": "të rregullosh",
+      "pos": "verb",
+      "example": {
+        "de": "Im Sommer regle ich meine Papiere in Gjakova.",
+        "gj": "N'verë i rregulloj letrat n'Gjakovë.",
+        "st": "Në verë i rregulloj dokumentet në Gjakovë.",
+        "to": "Në verë i rregulloj letrat në Gjakovë."
+      },
+      "coach": "„Me i rregullu letrat“ ist der Sommersatz der Diaspora schlechthin. Das Verb heißt auch reparieren: „E rregullova veturën“, ich habe das Auto repariert.",
+      "pron": "rr stark gerollt, ll wie das dunkle l im englischen „well“.",
+      "register": "neutral",
+      "alt": { "gj": ["me rregullue"] }
+    },
+    {
+      "id": "alltagsorganisation-006",
+      "de": "Gemeinde, Gemeindeamt",
+      "gj": "komuna",
+      "st": "komuna",
+      "to": "bashkia",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Heute muss ich zur Gemeinde.",
+        "gj": "Sot duhet me shku n'komunë.",
+        "st": "Sot duhet të shkoj në komunë.",
+        "to": "Sot duhet të vete në bashki."
+      },
+      "coach": "Im Kosovo sagt man „n'komunë“, wenn man aufs Amt geht. In Albanien heißt die Gemeindeverwaltung „bashkia“, das merkst du dir mit „bashkë“, zusammen.",
+      "culture": "Die Komuna ist im Kosovo für viele Urkunden und Anträge die erste Adresse.",
+      "register": "neutral",
+      "alt": { "gj": ["komunë"], "st": ["komunë"], "to": ["bashki"] }
+    },
+    {
+      "id": "alltagsorganisation-007",
+      "de": "Formular",
+      "gj": "formular",
+      "st": "formular",
+      "to": "formular",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Bitte füllen Sie dieses Formular aus.",
+        "gj": "Ju lutem, plotësoni kët formular.",
+        "st": "Ju lutem, plotësoni këtë formular.",
+        "to": "Ju lutem, plotësoni këtë formular."
+      },
+      "coach": "Formulare liegen meist am Schalter, im Kosovo sagt man „te sporteli“. Frag ruhig: „Ku e gjej formularin?“",
+      "register": "formell"
+    },
+    {
+      "id": "alltagsorganisation-008",
+      "de": "ausfüllen",
+      "gj": "me plotësu",
+      "st": "të plotësosh",
+      "to": "të plotësosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe das Formular zweimal ausgefüllt.",
+        "gj": "E kam plotësu formularin dy herë.",
+        "st": "E kam plotësuar formularin dy herë.",
+        "to": "E kam plotësuar formularin dy herë."
+      },
+      "coach": "„Plotë“ heißt voll, „me plotësu“ also wörtlich: voll machen. So merkst du es dir sofort.",
+      "register": "neutral",
+      "alt": { "gj": ["me plotsu", "me plotësue"] }
+    },
+    {
+      "id": "alltagsorganisation-009",
+      "de": "unterschreiben",
+      "gj": "me nënshkru",
+      "st": "të nënshkruash",
+      "to": "të firmosësh",
+      "pos": "verb",
+      "example": {
+        "de": "Sie müssen hier unten unterschreiben.",
+        "gj": "Duhet me nënshkru qitu poshtë.",
+        "st": "Duhet të nënshkruani këtu poshtë.",
+        "to": "Duhet të firmosni këtu poshtë."
+      },
+      "coach": "Eselsbrücke: „nën“ heißt unter, „shkru“ schreiben, genau wie unter-schreiben. In Albanien sagt man im Büro oft „firmos“, von „firmë“, Unterschrift.",
+      "register": "formell",
+      "alt": { "gj": ["me nënshkrue", "me nenshkru"], "to": ["të nënshkruash"] }
+    },
+    {
+      "id": "alltagsorganisation-010",
+      "de": "Personalausweis",
+      "gj": "letërnjoftim",
+      "st": "letërnjoftim",
+      "to": "kartë identiteti",
+      "pos": "nomen",
+      "example": {
+        "de": "Ich habe meinen Ausweis zu Hause vergessen.",
+        "gj": "E kam harru letërnjoftimin n'shpi.",
+        "st": "E kam harruar letërnjoftimin në shtëpi.",
+        "to": "E kam harruar kartën e identitetit në shtëpi."
+      },
+      "coach": "„Letër“ ist Papier, „njoftim“ Bekanntmachung: das Papier, das sagt, wer du bist. In Albanien heißt der Ausweis heute meist „kartë identiteti“.",
+      "pron": "nj wie gn in „Champagner“: le-tër-njof-TIM.",
+      "register": "neutral",
+      "alt": { "gj": ["leternjoftim"], "to": ["letërnjoftim"] }
+    },
+    {
+      "id": "alltagsorganisation-011",
+      "de": "Reisepass",
+      "gj": "pasaport",
+      "st": "pasaportë",
+      "to": "pasaportë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Mein Pass läuft im August ab.",
+        "gj": "Pasaporta m'skadon n'gusht.",
+        "st": "Pasaporta më skadon në gusht.",
+        "to": "Pasaporta më skadon në gusht."
+      },
+      "coach": "„Më skadon“ heißt „läuft mir ab“. Diesen Satz hörst du im Sommer in jeder Diaspora-Familie.",
+      "register": "neutral",
+      "alt": { "gj": ["pasaportë"] }
+    },
+    {
+      "id": "alltagsorganisation-012",
+      "de": "Papiere, Dokumente",
+      "gj": "letrat",
+      "st": "dokumentet",
+      "to": "letrat",
+      "pos": "nomen",
+      "example": {
+        "de": "Hast du alle Papiere dabei?",
+        "gj": "A i ke krejt letrat me vete?",
+        "st": "A i ke të gjitha dokumentet me vete?",
+        "to": "I ke të gjitha letrat me vete?"
+      },
+      "coach": "„Letrat“ sind eigentlich die Briefe, im Alltag aber die Papiere. Im Amt klingt „dokumentet“ etwas korrekter.",
+      "register": "neutral",
+      "alt": { "gj": ["dokumentet"], "st": ["letrat"], "to": ["dokumentet"] }
+    },
+    {
+      "id": "alltagsorganisation-013",
+      "de": "Bank",
+      "gj": "bank",
+      "st": "bankë",
+      "to": "bankë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Bank schließt um vier.",
+        "gj": "Banka mshelet n'ora katër.",
+        "st": "Banka mbyllet në orën katër.",
+        "to": "Banka mbyllet në katër."
+      },
+      "coach": "„Mshelet“ ist das gegische Wort für „mbyllet“, sie schließt. Wenn du „mshel derën“ hörst, sollst du die Tür zumachen.",
+      "register": "neutral",
+      "alt": { "gj": ["bankë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "alltagsorganisation-014",
+      "de": "Konto, Girokonto",
+      "gj": "xhirollogari",
+      "st": "llogari bankare",
+      "to": "llogari",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich habe in Gjakova ein Konto eröffnet.",
+        "gj": "Kam hap ni xhirollogari n'Gjakovë.",
+        "st": "Kam hapur një llogari bankare në Gjakovë.",
+        "to": "Kam hapur një llogari në Gjakovë."
+      },
+      "coach": "Im Kosovo sagt man fürs Konto fast immer „xhirollogari“, vom italienischen „giro“. In Albanien reicht „llogari“.",
+      "pron": "xh wie dsch in „Dschungel“: dschi-ro-llo-ga-RI.",
+      "register": "neutral",
+      "alt": { "gj": ["llogari"], "st": ["llogari", "xhirollogari"], "to": ["llogari bankare"] }
+    },
+    {
+      "id": "alltagsorganisation-015",
+      "de": "die Rechnung bezahlen",
+      "gj": "me pagu faturën",
+      "st": "të paguash faturën",
+      "to": "të paguash faturën",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich habe die Stromrechnung online bezahlt.",
+        "gj": "E kam pagu faturën e rrymës online.",
+        "st": "E kam paguar faturën e rrymës në internet.",
+        "to": "E pagova faturën e dritave online."
+      },
+      "coach": "„Fatura“ ist die Rechnung für Strom, Wasser oder Internet. Im Café verlangst du dagegen „llogarinë“.",
+      "register": "neutral",
+      "alt": { "gj": ["me pagu faturen", "me pague faturën"] }
+    },
+    {
+      "id": "alltagsorganisation-016",
+      "de": "Strom",
+      "gj": "rryma",
+      "st": "rryma",
+      "to": "drita",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ohne Strom funktioniert hier nichts.",
+        "gj": "Pa rrymë s'punon kurgjo qitu.",
+        "st": "Pa rrymë nuk punon asgjë këtu.",
+        "to": "Pa drita nuk punon gjë këtu."
+      },
+      "coach": "Im Kosovo heißt Strom „rryma“, wörtlich die Strömung. In Albanien sagt man oft einfach „drita“, das Licht: „S'kemi drita“ heißt, wir haben keinen Strom.",
+      "pron": "rr stark gerollt, y wie ü: RRÜ-ma.",
+      "register": "neutral",
+      "alt": { "st": ["energjia elektrike"], "to": ["rryma", "dritat"] }
+    },
+    {
+      "id": "alltagsorganisation-017",
+      "de": "Der Strom ist ausgefallen.",
+      "gj": "Ka ra rryma.",
+      "st": "Iku rryma.",
+      "to": "Iku drita.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Gestern Abend ist der Strom wieder ausgefallen.",
+        "gj": "Dje n'mramje prap ka ra rryma.",
+        "st": "Dje në mbrëmje përsëri iku rryma.",
+        "to": "Dje në mbrëmje prapë iku drita."
+      },
+      "coach": "Wörtlich: Der Strom ist gefallen. Stromausfälle kannte man im Kosovo früher oft, darum sitzt der Satz bei allen. Im Süden sagt man „Iku drita“, das Licht ist gegangen.",
+      "register": "locker",
+      "alt": { "gj": ["Ra rryma.", "Ka ik rryma."], "st": ["Ra rryma."], "to": ["Ikën dritat."] }
+    },
+    {
+      "id": "alltagsorganisation-018",
+      "de": "Miete",
+      "gj": "qira",
+      "st": "qira",
+      "to": "qira",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Miete ist schon wieder gestiegen.",
+        "gj": "Qiraja prap u rrit.",
+        "st": "Qiraja u rrit përsëri.",
+        "to": "Qiraja u rrit prapë."
+      },
+      "coach": "„Me marrë me qira“ heißt mieten, „me dhanë me qira“ vermieten. Das Wort klingt in Kosovo und Albanien gleich.",
+      "pron": "q wie weiches tj, im Kosovo fast wie tsch: tschi-RA.",
+      "register": "neutral"
+    },
+    {
+      "id": "alltagsorganisation-019",
+      "de": "Reparatur",
+      "gj": "riparim",
+      "st": "riparim",
+      "to": "riparim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Das Auto ist zur Reparatur in der Werkstatt.",
+        "gj": "Vetura osht n'servis për riparim.",
+        "st": "Makina është në servis për riparim.",
+        "to": "Makina është në servis për riparim."
+      },
+      "coach": "„Riparim“ ist das offizielle Wort. Im Alltag sagt man im Kosovo lieber „me rregullu“. Und das Auto heißt dort „vetura“, in Albanien „makina“.",
+      "register": "neutral"
+    },
+    {
+      "id": "alltagsorganisation-020",
+      "de": "den Handwerker rufen",
+      "gj": "me thirrë majstorin",
+      "st": "të thërrasësh mjeshtrin",
+      "to": "të thërrasësh ustain",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Das Wasser tropft, wir müssen den Handwerker rufen.",
+        "gj": "Uji po pikon, duhet me thirrë majstorin.",
+        "st": "Uji po pikon, duhet të thërrasim mjeshtrin.",
+        "to": "Uji po pikon, duhet të thërrasim ustain."
+      },
+      "coach": "Im Kosovo heißt der Handwerker im Alltag „majstori“, in Albanien „ustai“. Beide sind Lehnwörter, „mjeshtër“ ist das albanische Wort und heißt auch Meister.",
+      "register": "locker",
+      "alt": { "gj": ["me thirr majstorin", "me thirrë mjeshtrin"], "to": ["të thërrasësh mjeshtrin"] }
+    },
+    {
+      "id": "alltagsorganisation-021",
+      "de": "Arzttermin",
+      "gj": "termin te doktori",
+      "st": "takim te mjeku",
+      "to": "takim te doktori",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich muss meinen Arzttermin verschieben.",
+        "gj": "Duhet me e shty terminin te doktori.",
+        "st": "Duhet ta shtyj takimin te mjeku.",
+        "to": "Duhet ta shtyj takimin te doktori."
+      },
+      "coach": "Im Alltag sagt man fast überall „doktori“, „mjeku“ klingt etwas förmlicher. „Te“ heißt „bei“: te doktori, te berberi, te nana.",
+      "register": "neutral",
+      "alt": { "gj": ["termin te mjeku"], "st": ["takim te doktori"] }
+    },
+    {
+      "id": "alltagsorganisation-022",
+      "de": "Rezept (vom Arzt)",
+      "gj": "recet",
+      "st": "recetë",
+      "to": "recetë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ohne Rezept bekommst du diese Medikamente nicht.",
+        "gj": "Pa recet s'mundesh me i marrë këto ilaçe.",
+        "st": "Pa recetë nuk mund t'i marrësh këto ilaçe.",
+        "to": "Pa recetë s'mund t'i marrësh këto ilaçe."
+      },
+      "coach": "„Recetë“ ist das Rezept vom Arzt und auch das Kochrezept. Was gemeint ist, merkst du schnell: in der Apotheke oder bei Nana in der Küche.",
+      "pron": "c wie z in „Zeit“: re-TZE-te.",
+      "register": "neutral",
+      "alt": { "gj": ["recetë"] }
+    },
+    {
+      "id": "alltagsorganisation-023",
+      "de": "Einkaufsliste",
+      "gj": "lista e pazarit",
+      "st": "lista e blerjeve",
+      "to": "lista e pazarit",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Hast du die Einkaufsliste geschrieben?",
+        "gj": "A e ke shkru listën e pazarit?",
+        "st": "A e ke shkruar listën e blerjeve?",
+        "to": "E ke shkruar listën e pazarit?"
+      },
+      "coach": "„Me ba pazar“ heißt einkaufen, auch im Supermarkt. Darum ist der Einkaufszettel in Gjakova „lista e pazarit“.",
+      "register": "locker",
+      "alt": { "gj": ["lista për pazar"], "st": ["lista e pazarit"] }
+    },
+    {
+      "id": "alltagsorganisation-024",
+      "de": "verschieben",
+      "gj": "me shty",
+      "st": "të shtysh",
+      "to": "të shtysh",
+      "pos": "verb",
+      "example": {
+        "de": "Können wir das Treffen auf Montag verschieben?",
+        "gj": "A mundemi me e shty takimin për t'hanën?",
+        "st": "A mund ta shtyjmë takimin për të hënën?",
+        "to": "Mund ta shtyjmë takimin për të hënën?"
+      },
+      "coach": "„Shty“ heißt eigentlich schieben, genau wie im Deutschen ver-schieben. Mit Termin sagst du: „me e shty terminin“.",
+      "register": "neutral",
+      "alt": { "gj": ["me shtye"] }
+    },
+    {
+      "id": "alltagsorganisation-025",
+      "de": "absagen, stornieren",
+      "gj": "me anulu",
+      "st": "të anulosh",
+      "to": "të anulosh",
+      "pos": "verb",
+      "example": {
+        "de": "Leider muss ich den Termin absagen.",
+        "gj": "Për fat t'keq, duhet me e anulu terminin.",
+        "st": "Për fat të keq, duhet ta anuloj takimin.",
+        "to": "Për fat të keq, duhet ta anuloj takimin."
+      },
+      "coach": "Wenn du absagst, nenn kurz und freundlich den Grund. Ein „më vjen keq“, es tut mir leid, kommt im Kosovo immer gut an.",
+      "register": "neutral",
+      "alt": { "gj": ["me anulue"] }
+    },
+    {
+      "id": "alltagsorganisation-026",
+      "de": "pünktlich",
+      "gj": "n'kohë",
+      "st": "në kohë",
+      "to": "në kohë",
+      "pos": "adverb",
+      "example": {
+        "de": "Komm bitte pünktlich, der Termin ist um neun.",
+        "gj": "T'lutem eja n'kohë, termini osht n'ora nand.",
+        "st": "Të lutem eja në kohë, takimi është në orën nëntë.",
+        "to": "Të lutem eja në kohë, takimi është në nëntë."
+      },
+      "coach": "Beim Amt zählt Pünktlichkeit, beim Kaffee mit Freunden eher nicht. „Me kohë“ heißt rechtzeitig, also lieber etwas früher.",
+      "register": "neutral",
+      "alt": { "gj": ["në kohë"] }
+    },
+    {
+      "id": "alltagsorganisation-027",
+      "de": "sich verspäten",
+      "gj": "me u vonu",
+      "st": "të vonohesh",
+      "to": "të vonohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Entschuldige, ich bin zehn Minuten zu spät.",
+        "gj": "Më fal, jam vonu dhjet minuta.",
+        "st": "Më fal, u vonova dhjetë minuta.",
+        "to": "Më fal, u vonova dhjetë minuta."
+      },
+      "coach": "„Jam vonu“ hörst du in Gjakova ständig, oft mit einem Lächeln. Mit „pak“ klingt es harmloser: „Jam vonu pak.“",
+      "register": "neutral",
+      "alt": { "gj": ["me u vonue"] }
+    },
+    {
+      "id": "alltagsorganisation-028",
+      "de": "Stau",
+      "gj": "kolona",
+      "st": "trafiku",
+      "to": "trafiku",
+      "pos": "nomen",
+      "example": {
+        "de": "An der Grenze gab es einen langen Stau.",
+        "gj": "N'kufi kishte kolonë t'gjatë.",
+        "st": "Në kufi kishte kolonë të gjatë makinash.",
+        "to": "Në kufi kishte trafik të madh."
+      },
+      "coach": "Im Sommer stehen die Autos der Diaspora oft lange an der Grenze, darum kennt jeder „kolona“. In Tirana sagt man: „Jam në trafik.“",
+      "register": "neutral",
+      "alt": { "gj": ["kolonë"], "st": ["kolona", "bllokimi i trafikut"], "to": ["trafik"] }
+    },
+    {
+      "id": "alltagsorganisation-029",
+      "de": "Geduld",
+      "gj": "durim",
+      "st": "durim",
+      "to": "durim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Hab Geduld, gleich bist du dran.",
+        "gj": "Ki durim, tash t'vjen radha.",
+        "st": "Ki durim, tani të vjen radha.",
+        "to": "Ki durim, tani të vjen radha."
+      },
+      "coach": "„Durim“ kommt von „me durue“, aushalten. Am Schalter der Komuna ist es die wichtigste Tugend.",
+      "register": "neutral"
+    },
+    {
+      "id": "alltagsorganisation-030",
+      "de": "Kennst du da jemanden?",
+      "gj": "A ke ndonji t'njoftun?",
+      "st": "A ke ndonjë të njohur?",
+      "to": "Ke ndonjë të njohur?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Kennst du jemanden bei der Gemeinde?",
+        "gj": "A ke ndonji t'njoftun n'komunë?",
+        "st": "A ke ndonjë të njohur në komunë?",
+        "to": "Ke ndonjë të njohur në bashki?"
+      },
+      "coach": "Diese Frage hörst du oft, wenn etwas schneller gehen soll. Meist geht es nur um einen Tipp, welche Papiere man braucht und an welchen Schalter man muss.",
+      "register": "locker",
+      "alt": { "gj": ["A ke ndonjë t'njoftun?", "A ke ndonji të njohur?"] },
+      "tags": ["pruefen"]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "alltagsorganisation-s01",
+      "de": "Morgen habe ich einen Termin bei der Gemeinde.",
+      "gj": "Nesër kam termin n'komunë.",
+      "st": "Nesër kam takim në komunë.",
+      "to": "Nesër kam takim në bashki."
+    },
+    {
+      "id": "alltagsorganisation-s02",
+      "de": "Wenn du Zeit hast, komm mit mir.",
+      "gj": "Nëse ke kohë, eja me mu.",
+      "st": "Nëse ke kohë, eja me mua.",
+      "to": "Po pate kohë, eja me mua.",
+      "note": "Reale Bedingung: nach „nëse“ steht das Präsens. Im Süden sagt man gern „po“ + Aorist: „po pate kohë“."
+    },
+    {
+      "id": "alltagsorganisation-s03",
+      "de": "Ich muss die Stromrechnung bezahlen.",
+      "gj": "Duhet me pagu faturën e rrymës.",
+      "st": "Duhet të paguaj faturën e rrymës.",
+      "to": "Duhet të paguaj faturën e dritave."
+    },
+    {
+      "id": "alltagsorganisation-s04",
+      "de": "Wenn ich Zeit hätte, würde ich heute kommen.",
+      "gj": "Po t'kisha kohë, kisha me ardh sot.",
+      "st": "Po të kisha kohë, do të vija sot.",
+      "to": "Po të kisha kohë, do vija sot.",
+      "note": "Irreale Bedingung: „po të“ + Imperfekt, danach der Konditional (gj „kisha me“, st „do të“)."
+    },
+    {
+      "id": "alltagsorganisation-s05",
+      "de": "Der Pass ist abgelaufen, ich brauche einen neuen.",
+      "gj": "Pasaporta ka skadu, m'duhet ni e re.",
+      "st": "Pasaporta ka skaduar, më duhet një e re.",
+      "to": "Pasaporta ka skaduar, më duhet një e re."
+    },
+    {
+      "id": "alltagsorganisation-s06",
+      "de": "Könnten Sie den Termin verschieben?",
+      "gj": "A kishit mujt me e shty terminin?",
+      "st": "A mund ta shtynit takimin?",
+      "to": "Mund ta shtynit takimin?",
+      "note": "Höfliche Bitte im Konditional: gj „kishit mujt me“, st „mund të“ + Imperfekt-Konjunktiv."
+    },
+    {
+      "id": "alltagsorganisation-s07",
+      "de": "Wir haben den Handwerker gerufen, aber er kam nicht.",
+      "gj": "E kemi thirrë majstorin, po s'ka ardh.",
+      "st": "E thirrëm mjeshtrin, por nuk erdhi.",
+      "to": "E thirrëm ustain, po nuk erdhi.",
+      "note": "Im Gegischen heißt „po“ oft „aber“."
+    },
+    {
+      "id": "alltagsorganisation-s08",
+      "de": "Bei der Gemeinde braucht man viel Geduld.",
+      "gj": "N'komunë duhet shum durim.",
+      "st": "Në komunë duhet shumë durim.",
+      "to": "Në bashki duhet shumë durim."
+    },
+    {
+      "id": "alltagsorganisation-s09",
+      "de": "Falls ich mich verspäte, ruf mich an.",
+      "gj": "N'qoftë se vonohem, m'merr n'telefon.",
+      "st": "Në qoftë se vonohem, më merr në telefon.",
+      "to": "Po u vonova, më merr në telefon."
+    },
+    {
+      "id": "alltagsorganisation-s10",
+      "de": "Ich habe alles erledigt, jetzt bin ich frei.",
+      "gj": "I kam kry krejt, tash jam i lirë.",
+      "st": "I kam kryer të gjitha, tani jam i lirë.",
+      "to": "I mbarova të gjitha, tani jam i lirë."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "alltagsorganisation-c01",
+      "de": "Wenn ich Zeit hätte, würde ich kommen.",
+      "gj": { "text": "Po t'kisha kohë, ___ me ardh.", "answer": "kisha", "distractors": ["kam", "do"] },
+      "st": { "text": "Po të kisha kohë, ___ të vija.", "answer": "do", "distractors": ["kisha", "kam"] },
+      "to": { "text": "Po të kisha kohë, ___ vija.", "answer": "do", "distractors": ["kisha", "kam"] },
+      "explanation": "Den Konditional („würde“) bildet Gjakova mit „kisha me“ + Infinitiv, der Standard mit „do të“ + Imperfekt, der Süden mit „do“ ohne „të“."
+    },
+    {
+      "id": "alltagsorganisation-c02",
+      "de": "Wenn du Zeit hast, komm mit mir zur Gemeinde.",
+      "gj": { "text": "___ ke kohë, eja me mu n'komunë.", "answer": "Nëse", "distractors": ["Sepse", "Por"] },
+      "st": { "text": "___ ke kohë, eja me mua në komunë.", "answer": "Nëse", "distractors": ["Sepse", "Por"] },
+      "to": { "text": "___ ke kohë, eja me mua në bashki.", "answer": "Nëse", "distractors": ["Sepse", "Por"] },
+      "explanation": "„Nëse“ heißt „wenn, falls“ und leitet eine Bedingung ein, danach steht das normale Präsens."
+    },
+    {
+      "id": "alltagsorganisation-c03",
+      "de": "Du musst das Formular ausfüllen.",
+      "gj": { "text": "Duhet me ___ formularin.", "answer": "plotësu", "distractors": ["pagu", "shty"] },
+      "st": { "text": "Duhet ta ___ formularin.", "answer": "plotësosh", "distractors": ["paguash", "shtysh"] },
+      "to": { "text": "Duhet ta ___ formularin.", "answer": "plotësosh", "distractors": ["paguash", "shtysh"] },
+      "explanation": "Ein Formular füllt man aus: „me plotësu“, im Standard „ta plotësosh“. Nach „duhet“ steht in Gjakova der me-Infinitiv, im Standard der Konjunktiv."
+    },
+    {
+      "id": "alltagsorganisation-c04",
+      "de": "Wenn du willst, komm morgen vorbei.",
+      "gj": { "text": "___ deshe, eja nesër.", "answer": "Po", "distractors": ["Pse", "Ku"] },
+      "st": { "text": "___ do, eja nesër.", "answer": "Nëse", "distractors": ["Pse", "Ku"] },
+      "to": { "text": "___ deshe, eja nesër.", "answer": "Po", "distractors": ["Pse", "Ku"] },
+      "explanation": "„Po deshe“ ist eine feste Wendung für „wenn du willst“: „po“ heißt hier „wenn“. Schriftlich sagt man „nëse do“."
+    },
+    {
+      "id": "alltagsorganisation-c05",
+      "de": "Ich stehe im Stau, ich werde mich etwas verspäten.",
+      "gj": { "text": "Jam n'___, kam me u vonu pak.", "answer": "kolonë", "distractors": ["kalendar", "faturë"] },
+      "st": { "text": "Jam në ___, do të vonohem pak.", "answer": "trafik", "distractors": ["kalendar", "faturë"] },
+      "to": { "text": "Jam në ___, do vonohem pak.", "answer": "trafik", "distractors": ["kalendar", "faturë"] },
+      "explanation": "Den Stau nennt man im Kosovo „kolona“, in Albanien „trafiku“. Kalender und Rechnung passen nicht zu „ich verspäte mich“."
+    },
+    {
+      "id": "alltagsorganisation-c06",
+      "de": "Könnten Sie mir helfen?",
+      "gj": { "text": "A ___ mujt me m'ndihmu?", "answer": "kishit", "distractors": ["keni", "kini"] },
+      "st": { "text": "A mund të më ___?", "answer": "ndihmonit", "distractors": ["ndihmoni", "ndihmuat"] },
+      "to": { "text": "Mund të më ___?", "answer": "ndihmonit", "distractors": ["ndihmoni", "ndihmuat"] },
+      "explanation": "Höflich bittet man im Konditional: in Gjakova „kishit mujt me“ + Infinitiv, im Standard „mund të“ + Imperfekt-Konjunktiv („ndihmonit“)."
+    },
+    {
+      "id": "alltagsorganisation-c07",
+      "de": "Falls du dich verspätest, wird der Termin abgesagt.",
+      "gj": { "text": "N'qoftë ___ vonohesh, termini anulohet.", "answer": "se", "distractors": ["që", "ku"] },
+      "st": { "text": "Në qoftë ___ vonohesh, takimi anulohet.", "answer": "se", "distractors": ["që", "ku"] },
+      "to": { "text": "Në qoftë ___ vonohesh, takimi anulohet.", "answer": "se", "distractors": ["që", "ku"] },
+      "explanation": "„Në qoftë se“ (gegisch „n'qoftë se“) ist ein fester Ausdruck für „falls“ und endet immer mit „se“."
+    },
+    {
+      "id": "alltagsorganisation-c08",
+      "de": "Der Arzt hat den Termin abgesagt.",
+      "gj": { "text": "Doktori e ka ___ terminin.", "answer": "anulu", "distractors": ["plotësu", "pagu"] },
+      "st": { "text": "Mjeku e ka ___ takimin.", "answer": "anuluar", "distractors": ["plotësuar", "paguar"] },
+      "to": { "text": "Doktori e ka ___ takimin.", "answer": "anuluar", "distractors": ["plotësuar", "paguar"] },
+      "explanation": "Absagen heißt „anuloj“. Im Perfekt steht in Gjakova das kurze Partizip „anulu“, im Standard „anuluar“."
+    },
+    {
+      "id": "alltagsorganisation-c09",
+      "de": "Heute muss ich die Stromrechnung bezahlen.",
+      "gj": { "text": "Sot duhet me pagu ___ e rrymës.", "answer": "faturën", "distractors": ["qiranë", "recetën"] },
+      "st": { "text": "Sot duhet të paguaj ___ e rrymës.", "answer": "faturën", "distractors": ["qiranë", "recetën"] },
+      "to": { "text": "Sot duhet të paguaj ___ e dritave.", "answer": "faturën", "distractors": ["qiranë", "recetën"] },
+      "explanation": "Für Strom und Wasser bekommt man eine „faturë“. Die Miete („qira“) zahlt man an den Vermieter, und ein Rezept bezahlt man nicht."
+    },
+    {
+      "id": "alltagsorganisation-c10",
+      "de": "Ich würde heute zur Bank gehen, aber ich habe keine Zeit.",
+      "gj": { "text": "Kisha me ___ sot n'bank, po s'kam kohë.", "answer": "shku", "distractors": ["shkoj", "shkoja"] },
+      "st": { "text": "Do të ___ sot në bankë, por s'kam kohë.", "answer": "shkoja", "distractors": ["shkoj", "shkova"] },
+      "to": { "text": "Do ___ sot në bankë, po s'kam kohë.", "answer": "shkoja", "distractors": ["shkoj", "shkova"] },
+      "explanation": "Nach „kisha me“ folgt in Gjakova der Infinitiv „shku“. Im Standard steht nach „do të“ das Imperfekt „shkoja“."
+    }
+  ],
+  "dialog": {
+    "title": "Ein neuer Ausweis bei der Komuna",
+    "setting": "Du bist im Sommer in Gjakova, dein Ausweis ist abgelaufen. Du hast einen Termin bei der Komuna, am Schalter sitzt eine Beamtin.",
+    "lines": [
+      {
+        "speaker": "Zyrtarja",
+        "de": "Guten Tag, wie kann ich Ihnen helfen?",
+        "gj": "Mirëdita, qysh mundem me ju ndihmu?",
+        "st": "Mirëdita, si mund t'ju ndihmoj?",
+        "to": "Mirëdita, si mund t'ju ndihmoj?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Guten Tag. Ich möchte gern einen neuen Ausweis beantragen.",
+        "gj": "Mirëdita. Kisha dashtë me nxjerrë ni letërnjoftim t'ri.",
+        "st": "Mirëdita. Do të doja të nxirrja një letërnjoftim të ri.",
+        "to": "Mirëdita. Do doja të nxirrja një kartë identiteti të re."
+      },
+      {
+        "speaker": "Zyrtarja",
+        "de": "Haben Sie einen Termin?",
+        "gj": "A keni termin?",
+        "st": "A keni takim të caktuar?",
+        "to": "Keni takim të caktuar?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ja, für heute um zehn Uhr.",
+        "gj": "Po, për sot n'ora dhjet.",
+        "st": "Po, për sot në orën dhjetë.",
+        "to": "Po, për sot në orën dhjetë."
+      },
+      {
+        "speaker": "Zyrtarja",
+        "de": "Gut. Haben Sie den alten Ausweis dabei?",
+        "gj": "Mirë. A e keni letërnjoftimin e vjetër me vete?",
+        "st": "Mirë. A e keni letërnjoftimin e vjetër me vete?",
+        "to": "Mirë. E keni kartën e vjetër me vete?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ja, hier ist er. Er ist letzten Monat abgelaufen.",
+        "gj": "Po, qe ku e kam. Ka skadu muejin e kaluem.",
+        "st": "Po, ja ku e kam. Ka skaduar muajin e kaluar.",
+        "to": "Po, ja ku e kam. Më ka skaduar muajin që shkoi."
+      },
+      {
+        "speaker": "Zyrtarja",
+        "de": "Sie müssen dieses Formular ausfüllen und die Gebühr bei der Bank bezahlen.",
+        "gj": "Duhet me plotësu kët formular edhe me pagu taksën n'bank.",
+        "st": "Duhet të plotësoni këtë formular dhe të paguani taksën në bankë.",
+        "to": "Duhet të plotësoni këtë formular dhe të paguani taksën në bankë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Wenn ich sie heute bezahle, wann kann ich ihn abholen?",
+        "gj": "Nëse e paguj sot, kur mundem me e marrë?",
+        "st": "Nëse e paguaj sot, kur mund ta marr?",
+        "to": "Po e pagova sot, kur mund ta marr?"
+      },
+      {
+        "speaker": "Zyrtarja",
+        "de": "Normalerweise nach zwei Wochen. Wir geben Ihnen Bescheid, wenn er fertig ist.",
+        "gj": "Zakonisht mbas dy javësh. Ju lajmërojmë kur t'jetë gadi.",
+        "st": "Zakonisht pas dy javësh. Ju njoftojmë kur të jetë gati.",
+        "to": "Zakonisht pas dy javësh. Ju njoftojmë kur të jetë gati."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ich lebe in Deutschland. Wenn ich nicht hier bin, kann ihn mein Bruder abholen?",
+        "gj": "Jetoj n'Gjermani. Po s'jam qitu, a mundet vllau me e marrë?",
+        "st": "Jetoj në Gjermani. Nëse nuk jam këtu, a mund ta marrë vëllai?",
+        "to": "Jetoj në Gjermani. Po s'jam këtu, mund ta marrë vëllai?"
+      },
+      {
+        "speaker": "Zyrtarja",
+        "de": "Ja, aber nur mit einer Vollmacht.",
+        "gj": "Mundet, po vetëm me autorizim.",
+        "st": "Po, por vetëm me autorizim.",
+        "to": "Po, por vetëm me autorizim."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Vielen Dank für Ihre Geduld. Einen schönen Tag noch!",
+        "gj": "Falemnderës shum për durimin. Ditën e mirë!",
+        "st": "Faleminderit shumë për durimin. Ditën e mirë!",
+        "to": "Faleminderit shumë për durimin. Ditë të mirë!"
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Wenn und würde: Bedingungssätze und Konditional",
+    "intro": "Mit „nëse“, „n'qoftë se“ und „po“ sagst du, unter welcher Bedingung etwas passiert. Für „würde“ hat Gjakova eine eigene Form: „kisha me“ + Infinitiv.",
+    "sections": [
+      {
+        "heading": "Reale Bedingungen: nëse, n'qoftë se, po",
+        "text": "Ist die Bedingung gut möglich, steht nach **nëse** und **n'qoftë se** einfach das Präsens. Auch **po** heißt „wenn“: in Gjakova meist mit „t'“ (**po t'kesh**), im Süden gern mit dem Aorist (**po pate**). Fest ist **po deshe**, „wenn du willst“.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["wenn", "nëse", "nëse", "nëse / po"],
+            ["falls", "n'qoftë se", "në qoftë se", "në qoftë se"],
+            ["wenn du Zeit hast", "nëse ke kohë", "nëse ke kohë", "po pate kohë"],
+            ["wenn du (es) brauchst", "po t'kesh nevojë", "po të kesh nevojë", "po pate nevojë"],
+            ["wenn du willst", "po deshe", "nëse do", "po deshe"]
+          ]
+        },
+        "examples": [
+          { "de": "Wenn du Zeit hast, komm mit mir.", "gj": "Nëse ke kohë, eja me mu.", "st": "Nëse ke kohë, eja me mua.", "to": "Po pate kohë, eja me mua." },
+          { "de": "Falls du dich verspätest, ruf mich an.", "gj": "N'qoftë se vonohesh, m'merr n'telefon.", "st": "Në qoftë se vonohesh, më merr në telefon.", "to": "Po u vonove, më merr në telefon." },
+          { "de": "Wenn du Hilfe brauchst, sag es mir.", "gj": "Po t'kesh nevojë, m'thuj.", "st": "Po të kesh nevojë, më thuaj.", "to": "Po pate nevojë, më thuaj." }
+        ],
+        "tip": "„N'qoftë se“ klingt etwas förmlicher, im Amt hörst du es oft. Unter Freunden reicht „nëse“ oder „po“."
+      },
+      {
+        "heading": "Würde: der Konditional",
+        "text": "In Gjakova bildest du „würde“ mit der Vergangenheit von „kam“ (**kisha, kishe, kishte …**) plus **me** + Infinitiv. Der Standard nimmt **do të** + Imperfekt, im Süden fällt das „të“ meist weg.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich würde gehen", "kisha me shku", "do të shkoja", "do shkoja"],
+            ["du würdest gehen", "kishe me shku", "do të shkoje", "do shkoje"],
+            ["er / sie würde gehen", "kishte me shku", "do të shkonte", "do shkonte"],
+            ["wir würden gehen", "kishim me shku", "do të shkonim", "do shkonim"],
+            ["ihr würdet gehen", "kishit me shku", "do të shkonit", "do shkonit"],
+            ["sie würden gehen", "kishin me shku", "do të shkonin", "do shkonin"]
+          ]
+        },
+        "examples": [
+          { "de": "Ich würde gern mitkommen.", "gj": "Kisha me ardh me qejf.", "st": "Do të vija me qejf.", "to": "Do vija me qejf." },
+          { "de": "Würdest du das für mich erledigen?", "gj": "A kishe me e kry kët punë për mu?", "st": "A do ta kryeje këtë punë për mua?", "to": "Do ma bëje këtë punë?" }
+        ],
+        "tip": "Eselsbrücke: Zukunft ist **kam me**, Konditional ist **kisha me**. Aus „ich habe zu gehen“ wird „ich hatte zu gehen“, und schon heißt es „würde“."
+      },
+      {
+        "heading": "Wenn ich … hätte, würde ich …",
+        "text": "Für Wünsche und unwirkliche Bedingungen steht nach **po të** (gegisch **po t'**) das Imperfekt: **po t'kisha** (wenn ich hätte), **po t'isha** (wenn ich wäre). Danach folgt der Konditional.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["wenn ich hätte", "po t'kisha", "po të kisha / nëse do të kisha", "po të kisha"],
+            ["wenn ich wäre", "po t'isha", "po të isha / nëse do të isha", "po të isha"],
+            ["wenn es gäbe", "po t'kishte", "po të kishte", "po të kishte"]
+          ]
+        },
+        "examples": [
+          { "de": "Wenn ich Zeit hätte, würde ich heute kommen.", "gj": "Po t'kisha kohë, kisha me ardh sot.", "st": "Po të kisha kohë, do të vija sot.", "to": "Po të kisha kohë, do vija sot." },
+          { "de": "Wenn ich in Gjakova wäre, würde ich das selbst erledigen.", "gj": "Po t'isha n'Gjakovë, kisha me e kry vetë.", "st": "Po të isha në Gjakovë, do ta kryeja vetë.", "to": "Po të isha në Gjakovë, do ta mbaroja vetë." }
+        ]
+      },
+      {
+        "heading": "Höflich bitten im Amt",
+        "text": "Der Konditional macht Bitten weicher, genau wie im Deutschen „könnten Sie“ oder „ich hätte gern“.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Könnten Sie mir helfen?", "A kishit mujt me m'ndihmu?", "A mund të më ndihmonit?", "Mund të më ndihmonit?"],
+            ["Ich hätte gern einen Termin.", "Kisha dashtë ni termin.", "Do të doja një takim.", "Do doja një takim."],
+            ["Könnten Sie den Termin verschieben?", "A kishit mujt me e shty terminin?", "A mund ta shtynit takimin?", "Mund ta shtynit takimin?"]
+          ]
+        },
+        "tip": "„Me mujt“ ist das gegische „können“ (Standard „të mundësh“). „A kishit mujt …?“ verrät sofort jemanden aus dem Kosovo."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Papiere, Geduld und „A ke ndonji t'njoftun?“",
+    "intro": "Behördengänge gehören im Kosovo wie überall zum Alltag. Ein paar Dinge laufen aber anders, als du es aus Deutschland kennst.",
+    "sections": [
+      {
+        "heading": "Die Komuna und die Geduld",
+        "text": "Für viele Papiere geht man zur **komuna**, der Gemeindeverwaltung. Dort heißt es oft warten, nachfragen und noch einmal wiederkommen. Wer freundlich grüßt und **durim** (Geduld) mitbringt, kommt meist am weitesten. Manches lässt sich inzwischen auch online erledigen, frag am besten vorher nach.",
+        "tip": "Ein freundliches „Mirëdita“ und „ju lutem“ am Schalter öffnen mehr Türen als Ungeduld."
+      },
+      {
+        "heading": "„A ke ndonji t'njoftun?“",
+        "text": "Bevor man aufs Amt geht, fragt man im Kosovo und in Albanien gern in der Familie herum: Kennt jemand jemanden bei der Komuna, auf der Bank oder im Krankenhaus? Meist geht es darum, zu erfahren, welche Unterlagen man braucht und an welchen Schalter man muss. In einer Stadt wie Gjakova, wo sich viele Familien kennen, ist das ganz normal.",
+        "examples": [
+          { "de": "Mein Cousin arbeitet bei der Gemeinde, ich frage ihn.", "gj": "Djali i axhës punon n'komunë, po e pyes.", "st": "Djali i xhaxhait punon në komunë, po e pyes.", "to": "Djali i xhaxhit punon në bashki, po e pyes." }
+        ]
+      },
+      {
+        "heading": "Papiere in zwei Ländern",
+        "text": "Viele Familien aus Gjakova leben in Deutschland oder der Schweiz. Sie haben Papiere in zwei Ländern: Aufenthalt oder Pass dort, dazu Ausweis, Konto, Haus oder Grundstück im Kosovo. Der Sommerurlaub ist darum oft auch Behördenzeit. „Me i rregullu letrat“ steht dann neben Hochzeiten und Kaffee mit Freunden auf dem Plan.",
+        "examples": [
+          { "de": "Diesen Sommer muss ich meine Papiere regeln.", "gj": "Kët verë duhet me i rregullu letrat.", "st": "Këtë verë duhet të rregulloj dokumentet.", "to": "Këtë verë duhet të rregulloj letrat." }
+        ]
+      }
+    ]
+  },
+  "reading": {
+    "title": "Ein Sommer voller Papiere",
+    "paragraphs": [
+      {
+        "de": "Arben lebt seit zehn Jahren in Stuttgart. Jeden Sommer kommt er mit seiner Familie nach Gjakova. Dieses Jahr hat er eine lange Liste: Pass, Ausweis, Stromrechnung und das Dach des Hauses.",
+        "gj": "Arbeni ka dhjet vjet që jeton n'Shtutgart. Çdo verë vjen me familjen n'Gjakovë. Kët vit ka ni listë t'gjatë: pasaporta, letërnjoftimi, fatura e rrymës dhe kulmi i shpisë.",
+        "st": "Arbeni ka dhjetë vjet që jeton në Shtutgart. Çdo verë vjen me familjen në Gjakovë. Këtë vit ka një listë të gjatë: pasaporta, letërnjoftimi, fatura e rrymës dhe çatia e shtëpisë.",
+        "to": "Arbeni ka dhjetë vjet që jeton në Shtutgart. Çdo verë vjen me familjen në Gjakovë. Këtë vit ka një listë të gjatë: pasaporta, letërnjoftimi, fatura e dritave dhe çatia e shtëpisë."
+      },
+      {
+        "de": "Am ersten Tag geht er früh zur Komuna. Vor dem Schalter warten zwanzig Leute. Arben nimmt eine Nummer und wartet geduldig. Er denkt: „Wenn ich einen Termin hätte, wäre ich schneller fertig.“",
+        "gj": "Ditën e parë shkon herët n'komunë. Para sportelit presin njëzet veta. Arbeni merr ni numër dhe pret me durim. Mendon: „Po t'kisha termin, kisha me përfundu ma shpejt.“",
+        "st": "Ditën e parë shkon herët në komunë. Para sportelit presin njëzet veta. Arbeni merr një numër dhe pret me durim. Mendon: „Po të kisha takim, do të mbaroja më shpejt.“",
+        "to": "Ditën e parë vete herët në bashki. Para sportelit presin njëzet veta. Arbeni merr një numër dhe pret me durim. Mendon: „Po të kisha takim, do mbaroja më shpejt.“"
+      },
+      {
+        "de": "Seine Schwester Drita arbeitet bei einer Bank. Sie erklärt ihm, welche Papiere er für den Ausweis braucht, und hilft ihm mit dem Formular. „Ohne dich wüsste ich nicht, was ich tun soll“, lacht Arben.",
+        "gj": "Motra e tij, Drita, punon n'bank. Ajo i tregon cilat letra i duhen për letërnjoftim dhe e ndihmon me formularin. „Pa ty s'kisha me ditë çka me ba“, qesh Arbeni.",
+        "st": "Motra e tij, Drita, punon në bankë. Ajo i tregon cilat dokumente i duhen për letërnjoftimin dhe e ndihmon me formularin. „Pa ty nuk do të dija çfarë të bëja“, qesh Arbeni.",
+        "to": "Motra e tij, Drita, punon në bankë. Ajo i tregon cilat letra i duhen për letërnjoftimin dhe e ndihmon me formularin. „Pa ty s'do dija ç'të bëja“, qesh Arbeni."
+      },
+      {
+        "de": "Danach geht er zur Bank, um die Stromrechnung zu bezahlen. Am Nachmittag kommt der Handwerker nicht wegen des Dachs. Er ruft an und verschiebt den Termin auf Montag. Arben bleibt ruhig: In Gjakova braucht man Geduld.",
+        "gj": "Mandej shkon n'bank me pagu faturën e rrymës. Pasdite majstori s'vjen për kulmin. E merr n'telefon dhe e shtyn terminin për t'hanën. Arbeni s'nervozohet: n'Gjakovë duhet durim.",
+        "st": "Pastaj shkon në bankë për të paguar faturën e rrymës. Pasdite mjeshtri nuk vjen për çatinë. E merr në telefon dhe e shtyn takimin për të hënën. Arbeni nuk nervozohet: në Gjakovë duhet durim.",
+        "to": "Pastaj vete në bankë të paguajë faturën e dritave. Pasdite ustai nuk vjen për çatinë. E merr në telefon dhe e shtyn takimin për të hënën. Arbeni s'nervozohet: në Gjakovë duhet durim."
+      },
+      {
+        "de": "Am Ende der Woche ist fast alles erledigt. Abends sitzt Arben mit Freunden in einem Café in der Çarshia. „Wenn ich weniger Papiere hätte, würde ich mehr Kaffee trinken“, sagt er, und alle lachen.",
+        "gj": "N'fund t'javës pothuej krejt punët jan kry. N'mramje Arbeni rri me shokë n'ni kafene n'Çarshi. „Po t'kisha ma pak letra, kisha me pi ma shum kafe“, thotë ai, e krejt qeshin.",
+        "st": "Në fund të javës pothuajse të gjitha punët janë kryer. Në mbrëmje Arbeni rri me shokë në një kafene në Çarshi. „Po të kisha më pak letra, do të pija më shumë kafe“, thotë ai, dhe të gjithë qeshin.",
+        "to": "Në fund të javës pothuajse të gjitha punët janë mbaruar. Në mbrëmje Arbeni rri me shokë në një kafene në Çarshi. „Po të kisha më pak letra, do pija më shumë kafe“, thotë ai, dhe të gjithë qeshin."
+      }
+    ],
+    "questions": [
+      { "de": "Wo lebt Arben?", "options": ["In Gjakova", "In Stuttgart", "In Tirana"], "answer": 1 },
+      { "de": "Warum dauert es bei der Komuna so lange?", "options": ["Er hat keinen Termin", "Die Komuna ist geschlossen", "Er hat den Ausweis vergessen"], "answer": 0 },
+      { "de": "Wie hilft ihm seine Schwester Drita?", "options": ["Sie bezahlt die Stromrechnung", "Sie erklärt die Papiere und hilft beim Formular", "Sie ruft den Handwerker an"], "answer": 1 },
+      { "de": "Was macht der Handwerker?", "options": ["Er repariert das Dach sofort", "Er verschiebt den Termin auf Montag", "Er schickt eine Rechnung"], "answer": 1 }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Wie organisierst du deine Termine: mit Kalender, am Handy oder auf Zetteln?",
+      "gj": "Qysh i organizon terminet: me kalendar, n'telefon apo n'letër?",
+      "st": "Si i organizon takimet: me kalendar, në telefon apo në letër?",
+      "to": "Si i organizon takimet: me kalendar, në telefon apo në letër?"
+    },
+    {
+      "de": "Was würdest du tun, wenn dein Pass im Urlaub ablaufen würde?",
+      "gj": "Çka kishe me ba po t'të skadonte pasaporta n'pushime?",
+      "st": "Çfarë do të bëje po të të skadonte pasaporta gjatë pushimeve?",
+      "to": "Ç'do bëje po të të skadonte pasaporta në pushime?"
+    },
+    {
+      "de": "Wie wichtig ist es dir, pünktlich zu sein? Und wie ist das in Deutschland und im Kosovo?",
+      "gj": "Sa e rëndësishme osht për ty me ardh n'kohë? Po n'Gjermani e n'Kosovë?",
+      "st": "Sa e rëndësishme është për ty të vish në kohë? Po në Gjermani dhe në Kosovë?",
+      "to": "Sa e rëndësishme është për ty të vish në kohë? Po në Gjermani e në Kosovë?"
+    },
+    {
+      "de": "Musstest du schon einmal Papiere in zwei Ländern regeln? Wie lief das?",
+      "gj": "A t'ka ndodh me i rregullu letrat n'dy shtete? Qysh ka shku?",
+      "st": "A të ka ndodhur të rregullosh dokumente në dy shtete? Si shkoi?",
+      "to": "Të ka ndodhur të rregullosh letra në dy shtete? Si vajti?"
+    },
+    {
+      "de": "Helfen Bekannte bei Behörden, oder ist das unfair? Was meinst du?",
+      "gj": "A ndihmojnë t'njoftunit n'zyra, apo osht e padrejtë? Çka mendon?",
+      "st": "A ndihmojnë të njohurit në zyra, apo është e padrejtë? Çfarë mendon?",
+      "to": "Ndihmojnë të njohurit në zyra, apo është e padrejtë? Ç'mendon?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "alltagsorganisation-p01",
+      "gj": "Punën e sotme mos e lë për nesër.",
+      "st": "Punën e sotme mos e lër për nesër.",
+      "to": "Punën e sotme mos e lër për nesër.",
+      "literal": "Die Arbeit von heute lass nicht für morgen.",
+      "meaning": "Erledige Dinge gleich, statt sie aufzuschieben.",
+      "german": "Was du heute kannst besorgen, das verschiebe nicht auf morgen."
+    },
+    {
+      "id": "alltagsorganisation-p02",
+      "gj": "Koha osht flori.",
+      "st": "Koha është flori.",
+      "to": "Koha është flori.",
+      "literal": "Die Zeit ist Gold.",
+      "meaning": "Zeit ist wertvoll, verschwende sie nicht.",
+      "german": "Zeit ist Geld."
+    }
+  ]
+}

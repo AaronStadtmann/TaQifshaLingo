@@ -1,0 +1,1074 @@
+{
+  "id": "debattieren",
+  "level": 2,
+  "order": 16,
+  "title": "Debattieren",
+  "titleSq": "Debati",
+  "description": "Du lernst, Argumente zu ordnen, mit Nebensätzen zu begründen und höflich zu widersprechen, auch wenn alle gleichzeitig reden.",
+  "icon": "mic",
+  "words": [
+    {
+      "id": "debattieren-001",
+      "de": "die Debatte",
+      "gj": "debat",
+      "st": "debat",
+      "to": "debat",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Morgen haben wir eine Debatte über Handys.",
+        "gj": "Nesër kemi me pas debat për telefonat.",
+        "st": "Nesër do të kemi debat për telefonat.",
+        "to": "Nesër do kemi debat për telefonat."
+      },
+      "coach": "„Debat“ ist männlich: debati. Im Kosovo läuft fast jeden Abend irgendwo ein Debatte im Fernsehen, und am nächsten Morgen geht sie im Café weiter.",
+      "register": "neutral"
+    },
+    {
+      "id": "debattieren-002",
+      "de": "das Argument",
+      "gj": "argument",
+      "st": "argument",
+      "to": "argument",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Hast du ein gutes Argument?",
+        "gj": "A ki ndonji argument t'mirë?",
+        "st": "A ke ndonjë argument të mirë?",
+        "to": "Ke ndonjë argument të mirë?"
+      },
+      "coach": "Fast wie im Deutschen. Der Plural heißt „argumente“, und „me argumente“ (mit Argumenten) ist das größte Lob in einer Debatte.",
+      "pron": "Betonung auf der letzten Silbe: ar-gu-MENT.",
+      "register": "neutral"
+    },
+    {
+      "id": "debattieren-003",
+      "de": "das Gegenargument",
+      "gj": "kundërargument",
+      "st": "kundërargument",
+      "to": "kundërargument",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Für jedes Argument gibt es ein Gegenargument.",
+        "gj": "Për çdo argument ka ni kundërargument.",
+        "st": "Për çdo argument ka një kundërargument.",
+        "to": "Për çdo argument ka një kundërargument."
+      },
+      "coach": "„Kundër“ heißt „gegen“. Damit baust du viele Wörter: kundërshtoj (widersprechen), kundërshtar (Gegner). Merk dir: kundër = konter.",
+      "register": "neutral"
+    },
+    {
+      "id": "debattieren-004",
+      "de": "die These",
+      "gj": "tezë",
+      "st": "tezë",
+      "to": "tezë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Deine These ist interessant, aber ohne Beweise.",
+        "gj": "Teza jote osht interesante, por pa prova.",
+        "st": "Teza jote është interesante, por pa prova.",
+        "to": "Teza jote është interesante, por pa prova."
+      },
+      "coach": "„Tezë“ hörst du in der Schule, an der Uni und in Fernsehdebatten. Unter Freunden sagt man eher „mendimi im“, meine Meinung.",
+      "register": "formell"
+    },
+    {
+      "id": "debattieren-005",
+      "de": "der Beweis",
+      "gj": "provë",
+      "st": "provë",
+      "to": "provë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Du hast mich noch nicht überzeugt, bring Beweise.",
+        "gj": "Hala s'më ke bind, sill prova.",
+        "st": "Ende nuk më ke bindur, sill prova.",
+        "to": "Ende s'më ke bindur, sill prova."
+      },
+      "coach": "„Provë“ heißt auch Probe oder Test. Im Kosovo hörst du für Beweis oft auch „dëshmi“, besonders in den Nachrichten und vor Gericht.",
+      "register": "neutral",
+      "alt": { "gj": ["dëshmi", "prov"] }
+    },
+    {
+      "id": "debattieren-006",
+      "de": "überzeugen",
+      "gj": "me bind",
+      "st": "të bindësh",
+      "to": "të bindësh",
+      "pos": "verb",
+      "example": {
+        "de": "Mit diesem Beispiel hast du mich überzeugt.",
+        "gj": "Me kët shembull më ke bind.",
+        "st": "Me këtë shembull më ke bindur.",
+        "to": "Me këtë shembull më ke bindur."
+      },
+      "coach": "Das gegische Partizip ist kurz: „bind“ statt „bindur“. Und „u binda“ heißt: Ich bin überzeugt, du hast gewonnen.",
+      "register": "neutral",
+      "alt": { "gj": ["me bindë", "me e bind"] }
+    },
+    {
+      "id": "debattieren-007",
+      "de": "widersprechen",
+      "gj": "me kundërshtue",
+      "st": "të kundërshtosh",
+      "to": "të kundërshtosh",
+      "pos": "verb",
+      "example": {
+        "de": "Darf ich dir ein bisschen widersprechen?",
+        "gj": "A muj me t'kundërshtue pak?",
+        "st": "A mund të të kundërshtoj pak?",
+        "to": "Mund të të kundërshtoj pak?"
+      },
+      "coach": "Das „pak“ (ein bisschen) macht den Widerspruch weicher, gerade bei Älteren. „A muj me …“ ist die gegische Art zu fragen: Darf ich …?",
+      "register": "neutral",
+      "alt": { "gj": ["me kundërshtu"] }
+    },
+    {
+      "id": "debattieren-008",
+      "de": "zustimmen",
+      "gj": "me u pajtue",
+      "st": "të pajtohesh",
+      "to": "të biesh dakord",
+      "pos": "verb",
+      "example": {
+        "de": "Ich stimme dir völlig zu.",
+        "gj": "Pajtohem krejt me ty.",
+        "st": "Pajtohem plotësisht me ty.",
+        "to": "Jam plotësisht dakord me ty."
+      },
+      "coach": "Im Kosovo sagt man „pajtohem“, in Tirana und im Süden eher „jam dakord“ (vom italienischen „d'accordo“). Verstanden wird beides überall.",
+      "register": "neutral",
+      "alt": { "gj": ["me u pajtu"], "to": ["të pajtohesh"] }
+    },
+    {
+      "id": "debattieren-009",
+      "de": "diskutieren",
+      "gj": "me diskutue",
+      "st": "të diskutosh",
+      "to": "të diskutosh",
+      "pos": "verb",
+      "example": {
+        "de": "Wir müssen in Ruhe diskutieren.",
+        "gj": "Duhet me diskutue me qetësi.",
+        "st": "Duhet të diskutojmë me qetësi.",
+        "to": "Duhet të diskutojmë me qetësi."
+      },
+      "coach": "Diskutiert wird im Kosovo gern und lange, am liebsten beim Makiato. Unter Freunden reicht oft einfach „me fol“, reden.",
+      "register": "neutral",
+      "alt": { "gj": ["me diskutu"] }
+    },
+    {
+      "id": "debattieren-010",
+      "de": "behaupten",
+      "gj": "me pretendue",
+      "st": "të pretendosh",
+      "to": "të pretendosh",
+      "pos": "verb",
+      "example": {
+        "de": "Er behauptet, dass er recht hat.",
+        "gj": "Ai pretendon që ka t'drejtë.",
+        "st": "Ai pretendon se ka të drejtë.",
+        "to": "Ai pretendon se ka të drejtë."
+      },
+      "coach": "Falscher Freund: „pretendoj“ heißt behaupten, nicht „so tun als ob“. In einer Debatte klingt es oft ein wenig skeptisch.",
+      "register": "neutral",
+      "alt": { "gj": ["me pretendu"] }
+    },
+    {
+      "id": "debattieren-011",
+      "de": "unterbrechen",
+      "gj": "me ndërpre",
+      "st": "të ndërpresësh",
+      "to": "të ndërpresësh",
+      "pos": "verb",
+      "example": {
+        "de": "Bitte unterbrich mich nicht, wenn ich rede!",
+        "gj": "T'lutem, mos m'ndërprit kur po flas!",
+        "st": "Të lutem, mos më ndërprit kur po flas!",
+        "to": "Të lutem, mos më ndërprit kur po flas!"
+      },
+      "coach": "In hitzigen Runden fällt man sich ständig ins Wort. Wer unterbrochen wird, sagt „Mos m'ndërprit!“ oder freundlicher „Më lër me përfundue“.",
+      "register": "neutral",
+      "alt": { "gj": ["me ndërprerë", "me ndërpre"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "debattieren-012",
+      "de": "sich irren",
+      "gj": "me gabue",
+      "st": "të gabosh",
+      "to": "të gabosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich glaube, hier irrst du dich.",
+        "gj": "M'duket që qitu po gabon.",
+        "st": "Më duket se këtu po gabon.",
+        "to": "Më duket se këtu po gabon."
+      },
+      "coach": "„Po gabon“ ist direkt. Mit „m'duket“ (mir scheint) davor klingt es viel freundlicher, und niemand verliert das Gesicht.",
+      "register": "neutral",
+      "alt": { "gj": ["me gabu"] }
+    },
+    {
+      "id": "debattieren-013",
+      "de": "sich einigen",
+      "gj": "me u marrë vesh",
+      "st": "të merresh vesh",
+      "to": "të merresh vesh",
+      "pos": "verb",
+      "example": {
+        "de": "Nach einer Stunde haben wir uns endlich geeinigt.",
+        "gj": "Pas ni ore, n'fund u morëm vesh.",
+        "st": "Pas një ore, në fund u morëm vesh.",
+        "to": "Pas një ore, në fund u morëm vesh."
+      },
+      "coach": "Wörtlich: sich am Ohr nehmen. „U morëm vesh?“ heißt im Alltag auch einfach „Abgemacht?“ oder „Alles klar?“.",
+      "register": "neutral",
+      "alt": { "gj": ["me u marr vesh"] }
+    },
+    {
+      "id": "debattieren-014",
+      "de": "erstens",
+      "gj": "së pari",
+      "st": "së pari",
+      "to": "së pari",
+      "pos": "adverb",
+      "example": {
+        "de": "Erstens ist das Handy teuer.",
+        "gj": "Së pari, telefoni osht i shtrejt.",
+        "st": "Së pari, telefoni është i shtrenjtë.",
+        "to": "Së pari, telefoni është i shtrenjtë."
+      },
+      "coach": "Mit „së pari, së dyti, së treti“ ordnest du deine Argumente. Das wirkt in jeder Debatte sofort klar und überlegt.",
+      "pron": "ë kurz und dumpf wie das e in „bitte“: së PA-ri.",
+      "register": "neutral",
+      "alt": { "gj": ["s'pari"] }
+    },
+    {
+      "id": "debattieren-015",
+      "de": "zweitens",
+      "gj": "së dyti",
+      "st": "së dyti",
+      "to": "së dyti",
+      "pos": "adverb",
+      "example": {
+        "de": "Zweitens lenkt es die Schüler ab.",
+        "gj": "Së dyti, i shpërqendron nxanësit.",
+        "st": "Së dyti, i shpërqendron nxënësit.",
+        "to": "Së dyti, i shpërqendron nxënësit."
+      },
+      "coach": "Gebaut aus „dy“ (zwei). Genauso geht „së treti“ (drittens) und „së fundi“ (zuletzt).",
+      "pron": "y wie ü: së DÜ-ti.",
+      "register": "neutral",
+      "alt": { "gj": ["s'dyti"] }
+    },
+    {
+      "id": "debattieren-016",
+      "de": "außerdem",
+      "gj": "përveç kësaj",
+      "st": "përveç kësaj",
+      "to": "përveç kësaj",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Außerdem kostet es viel Geld.",
+        "gj": "Përveç kësaj, kushton shum pare.",
+        "st": "Përveç kësaj, kushton shumë para.",
+        "to": "Përveç kësaj, kushton shumë lekë."
+      },
+      "coach": "„Përveç“ heißt „außer“. Im Chat schreiben viele Kosovaren „perveq“, weil ç und q hier fast gleich klingen. Geld heißt im Kosovo locker „pare“, in Albanien „lekë“.",
+      "pron": "ç wie tsch in „Tschüss“: për-VETSCH.",
+      "register": "neutral",
+      "alt": { "gj": ["përveq kësaj", "perveq kesaj"] }
+    },
+    {
+      "id": "debattieren-017",
+      "de": "ebenfalls, auch",
+      "gj": "gjithashtu",
+      "st": "gjithashtu",
+      "to": "gjithashtu",
+      "pos": "adverb",
+      "example": {
+        "de": "Die Lehrer sind ebenfalls dagegen.",
+        "gj": "Arsimtarët gjithashtu jan kundër.",
+        "st": "Mësuesit gjithashtu janë kundër.",
+        "to": "Mësuesit gjithashtu janë kundër."
+      },
+      "coach": "„Gjithashtu“ klingt etwas gehoben, wie „ebenfalls“. Im Alltag sagst du einfach „edhe“. Lehrer heißen im Kosovo oft „arsimtar“, in Albanien „mësues“.",
+      "pron": "gj wie weiches dj, im Kosovo fast wie dsch: dji-tha-SCHTU.",
+      "register": "formell"
+    },
+    {
+      "id": "debattieren-018",
+      "de": "jedoch",
+      "gj": "mirëpo",
+      "st": "megjithatë",
+      "to": "megjithatë",
+      "pos": "konjunktion",
+      "example": {
+        "de": "Die Idee ist gut, jedoch kostet sie viel.",
+        "gj": "Ideja osht e mirë, mirëpo kushton shum.",
+        "st": "Ideja është e mirë, megjithatë kushton shumë.",
+        "to": "Ideja është e mirë, megjithatë kushton shumë."
+      },
+      "coach": "„Mirëpo“ hörst du im Kosovo ständig, auch in den Nachrichten. In Albanien sagt man eher „megjithatë“ oder einfach „por“. Alle heißen „aber, jedoch“.",
+      "register": "neutral",
+      "alt": { "gj": ["megjithatë", "mirpo"] }
+    },
+    {
+      "id": "debattieren-019",
+      "de": "deshalb",
+      "gj": "andaj",
+      "st": "prandaj",
+      "to": "prandaj",
+      "pos": "konjunktion",
+      "example": {
+        "de": "Deshalb bin ich gegen das Verbot.",
+        "gj": "Andaj jam kundër ndalimit.",
+        "st": "Prandaj jam kundër ndalimit.",
+        "to": "Prandaj jam kundër ndalimit."
+      },
+      "coach": "„Andaj“ ist die kurze Kosovo-Form von „prandaj“. Beide heißen „deshalb“ und stehen meist am Satzanfang.",
+      "register": "neutral",
+      "alt": { "gj": ["prandaj"] }
+    },
+    {
+      "id": "debattieren-020",
+      "de": "also, sodass",
+      "gj": "kështu që",
+      "st": "kështu që",
+      "to": "kështu që",
+      "pos": "konjunktion",
+      "example": {
+        "de": "Niemand hatte Beweise, also endete die Debatte.",
+        "gj": "Kurkush s'kishte prova, kështu që debati u kry.",
+        "st": "Askush nuk kishte prova, kështu që debati mbaroi.",
+        "to": "Askush s'kishte prova, kështu që debati mbaroi."
+      },
+      "coach": "„Kështu që“ verbindet Grund und Folge. Gesprochen klingt es in Gjakova oft wie „kshtu qe“, so schreiben es viele auch im Chat.",
+      "register": "neutral",
+      "alt": { "gj": ["kshtu që", "kshtu qe"] }
+    },
+    {
+      "id": "debattieren-021",
+      "de": "obwohl",
+      "gj": "edhe pse",
+      "st": "edhe pse",
+      "to": "edhe pse",
+      "pos": "konjunktion",
+      "example": {
+        "de": "Obwohl er jung ist, redet er vernünftig.",
+        "gj": "Edhe pse osht i ri, flet me mend.",
+        "st": "Edhe pse është i ri, flet me mend.",
+        "to": "Edhe pse është i ri, flet me mend."
+      },
+      "coach": "„Edhe pse“ ist das Alltagswort für „obwohl“, danach kommt der normale Indikativ. Gehobener klingt „megjithëse“, das liest du eher in der Zeitung.",
+      "register": "neutral",
+      "alt": { "st": ["megjithëse"], "to": ["megjithëse"] }
+    },
+    {
+      "id": "debattieren-022",
+      "de": "im Gegenteil",
+      "gj": "përkundrazi",
+      "st": "përkundrazi",
+      "to": "përkundrazi",
+      "pos": "adverb",
+      "example": {
+        "de": "Nein, im Gegenteil, es hilft beim Lernen.",
+        "gj": "Jo, përkundrazi, ndihmon n'mësim.",
+        "st": "Jo, përkundrazi, ndihmon në mësim.",
+        "to": "Jo, përkundrazi, ndihmon në mësim."
+      },
+      "coach": "Ein starkes Debattenwort: Du drehst das Argument der anderen einfach um. Sag es ruhig, dann wirkt es klug statt frech.",
+      "pron": "Betonung auf DRA: për-kun-DRA-zi.",
+      "register": "neutral"
+    },
+    {
+      "id": "debattieren-023",
+      "de": "zusammenfassend",
+      "gj": "si përfundim",
+      "st": "si përfundim",
+      "to": "si përfundim",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Zusammenfassend: Ein Verbot ist keine Lösung.",
+        "gj": "Si përfundim, ndalimi nuk osht zgjidhje.",
+        "st": "Si përfundim, ndalimi nuk është zgjidhje.",
+        "to": "Si përfundim, ndalimi nuk është zgjidhje."
+      },
+      "coach": "Damit leitest du den Schluss deiner Rede ein. Unter Freunden sagt man lockerer „shkurt e shqip“, kurz und bündig.",
+      "register": "formell"
+    },
+    {
+      "id": "debattieren-024",
+      "de": "Das stimmt nicht.",
+      "gj": "Nuk osht e vërtetë.",
+      "st": "Nuk është e vërtetë.",
+      "to": "S'është e vërtetë.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Nein, das stimmt nicht, ich war dort.",
+        "gj": "Jo, s'osht e vërtetë, un kam kon atje.",
+        "st": "Jo, nuk është e vërtetë, unë kam qenë atje.",
+        "to": "Jo, s'është e vërtetë, unë kam qenë atje."
+      },
+      "coach": "Ziemlich direkt. Bei Älteren sagst du lieber „Më falni, po un e di ndryshe“, entschuldigt, aber ich weiß es anders.",
+      "register": "neutral",
+      "alt": { "gj": ["S'osht e vërtetë.", "Nuk osht e vertet."], "to": ["Nuk është e vërtetë."] }
+    },
+    {
+      "id": "debattieren-025",
+      "de": "Da hast du recht.",
+      "gj": "Ki t'drejtë.",
+      "st": "Ke të drejtë.",
+      "to": "Ke të drejtë.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Da hast du recht, das gebe ich zu.",
+        "gj": "Ki t'drejtë, këtë e pranoj.",
+        "st": "Ke të drejtë, këtë e pranoj.",
+        "to": "Ke të drejtë, këtë e pranoj."
+      },
+      "coach": "Wer in einer Debatte auch mal „ki t'drejtë“ sagt, gewinnt Respekt. In Gjakova hörst du oft „ki“ statt „ke“ für „du hast“.",
+      "pron": "dr wie im Deutschen, j wie in „ja“: DREJ-të.",
+      "register": "neutral",
+      "alt": { "gj": ["Ke të drejtë.", "Ki të drejtë.", "Ke t'drejtë."] }
+    },
+    {
+      "id": "debattieren-026",
+      "de": "Lass mich ausreden.",
+      "gj": "Më lër me përfundue.",
+      "st": "Më lër ta përfundoj.",
+      "to": "Më lër ta mbaroj.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Moment, lass mich bitte ausreden.",
+        "gj": "Prit pak, t'lutem më lër me përfundue.",
+        "st": "Prit pak, të lutem më lër ta përfundoj.",
+        "to": "Prit pak, të lutem më lër ta mbaroj."
+      },
+      "coach": "Der wichtigste Satz jeder Kosovo-Debatte, weil alle gleichzeitig reden. Sag ihn ruhig und mit einer kleinen Handbewegung, dann wirkt er nicht unhöflich.",
+      "register": "neutral",
+      "alt": { "gj": ["Më lër me përfundu.", "Lem me përfundu.", "Më lej me përfundu."], "to": ["Më lër ta përfundoj."] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "debattieren-027",
+      "de": "der Kompromiss",
+      "gj": "kompromis",
+      "st": "kompromis",
+      "to": "kompromis",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Wir brauchen einen Kompromiss.",
+        "gj": "Na duhet ni kompromis.",
+        "st": "Na duhet një kompromis.",
+        "to": "Na duhet një kompromis."
+      },
+      "coach": "Klingt fast wie im Deutschen, mit Betonung am Ende: kom-pro-MIS. „Na duhet“ heißt wörtlich „uns ist nötig“.",
+      "register": "neutral"
+    },
+    {
+      "id": "debattieren-028",
+      "de": "die Lösung",
+      "gj": "zgjidhje",
+      "st": "zgjidhje",
+      "to": "zgjidhje",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Gemeinsam werden wir eine Lösung finden.",
+        "gj": "Bashkë kemi me gjet ni zgjidhje.",
+        "st": "Bashkë do të gjejmë një zgjidhje.",
+        "to": "Bashkë do gjejmë një zgjidhje."
+      },
+      "coach": "„Zgjidhje“ kommt von „zgjidh“, einen Knoten lösen. Eine Lösung ist also ein aufgeknoteter Knoten, fast wie im Deutschen.",
+      "pron": "zgj wie s plus weiches dj, dh wie das engl. th in „this“: SDJI-dhje.",
+      "register": "neutral"
+    },
+    {
+      "id": "debattieren-029",
+      "de": "ehrlich gesagt",
+      "gj": "me t'thanë t'drejtën",
+      "st": "të them të drejtën",
+      "to": "të them të drejtën",
+      "pos": "redewendung",
+      "example": {
+        "de": "Ehrlich gesagt bin ich nicht überzeugt.",
+        "gj": "Me t'thanë t'drejtën, s'jam i bindun.",
+        "st": "Të them të drejtën, nuk jam i bindur.",
+        "to": "Të them të drejtën, s'jam i bindur."
+      },
+      "coach": "Ein typisch gegischer Satzanfang mit dem me-Infinitiv. Danach kommt deine ehrliche Meinung, meistens eine kritische.",
+      "pron": "th wie das stimmlose engl. th in „think“.",
+      "register": "locker",
+      "alt": { "gj": ["me të thanë të drejtën", "me t'thanë të drejtën"] }
+    },
+    {
+      "id": "debattieren-030",
+      "de": "Genau so!",
+      "gj": "Bash ashtu!",
+      "st": "Pikërisht!",
+      "to": "Fiks ashtu!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Genau so! Das denke ich auch.",
+        "gj": "Bash ashtu! Edhe un ashtu mendoj.",
+        "st": "Pikërisht! Edhe unë kështu mendoj.",
+        "to": "Fiks ashtu! Edhe unë kështu mendoj."
+      },
+      "coach": "„Bash“ ist Kosovo pur und heißt „genau“ oder „sehr“. In Tirana sagt man „fiks“. Am besten mit kräftigem Nicken.",
+      "register": "locker",
+      "alt": { "to": ["Pikërisht!"] }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "debattieren-s01",
+      "de": "Ich bin dagegen, weil das Handy den Unterricht stört.",
+      "gj": "Un jam kundër, sepse telefoni e pengon mësimin.",
+      "st": "Unë jam kundër, sepse telefoni e pengon mësimin.",
+      "to": "Unë jam kundër, sepse telefoni e pengon mësimin.",
+      "note": "Nach „sepse“ (weil) steht der normale Indikativ, das Verb rutscht nicht ans Ende wie im Deutschen."
+    },
+    {
+      "id": "debattieren-s02",
+      "de": "Wenn wir Handys verbieten, lernen die Schüler mehr.",
+      "gj": "Nëse i ndalojmë telefonat, nxanësit mësojnë ma shum.",
+      "st": "Nëse i ndalojmë telefonat, nxënësit mësojnë më shumë.",
+      "to": "Nëse i ndalojmë telefonat, nxënësit mësojnë më shumë.",
+      "note": "„Nëse“ + Indikativ für eine echte Bedingung. „Ma shum“ ist die gegische Form von „më shumë“."
+    },
+    {
+      "id": "debattieren-s03",
+      "de": "Obwohl du recht hast, sehe ich es anders.",
+      "gj": "Edhe pse ki t'drejtë, un e shoh ndryshe.",
+      "st": "Edhe pse ke të drejtë, unë e shoh ndryshe.",
+      "to": "Edhe pse ke të drejtë, unë e shoh ndryshe.",
+      "note": "Erst zustimmen, dann widersprechen: So klingt Widerspruch höflich."
+    },
+    {
+      "id": "debattieren-s04",
+      "de": "Ich verstehe dich, aber ich denke anders.",
+      "gj": "T'kuptoj, por un mendoj ndryshe.",
+      "st": "Të kuptoj, por unë mendoj ndryshe.",
+      "to": "Të kuptoj, por unë mendoj ndryshe."
+    },
+    {
+      "id": "debattieren-s05",
+      "de": "Bitte lass mich ausreden, dann sprichst du.",
+      "gj": "T'lutem më lër me përfundue, mandej fol ti.",
+      "st": "Të lutem më lër ta përfundoj, pastaj fol ti.",
+      "to": "Të lutem më lër ta mbaroj, pastaj fol ti.",
+      "note": "„Mandej“ (dann, danach) ist typisch Kosovo, im Standard heißt es „pastaj“."
+    },
+    {
+      "id": "debattieren-s06",
+      "de": "Es ist wichtig, einen Kompromiss zu finden.",
+      "gj": "Osht me rëndësi me gjet ni kompromis.",
+      "st": "Është e rëndësishme të gjejmë një kompromis.",
+      "to": "Është e rëndësishme të gjejmë një kompromis.",
+      "note": "Wo der Standard „të“ + Konjunktiv braucht, nimmt Gjakova gern den me-Infinitiv."
+    },
+    {
+      "id": "debattieren-s07",
+      "de": "Außerdem haben nicht alle Schüler ein Handy.",
+      "gj": "Përveç kësaj, jo krejt nxanësit kanë telefon.",
+      "st": "Përveç kësaj, jo të gjithë nxënësit kanë telefon.",
+      "to": "Përveç kësaj, jo të gjithë nxënësit kanë telefon.",
+      "note": "„Krejt“ heißt im Kosovo „alle, ganz“, im Standard „të gjithë“."
+    },
+    {
+      "id": "debattieren-s08",
+      "de": "Zusammenfassend bin ich gegen ein totales Verbot.",
+      "gj": "Si përfundim, un jam kundër ndalimit t'plotë.",
+      "st": "Si përfundim, unë jam kundër ndalimit të plotë.",
+      "to": "Si përfundim, unë jam kundër ndalimit të plotë."
+    },
+    {
+      "id": "debattieren-s09",
+      "de": "Ich glaube nicht, dass das eine Lösung ist.",
+      "gj": "S'besoj që kjo osht zgjidhje.",
+      "st": "Nuk besoj se kjo është zgjidhje.",
+      "to": "S'besoj se kjo është zgjidhje.",
+      "note": "„Dass“ heißt im Standard meist „se“, in Gjakova meist „që“."
+    },
+    {
+      "id": "debattieren-s10",
+      "de": "Erstens kostet es viel, zweitens brauchen wir es nicht.",
+      "gj": "Së pari kushton shum, së dyti s'na duhet.",
+      "st": "Së pari kushton shumë, së dyti nuk na duhet.",
+      "to": "Së pari kushton shumë, së dyti s'na duhet."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "debattieren-c01",
+      "de": "Am Ende werde ich dich überzeugen.",
+      "gj": { "text": "N'fund kam ___ t'bind.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Në fund ___ të të bind.", "answer": "do", "distractors": ["kam", "me"] },
+      "to": { "text": "Në fund ___ të bind.", "answer": "do", "distractors": ["kam", "me"] },
+      "explanation": "Die Zukunft bildet man in Gjakova mit „kam me“ + Infinitiv, im Standard mit „do të“ + Konjunktiv, im Süden oft nur mit „do“."
+    },
+    {
+      "id": "debattieren-c02",
+      "de": "Ich bin dagegen, weil es den Unterricht stört.",
+      "gj": { "text": "Jam kundër, ___ e pengon mësimin.", "answer": "sepse", "distractors": ["prandaj", "nëse"] },
+      "st": { "text": "Jam kundër, ___ e pengon mësimin.", "answer": "sepse", "distractors": ["prandaj", "nëse"] },
+      "to": { "text": "Jam kundër, ___ e pengon mësimin.", "answer": "sepse", "distractors": ["prandaj", "nëse"] },
+      "explanation": "Richtig ist „sepse“ (weil), denn danach kommt der Grund. „Prandaj“ heißt deshalb, „nëse“ heißt wenn."
+    },
+    {
+      "id": "debattieren-c03",
+      "de": "Obwohl er jung ist, redet er vernünftig.",
+      "gj": { "text": "Edhe ___ osht i ri, flet me mend.", "answer": "pse", "distractors": ["sepse", "kur"] },
+      "st": { "text": "Edhe ___ është i ri, flet me mend.", "answer": "pse", "distractors": ["sepse", "kur"] },
+      "to": { "text": "Edhe ___ është i ri, flet me mend.", "answer": "pse", "distractors": ["sepse", "kur"] },
+      "explanation": "„Edhe pse“ heißt obwohl. Allein heißt „pse“ warum, „sepse“ heißt weil."
+    },
+    {
+      "id": "debattieren-c04",
+      "de": "Wenn wir Handys verbieten, lernen die Schüler mehr.",
+      "gj": { "text": "___ i ndalojmë telefonat, nxanësit mësojnë ma shum.", "answer": "Nëse", "distractors": ["Sepse", "Prandaj"] },
+      "st": { "text": "___ i ndalojmë telefonat, nxënësit mësojnë më shumë.", "answer": "Nëse", "distractors": ["Sepse", "Prandaj"] },
+      "to": { "text": "___ i ndalojmë telefonat, nxënësit mësojnë më shumë.", "answer": "Nëse", "distractors": ["Sepse", "Prandaj"] },
+      "explanation": "Eine Bedingung (wenn, falls) leitet man mit „nëse“ ein. Bei echten Bedingungen folgt der normale Indikativ."
+    },
+    {
+      "id": "debattieren-c05",
+      "de": "Da hast du recht, das gebe ich zu.",
+      "gj": { "text": "___ t'drejtë, këtë e pranoj.", "answer": "Ki", "distractors": ["Kam", "Kemi"] },
+      "st": { "text": "___ të drejtë, këtë e pranoj.", "answer": "Ke", "distractors": ["Ki", "Kam"] },
+      "to": { "text": "___ të drejtë, këtë e pranoj.", "answer": "Ke", "distractors": ["Ki", "Kam"] },
+      "explanation": "„Du hast“ heißt im Standard „ke“, in Gjakova oft „ki“. „Kam“ heißt ich habe, „kemi“ wir haben."
+    },
+    {
+      "id": "debattieren-c06",
+      "de": "Deshalb bin ich gegen das Verbot.",
+      "gj": { "text": "___ jam kundër ndalimit.", "answer": "Andaj", "distractors": ["Sepse", "Megjithatë"] },
+      "st": { "text": "___ jam kundër ndalimit.", "answer": "Prandaj", "distractors": ["Sepse", "Megjithatë"] },
+      "to": { "text": "___ jam kundër ndalimit.", "answer": "Prandaj", "distractors": ["Sepse", "Megjithatë"] },
+      "explanation": "Die Folge (deshalb) leitet man in Gjakova mit „andaj“ ein, im Standard mit „prandaj“. „Sepse“ nennt dagegen den Grund."
+    },
+    {
+      "id": "debattieren-c07",
+      "de": "Nein, im Gegenteil, es hilft beim Lernen.",
+      "gj": { "text": "Jo, ___, ndihmon n'mësim.", "answer": "përkundrazi", "distractors": ["gjithashtu", "prandaj"] },
+      "st": { "text": "Jo, ___, ndihmon në mësim.", "answer": "përkundrazi", "distractors": ["gjithashtu", "prandaj"] },
+      "to": { "text": "Jo, ___, ndihmon në mësim.", "answer": "përkundrazi", "distractors": ["gjithashtu", "prandaj"] },
+      "explanation": "Nach „jo“ dreht „përkundrazi“ (im Gegenteil) die Aussage um. „Gjithashtu“ heißt ebenfalls, „prandaj“ deshalb."
+    },
+    {
+      "id": "debattieren-c08",
+      "de": "Darf ich dir ein bisschen widersprechen?",
+      "gj": { "text": "A muj ___ t'kundërshtue pak?", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "A mund ___ të kundërshtoj pak?", "answer": "të", "distractors": ["me", "do"] },
+      "to": { "text": "Mund ___ të kundërshtoj pak?", "answer": "të", "distractors": ["me", "do"] },
+      "explanation": "Nach „können“ steht im Standard „të“ + Konjunktiv, in Gjakova „me“ + Infinitiv: „a muj me …“."
+    },
+    {
+      "id": "debattieren-c09",
+      "de": "Lass mich ausreden.",
+      "gj": { "text": "Më lër me ___.", "answer": "përfundue", "distractors": ["përfundoj", "përfundim"] },
+      "st": { "text": "Më lër ta ___.", "answer": "përfundoj", "distractors": ["përfundue", "përfundim"] },
+      "to": { "text": "Më lër ta ___.", "answer": "mbaroj", "distractors": ["mbarue", "mbarim"] },
+      "explanation": "Nach „me“ kommt in Gjakova das Partizip auf -ue. Im Standard steht nach „ta“ (= të + e) der Konjunktiv in der 1. Person: „ta përfundoj“."
+    },
+    {
+      "id": "debattieren-c10",
+      "de": "Die Idee ist gut, jedoch kostet sie viel.",
+      "gj": { "text": "Ideja osht e mirë, ___ kushton shum.", "answer": "mirëpo", "distractors": ["sepse", "nëse"] },
+      "st": { "text": "Ideja është e mirë, ___ kushton shumë.", "answer": "megjithatë", "distractors": ["sepse", "nëse"] },
+      "to": { "text": "Ideja është e mirë, ___ kushton shumë.", "answer": "megjithatë", "distractors": ["sepse", "nëse"] },
+      "explanation": "Einen Gegensatz (jedoch) drückt man im Kosovo gern mit „mirëpo“ aus, im Standard mit „megjithatë“. „Sepse“ heißt weil, „nëse“ wenn."
+    }
+  ],
+  "dialog": {
+    "title": "Handys im Unterricht?",
+    "setting": "In deiner Klasse am Gymnasium in Gjakova gibt es heute eine Debatte: Sollen Handys im Unterricht verboten werden? Die Lehrerin leitet, du bist gegen ein totales Verbot.",
+    "lines": [
+      {
+        "speaker": "Profesoresha",
+        "de": "Heute diskutieren wir: Sollen wir Handys im Unterricht verbieten? Blerim, fang du an.",
+        "gj": "Sot diskutojmë: a duhet me i ndalue telefonat n'mësim? Blerim, fillo ti.",
+        "st": "Sot diskutojmë: a duhet t'i ndalojmë telefonat në mësim? Blerim, fillo ti.",
+        "to": "Sot diskutojmë: a duhet t'i ndalojmë telefonat në mësim? Blerim, fillo ti."
+      },
+      {
+        "speaker": "Blerimi",
+        "de": "Erstens lenken Handys ab. Zweitens schreiben manche bei Prüfungen ab.",
+        "gj": "Së pari, telefonat t'shpërqendrojnë. Së dyti, disa kopjojnë n'provime.",
+        "st": "Së pari, telefonat të shpërqendrojnë. Së dyti, disa kopjojnë në provime.",
+        "to": "Së pari, telefonat të shpërqendrojnë. Së dyti, disa kopjojnë në provime."
+      },
+      {
+        "speaker": "Profesoresha",
+        "de": "Danke, Blerim. Und du, was meinst du?",
+        "gj": "Faleminderit, Blerim. Po ti, çka mendon?",
+        "st": "Faleminderit, Blerim. Po ti, çfarë mendon?",
+        "to": "Faleminderit, Blerim. Po ti, ç'mendon?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Blerim hat teilweise recht, aber ich bin gegen ein totales Verbot.",
+        "gj": "Blerimi ka pjesërisht t'drejtë, por un jam kundër ndalimit t'plotë.",
+        "st": "Blerimi ka pjesërisht të drejtë, por unë jam kundër ndalimit të plotë.",
+        "to": "Blerimi ka pjesërisht të drejtë, por unë jam kundër ndalimit të plotë."
+      },
+      {
+        "speaker": "Arta",
+        "de": "Warum? Handys stören doch nur!",
+        "gj": "Pse? Telefonat veç pengojnë!",
+        "st": "Pse? Telefonat vetëm pengojnë!",
+        "to": "Pse? Telefonat vetëm pengojnë!"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Bitte lass mich ausreden. Mit dem Handy können wir auch Informationen suchen.",
+        "gj": "T'lutem, më lër me përfundue. Me telefon mundemi edhe me kërkue informacione.",
+        "st": "Të lutem, më lër ta përfundoj. Me telefon mund të kërkojmë edhe informacione.",
+        "to": "Të lutem, më lër ta mbaroj. Me telefon mund të kërkojmë edhe informacione."
+      },
+      {
+        "speaker": "Arta",
+        "de": "Okay, entschuldige. Sprich weiter.",
+        "gj": "Ani, m'fal. Vazhdo.",
+        "st": "Mirë, më fal. Vazhdo.",
+        "to": "Mirë, më fal. Vazhdo."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Deshalb schlage ich einen Kompromiss vor: Handys nur, wenn die Lehrerin es erlaubt.",
+        "gj": "Andaj propozoj ni kompromis: telefoni veç kur e lejon profesoresha.",
+        "st": "Prandaj propozoj një kompromis: telefoni vetëm kur e lejon mësuesja.",
+        "to": "Prandaj propozoj një kompromis: telefoni vetëm kur e lejon mësuesja."
+      },
+      {
+        "speaker": "Blerimi",
+        "de": "Hm, keine schlechte Idee. Aber wer kontrolliert das?",
+        "gj": "Hm, s'osht ide e keqe. Mirëpo kush e kontrollon?",
+        "st": "Hm, nuk është ide e keqe. Megjithatë, kush e kontrollon?",
+        "to": "Hm, s'është ide e keqe. Por kush e kontrollon?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Die Lehrer. Wer sich nicht an die Regel hält, gibt das Handy ab.",
+        "gj": "Arsimtarët. Kush s'e respekton rregullin, e dorëzon telefonin.",
+        "st": "Mësuesit. Kush nuk e respekton rregullin, e dorëzon telefonin.",
+        "to": "Mësuesit. Kush s'e respekton rregullin, e dorëzon telefonin."
+      },
+      {
+        "speaker": "Profesoresha",
+        "de": "Sehr gut. Zusammenfassend: kein totales Verbot, aber klare Regeln. Seid ihr einverstanden?",
+        "gj": "Shum mirë. Si përfundim: jo ndalim total, por rregulla t'qarta. A pajtoheni?",
+        "st": "Shumë mirë. Si përfundim: jo ndalim total, por rregulla të qarta. A pajtoheni?",
+        "to": "Shumë mirë. Si përfundim: jo ndalim total, por rregulla të qarta. Jeni dakord?"
+      },
+      {
+        "speaker": "Arta",
+        "de": "Ja, da hat er recht. Ein guter Kompromiss.",
+        "gj": "Po, ka t'drejtë. Kompromis i mirë.",
+        "st": "Po, ka të drejtë. Kompromis i mirë.",
+        "to": "Po, ka të drejtë. Kompromis i mirë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Genau so! Am Ende haben wir uns geeinigt.",
+        "gj": "Bash ashtu! N'fund u morëm vesh.",
+        "st": "Pikërisht! Në fund u morëm vesh.",
+        "to": "Fiks ashtu! Në fund u morëm vesh."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Argumentieren: Konnektoren und Nebensätze",
+    "intro": "Gute Argumente brauchen Verbindungswörter. Die meisten sind in Gjakova und im Standard gleich, ein paar Kosovo-Formen wie „mirëpo“ und „andaj“ verraten dich aber sofort.",
+    "sections": [
+      {
+        "heading": "Argumente ordnen",
+        "text": "Mit **së pari, së dyti, së treti** zählst du auf, mit **përveç kësaj** und **gjithashtu** fügst du etwas hinzu, mit **mirëpo / megjithatë** setzt du einen Gegensatz, und mit **si përfundim** fasst du zusammen.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["erstens, zweitens", "së pari, së dyti", "së pari, së dyti", "së pari, së dyti"],
+            ["außerdem", "përveç kësaj", "përveç kësaj", "përveç kësaj"],
+            ["jedoch", "mirëpo", "megjithatë", "megjithatë"],
+            ["deshalb", "andaj", "prandaj", "prandaj"],
+            ["also, sodass", "kështu që", "kështu që", "kështu që"],
+            ["im Gegenteil", "përkundrazi", "përkundrazi", "përkundrazi"],
+            ["zusammenfassend", "si përfundim", "si përfundim", "si përfundim"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Erstens kostet es viel, zweitens brauchen wir es nicht.",
+            "gj": "Së pari kushton shum, së dyti s'na duhet.",
+            "st": "Së pari kushton shumë, së dyti nuk na duhet.",
+            "to": "Së pari kushton shumë, së dyti s'na duhet."
+          }
+        ],
+        "tip": "„Mirëpo“ und „andaj“ hörst du in Gjakova ständig. Im Standard sind „megjithatë“ und „prandaj“ üblicher, verstanden wird alles überall."
+      },
+      {
+        "heading": "Weil, wenn, obwohl: Nebensätze mit Indikativ",
+        "text": "Nach **sepse** (weil), **nëse** (wenn, falls), **edhe pse** und **megjithëse** (obwohl) steht bei echten Tatsachen der normale **Indikativ**. Anders als im Deutschen bleibt das Verb vorne, wie im Hauptsatz. „Dass“ heißt im Standard meist **se**, in Gjakova meist **që**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["weil", "sepse / se", "sepse", "sepse / se"],
+            ["wenn, falls", "nëse / n'qoftë se", "nëse / në qoftë se", "nëse"],
+            ["obwohl", "edhe pse", "edhe pse / megjithëse", "edhe pse / megjithëse"],
+            ["dass", "që", "se / që", "se"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Ich bin dagegen, weil das Handy den Unterricht stört.",
+            "gj": "Un jam kundër, sepse telefoni e pengon mësimin.",
+            "st": "Unë jam kundër, sepse telefoni e pengon mësimin.",
+            "to": "Unë jam kundër, sepse telefoni e pengon mësimin."
+          },
+          {
+            "de": "Obwohl es teuer ist, haben es alle.",
+            "gj": "Edhe pse osht i shtrejt, e kanë krejt.",
+            "st": "Megjithëse është i shtrenjtë, e kanë të gjithë.",
+            "to": "Megjithëse është i shtrenjtë, e kanë të gjithë."
+          }
+        ],
+        "tip": "Deutsche Wortstellung vergessen: „sepse telefoni e pengon mësimin“, das Verb steht wie im Hauptsatz."
+      },
+      {
+        "heading": "Konjunktiv: damit, selbst wenn, man muss",
+        "text": "Der **Konjunktiv** mit **të** steht nach **që** (damit), **edhe sikur** (selbst wenn) und **duhet** (man muss). Er zeigt: Das ist gewünscht oder nur gedacht, nicht Tatsache. In Gjakova wird **të** oft zu **t'**, und bei gleichem Subjekt kommt gern der **me-Infinitiv**: duhet me dëgjue, për me bind.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["um zu überzeugen", "për me bind", "për të bindur", "për të bindur"],
+            ["man muss zuhören", "duhet me dëgjue", "duhet të dëgjojmë", "duhet të dëgjojmë"],
+            ["damit wir uns einigen", "që t'merremi vesh", "që të merremi vesh", "që të merremi vesh"],
+            ["selbst wenn du recht hast", "edhe sikur t'kesh t'drejtë", "edhe sikur të kesh të drejtë", "edhe sikur të kesh të drejtë"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Ich sage das, damit wir uns einigen.",
+            "gj": "Po e thom këtë që t'merremi vesh.",
+            "st": "Po e them këtë që të merremi vesh.",
+            "to": "Po e them këtë që të merremi vesh."
+          },
+          {
+            "de": "Selbst wenn du recht hast, brauchen wir Beweise.",
+            "gj": "Edhe sikur t'kesh t'drejtë, na duhen prova.",
+            "st": "Edhe sikur të kesh të drejtë, na duhen prova.",
+            "to": "Edhe sikur të kesh të drejtë, na duhen prova."
+          }
+        ],
+        "tip": "Indikativ heißt: Es ist so. Konjunktiv mit „të“ heißt: Es soll so sein oder es ist nur gedacht."
+      },
+      {
+        "heading": "Höflich widersprechen",
+        "text": "Erst Verständnis zeigen, dann widersprechen. Diese Sätze machen dein Nein weicher, besonders bei Älteren.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Ich verstehe dich, aber …", "T'kuptoj, por …", "Të kuptoj, por …", "Të kuptoj, por …"],
+            ["Darf ich etwas sagen?", "A muj me thanë diçka?", "A mund të them diçka?", "Mund të them diçka?"],
+            ["Bei allem Respekt …", "Me gjithë respekt …", "Me gjithë respekt …", "Me gjithë respekt …"],
+            ["Ich sehe das etwas anders.", "Un e shoh pak ndryshe.", "Unë e shoh pak ndryshe.", "Unë e shoh pak ndryshe."],
+            ["Lass mich ausreden.", "Më lër me përfundue.", "Më lër ta përfundoj.", "Më lër ta mbaroj."]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Darf ich etwas sagen? Ich sehe das etwas anders.",
+            "gj": "A muj me thanë diçka? Un e shoh pak ndryshe.",
+            "st": "A mund të them diçka? Unë e shoh pak ndryshe.",
+            "to": "Mund të them diçka? Unë e shoh pak ndryshe."
+          }
+        ],
+        "tip": "Bei Älteren nimmst du „ju“: „Më falni, a muj me ju thanë diçka?“ Das klingt sofort respektvoll."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Diskutieren auf Kosovo-Art",
+    "intro": "Im Kosovo wird viel und gern diskutiert: im Café, in der Familie, im Fernsehen. Laut heißt dabei nicht böse.",
+    "sections": [
+      {
+        "heading": "Laut, emotional und trotzdem gastfreundlich",
+        "text": "Diskussionen sind oft laut, alle reden gleichzeitig, und Hände sind ständig in Bewegung. Das ist normal und meist kein Streit. Nach der hitzigsten Runde trinkt man zusammen Kaffee, und der Gast bekommt trotzdem das beste Stück. Wer sich zu sehr aufregt, hört ein freundliches „Hajt, mos u nxeh!“.",
+        "examples": [
+          {
+            "de": "Komm, reg dich nicht auf, wir reden doch nur.",
+            "gj": "Hajt, mos u nxeh, veç po flasim.",
+            "st": "Hajde, mos u nxeh, vetëm po flasim.",
+            "to": "Hajde, mor, mos u nxeh, vetëm po flasim."
+          }
+        ],
+        "tip": "Wenn alle laut werden, sei du der Ruhige. Ein ruhiges „Më lër me përfundue“ wirkt stärker als Lautstärke."
+      },
+      {
+        "heading": "Respekt vor Älteren",
+        "text": "Spricht eine ältere Person, unterbricht man sie nicht. Widerspruch wird weich verpackt: „Me gjithë respekt …“ oder „Baca, a muj me ju thanë diçka?“. Ältere sprichst du mit **ju** an. In der traditionellen **Oda** wurden Gäste empfangen und Streit geschlichtet, und das Zuhören gehörte dazu.",
+        "examples": [
+          {
+            "de": "Bei allem Respekt, ich sehe das etwas anders.",
+            "gj": "Me gjithë respekt, un e shoh pak ndryshe.",
+            "st": "Me gjithë respekt, unë e shoh pak ndryshe.",
+            "to": "Me gjithë respekt, unë e shoh pak ndryshe."
+          }
+        ],
+        "tip": "Erst zuhören, dann widersprechen. Wer einen Älteren mitten im Satz unterbricht, hat die Debatte schon verloren, egal wie gut sein Argument ist."
+      },
+      {
+        "heading": "Kuvendi: das Wort für Parlament",
+        "text": "Das Parlament heißt im Kosovo **Kuvendi i Kosovës**, in Albanien **Kuvendi i Shqipërisë**. „Kuvend“ bedeutet ursprünglich einfach Versammlung. Umgangssprachlich sagt man in beiden Ländern auch „parlamenti“. Die Abgeordneten heißen **deputetë**, eine Sitzung heißt **seancë**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["das Parlament", "Kuvendi", "Kuvendi", "Kuvendi"],
+            ["der / die Abgeordnete", "deputeti / deputetja", "deputeti / deputetja", "deputeti / deputetja"],
+            ["die Sitzung", "seanca", "seanca", "seanca"]
+          ]
+        },
+        "tip": "Debatten im Parlament laufen in Standardsprache. Hörst du gut hin, erkennst du trotzdem, wer aus dem Kosovo kommt."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Arbër und der Debattierklub",
+    "paragraphs": [
+      {
+        "de": "Arbër ist siebzehn und geht in Gjakova aufs Gymnasium. Seit einem Jahr ist er im Debattierklub der Schule. Am Anfang war er sehr schüchtern und sprach wenig.",
+        "gj": "Arbëri osht shtatëmbëdhjet vjeç dhe shkon n'gjimnaz n'Gjakovë. Ka ni vit që osht n'klubin e debatit t'shkollës. N'fillim ishte shum i turpshëm dhe fliste pak.",
+        "st": "Arbëri është shtatëmbëdhjetë vjeç dhe shkon në gjimnaz në Gjakovë. Ka një vit që është në klubin e debatit të shkollës. Në fillim ishte shumë i turpshëm dhe fliste pak.",
+        "to": "Arbëri është shtatëmbëdhjetë vjeç dhe shkon në gjimnaz në Gjakovë. Ka një vit që është në klubin e debatit të shkollës. Në fillim ishte shumë i turpshëm dhe fliste pak."
+      },
+      {
+        "de": "Seine Lehrerin Drita brachte ihm die wichtigsten Regeln bei: Erstens hört man zu. Zweitens bringt man Beweise, nicht nur Gefühle. Drittens unterbricht man den anderen nicht.",
+        "gj": "Profesoresha Drita ia mësoi rregullat ma t'rëndësishme: Së pari, ndëgjon. Së dyti, sjell prova, jo veç ndjenja. Së treti, nuk e ndërpret tjetrin.",
+        "st": "Mësuesja Drita ia mësoi rregullat më të rëndësishme: Së pari, dëgjon. Së dyti, sjell prova, jo vetëm ndjenja. Së treti, nuk e ndërpret tjetrin.",
+        "to": "Mësuesja Drita ia mësoi rregullat më të rëndësishme: Së pari, dëgjon. Së dyti, sjell prova, jo vetëm ndjenja. Së treti, nuk e ndërpret tjetrin."
+      },
+      {
+        "de": "Die schwerste Regel war für Arbër die dritte. In seiner Familie reden beim Abendessen alle gleichzeitig, laut und mit viel Gefühl. Trotzdem streitet niemand wirklich, am Ende lachen alle.",
+        "gj": "Rregulla ma e vështirë për Arbërin ishte e treta. N'familjen e tij, n'darkë flasin krejt njëherësh, me za t'naltë dhe me shum ndjenja. Mirëpo kurkush s'zihet vërtet, n'fund qeshin krejt.",
+        "st": "Rregulla më e vështirë për Arbërin ishte e treta. Në familjen e tij, në darkë flasin të gjithë njëherësh, me zë të lartë dhe me shumë ndjenja. Megjithatë askush nuk zihet vërtet, në fund qeshin të gjithë.",
+        "to": "Rregulla më e vështirë për Arbërin ishte e treta. Në familjen e tij, në darkë flasin të gjithë njëherësh, me zë të lartë dhe me shumë ndjenja. Megjithatë askush s'zihet vërtet, në fund qeshin të gjithë."
+      },
+      {
+        "de": "Im Frühling gab es eine Debatte gegen eine Schule aus Prishtina. Das Thema: Sollen Schulen Handys im Unterricht verbieten? Arbërs Team war gegen ein totales Verbot.",
+        "gj": "N'pranverë pati ni debat kundër ni shkolle prej Prishtinës. Tema: A duhet shkollat me i ndalue telefonat n'mësim? Ekipi i Arbërit ishte kundër ndalimit t'plotë.",
+        "st": "Në pranverë pati një debat kundër një shkolle nga Prishtina. Tema: A duhet që shkollat t'i ndalojnë telefonat në mësim? Ekipi i Arbërit ishte kundër ndalimit të plotë.",
+        "to": "Në pranverë pati një debat kundër një shkolle nga Prishtina. Tema: A duhet që shkollat t'i ndalojnë telefonat në mësim? Ekipi i Arbërit ishte kundër ndalimit të plotë."
+      },
+      {
+        "de": "Arbër sprach ruhig und klar: „Ihr habt recht, Handys lenken ab. Jedoch ist ein Verbot keine Lösung, wir brauchen klare Regeln.“ Am Ende lobte die Jury ihn für seinen Respekt.",
+        "gj": "Arbëri foli qetë dhe qartë: „Keni t'drejtë, telefonat shpërqendrojnë. Mirëpo ndalimi s'osht zgjidhje, na duhen rregulla t'qarta.“ N'fund juria e lavdëroi për respektin e tij.",
+        "st": "Arbëri foli qetë dhe qartë: „Keni të drejtë, telefonat shpërqendrojnë. Megjithatë ndalimi nuk është zgjidhje, na duhen rregulla të qarta.“ Në fund juria e lavdëroi për respektin e tij.",
+        "to": "Arbëri foli qetë dhe qartë: „Keni të drejtë, telefonat shpërqendrojnë. Megjithatë ndalimi s'është zgjidhje, na duhen rregulla të qarta.“ Në fund juria e lavdëroi për respektin e tij."
+      },
+      {
+        "de": "Zu Hause erzählte er beim Abendessen alles. Sein Großvater hörte zu, ohne ihn zu unterbrechen, und sagte dann: „Bravo, so redet man.“ Dieses Mal sprach wirklich nur einer.",
+        "gj": "N'shpi i tregoi krejt n'darkë. Gjyshi e ndëgjoi pa e ndërpre, mandej i tha: „Aferim, ashtu flitet.“ Kësaj here foli vërtet veç njeni.",
+        "st": "Në shtëpi tregoi gjithçka në darkë. Gjyshi e dëgjoi pa e ndërprerë, pastaj i tha: „Të lumtë, kështu flitet.“ Kësaj here foli vërtet vetëm njëri.",
+        "to": "Në shtëpi tregoi gjithçka në darkë. Gjyshi e dëgjoi pa e ndërprerë, pastaj i tha: „Të lumtë, kështu flitet.“ Kësaj here foli vërtet vetëm njëri."
+      }
+    ],
+    "questions": [
+      {
+        "de": "Welche Regel war für Arbër am schwersten?",
+        "options": ["Beweise bringen", "Den anderen nicht unterbrechen", "Laut sprechen"],
+        "answer": 1
+      },
+      {
+        "de": "Wogegen war Arbërs Team in der Debatte?",
+        "options": ["Gegen Handys in der Pause", "Gegen ein totales Handyverbot", "Gegen klare Regeln"],
+        "answer": 1
+      },
+      {
+        "de": "Wofür lobte die Jury Arbër?",
+        "options": ["Für seinen Respekt", "Für seine Lautstärke", "Für sein neues Handy"],
+        "answer": 0
+      },
+      {
+        "de": "Was tat der Großvater, als Arbër erzählte?",
+        "options": ["Er unterbrach ihn ständig", "Er hörte zu, ohne zu unterbrechen", "Er schaute Nachrichten"],
+        "answer": 1
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Sollte man Handys im Unterricht verbieten? Warum oder warum nicht?",
+      "gj": "A duhet me i ndalue telefonat n'mësim? Pse po, apo pse jo?",
+      "st": "A duhet të ndalohen telefonat në mësim? Pse po, apo pse jo?",
+      "to": "A duhet të ndalohen telefonat në mësim? Pse po, apo pse jo?"
+    },
+    {
+      "de": "Wie widersprichst du höflich, wenn eine ältere Person spricht?",
+      "gj": "Qysh e kundërshton me respekt ni njeri ma t'vjetër?",
+      "st": "Si e kundërshton me respekt një njeri më të vjetër?",
+      "to": "Si e kundërshton me respekt një njeri më të moshuar?"
+    },
+    {
+      "de": "Sind laute Diskussionen für dich normal oder unangenehm?",
+      "gj": "A jan diskutimet me za t'naltë normale për ty, apo t'pakëndshme?",
+      "st": "A janë diskutimet me zë të lartë normale për ty, apo të pakëndshme?",
+      "to": "A janë diskutimet me zë të lartë normale për ty, apo të pakëndshme?"
+    },
+    {
+      "de": "Wann hast du zuletzt deine Meinung geändert, weil dich jemand überzeugt hat?",
+      "gj": "Kur e ke ndërrue mendimin për herë t'fundit, sepse dikush t'ka bind?",
+      "st": "Kur e ke ndryshuar mendimin për herë të fundit, sepse dikush të ka bindur?",
+      "to": "Kur e ke ndryshuar mendimin për herë të fundit, sepse dikush të ka bindur?"
+    },
+    {
+      "de": "Ist ein Kompromiss eine Niederlage oder eine gute Lösung?",
+      "gj": "A osht kompromisi humbje, apo zgjidhje e mirë?",
+      "st": "A është kompromisi humbje, apo zgjidhje e mirë?",
+      "to": "Është kompromisi humbje, apo zgjidhje e mirë?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "debattieren-p01",
+      "gj": "Gjuha s'ka kocka, por kocka thyen.",
+      "st": "Gjuha s'ka kocka, por kocka thyen.",
+      "to": "Gjuha s'ka kocka, por kocka thyen.",
+      "literal": "Die Zunge hat keine Knochen, aber sie bricht Knochen.",
+      "meaning": "Worte können tief verletzen. Pass in der Debatte auf, was du sagst.",
+      "german": "Worte können mehr verletzen als Schläge."
+    },
+    {
+      "id": "debattieren-p02",
+      "gj": "Fjala e ambël e nxjerr gjarprin prej vrimës.",
+      "st": "Fjala e ëmbël e nxjerr gjarprin nga vrima.",
+      "to": "Fjala e ëmbël e nxjerr gjarprin nga vrima.",
+      "literal": "Das süße Wort holt die Schlange aus dem Loch.",
+      "meaning": "Mit Freundlichkeit erreichst du mehr als mit Druck, auch beim Überzeugen.",
+      "german": "Mit Speck fängt man Mäuse.",
+      "note": "„Ambël“ ist die gegische Form von „ëmbël“ (süß)."
+    },
+    {
+      "id": "debattieren-p03",
+      "gj": "Me fjalë s'bohet qull.",
+      "st": "Me fjalë nuk bëhet qull.",
+      "to": "Me fjalë s'bëhet qull.",
+      "literal": "Mit Worten macht man keinen Brei.",
+      "meaning": "Reden allein reicht nicht, am Ende zählen Taten und Lösungen.",
+      "german": "Vom Reden allein wird nichts gemacht.",
+      "note": "„Bohet“ ist die gegische Form von „bëhet“ (wird gemacht)."
+    }
+  ]
+}

@@ -1,0 +1,761 @@
+{
+  "id": "essen",
+  "level": 1,
+  "order": 5,
+  "title": "Essen",
+  "titleSq": "Ushqimi",
+  "description": "Du lernst Gerichte aus dem Kosovo, sagst, was du essen möchtest, lobst das Essen und erklärst am Familientisch, dass du satt bist.",
+  "icon": "utensils",
+  "words": [
+    {
+      "id": "essen-001",
+      "de": "das Brot",
+      "gj": "buk",
+      "st": "bukë",
+      "to": "bukë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Das Brot ist noch warm.",
+        "gj": "Buka osht hala e ngrohtë.",
+        "st": "Buka është ende e ngrohtë.",
+        "to": "Buka është akoma e ngrohtë."
+      },
+      "coach": "Ohne Brot ist im Kosovo kein Essen komplett, es liegt bei jeder Mahlzeit auf dem Tisch. „Me hangër bukë“ heißt sogar ganz allgemein „eine Mahlzeit essen“.",
+      "pron": "In Gjakova fällt das ë am Ende weg: „buk“. Im Standard klingt es wie „Bu-ke“ mit kurzem, dumpfem e.",
+      "register": "neutral",
+      "alt": { "gj": ["bukë"] }
+    },
+    {
+      "id": "essen-002",
+      "de": "das Wasser",
+      "gj": "uj",
+      "st": "ujë",
+      "to": "ujë",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ein Glas Wasser, bitte.",
+        "gj": "Ni gotë uj, të lutem.",
+        "st": "Një gotë ujë, të lutem.",
+        "to": "Një gotë ujë, të lutem."
+      },
+      "coach": "„Uj“ ist eines der kürzesten Wörter, die du lernst. Zum türkischen Kaffee bekommst du im Kosovo meistens ein Glas Wasser dazu.",
+      "register": "neutral",
+      "alt": { "gj": ["ujë"] }
+    },
+    {
+      "id": "essen-003",
+      "de": "das Fleisch",
+      "gj": "mish",
+      "st": "mish",
+      "to": "mish",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Heute gibt es Fleisch mit Reis.",
+        "gj": "Sot kemi mish me oriz.",
+        "st": "Sot kemi mish me oriz.",
+        "to": "Sot kemi mish me oriz."
+      },
+      "coach": "Hier sind alle drei Formen gleich, schön einfach. Bei Festen und Familienessen im Kosovo kommt meistens reichlich Fleisch auf den Tisch.",
+      "register": "neutral"
+    },
+    {
+      "id": "essen-004",
+      "de": "der Käse",
+      "gj": "djath",
+      "st": "djathë",
+      "to": "djathë",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der weiße Käse ist sehr gut.",
+        "gj": "Djathi i bardhë osht shum i mir.",
+        "st": "Djathi i bardhë është shumë i mirë.",
+        "to": "Djathi i bardhë është shumë i mirë."
+      },
+      "coach": "Weißer Käse (djath i bardhë) gehört im Kosovo zum Frühstück einfach dazu, mit Brot und Tomaten. In Gjakova sagst du „djath“ ohne ë.",
+      "pron": "dh wie das stimmhafte englische th in „this“: „djath“.",
+      "register": "neutral",
+      "alt": { "gj": ["djathë"] }
+    },
+    {
+      "id": "essen-005",
+      "de": "das Gemüse",
+      "gj": "perime",
+      "st": "perime",
+      "to": "perime",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Auf dem Markt ist das Gemüse frisch.",
+        "gj": "N'pazar perimet jan t'freskëta.",
+        "st": "Në treg perimet janë të freskëta.",
+        "to": "Në pazar perimet janë të freskëta."
+      },
+      "coach": "„Perime“ steht fast immer im Plural, wie eine bunte Kiste Gemüse. Ältere sagen oft auch „zarzavate“, das Wort kommt aus dem Türkischen.",
+      "register": "neutral",
+      "alt": { "gj": ["zarzavate"], "to": ["zarzavate"] }
+    },
+    {
+      "id": "essen-006",
+      "de": "das Obst",
+      "gj": "pemë",
+      "st": "fruta",
+      "to": "fruta",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Nach dem Essen gibt es Obst.",
+        "gj": "Mbas bukës ka pemë.",
+        "st": "Pas bukës ka fruta.",
+        "to": "Pas bukës ka fruta."
+      },
+      "coach": "Achtung, echter Unterschied: Im Kosovo heißt Obst „pemë“, in Albanien sagt man meist „fruta“. Dort denkt man bei „pemë“ eher an den Obstbaum.",
+      "register": "neutral",
+      "alt": { "gj": ["pem"], "st": ["pemë"] }
+    },
+    {
+      "id": "essen-007",
+      "de": "die Suppe",
+      "gj": "çorbë",
+      "st": "supë",
+      "to": "supë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Mama macht gerade Hühnersuppe.",
+        "gj": "Nana po bon çorbë pule.",
+        "st": "Nëna po gatuan supë pule.",
+        "to": "Mamaja po bën supë pule."
+      },
+      "coach": "Im Kosovo hörst du „çorbë“ (aus dem Türkischen), in Albanien eher „supë“. Verstanden wird beides, an jedem Tisch.",
+      "pron": "ç wie tsch in „Tschüss“: „tschor-be“.",
+      "register": "neutral",
+      "alt": { "gj": ["çorba", "qorbë", "supë"] }
+    },
+    {
+      "id": "essen-008",
+      "de": "der Salat",
+      "gj": "sallatë",
+      "st": "sallatë",
+      "to": "sallatë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ein Salat mit Tomaten und Gurken.",
+        "gj": "Ni sallatë me domate e kastraveca.",
+        "st": "Një sallatë me domate dhe kastraveca.",
+        "to": "Një sallatë me domate dhe kastraveca."
+      },
+      "coach": "Im Restaurant bestellt man im Kosovo gern „sallatë shope“: Tomaten, Gurken, Paprika und geriebener weißer Käse obendrauf.",
+      "pron": "ll ist ein dunkles l wie im englischen „well“: „sa-LLA-te“.",
+      "register": "neutral",
+      "alt": { "gj": ["sallat"] }
+    },
+    {
+      "id": "essen-009",
+      "de": "der Reis",
+      "gj": "oriz",
+      "st": "oriz",
+      "to": "oriz",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ich mag Reis mit Huhn.",
+        "gj": "Më pëlqen orizi me pulë.",
+        "st": "Më pëlqen orizi me pulë.",
+        "to": "Më pëlqen orizi me pulë."
+      },
+      "coach": "„Oriz“ ist in allen drei Formen gleich. Manche Ältere im Kosovo sagen dazu noch „pirinç“, ein Wort aus dem Türkischen.",
+      "register": "neutral",
+      "alt": { "gj": ["pirinç"] }
+    },
+    {
+      "id": "essen-010",
+      "de": "die Bohnen",
+      "gj": "fasule",
+      "st": "fasule",
+      "to": "fasule",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Bohnen mit Fleisch sind sehr gut.",
+        "gj": "Fasulja me mish osht shum e mir.",
+        "st": "Fasulja me mish është shumë e mirë.",
+        "to": "Fasulja me mish është shumë e mirë."
+      },
+      "coach": "Bohnen, langsam im Tontopf gebacken, sind im Kosovo ein echtes Winteressen. „Fasulja“ ist die bestimmte Form: die Bohnen.",
+      "register": "neutral",
+      "alt": { "gj": ["fasulja"] }
+    },
+    {
+      "id": "essen-011",
+      "de": "die Flija (Schichtgericht)",
+      "gj": "flija",
+      "st": "flija",
+      "to": "flija",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Sonntag machen wir Flija.",
+        "gj": "Të dielën bojmë flija.",
+        "st": "Të dielën bëjmë flija.",
+        "to": "Të dielën bëjmë flija."
+      },
+      "coach": "Flija ist das Gericht der Geduld: Schicht für Schicht wird sie stundenlang unter dem heißen Deckel (saç) gebacken. Sag „flija“ und jedem im Kosovo geht das Herz auf.",
+      "culture": "Weil Flija Stunden dauert, backt man sie oft gemeinsam draußen im Hof.",
+      "register": "neutral"
+    },
+    {
+      "id": "essen-012",
+      "de": "die Pite (gefüllter Blechkuchen)",
+      "gj": "pite",
+      "st": "pite",
+      "to": "pite",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Oma macht gerade Pite mit Spinat.",
+        "gj": "Gjyshja po bon pite me spinaq.",
+        "st": "Gjyshja po bën pite me spinaq.",
+        "to": "Gjyshja po bën pite me spinaq."
+      },
+      "coach": "Pite ist ein runder Blechkuchen aus dünnem Teig, gefüllt mit Spinat, Käse oder Fleisch. Hausgemacht schmeckt sie am besten, bei der Oma sowieso.",
+      "register": "neutral"
+    },
+    {
+      "id": "essen-013",
+      "de": "der Byrek",
+      "gj": "byrek",
+      "st": "byrek",
+      "to": "byrek",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Gib mir bitte einen Byrek mit Käse.",
+        "gj": "Më jep ni byrek me djath, të lutem.",
+        "st": "Më jep një byrek me djathë, të lutem.",
+        "to": "Më jep një byrek me djathë, të lutem."
+      },
+      "coach": "Byrek holst du morgens frisch aus der „byrektore“, dazu ein Glas Joghurt (kos): ein echtes Kosovo-Frühstück. Im Süden Albaniens kennt man auch den „lakror“.",
+      "pron": "y wie ü: „bü-REK“.",
+      "register": "neutral"
+    },
+    {
+      "id": "essen-014",
+      "de": "Paprika mit Gjizë (Frischkäse)",
+      "gj": "speca me gjizë",
+      "st": "speca me gjizë",
+      "to": "speca me gjizë",
+      "pos": "nomen",
+      "example": {
+        "de": "Mama backt die Paprika mit Gjizë im Ofen.",
+        "gj": "Nana i pjek specat me gjizë n'furrë.",
+        "st": "Nëna i pjek specat me gjizë në furrë.",
+        "to": "Mamaja i pjek specat me gjizë në furrë."
+      },
+      "coach": "Paprika mit Gjizë, einem weichen, salzigen Frischkäse, ist ein Lieblingsgericht im Kosovo. Wenn eine Familie dich einlädt, steht es gern auf dem Tisch.",
+      "pron": "gj wie ein weiches dj, im Kosovo fast wie dsch: „dschi-se“.",
+      "register": "neutral",
+      "alt": { "gj": ["speca me gjiz"] }
+    },
+    {
+      "id": "essen-015",
+      "de": "die Tavë (Ofengericht)",
+      "gj": "tavë",
+      "st": "tavë",
+      "to": "tavë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Tavë mit Fleisch ist im Ofen.",
+        "gj": "Tava me mish osht n'furrë.",
+        "st": "Tava me mish është në furrë.",
+        "to": "Tava me mish është në furrë."
+      },
+      "coach": "„Tavë“ heißt eigentlich die Ofenform, und alles, was darin schmort, heißt dann auch so: tavë me mish, tavë me perime. In Albanien ist die „tavë kosi“ aus Elbasan berühmt.",
+      "register": "neutral",
+      "alt": { "gj": ["tav"] }
+    },
+    {
+      "id": "essen-016",
+      "de": "der Ajvar",
+      "gj": "ajvar",
+      "st": "ajvar",
+      "to": "ajvar",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Im Herbst macht Oma Ajvar.",
+        "gj": "N'vjeshtë gjyshja bon ajvar.",
+        "st": "Në vjeshtë gjyshja bën ajvar.",
+        "to": "Në vjeshtë gjyshja bën ajvar."
+      },
+      "coach": "Im Herbst riecht es im ganzen Kosovo nach gerösteter Paprika: Dann kochen die Familien Ajvar für den Winter ein. Ein Glas davon ist ein schönes Mitbringsel.",
+      "register": "neutral"
+    },
+    {
+      "id": "essen-017",
+      "de": "das Frühstück",
+      "gj": "mëngjes",
+      "st": "mëngjes",
+      "to": "mëngjes",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Was gibt es zum Frühstück?",
+        "gj": "Çka ka për mëngjes?",
+        "st": "Çfarë ka për mëngjes?",
+        "to": "Ç'ka për mëngjes?"
+      },
+      "coach": "„Mëngjes“ ist Frühstück und auch der Morgen. „Për mëngjes“ heißt zum Frühstück, „n'mëngjes“ am Morgen.",
+      "pron": "ë wie das unbetonte e in „bitte“: „mën-DJES“.",
+      "register": "neutral"
+    },
+    {
+      "id": "essen-018",
+      "de": "das Mittagessen",
+      "gj": "drekë",
+      "st": "drekë",
+      "to": "drekë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Komm zu uns zum Mittagessen!",
+        "gj": "Hajde te na për drekë!",
+        "st": "Eja tek ne për drekë!",
+        "to": "Eja tek ne për drekë!"
+      },
+      "coach": "Bei vielen Familien ist die „drekë“ die wichtigste Mahlzeit, oft am frühen Nachmittag, wenn alle von Arbeit und Schule kommen.",
+      "register": "neutral",
+      "alt": { "gj": ["drek"] }
+    },
+    {
+      "id": "essen-019",
+      "de": "das Abendessen",
+      "gj": "darkë",
+      "st": "darkë",
+      "to": "darkë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Das Abendessen ist um acht.",
+        "gj": "Darka osht n'tetë.",
+        "st": "Darka është në tetë.",
+        "to": "Darka është në tetë."
+      },
+      "coach": "„Darkë“ ist das Abendessen. „Dalim për darkë“ heißt: Wir gehen abends essen, zum Beispiel ins Restaurant.",
+      "register": "neutral",
+      "alt": { "gj": ["dark"] }
+    },
+    {
+      "id": "essen-020",
+      "de": "essen",
+      "gj": "me hangër",
+      "st": "të hash",
+      "to": "të hash",
+      "pos": "verb",
+      "example": {
+        "de": "Ich will etwas essen.",
+        "gj": "Du me hangër diçka.",
+        "st": "Dua të ha diçka.",
+        "to": "Dua të ha diçka."
+      },
+      "coach": "In Gjakova hörst du „me hangër“ und „me ngranë“, beides heißt essen. Ich esse heißt überall „ha“, ich aß in Gjakova „hongra“, im Standard „hëngra“.",
+      "pron": "Das ë in „hangër“ ist fast stumm: „HANG-r“.",
+      "register": "neutral",
+      "alt": { "gj": ["me hanger", "me ngranë", "me ngrënë"] }
+    },
+    {
+      "id": "essen-021",
+      "de": "hungrig",
+      "gj": "i uritun",
+      "st": "i uritur",
+      "to": "i uritur",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Ich bin sehr hungrig, gibt es Brot?",
+        "gj": "Jam shum i uritun, a ka buk?",
+        "st": "Jam shumë i uritur, a ka bukë?",
+        "to": "Jam shumë i uritur, ka bukë?"
+      },
+      "coach": "Frauen sagen „e uritun“. Locker geht auch einfach „Kam uri“ (ich habe Hunger), das versteht man im Kosovo und in Albanien.",
+      "register": "neutral",
+      "alt": { "gj": ["i uritur"] }
+    },
+    {
+      "id": "essen-022",
+      "de": "durstig",
+      "gj": "i etun",
+      "st": "i etur",
+      "to": "i etur",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Ich bin durstig, ich trinke etwas Wasser.",
+        "gj": "Jam i etun, po pi pak uj.",
+        "st": "Jam i etur, po pi pak ujë.",
+        "to": "Jam i etur, po pi pak ujë."
+      },
+      "coach": "Im heißen Sommer in Gjakova brauchst du das oft. Gegisch endet auf -un, Standard auf -ur. Noch einfacher: „Kam etje“ (ich habe Durst).",
+      "register": "neutral",
+      "alt": { "gj": ["i etur"] }
+    },
+    {
+      "id": "essen-023",
+      "de": "satt",
+      "gj": "i ngopun",
+      "st": "i ngopur",
+      "to": "i ngopur",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Ich kann nicht mehr, ich bin ganz satt.",
+        "gj": "S'muj ma, jam krejt i ngopun.",
+        "st": "Nuk mundem më, jam krejt i ngopur.",
+        "to": "S'mundem më, jam fare i ngopur."
+      },
+      "coach": "Gastgeber im Kosovo glauben dir das beim ersten Mal selten. Sag es freundlich, aber ruhig zwei-, dreimal.",
+      "register": "neutral",
+      "alt": { "gj": ["i ngopur"] }
+    },
+    {
+      "id": "essen-024",
+      "de": "lecker",
+      "gj": "i shijshëm",
+      "st": "i shijshëm",
+      "to": "i shijshëm",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Die Flija ist sehr lecker.",
+        "gj": "Flija osht shum e shijshme.",
+        "st": "Flija është shumë e shijshme.",
+        "to": "Flija është shumë e shijshme."
+      },
+      "coach": "Bei weiblichen Wörtern wie „flija“ heißt es „e shijshme“. Am Tisch hörst du genauso oft einfach „Shum e mir!“, und die Köchin freut sich.",
+      "register": "neutral",
+      "alt": { "gj": ["i shijshem"] }
+    },
+    {
+      "id": "essen-025",
+      "de": "das Salz",
+      "gj": "krypë",
+      "st": "kripë",
+      "to": "kripë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Gib mir bitte das Salz.",
+        "gj": "Ma jep krypën, të lutem.",
+        "st": "Ma jep kripën, të lutem.",
+        "to": "Ma jep kripën, të lutem."
+      },
+      "coach": "In Gjakova sagt man „krypë“ mit y, im Standard „kripë“ mit i. „Bukë e kripë“ (Brot und Salz) steht für Gastfreundschaft.",
+      "pron": "y wie ü: „krü-pe“.",
+      "register": "neutral",
+      "alt": { "gj": ["kryp", "kripë"] }
+    },
+    {
+      "id": "essen-026",
+      "de": "süß",
+      "gj": "i ambël",
+      "st": "i ëmbël",
+      "to": "i ëmbël",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Der Tee ist sehr süß.",
+        "gj": "Çaji osht shum i ambël.",
+        "st": "Çaji është shumë i ëmbël.",
+        "to": "Çaji është shumë i ëmbël."
+      },
+      "coach": "Gjakova sagt „ambël“ mit a, der Standard „ëmbël“ mit ë. Tee trinkt man im Kosovo gern mit viel Zucker, also wirklich „shum i ambël“.",
+      "pron": "Im Standard beginnt das Wort mit ë, wie das e in „bitte“: „em-bel“.",
+      "register": "neutral",
+      "alt": { "gj": ["i âmbël", "i ëmbël"] }
+    },
+    {
+      "id": "essen-027",
+      "de": "scharf",
+      "gj": "djegës",
+      "st": "djegës",
+      "to": "djegës",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Ist der Ajvar sehr scharf?",
+        "gj": "A osht ajvari shum djegës?",
+        "st": "A është ajvari shumë djegës?",
+        "to": "Është shumë djegës ajvari?"
+      },
+      "coach": "„Djegës“ kommt von „djeg“ (brennen), also wörtlich „brennend“. Scharfe Peperoni heißen „speca djegës“, für Mutige.",
+      "pron": "dj wie in „Adjektiv“, schnell gesprochen: „dje-ges“.",
+      "register": "neutral",
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "essen-028",
+      "de": "Guten Appetit!",
+      "gj": "Të bëft mirë!",
+      "st": "Të bëftë mirë!",
+      "to": "Të bëftë mirë!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Das Essen ist fertig, guten Appetit!",
+        "gj": "Buka osht gadi, të bëft mirë!",
+        "st": "Buka është gati, të bëftë mirë!",
+        "to": "Buka është gati, të bëftë mirë!"
+      },
+      "coach": "An eine Person sagst du „Të bëftë mirë“, an mehrere „Ju bëftë mirë“. Die Antwort ist einfach „Edhe ty!“ oder „Edhe juve!“.",
+      "pron": "ë wie das e in „bitte“: „te BEF-te mi-re“.",
+      "register": "neutral",
+      "alt": { "gj": ["T'bëft mirë!", "Të bëftë mirë!", "Të bëft mir!"] }
+    },
+    {
+      "id": "essen-029",
+      "de": "Ich bin satt.",
+      "gj": "U ngopa.",
+      "st": "U ngopa.",
+      "to": "U ngopa.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Danke, ich bin satt, wirklich.",
+        "gj": "Falemnderit, u ngopa, bash.",
+        "st": "Faleminderit, u ngopa, vërtet.",
+        "to": "Rrofsh, u ngopa, vërtet."
+      },
+      "coach": "Wörtlich „ich bin satt geworden“. Am Tisch einer Familie im Kosovo musst du es meist mehrmals sagen, bevor der Teller nicht mehr nachgefüllt wird.",
+      "register": "neutral",
+      "alt": { "gj": ["Jam i ngopun."], "st": ["Jam i ngopur."], "to": ["Jam i ngopur."] }
+    },
+    {
+      "id": "essen-030",
+      "de": "Nimm noch etwas!",
+      "gj": "Merr edhe pak!",
+      "st": "Merr edhe pak!",
+      "to": "Merr edhe pak, mor!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Nimm noch etwas, du hast nichts gegessen!",
+        "gj": "Merr edhe pak, s'ke hangër kurgjo!",
+        "st": "Merr edhe pak, nuk ke ngrënë asgjë!",
+        "to": "Merr edhe pak, mor, s'ke ngrënë gjë!"
+      },
+      "coach": "Das hörst du an jedem Familientisch im Kosovo. Die Gastgeber meinen es herzlich, ein kleiner Nachschlag ist die höflichste Antwort.",
+      "register": "locker",
+      "alt": { "to": ["Merr edhe pak!"] }
+    }
+  ],
+  "sentences": [
+    { "id": "essen-s01", "de": "Ich mag das warme Brot.", "gj": "E du bukën e ngrohtë.", "st": "E dua bukën e ngrohtë.", "to": "E dua bukën e ngrohtë.", "note": "Bestimmtes Objekt im Akkusativ: bukën. Das kleine „e“ vorne wiederholt das Objekt." },
+    { "id": "essen-s02", "de": "Ich habe das ganze Fleisch gegessen.", "gj": "E hongra krejt mishin.", "st": "E hëngra gjithë mishin.", "to": "E hëngra gjithë mishin.", "note": "hongra (Gjakova) / hëngra (Standard) = ich aß. „Krejt“ heißt im Kosovo ganz, alles." },
+    { "id": "essen-s03", "de": "Gib mir bitte das Wasser.", "gj": "Ma jep ujin, të lutem.", "st": "Ma jep ujin, të lutem.", "to": "Ma jep ujin, të lutem.", "note": "ma = më + e (mir + es). ujë → ujin im bestimmten Akkusativ." },
+    { "id": "essen-s04", "de": "Wir haben gutes Fleisch und warmes Brot.", "gj": "Kemi mish t'mir edhe buk t'ngrohtë.", "st": "Kemi mish të mirë dhe bukë të ngrohtë.", "to": "Kemi mish të mirë dhe bukë të ngrohtë.", "note": "Als unbestimmtes Objekt bekommt das Adjektiv „të“: mish të mirë, bukë të ngrohtë." },
+    { "id": "essen-s05", "de": "Die Suppe ist heiß, warte ein bisschen.", "gj": "Çorba osht e nxehtë, prit pak.", "st": "Supa është e nxehtë, prit pak.", "to": "Supa është e nxehtë, prit pak.", "note": "e nxehtë: feminin, weil çorba/supa feminin ist." },
+    { "id": "essen-s06", "de": "Morgens esse ich Byrek mit Joghurt.", "gj": "N'mëngjes ha byrek me kos.", "st": "Në mëngjes ha byrek me kos.", "to": "Në mëngjes ha byrek me kos.", "note": "Kos ist der albanische Joghurt, oft zum Trinken." },
+    { "id": "essen-s07", "de": "Die Paprika mit Gjizë sind sehr lecker.", "gj": "Specat me gjizë jan shum t'shijshëm.", "st": "Specat me gjizë janë shumë të shijshëm.", "to": "Specat me gjizë janë shumë të shijshëm.", "note": "Plural maskulin: të shijshëm. In Gjakova „jan“ statt „janë“." },
+    { "id": "essen-s08", "de": "Nimm noch etwas Salat!", "gj": "Merr edhe pak sallatë!", "st": "Merr edhe pak sallatë!", "to": "Merr edhe pak sallatë, mor!", "note": "Nach „pak“ (ein bisschen) steht das Nomen ohne Artikel." },
+    { "id": "essen-s09", "de": "Danke, ich bin satt, es war sehr gut.", "gj": "Falemnderit, u ngopa, ishte shum e mir.", "st": "Faleminderit, u ngopa, ishte shumë e mirë.", "to": "Rrofsh, u ngopa, ishte shumë e mirë.", "note": "„Ishte“ heißt „es war“. Im Süden sagt man für danke gern „rrofsh“." },
+    { "id": "essen-s10", "de": "Am Abend essen wir alle zusammen.", "gj": "N'mramje hamë krejt bashkë.", "st": "Në mbrëmje hamë të gjithë bashkë.", "to": "Në mbrëmje hamë të gjithë bashkë.", "note": "mramje (Gjakova) = mbrëmje (Standard): der Abend." }
+  ],
+  "cloze": [
+    {
+      "id": "essen-c01",
+      "de": "Ich liebe das Brot von Oma.",
+      "gj": { "text": "E du ___ e gjyshes.", "answer": "bukën", "distractors": ["buka", "bukë"] },
+      "st": { "text": "E dua ___ e gjyshes.", "answer": "bukën", "distractors": ["buka", "bukë"] },
+      "to": { "text": "E dua ___ e gjyshes.", "answer": "bukën", "distractors": ["buka", "bukë"] },
+      "explanation": "Richtig ist „bukën“, weil das Brot hier bestimmtes Objekt (Akkusativ) ist. „Buka“ wäre das Subjekt, „bukë“ unbestimmt."
+    },
+    {
+      "id": "essen-c02",
+      "de": "Ich habe das Fleisch gegessen.",
+      "gj": { "text": "E hongra ___.", "answer": "mishin", "distractors": ["mishi", "mish"] },
+      "st": { "text": "E hëngra ___.", "answer": "mishin", "distractors": ["mishi", "mish"] },
+      "to": { "text": "E hëngra ___.", "answer": "mishin", "distractors": ["mishi", "mish"] },
+      "explanation": "Maskuline Nomen bekommen im bestimmten Akkusativ -in: mishi → mishin. Das „e“ vor dem Verb kündigt das bestimmte Objekt an."
+    },
+    {
+      "id": "essen-c03",
+      "de": "Ich habe den Käse gegessen.",
+      "gj": { "text": "E ___ djathin.", "answer": "hongra", "distractors": ["hëngra", "ha"] },
+      "st": { "text": "E ___ djathin.", "answer": "hëngra", "distractors": ["hongra", "ha"] },
+      "to": { "text": "E ___ djathin.", "answer": "hëngra", "distractors": ["hongra", "hamë"] },
+      "explanation": "„Ich aß“ heißt in Gjakova „hongra“ (auch „hangra“), im Standard und im Süden „hëngra“. „Ha“ ist das Präsens: ich esse."
+    },
+    {
+      "id": "essen-c04",
+      "de": "Das Brot ist warm.",
+      "gj": { "text": "Buka osht ___ ngrohtë.", "answer": "e", "distractors": ["i", "të"] },
+      "st": { "text": "Buka është ___ ngrohtë.", "answer": "e", "distractors": ["i", "të"] },
+      "to": { "text": "Buka është ___ ngrohtë.", "answer": "e", "distractors": ["i", "të"] },
+      "explanation": "„Buka“ ist feminin, darum steht vor dem Adjektiv der Verbindungsartikel „e“. Bei maskulinen Wörtern wie „mishi“ wäre es „i“."
+    },
+    {
+      "id": "essen-c05",
+      "de": "Der Käse ist sehr gut.",
+      "gj": { "text": "Djathi osht shum ___ mir.", "answer": "i", "distractors": ["e", "të"] },
+      "st": { "text": "Djathi është shumë ___ mirë.", "answer": "i", "distractors": ["e", "të"] },
+      "to": { "text": "Djathi është shumë ___ mirë.", "answer": "i", "distractors": ["e", "të"] },
+      "explanation": "„Djathi“ ist maskulin, also „i mirë“. Merksatz: i für er-Wörter, e für sie-Wörter, të im Plural."
+    },
+    {
+      "id": "essen-c06",
+      "de": "Gib mir bitte das Salz.",
+      "gj": { "text": "Ma jep ___, të lutem.", "answer": "krypën", "distractors": ["kripën", "krypa"] },
+      "st": { "text": "Ma jep ___, të lutem.", "answer": "kripën", "distractors": ["krypën", "kripa"] },
+      "to": { "text": "Ma jep ___, të lutem.", "answer": "kripën", "distractors": ["krypën", "kripa"] },
+      "explanation": "Salz heißt in Gjakova „krypë“, im Standard „kripë“. Als bestimmtes Objekt bekommt es -n: krypën / kripën."
+    },
+    {
+      "id": "essen-c07",
+      "de": "Ich bin sehr hungrig.",
+      "gj": { "text": "Jam shum i ___.", "answer": "uritun", "distractors": ["uritur", "etun"] },
+      "st": { "text": "Jam shumë i ___.", "answer": "uritur", "distractors": ["uritun", "etur"] },
+      "to": { "text": "Jam shumë i ___.", "answer": "uritur", "distractors": ["uritun", "ngopur"] },
+      "explanation": "In Gjakova enden diese Adjektive auf -un (uritun, etun, ngopun), im Standard und im Süden auf -ur (uritur, etur, ngopur)."
+    },
+    {
+      "id": "essen-c08",
+      "de": "Nach dem Essen gibt es Obst.",
+      "gj": { "text": "Mbas bukës ka ___.", "answer": "pemë", "distractors": ["perime", "oriz"] },
+      "st": { "text": "Pas bukës ka ___.", "answer": "fruta", "distractors": ["perime", "oriz"] },
+      "to": { "text": "Pas bukës ka ___.", "answer": "fruta", "distractors": ["perime", "oriz"] },
+      "explanation": "Obst heißt im Kosovo „pemë“, in Albanien meist „fruta“. „Perime“ ist Gemüse."
+    },
+    {
+      "id": "essen-c09",
+      "de": "Morgen werde ich Flija machen.",
+      "gj": { "text": "Nesër kam ___ ba flija.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Nesër do të ___ flija.", "answer": "bëj", "distractors": ["ba", "bon"] },
+      "to": { "text": "Nesër do ___ flija.", "answer": "bëj", "distractors": ["ba", "bëjë"] },
+      "explanation": "Zukunft in Gjakova: „kam me“ + Kurzpartizip (kam me ba). Im Standard „do të bëj“, im Süden oft nur „do bëj“."
+    },
+    {
+      "id": "essen-c10",
+      "de": "Danke, ich bin satt.",
+      "gj": { "text": "Falemnderit, u ___.", "answer": "ngopa", "distractors": ["ngopun", "ngop"] },
+      "st": { "text": "Faleminderit, u ___.", "answer": "ngopa", "distractors": ["ngopur", "ngop"] },
+      "to": { "text": "Rrofsh, u ___.", "answer": "ngopa", "distractors": ["ngopur", "ngop"] },
+      "explanation": "„U ngopa“ ist eine feste Vergangenheitsform: wörtlich „ich bin satt geworden“. Nach „u“ steht das Verb, kein Adjektiv."
+    }
+  ],
+  "dialog": {
+    "title": "Mittagessen bei der Familie",
+    "setting": "Du bist bei der Familie deines Freundes Arbi in Gjakova zum Mittagessen eingeladen. Seine Mutter hat gekocht, sein Vater sitzt schon am Tisch.",
+    "lines": [
+      { "speaker": "Nana", "de": "Bitte, setz dich! Das Mittagessen ist fertig.", "gj": "Bujrum, ulu! Dreka osht gadi.", "st": "Urdhëro, ulu! Dreka është gati.", "to": "Urdhëro, ulu! Dreka është gati." },
+      { "speaker": "Ti", "you": true, "de": "Danke, Tante! Was gibt es heute?", "gj": "Falemnderit, teta! Çka ka sot?", "st": "Faleminderit, teta! Çfarë ka sot?", "to": "Rrofsh, teta! Ç'ka sot?" },
+      { "speaker": "Nana", "de": "Suppe, Tavë mit Fleisch und Salat. Und warmes Brot.", "gj": "Çorbë, tavë me mish e sallatë. Edhe buk t'ngrohtë.", "st": "Supë, tavë me mish dhe sallatë. Edhe bukë të ngrohtë.", "to": "Supë, tavë me mish dhe sallatë. Edhe bukë të ngrohtë." },
+      { "speaker": "Ti", "you": true, "de": "Mmm, das riecht sehr gut!", "gj": "Mmm, ka erë shum t'mir!", "st": "Mmm, ka erë shumë të mirë!", "to": "Mmm, ka erë shumë të mirë!" },
+      { "speaker": "Baba", "de": "Guten Appetit euch allen!", "gj": "Ju bëft mirë!", "st": "Ju bëftë mirë!", "to": "Ju bëftë mirë!" },
+      { "speaker": "Ti", "you": true, "de": "Danke, gleichfalls! Die Tavë ist sehr lecker.", "gj": "Edhe juve! Tava osht shum e shijshme.", "st": "Edhe juve! Tava është shumë e shijshme.", "to": "Edhe juve! Tava është shumë e shijshme." },
+      { "speaker": "Nana", "de": "Nimm noch etwas Fleisch, los!", "gj": "Merr edhe pak mish, hajt!", "st": "Merr edhe pak mish, të lutem!", "to": "Merr edhe pak mish, mor!" },
+      { "speaker": "Ti", "you": true, "de": "Danke, ich bin wirklich satt.", "gj": "Falemnderit, vërtet u ngopa.", "st": "Faleminderit, vërtet u ngopa.", "to": "Rrofsh, vërtet u ngopa." },
+      { "speaker": "Baba", "de": "Okay, aber ein Stück Flija musst du probieren!", "gj": "Ani, po ni copë flija duhet me provue!", "st": "Mirë, por një copë flija duhet ta provosh!", "to": "Mirë, po një copë flija duhet ta provosh!" },
+      { "speaker": "Ti", "you": true, "de": "Na gut, aber nur ein kleines Stück.", "gj": "Ani, po veç ni copë t'vogël.", "st": "Mirë, por vetëm një copë të vogël.", "to": "Mirë, po vetëm një copë të vogël." },
+      { "speaker": "Nana", "de": "Bitte schön! Lass es dir schmecken, mein Junge!", "gj": "Bujrum! Të bëft mirë, bir!", "st": "Urdhëro! Të bëftë mirë, bir!", "to": "Urdhëro! Të bëftë mirë, bir!" }
+    ]
+  },
+  "grammar": {
+    "title": "Das Essen als Objekt und Adjektive mit i und e",
+    "intro": "Wenn du sagst, was du willst oder gegessen hast, steht das Essen als Objekt im Akkusativ. Beschreibst du es genauer, kommt ein kleiner Verbindungsartikel vor das Adjektiv: i, e oder të.",
+    "sections": [
+      {
+        "heading": "Bestimmter Akkusativ: bukën, mishin",
+        "text": "Ist das Objekt bestimmt („das Brot“), bekommt es im Akkusativ ein **-n**: feminine Wörter auf -a werden zu **-ën** (buka → bukën), maskuline auf -i zu **-in** (mishi → mishin), auf -u zu **-un** (byreku → byrekun). Davor steht meist das Kurzpronomen **e**: E du bukën, wörtlich „Es will ich, das Brot“.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["das Brot (Subjekt)", "buka", "buka", "buka"],
+            ["das Brot (Objekt)", "bukën", "bukën", "bukën"],
+            ["das Fleisch (Objekt)", "mishin", "mishin", "mishin"],
+            ["den Käse", "djathin", "djathin", "djathin"],
+            ["das Wasser (Objekt)", "ujin", "ujin", "ujin"],
+            ["das Salz (Objekt)", "krypën", "kripën", "kripën"],
+            ["den Byrek", "byrekun", "byrekun", "byrekun"],
+            ["ich will es / ich mag es", "e du", "e dua", "e dua"],
+            ["ich aß es", "e hongra", "e hëngra", "e hëngra"]
+          ]
+        },
+        "examples": [
+          { "de": "Ich will das Brot.", "gj": "E du bukën.", "st": "E dua bukën.", "to": "E dua bukën." },
+          { "de": "Ich habe das Fleisch gegessen.", "gj": "E hongra mishin.", "st": "E hëngra mishin.", "to": "E hëngra mishin." },
+          { "de": "Gib mir bitte das Wasser.", "gj": "Ma jep ujin, të lutem.", "st": "Ma jep ujin, të lutem.", "to": "Ma jep ujin, të lutem." }
+        ],
+        "tip": "Die Endungen sind in allen drei Formen gleich. Den Dialekt hörst du am Verb: e du (Gjakova), e dua (Standard)."
+      },
+      {
+        "heading": "Adjektive mit i, e, të",
+        "text": "Das Adjektiv steht **hinter** dem Nomen und hat einen Verbindungsartikel: **i** bei maskulinen Wörtern, **e** bei femininen, **të** im Plural und beim unbestimmten Objekt (kemi mish të mirë). In Gjakova wird „të“ oft zu **t'** verkürzt: t'mir, t'ngrohtë.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["gutes Fleisch", "mish i mir", "mish i mirë", "mish i mirë"],
+            ["warmes Brot", "buk e ngrohtë", "bukë e ngrohtë", "bukë e ngrohtë"],
+            ["das gute Fleisch", "mishi i mir", "mishi i mirë", "mishi i mirë"],
+            ["das warme Brot", "buka e ngrohtë", "buka e ngrohtë", "buka e ngrohtë"],
+            ["gute Paprika (Plural)", "speca t'mir", "speca të mirë", "speca të mirë"],
+            ["wir haben gutes Fleisch", "kemi mish t'mir", "kemi mish të mirë", "kemi mish të mirë"]
+          ]
+        },
+        "examples": [
+          { "de": "Der Käse ist sehr gut.", "gj": "Djathi osht shum i mir.", "st": "Djathi është shumë i mirë.", "to": "Djathi është shumë i mirë." },
+          { "de": "Die Suppe ist heiß.", "gj": "Çorba osht e nxehtë.", "st": "Supa është e nxehtë.", "to": "Supa është e nxehtë." },
+          { "de": "Wir haben gutes Fleisch und warmes Brot.", "gj": "Kemi mish t'mir edhe buk t'ngrohtë.", "st": "Kemi mish të mirë dhe bukë të ngrohtë.", "to": "Kemi mish të mirë dhe bukë të ngrohtë." }
+        ],
+        "tip": "Merksatz: i für er-Wörter, e für sie-Wörter, të für den Plural."
+      },
+      {
+        "heading": "Hungrig, durstig, satt: -un in Gjakova",
+        "text": "Viele Adjektive kommen von Partizipien. In Gjakova enden sie auf **-un**, im Standard und im Süden auf **-ur**. Bei Frauen steht **e** statt **i**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["hungrig", "i uritun", "i uritur", "i uritur"],
+            ["durstig", "i etun", "i etur", "i etur"],
+            ["satt", "i ngopun", "i ngopur", "i ngopur"],
+            ["müde", "i lodhun", "i lodhur", "i lodhur"]
+          ]
+        },
+        "examples": [
+          { "de": "Sie ist hungrig.", "gj": "Ajo osht e uritun.", "st": "Ajo është e uritur.", "to": "Ajo është e uritur." },
+          { "de": "Wir sind satt.", "gj": "Na jemi t'ngopun.", "st": "Ne jemi të ngopur.", "to": "Ne jemi të ngopur." }
+        ],
+        "tip": "Hörst du -un am Wortende, spricht jemand aus dem Kosovo oder aus Nordalbanien."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Flija, Brot und volle Teller",
+    "intro": "Essen ist im Kosovo Familiensache. Man kocht viel, isst zusammen und lässt keinen Gast hungrig gehen.",
+    "sections": [
+      {
+        "heading": "Flija: gemeinsam unter der Saç",
+        "text": "Flija ist das bekannteste Gericht des Kosovo. Ein dünner Teig wird Schicht für Schicht in einer runden Form verteilt, dazwischen kommt Rahm oder Butter. Jede Schicht backt unter der **saç**, einem schweren Metalldeckel, auf den man glühende Kohlen legt. Das dauert Stunden, darum backt man Flija oft gemeinsam draußen im Hof, mit Familie und Nachbarn.",
+        "tip": "Wirst du zum Flija-Backen eingeladen, ist das ein Zeichen von Nähe. Bleib bis zum Ende, das Warten gehört dazu."
+      },
+      {
+        "heading": "Am Tisch der Familie",
+        "text": "Gegessen wird möglichst zusammen, am großen Tisch oder in manchen Familien noch an der niedrigen runden **sofra**. Brot liegt immer auf dem Tisch, und vor dem Essen wünscht man sich **Të bëftë mirë!**. Der Gastgeber füllt deinen Teller nach, auch wenn du nicht fragst.",
+        "examples": [
+          { "de": "Guten Appetit euch allen!", "gj": "Ju bëft mirë!", "st": "Ju bëftë mirë!", "to": "Ju bëftë mirë!" }
+        ]
+      },
+      {
+        "heading": "Man nimmt immer noch etwas",
+        "text": "Ein einfaches „Nein, danke“ glaubt dir am Tisch kaum jemand. Die Gastgeber fragen zwei-, dreimal: **Merr edhe pak!** Höflich ist es, wenigstens noch ein kleines Stück zu nehmen und das Essen zu loben. Bist du wirklich satt, sag freundlich und mehrmals **U ngopa, falemnderit**.",
+        "tip": "Brot, Salz und Herz (bukë, kripë e zemër): So beschreibt man echte Gastfreundschaft."
+      }
+    ]
+  },
+  "proverbs": [
+    {
+      "id": "essen-p01",
+      "gj": "Buk, krypë e zemër.",
+      "st": "Bukë, kripë e zemër.",
+      "to": "Bukë, kripë e zemër.",
+      "literal": "Brot, Salz und Herz.",
+      "meaning": "Echte Gastfreundschaft: Man teilt, was man hat, und gibt es von Herzen.",
+      "note": "So beschreibt man, was ein Gast bekommt: einfaches Essen, aber mit offenem Herzen."
+    }
+  ]
+}
