@@ -1,0 +1,863 @@
+{
+  "id": "zeitformen",
+  "level": 2,
+  "order": 3,
+  "title": "Zeitformen",
+  "titleSq": "Kohët e foljes",
+  "description": "Du bekommst den Überblick über alle albanischen Zeiten in drei Formen und lernst die Signalwörter, die dir sagen, welche Zeit passt.",
+  "icon": "scroll",
+  "words": [
+    {
+      "id": "zeitformen-001",
+      "de": "soeben, gerade erst",
+      "gj": "posa",
+      "st": "sapo",
+      "to": "sapo",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich bin gerade erst aufgewacht.",
+        "gj": "Posa jam zgjue.",
+        "st": "Sapo jam zgjuar.",
+        "to": "Sapo u zgjova."
+      },
+      "coach": "„Posa“ ist die Kosovo-Form, im Standard heißt es „sapo“. Danach kommt Perfekt oder Aorist: Posa erdha, ich bin gerade gekommen.",
+      "register": "neutral",
+      "alt": { "gj": ["sapo"] }
+    },
+    {
+      "id": "zeitformen-002",
+      "de": "jetzt gerade, nun",
+      "gj": "tash",
+      "st": "tani",
+      "to": "tani",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich esse jetzt gerade, komm später.",
+        "gj": "Tash po ha bukë, eja ma vonë.",
+        "st": "Tani po ha bukë, eja më vonë.",
+        "to": "Tani po ha bukë, eja më vonë."
+      },
+      "coach": "„Tash“ plus „po“ vor dem Verb heißt: genau in diesem Moment. In Gjakova hörst du auch „qitash“, das klingt noch eine Spur gemütlicher.",
+      "register": "locker",
+      "alt": { "gj": ["qitash", "tashti"] }
+    },
+    {
+      "id": "zeitformen-003",
+      "de": "schon, bereits",
+      "gj": "veç",
+      "st": "tashmë",
+      "to": "tashmë",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich habe schon gegessen, danke.",
+        "gj": "Veç kam hangër, faleminderit.",
+        "st": "Kam ngrënë tashmë, faleminderit.",
+        "to": "Kam ngrënë tashmë, rrofsh."
+      },
+      "coach": "Im Kosovo heißt „veç“ je nach Satz „nur“ oder „schon“: „Veç erdha“ heißt „Ich bin schon da“. In Zeitung und Amt steht „tashmë“.",
+      "register": "locker",
+      "alt": { "gj": ["tashmë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "zeitformen-004",
+      "de": "noch (immer)",
+      "gj": "hala",
+      "st": "ende",
+      "to": "akoma",
+      "pos": "adverb",
+      "example": {
+        "de": "Bist du noch im Büro?",
+        "gj": "A je hala n'zyrë?",
+        "st": "A je ende në zyrë?",
+        "to": "Je akoma në zyrë?"
+      },
+      "coach": "„Hala“ ist typisch Kosovo, „akoma“ typisch Süden, „ende“ steht in der Zeitung. Alle drei bedeuten dasselbe, verstanden werden sie überall.",
+      "register": "neutral",
+      "alt": { "gj": ["ende", "akoma"], "to": ["ende"] }
+    },
+    {
+      "id": "zeitformen-005",
+      "de": "noch nicht",
+      "gj": "hala jo",
+      "st": "ende jo",
+      "to": "akoma jo",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ist das Essen fertig? Noch nicht.",
+        "gj": "A osht gati buka? Hala jo.",
+        "st": "A është gati ushqimi? Ende jo.",
+        "to": "Është gati ushqimi? Akoma jo."
+      },
+      "coach": "Die kurze Antwort brauchst du ständig. Mit Verb wird daraus „hala s'kam …“: Hala s'kam hangër, ich habe noch nicht gegessen.",
+      "register": "neutral",
+      "alt": { "gj": ["ende jo"], "to": ["ende jo"] }
+    },
+    {
+      "id": "zeitformen-006",
+      "de": "seit",
+      "gj": "prej",
+      "st": "prej",
+      "to": "prej",
+      "pos": "praeposition",
+      "example": {
+        "de": "Ich warte seit einer Stunde.",
+        "gj": "Po pres prej ni ore.",
+        "st": "Po pres prej një ore.",
+        "to": "Pres që prej një ore."
+      },
+      "coach": "Wie im Deutschen bleibt das Verb im Präsens: Po pres prej ni ore. Nach „prej“ steht der Ablativ: ni ore, dy vjetësh.",
+      "register": "neutral",
+      "alt": { "st": ["që prej"], "to": ["që prej", "që nga"] }
+    },
+    {
+      "id": "zeitformen-007",
+      "de": "seit wann?",
+      "gj": "Prej kur?",
+      "st": "Që kur?",
+      "to": "Që kur?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Seit wann wohnst du in Gjakova?",
+        "gj": "Prej kur jeton n'Gjakovë?",
+        "st": "Që kur jeton në Gjakovë?",
+        "to": "Që kur jeton në Gjakovë?"
+      },
+      "coach": "In Gjakova fragt man „Prej kur?“, im Standard eher „Që kur?“. Die Antwort kommt im Präsens: Jetoj qitu prej dy vjetësh.",
+      "register": "neutral",
+      "alt": { "gj": ["Që kur?"] }
+    },
+    {
+      "id": "zeitformen-008",
+      "de": "bis",
+      "gj": "deri",
+      "st": "deri",
+      "to": "deri",
+      "pos": "praeposition",
+      "example": {
+        "de": "Ich arbeite bis sechs Uhr.",
+        "gj": "Punoj deri n'gjasht.",
+        "st": "Punoj deri në gjashtë.",
+        "to": "Punoj gjer në gjashtë."
+      },
+      "coach": "„Deri“ verbindet sich meist mit „në“: deri n'shtator. Bei „nesër“ fällt es weg: deri nesër, bis morgen. Im Süden hörst du auch „gjer“.",
+      "register": "neutral",
+      "alt": { "to": ["gjer"] }
+    },
+    {
+      "id": "zeitformen-009",
+      "de": "während (vor Nomen)",
+      "gj": "gjatë",
+      "st": "gjatë",
+      "to": "gjatë",
+      "pos": "praeposition",
+      "example": {
+        "de": "Während des Sommers ist Gjakova voller Leute.",
+        "gj": "Gjatë verës Gjakova osht plot njerëz.",
+        "st": "Gjatë verës Gjakova është plot njerëz.",
+        "to": "Gjatë verës Gjakova është plot njerëz."
+      },
+      "coach": "„Gjatë“ heißt auch „lang“. Vor einem Nomen bedeutet es „während“: gjatë verës, gjatë punës. Eselsbrücke: so lange, wie der Sommer dauert.",
+      "register": "neutral"
+    },
+    {
+      "id": "zeitformen-010",
+      "de": "während (vor Nebensatz)",
+      "gj": "derisa",
+      "st": "ndërsa",
+      "to": "ndërsa",
+      "pos": "konjunktion",
+      "example": {
+        "de": "Während ich arbeite, höre ich Musik.",
+        "gj": "Derisa punoj, ndëgjoj muzikë.",
+        "st": "Ndërsa punoj, dëgjoj muzikë.",
+        "to": "Ndërsa punoj, dëgjoj muzikë."
+      },
+      "coach": "Im Kosovo hörst du oft „derisa“, im Standard eher „ndërsa“. Danach steht Präsens oder Imperfekt, weil die Handlung gerade läuft.",
+      "register": "neutral",
+      "alt": { "gj": ["ndërsa"] }
+    },
+    {
+      "id": "zeitformen-011",
+      "de": "sobald du kommst",
+      "gj": "posa t'vish",
+      "st": "sapo të vish",
+      "to": "sapo të vish",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ruf mich an, sobald du kommst.",
+        "gj": "M'thirr posa t'vish.",
+        "st": "Më telefono sapo të vish.",
+        "to": "Më merr sapo të vish."
+      },
+      "coach": "Geht es um die Zukunft, steht nach „posa / sapo“ der Konjunktiv mit „t'“. Ohne „t'“ heißt es „gerade erst“: Posa erdha.",
+      "register": "neutral",
+      "alt": { "gj": ["posa të vish", "sapo t'vish"], "to": ["sa të vish"] }
+    },
+    {
+      "id": "zeitformen-012",
+      "de": "bevor",
+      "gj": "para se",
+      "st": "para se",
+      "to": "përpara se",
+      "pos": "konjunktion",
+      "example": {
+        "de": "Ruf an, bevor du kommst.",
+        "gj": "Thirr para se me ardh.",
+        "st": "Telefono para se të vish.",
+        "to": "Merr në telefon përpara se të vish."
+      },
+      "coach": "Im Gegischen geht „para se me ardh“ mit Infinitiv, im Standard immer „para se të“ mit Konjunktiv. Beides hörst du im Kosovo.",
+      "register": "neutral",
+      "alt": { "gj": ["përpara se"], "to": ["para se"] }
+    },
+    {
+      "id": "zeitformen-013",
+      "de": "nachdem",
+      "gj": "mbasi",
+      "st": "pasi",
+      "to": "pasi",
+      "pos": "konjunktion",
+      "example": {
+        "de": "Nachdem wir gegessen hatten, gingen wir in den Hof.",
+        "gj": "Mbasi hangrëm, dolëm n'oborr.",
+        "st": "Pasi hëngrëm, dolëm në oborr.",
+        "to": "Pasi hëngrëm, dolëm në oborr."
+      },
+      "coach": "„Mbas“ ist die gegische Form von „pas“, nach. Nach „mbasi / pasi“ steht einfach der Aorist, auch wo das Deutsche Plusquamperfekt will.",
+      "register": "neutral",
+      "alt": { "gj": ["pasi"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "zeitformen-014",
+      "de": "einst, früher",
+      "gj": "dikur",
+      "st": "dikur",
+      "to": "dikur",
+      "pos": "adverb",
+      "example": {
+        "de": "Früher war hier ein großer Markt.",
+        "gj": "Dikur qitu ishte ni pazar i madh.",
+        "st": "Dikur këtu ishte një treg i madh.",
+        "to": "Dikur këtu ishte një pazar i madh."
+      },
+      "coach": "„Dikur“ öffnet Geschichten von früher, danach kommt meist das Imperfekt. Fast wie „Es war einmal“, nur ohne Drachen.",
+      "register": "neutral"
+    },
+    {
+      "id": "zeitformen-015",
+      "de": "gestern Abend",
+      "gj": "mbrami",
+      "st": "mbrëmë",
+      "to": "mbrëmë",
+      "pos": "adverb",
+      "example": {
+        "de": "Gestern Abend waren wir auf einer Hochzeit.",
+        "gj": "Mbrami ishim n'dasëm.",
+        "st": "Mbrëmë ishim në dasmë.",
+        "to": "Mbrëmë ishim në dasmë."
+      },
+      "coach": "Im Kosovo klingt es wie „mbrami“ oder „mrami“. Gestern Abend ist vorbei, also passt der Aorist: Mbrami dolëm, gestern Abend gingen wir aus.",
+      "register": "locker",
+      "alt": { "gj": ["mrami", "mbrëmë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "zeitformen-016",
+      "de": "nie, noch nie",
+      "gj": "kurr",
+      "st": "kurrë",
+      "to": "kurrë",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich war noch nie in Tirana.",
+        "gj": "S'kam kon kurr n'Tiranë.",
+        "st": "Nuk kam qenë kurrë në Tiranë.",
+        "to": "S'kam qenë kurrë në Tiranë."
+      },
+      "coach": "Albanisch verneint doppelt: „s' … kurr“. Das ist kein Fehler, sondern Pflicht. Ein einzelnes „kurr“ ohne „s'“ klingt falsch.",
+      "pron": "rr kräftig gerollt wie im spanischen „perro“.",
+      "register": "neutral",
+      "alt": { "gj": ["kurrë"] }
+    },
+    {
+      "id": "zeitformen-017",
+      "de": "schon mal, jemals",
+      "gj": "ndonjiherë",
+      "st": "ndonjëherë",
+      "to": "ndonjëherë",
+      "pos": "adverb",
+      "example": {
+        "de": "Warst du schon mal in Rugova?",
+        "gj": "A ke kon ndonjiherë n'Rugovë?",
+        "st": "A ke qenë ndonjëherë në Rugovë?",
+        "to": "Ke qenë ndonjëherë në Rugovë?"
+      },
+      "coach": "Die Frage nach Erfahrungen, immer mit Perfekt: A ke … ndonjiherë? Antwort: Po, ni herë. Oder: Jo, kurr.",
+      "pron": "nj wie in „Cognac“.",
+      "register": "neutral",
+      "alt": { "gj": ["ndonjëherë", "ndonjiher"] }
+    },
+    {
+      "id": "zeitformen-018",
+      "de": "dann, danach",
+      "gj": "mandej",
+      "st": "pastaj",
+      "to": "pastaj",
+      "pos": "adverb",
+      "example": {
+        "de": "Zuerst trinken wir Kaffee, dann gehen wir zum Basar.",
+        "gj": "S'pari pimë kafe, mandej shkojmë n'çarshi.",
+        "st": "Së pari pimë kafe, pastaj shkojmë në çarshi.",
+        "to": "Në fillim pimë kafe, pastaj vemi në pazar."
+      },
+      "coach": "„Mandej“ ist typisch gegisch, im Standard und im Süden sagt man „pastaj“. Damit erzählst du Schritt für Schritt: s'pari, mandej, n'fund.",
+      "register": "locker",
+      "alt": { "gj": ["pastaj"] }
+    },
+    {
+      "id": "zeitformen-019",
+      "de": "vorher, zuvor",
+      "gj": "ma përpara",
+      "st": "më përpara",
+      "to": "më përpara",
+      "pos": "adverb",
+      "example": {
+        "de": "Das habe ich dir vorher gesagt.",
+        "gj": "Ta kam thanë ma përpara.",
+        "st": "Ta kam thënë më përpara.",
+        "to": "Ta kam thënë më përpara."
+      },
+      "coach": "Gegisch „ma“ statt „më“, genau wie beim Komparativ. „Thanë“ ist das gegische Partizip von „thënë“, gesagt.",
+      "register": "neutral",
+      "alt": { "gj": ["ma parë", "më përpara"] }
+    },
+    {
+      "id": "zeitformen-020",
+      "de": "inzwischen, unterdessen",
+      "gj": "ndërkohë",
+      "st": "ndërkohë",
+      "to": "ndërkohë",
+      "pos": "adverb",
+      "example": {
+        "de": "Inzwischen hat er geheiratet.",
+        "gj": "Ndërkohë ai osht martue.",
+        "st": "Ndërkohë ai është martuar.",
+        "to": "Ndërkohë ai është martuar."
+      },
+      "coach": "„Ndërkohë“ ist wörtlich „zwischen der Zeit“. Perfekt, wenn du jemanden nach Jahren triffst und erzählst, was alles passiert ist.",
+      "register": "neutral"
+    },
+    {
+      "id": "zeitformen-021",
+      "de": "ich gehe gerade",
+      "gj": "po shkoj",
+      "st": "po shkoj",
+      "to": "po vete",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich gehe gerade zur Arbeit.",
+        "gj": "Po shkoj n'punë.",
+        "st": "Po shkoj në punë.",
+        "to": "Po vete në punë."
+      },
+      "coach": "„Po“ vor dem Verb macht die Verlaufsform, wie das englische -ing. Allein heißt „po“ im Kosovo auch „ja“, der Zusammenhang hilft dir.",
+      "register": "neutral",
+      "alt": { "to": ["po shkoj"] }
+    },
+    {
+      "id": "zeitformen-022",
+      "de": "ich bin gegangen",
+      "gj": "kam shku",
+      "st": "kam shkuar",
+      "to": "kam vajtur",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich bin heute schon zweimal zum Markt gegangen.",
+        "gj": "Sot veç dy herë kam shku n'pazar.",
+        "st": "Sot kam shkuar tashmë dy herë në treg.",
+        "to": "Sot kam vajtur dy herë në treg."
+      },
+      "coach": "Perfekt ist „kam“ plus Partizip. Gegisch ist das Partizip kurz: shku statt shkuar. Merk dir: Kosovo schneidet das -ar einfach ab.",
+      "register": "neutral",
+      "alt": { "gj": ["kam shkue"], "to": ["kam shkuar"] }
+    },
+    {
+      "id": "zeitformen-023",
+      "de": "ich ging (Aorist)",
+      "gj": "shkova",
+      "st": "shkova",
+      "to": "vajta",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Gestern ging ich ins Kino.",
+        "gj": "Dje shkova n'kino.",
+        "st": "Dje shkova në kinema.",
+        "to": "Dje vajta në kinema."
+      },
+      "coach": "Der Aorist ist die Erzählzeit für Abgeschlossenes mit klarer Zeitangabe: dje, vjet, mbrami. Wo Deutsche „ich bin gegangen“ sagen, sagen Albaner oft „shkova“.",
+      "register": "neutral",
+      "alt": { "to": ["shkova"] }
+    },
+    {
+      "id": "zeitformen-024",
+      "de": "ich ging (immer), ich pflegte zu gehen",
+      "gj": "shkojsha",
+      "st": "shkoja",
+      "to": "shkoja",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Als Kind ging ich oft zur Großmutter.",
+        "gj": "Kur isha fmijë, shkojsha shpesh te gjyshja.",
+        "st": "Kur isha fëmijë, shkoja shpesh te gjyshja.",
+        "to": "Kur isha i vogël, shkoja shpesh te gjyshja."
+      },
+      "coach": "Das Imperfekt beschreibt Gewohnheiten und Hintergrund. Im Kosovo hörst du die Endung „-jsha“: shkojsha, punojsha. Im Standard ist es „-ja“.",
+      "register": "locker",
+      "alt": { "gj": ["shkojshe", "shkoja"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "zeitformen-025",
+      "de": "ich war gegangen",
+      "gj": "kisha shku",
+      "st": "kisha shkuar",
+      "to": "kisha vajtur",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Als du anriefst, war ich schon gegangen.",
+        "gj": "Kur m'thirre, veç kisha shku.",
+        "st": "Kur më telefonove, kisha shkuar tashmë.",
+        "to": "Kur më more në telefon, kisha vajtur."
+      },
+      "coach": "Plusquamperfekt ist „kisha“ plus Partizip. Damit sagst du, was vor einem anderen Ereignis schon passiert war.",
+      "register": "neutral",
+      "alt": { "gj": ["kishe shku", "kisha shkue"], "to": ["kisha shkuar"] }
+    },
+    {
+      "id": "zeitformen-026",
+      "de": "ich werde gehen",
+      "gj": "kam me shku",
+      "st": "do të shkoj",
+      "to": "do vete",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Im Sommer werde ich nach Gjakova fahren.",
+        "gj": "N'verë kam me shku n'Gjakovë.",
+        "st": "Në verë do të shkoj në Gjakovë.",
+        "to": "Në verë do vete në Gjakovë."
+      },
+      "coach": "Die Kosovo-Zukunft: „kam me“ plus Infinitiv, wörtlich „ich habe zu gehen“. Hörst du „kam me“, weißt du sofort: Hier spricht jemand Gegisch.",
+      "register": "neutral",
+      "alt": { "gj": ["kam me shkue"], "to": ["do shkoj", "do të shkoj"] }
+    },
+    {
+      "id": "zeitformen-027",
+      "de": "ich würde gehen",
+      "gj": "kisha me shku",
+      "st": "do të shkoja",
+      "to": "do shkoja",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich würde gern gehen, aber ich habe keine Zeit.",
+        "gj": "Kisha me shku me qef, po s'kam koh.",
+        "st": "Do të shkoja me kënaqësi, por nuk kam kohë.",
+        "to": "Do shkoja me qejf, po s'kam kohë."
+      },
+      "coach": "Konditional im Kosovo: „kisha me“ plus Infinitiv. Viele sprechen es auch „kishe me shku“, beides hörst du in Gjakova.",
+      "register": "neutral",
+      "alt": { "gj": ["kishe me shku"], "to": ["do të shkoja"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "zeitformen-028",
+      "de": "(dass) ich gehe",
+      "gj": "t'shkoj",
+      "st": "të shkoj",
+      "to": "të vete",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Mama will, dass ich zum Markt gehe.",
+        "gj": "Nana don që t'shkoj n'pazar.",
+        "st": "Nëna do që të shkoj në treg.",
+        "to": "Mamaja do që të vete në pazar."
+      },
+      "coach": "Der Konjunktiv mit „të“ steht nach wollen, müssen und können. Im Gegischen springt oft der Infinitiv ein: Du me shku statt Dua të shkoj.",
+      "register": "neutral",
+      "alt": { "gj": ["të shkoj"], "to": ["të shkoj"] }
+    },
+    {
+      "id": "zeitformen-029",
+      "de": "du bist ja gekommen!",
+      "gj": "paske ardh",
+      "st": "paske ardhur",
+      "to": "paske ardhur",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Oh, du bist ja schon da!",
+        "gj": "O, paske ardh veç!",
+        "st": "O, paske ardhur tashmë!",
+        "to": "O, paske ardhur, mor!"
+      },
+      "coach": "Der Admirativ zeigt Überraschung: „paske“ statt „ke“. Ideal für Momente wie: Du hier? Das wusste ich ja gar nicht!",
+      "register": "neutral",
+      "alt": { "gj": ["paske ardhë"] }
+    },
+    {
+      "id": "zeitformen-030",
+      "de": "beim Arbeiten, arbeitend",
+      "gj": "tue punue",
+      "st": "duke punuar",
+      "to": "duke punuar",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Er singt beim Arbeiten.",
+        "gj": "Ai këndon tue punue.",
+        "st": "Ai këndon duke punuar.",
+        "to": "Ai këndon duke punuar."
+      },
+      "coach": "„Tue“ ist das Kosovo-„duke“. Es klingt sofort nach Gjakova, in Tirana und im Süden sagt man immer „duke“.",
+      "register": "locker",
+      "alt": { "gj": ["tu punue", "tuj punue"] }
+    }
+  ],
+  "sentences": [
+    { "id": "zeitformen-s01", "de": "Ich bin gerade erst nach Hause gekommen.", "gj": "Posa kam ardh n'shpi.", "st": "Sapo kam ardhur në shtëpi.", "to": "Sapo erdha në shtëpi.", "note": "„Posa / sapo“ mit Perfekt oder Aorist heißt „gerade eben“." },
+    { "id": "zeitformen-s02", "de": "Als Kind ging ich jeden Tag zum Fluss.", "gj": "Kur isha fmijë, shkojsha çdo ditë n'lum.", "st": "Kur isha fëmijë, shkoja çdo ditë në lumë.", "to": "Kur isha i vogël, shkoja çdo ditë në lumë.", "note": "Gewohnheit in der Vergangenheit: Imperfekt." },
+    { "id": "zeitformen-s03", "de": "Morgen werde ich mit meinem Vater arbeiten.", "gj": "Nesër kam me punue me babën.", "st": "Nesër do të punoj me babanë.", "to": "Nesër do punoj me babanë.", "note": "Zukunft: kam me / do të / do." },
+    { "id": "zeitformen-s04", "de": "Ich wohne seit zwei Jahren in Gjakova.", "gj": "Jetoj n'Gjakovë prej dy vjetësh.", "st": "Jetoj në Gjakovë prej dy vitesh.", "to": "Jetoj në Gjakovë prej dy vjetësh.", "note": "Mit „prej“ bleibt das Verb im Präsens, wie im Deutschen." },
+    { "id": "zeitformen-s05", "de": "Als du anriefst, hatte ich schon gegessen.", "gj": "Kur m'thirre, veç kisha hangër.", "st": "Kur më telefonove, kisha ngrënë tashmë.", "to": "Kur më more në telefon, kisha ngrënë.", "note": "Plusquamperfekt für das, was vorher schon passiert war." },
+    { "id": "zeitformen-s06", "de": "Wenn ich Zeit hätte, würde ich kommen.", "gj": "Me pas koh, kisha me ardh.", "st": "Po të kisha kohë, do të vija.", "to": "Po të kisha kohë, do vija.", "note": "Gegisch „me pas …“ heißt „wenn ich hätte …“." },
+    { "id": "zeitformen-s07", "de": "Du hast ja richtig gut Albanisch gelernt!", "gj": "Paske mësue shqip shum mir!", "st": "Paske mësuar shqip shumë mirë!", "to": "Paske mësuar shqip shumë mirë!", "note": "Admirativ: „paske“ drückt Überraschung aus." },
+    { "id": "zeitformen-s08", "de": "Ich habe die Arbeit noch nicht beendet.", "gj": "Hala s'e kam kry punën.", "st": "Ende nuk e kam mbaruar punën.", "to": "Akoma s'e kam mbaruar punën.", "note": "„Hala / ende / akoma“ plus Verneinung heißt „noch nicht“." },
+    { "id": "zeitformen-s09", "de": "Bevor ich schlafen gehe, lese ich ein bisschen.", "gj": "Para se me fjet, lexoj pak.", "st": "Para se të fle, lexoj pak.", "to": "Përpara se të fle, lexoj pak.", "note": "Gegisch „para se me“ plus Infinitiv, Standard „para se të“ plus Konjunktiv." },
+    { "id": "zeitformen-s10", "de": "Nachdem wir gegessen hatten, gingen wir in die Stadt.", "gj": "Mbasi hangrëm, dolëm shetitje n'qytet.", "st": "Pasi hëngrëm, dolëm shëtitje në qytet.", "to": "Pasi hëngrëm, dolëm xhiro në qytet.", "note": "Nach „mbasi / pasi“ reicht der Aorist. „Xhiro“ sagt man in Tirana und im Süden." }
+  ],
+  "cloze": [
+    {
+      "id": "zeitformen-c01",
+      "de": "Nächste Woche werde ich nach Tirana fahren.",
+      "gj": { "text": "Javën tjetër kam ___ shku n'Tiranë.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Javën tjetër ___ të shkoj në Tiranë.", "answer": "do", "distractors": ["kam", "me"] },
+      "to": { "text": "Javën tjetër ___ vete në Tiranë.", "answer": "do", "distractors": ["kam", "po"] },
+      "explanation": "Zukunft: In Gjakova „kam me“ plus Infinitiv, im Standard „do të“ plus Konjunktiv, im Süden reicht „do“."
+    },
+    {
+      "id": "zeitformen-c02",
+      "de": "Ich esse gerade, ruf mich später an.",
+      "gj": { "text": "Tash ___ ha bukë, m'thirr ma vonë.", "answer": "po", "distractors": ["kam", "do"] },
+      "st": { "text": "Tani ___ ha bukë, më telefono më vonë.", "answer": "po", "distractors": ["kam", "do"] },
+      "to": { "text": "Tani ___ ha bukë, më merr më vonë.", "answer": "po", "distractors": ["kam", "do"] },
+      "explanation": "Richtig ist „po“: Es macht aus dem Präsens die Verlaufsform für das, was gerade jetzt passiert. Die Form ist in allen drei Varianten gleich."
+    },
+    {
+      "id": "zeitformen-c03",
+      "de": "Gestern ging ich auf den Markt.",
+      "gj": { "text": "Dje ___ n'pazar.", "answer": "shkova", "distractors": ["shkoj", "shkojsha"] },
+      "st": { "text": "Dje ___ në treg.", "answer": "shkova", "distractors": ["shkoj", "shkoja"] },
+      "to": { "text": "Dje ___ në treg.", "answer": "vajta", "distractors": ["vete", "shkoj"] },
+      "explanation": "Eine abgeschlossene Handlung mit fester Zeitangabe (dje) steht im Aorist: shkova, im Süden vajta."
+    },
+    {
+      "id": "zeitformen-c04",
+      "de": "Früher ging ich jeden Tag zu Fuß zur Schule.",
+      "gj": { "text": "Ma herët ___ çdo ditë n'kambë n'shkollë.", "answer": "shkojsha", "distractors": ["shkova", "shkoj"] },
+      "st": { "text": "Më herët ___ çdo ditë në këmbë në shkollë.", "answer": "shkoja", "distractors": ["shkova", "shkoj"] },
+      "to": { "text": "Më përpara ___ çdo ditë në këmbë në shkollë.", "answer": "shkoja", "distractors": ["vajta", "vete"] },
+      "explanation": "„Çdo ditë“ in der Vergangenheit ist eine Gewohnheit, also Imperfekt: gegisch shkojsha, Standard shkoja."
+    },
+    {
+      "id": "zeitformen-c05",
+      "de": "Als ich ankam, war der Bus schon abgefahren.",
+      "gj": { "text": "Kur arrita, autobusi veç ___ ik.", "answer": "kishte", "distractors": ["ka", "osht"] },
+      "st": { "text": "Kur arrita, autobusi ___ ikur tashmë.", "answer": "kishte", "distractors": ["ka", "është"] },
+      "to": { "text": "Kur arrita, autobusi ___ ikur.", "answer": "kishte", "distractors": ["ka", "do"] },
+      "explanation": "Was vor einem anderen Ereignis schon vorbei war, steht im Plusquamperfekt: „kishte“ plus Partizip."
+    },
+    {
+      "id": "zeitformen-c06",
+      "de": "Wenn ich Geld hätte, würde ich ein Haus kaufen.",
+      "gj": { "text": "Me pas pare, kisha ___ ble ni shpi.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Po të kisha para, ___ të blija një shtëpi.", "answer": "do", "distractors": ["kam", "me"] },
+      "to": { "text": "Po të kisha lekë, ___ blija një shtëpi.", "answer": "do", "distractors": ["kisha", "me"] },
+      "explanation": "Konditional: gegisch „kisha me“ plus Infinitiv, Standard „do të“ plus Imperfekt-Konjunktiv (blija), im Süden ohne „të“."
+    },
+    {
+      "id": "zeitformen-c07",
+      "de": "Du bist ja schon da!",
+      "gj": { "text": "Ti veç ___ ardh!", "answer": "paske", "distractors": ["ke", "kishe"] },
+      "st": { "text": "Ti ___ ardhur tashmë!", "answer": "paske", "distractors": ["ke", "kishe"] },
+      "to": { "text": "Ti ___ ardhur, mor!", "answer": "paske", "distractors": ["ke", "kishe"] },
+      "explanation": "Überraschung drückt der Admirativ aus: „paske“ statt „ke“. „Ke ardh“ wäre nur eine neutrale Feststellung."
+    },
+    {
+      "id": "zeitformen-c08",
+      "de": "Er kam singend nach Hause.",
+      "gj": { "text": "Erdhi n'shpi ___ këndue.", "answer": "tue", "distractors": ["duke", "po"] },
+      "st": { "text": "Erdhi në shtëpi ___ kënduar.", "answer": "duke", "distractors": ["tue", "po"] },
+      "to": { "text": "Erdhi në shtëpi ___ kënduar.", "answer": "duke", "distractors": ["tue", "po"] },
+      "explanation": "Das Gerundium bildet man in Gjakova mit „tue“ und kurzem Partizip, im Standard und im Süden mit „duke“ und langem Partizip."
+    },
+    {
+      "id": "zeitformen-c09",
+      "de": "Ich habe noch nicht gegessen.",
+      "gj": { "text": "___ s'kam hangër.", "answer": "Hala", "distractors": ["Veç", "Tash"] },
+      "st": { "text": "___ nuk kam ngrënë.", "answer": "Ende", "distractors": ["Tashmë", "Tani"] },
+      "to": { "text": "___ s'kam ngrënë.", "answer": "Akoma", "distractors": ["Tashmë", "Hala"] },
+      "explanation": "„Noch nicht“ ist „hala“ (Kosovo), „ende“ (Standard) oder „akoma“ (Süden) mit Verneinung. „Veç / tashmë“ heißt dagegen „schon“."
+    },
+    {
+      "id": "zeitformen-c10",
+      "de": "Ruf mich an, sobald du ankommst.",
+      "gj": { "text": "M'thirr ___ t'arrish.", "answer": "posa", "distractors": ["mbasi", "derisa"] },
+      "st": { "text": "Më telefono ___ të arrish.", "answer": "sapo", "distractors": ["pasi", "ndërsa"] },
+      "to": { "text": "Më merr ___ të arrish.", "answer": "sapo", "distractors": ["posa", "pasi"] },
+      "explanation": "„Sobald“ heißt in Gjakova „posa“, im Standard und im Süden „sapo“, danach folgt der Konjunktiv mit „të“."
+    }
+  ],
+  "dialog": {
+    "title": "Was war, was ist, was kommt",
+    "setting": "Du triffst deinen Freund Drini zufällig im Café am Uhrturm. Ihr habt euch seit einem Jahr nicht gesehen.",
+    "lines": [
+      { "speaker": "Drini", "de": "Oh, du bist ja da! Wann bist du angekommen?", "gj": "O, paske ardh! Kur ke mbërrit?", "st": "O, paske ardhur! Kur ke mbërritur?", "to": "O, paske ardhur, mor! Kur mbërrite?" },
+      { "speaker": "Ti", "you": true, "de": "Ich bin vorgestern gekommen. Zuerst war ich bei meiner Tante.", "gj": "Erdha pardje. S'pari isha te tezja.", "st": "Erdha pardje. Së pari isha te tezja.", "to": "Erdha pardje. Në fillim isha te tezja." },
+      { "speaker": "Drini", "de": "Und was machst du gerade so?", "gj": "E çka po bon tash?", "st": "Dhe çfarë po bën tani?", "to": "Po tani ç'bën, mor?" },
+      { "speaker": "Ti", "you": true, "de": "Ich lerne Albanisch. Ich lerne seit einem Jahr.", "gj": "Po mësoj shqip. Mësoj prej ni viti.", "st": "Po mësoj shqip. Mësoj prej një viti.", "to": "Po mësoj shqip. Mësoj prej një viti." },
+      { "speaker": "Drini", "de": "Bravo! Letztes Jahr hast du kein einziges Wort gesprochen.", "gj": "Aferim! Vjet s'ke fol asni fjalë.", "st": "Të lumtë! Vjet nuk ke folur asnjë fjalë.", "to": "Të lumtë! Vjet s'ke folur asnjë fjalë." },
+      { "speaker": "Ti", "you": true, "de": "Ich weiß. Als ich klein war, wurde zu Hause nur Deutsch gesprochen.", "gj": "E di. Kur isha i vogël, n'shpi flitej veç gjermanisht.", "st": "E di. Kur isha i vogël, në shtëpi flitej vetëm gjermanisht.", "to": "E di. Kur isha i vogël, në shtëpi flitej vetëm gjermanisht." },
+      { "speaker": "Drini", "de": "Und was hast du vor? Bleibst du den ganzen Sommer?", "gj": "E çka ke n'plan? A ke me ndejt krejt verën?", "st": "Po çfarë ke në plan? A do të rrish gjithë verën?", "to": "Po ç'ke në plan? Do rrish gjithë verën?" },
+      { "speaker": "Ti", "you": true, "de": "Ja, ich bleibe bis September. Dann komme ich im Winter wieder.", "gj": "Po, kam me ndejt deri n'shtator. Mandej kam me ardh prap n'dimën.", "st": "Po, do të rri deri në shtator. Pastaj do të vij përsëri në dimër.", "to": "Po, do rri gjer në shtator. Pastaj do vij prapë në dimër." },
+      { "speaker": "Drini", "de": "Würdest du am Samstag mit uns nach Rugova kommen?", "gj": "A kishe me ardh me ne n'Rugovë t'shtunën?", "st": "A do të vije me ne në Rugovë të shtunën?", "to": "Do vije me ne në Rugovë të shtunën?" },
+      { "speaker": "Ti", "you": true, "de": "Gern! Ich war noch nie in Rugova.", "gj": "Me qef! S'kam kon kurr n'Rugovë.", "st": "Me kënaqësi! Nuk kam qenë kurrë në Rugovë.", "to": "Me gjithë qejf! S'kam qenë kurrë në Rugovë." },
+      { "speaker": "Drini", "de": "Du warst noch nie dort? Dann wird es Zeit!", "gj": "S'paske kon kurr? Atëherë osht koha!", "st": "Nuk paske qenë kurrë? Atëherë është koha!", "to": "S'paske qenë kurrë, mor? Atëherë është koha!" },
+      { "speaker": "Ti", "you": true, "de": "Super. Schreib mir, sobald du die Uhrzeit weißt.", "gj": "Super. M'shkruj posa ta dish sahatin.", "st": "Shkëlqyeshëm. Më shkruaj sapo ta dish orën.", "to": "Shumë mirë. Më shkruaj sapo ta marrësh vesh orën." }
+    ]
+  },
+  "grammar": {
+    "title": "Alle Zeiten auf einen Blick",
+    "intro": "Albanisch hat mehr Zeiten als das Deutsche, aber sie folgen klaren Mustern. Hier siehst du jede Zeit mit „gehen“ (shkoj) und „arbeiten“ (punoj) in drei Formen. Die größten Unterschiede liegen bei Zukunft, Konditional und den kurzen gegischen Partizipien.",
+    "sections": [
+      {
+        "heading": "Gegenwart und Verlaufsform",
+        "text": "Das **Präsens** steht für Gewohnheiten und Fakten. Mit **po** davor wird daraus die **Verlaufsform** für das, was gerade passiert. Das **Gerundium** heißt in Gjakova **tue** + kurzes Partizip, im Standard **duke** + langes Partizip.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich gehe", "shkoj", "shkoj", "vete"],
+            ["ich arbeite", "punoj", "punoj", "punoj"],
+            ["ich gehe gerade", "po shkoj", "po shkoj", "po vete"],
+            ["ich arbeite gerade", "po punoj", "po punoj", "po punoj"],
+            ["gehend", "tue shku", "duke shkuar", "duke vajtur"],
+            ["arbeitend", "tue punue", "duke punuar", "duke punuar"]
+          ]
+        },
+        "examples": [
+          { "de": "Ich arbeite gerade, ich rufe dich später an.", "gj": "Po punoj, t'thërras ma vonë.", "st": "Po punoj, të telefonoj më vonë.", "to": "Po punoj, të marr më vonë." },
+          { "de": "Er lernt beim Arbeiten.", "gj": "Ai mëson tue punue.", "st": "Ai mëson duke punuar.", "to": "Ai mëson duke punuar." }
+        ],
+        "tip": "Im Kosovo hörst du ständig „po“ vor dem Verb, auch wo im Deutschen ein einfaches Präsens reicht: Çka po bon? Was machst du (gerade)?"
+      },
+      {
+        "heading": "Vergangenheit: vier Zeiten, vier Aufgaben",
+        "text": "**Perfekt** (kam + Partizip): Ergebnis zählt bis jetzt. **Aorist** (shkova): abgeschlossen, oft mit Zeitangabe wie dje, vjet. **Imperfekt** (shkoja): Gewohnheit und Hintergrund, „früher immer“. **Plusquamperfekt** (kisha + Partizip): schon vorher passiert. Gegisch sind die Partizipien kurz (shku, punue) und das Imperfekt endet oft auf **-jsha**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich bin gegangen", "kam shku", "kam shkuar", "kam vajtur"],
+            ["ich habe gearbeitet", "kam punue", "kam punuar", "kam punuar"],
+            ["ich ging (Aorist)", "shkova", "shkova", "vajta"],
+            ["ich arbeitete (Aorist)", "punova", "punova", "punova"],
+            ["ich ging (immer)", "shkojsha", "shkoja", "shkoja"],
+            ["ich arbeitete (immer)", "punojsha", "punoja", "punoja"],
+            ["ich war gegangen", "kisha shku", "kisha shkuar", "kisha vajtur"],
+            ["ich hatte gearbeitet", "kisha punue", "kisha punuar", "kisha punuar"]
+          ]
+        },
+        "examples": [
+          { "de": "Gestern arbeitete ich bis spät.", "gj": "Dje punova deri vonë.", "st": "Dje punova deri vonë.", "to": "Dje punova gjer vonë." },
+          { "de": "Früher arbeitete ich in Deutschland.", "gj": "Dikur punojsha n'Gjermani.", "st": "Dikur punoja në Gjermani.", "to": "Dikur punoja në Gjermani." },
+          { "de": "Als er kam, hatte ich schon gearbeitet.", "gj": "Kur erdhi ai, veç kisha punue.", "st": "Kur erdhi ai, kisha punuar tashmë.", "to": "Kur erdhi ai, kisha punuar." }
+        ],
+        "tip": "Wo Deutsche im Gespräch Perfekt sagen („Ich bin gestern gegangen“), nehmen Albaner meist den Aorist: Dje shkova. Das Perfekt hebst du dir für Erfahrungen auf: A ke kon ndonjiherë …?"
+      },
+      {
+        "heading": "Zukunft, Konjunktiv und Konditional",
+        "text": "Hier trennen sich die Dialekte am deutlichsten. Gjakova bildet **Zukunft** mit **kam me** + Infinitiv und den **Konditional** mit **kisha me** + Infinitiv. Der Standard nimmt **do të**, der Süden oft nur **do**. Der **Konjunktiv** mit **të** steht nach wollen, müssen und können, im Gegischen ersetzt ihn oft der Infinitiv mit **me**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich werde gehen", "kam me shku", "do të shkoj", "do vete"],
+            ["ich werde arbeiten", "kam me punue", "do të punoj", "do punoj"],
+            ["(dass) ich gehe", "t'shkoj / me shku", "të shkoj", "të vete"],
+            ["(dass) ich arbeite", "t'punoj / me punue", "të punoj", "të punoj"],
+            ["ich würde gehen", "kisha me shku", "do të shkoja", "do shkoja"],
+            ["ich würde arbeiten", "kisha me punue", "do të punoja", "do punoja"]
+          ]
+        },
+        "examples": [
+          { "de": "Morgen werde ich arbeiten.", "gj": "Nesër kam me punue.", "st": "Nesër do të punoj.", "to": "Nesër do punoj." },
+          { "de": "Ich will nach Hause gehen.", "gj": "Du me shku n'shpi.", "st": "Dua të shkoj në shtëpi.", "to": "Dua të vete në shtëpi." },
+          { "de": "Wenn ich Zeit hätte, würde ich gehen.", "gj": "Me pas koh, kisha me shku.", "st": "Po të kisha kohë, do të shkoja.", "to": "Po të kisha kohë, do shkoja." }
+        ],
+        "tip": "Vorsicht: In Gjakova bedeutet „do t'shkoj“ im Gespräch eher „ich muss gehen“ als „ich werde gehen“. Geschrieben benutzen aber auch Kosovaren „do të“ für die Zukunft."
+      },
+      {
+        "heading": "Admirativ: die Zeit der Überraschung",
+        "text": "Der **Admirativ** ist typisch albanisch: Du drückst damit Staunen aus oder dass du etwas gerade erst erfährst. Im Perfekt wird aus **ke** einfach **paske**, im Präsens aus „bist“ **qenke**. Diese Formen sind in allen drei Varianten fast gleich, gegisch nur mit kurzem Partizip.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["du bist ja gegangen!", "paske shku", "paske shkuar", "paske vajtur"],
+            ["du hast ja gearbeitet!", "paske punue", "paske punuar", "paske punuar"],
+            ["er hat ja gearbeitet!", "paska punue", "paska punuar", "paska punuar"],
+            ["du bist ja (hier)!", "qenke", "qenke", "qenke"]
+          ]
+        },
+        "examples": [
+          { "de": "Du hast ja den ganzen Tag gearbeitet!", "gj": "Paske punue gjith ditën!", "st": "Paske punuar gjithë ditën!", "to": "Paske punuar gjithë ditën!" },
+          { "de": "Es ist ja kalt heute!", "gj": "Qenka ftoftë sot!", "st": "Qenka ftohtë sot!", "to": "Qenka ftohtë sot!" }
+        ],
+        "tip": "Eselsbrücke: „paske“ klingt wie ein überraschtes „pass auf!“. Jedes Mal, wenn du staunst, ersetzt du „ke“ durch „paske“."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Gegisch zu Hause, Standard im Amt",
+    "intro": "Im Kosovo wechseln die meisten Menschen mühelos zwischen zwei Arten zu sprechen. Gerade bei den Zeitformen hörst du sofort, welche gerade dran ist.",
+    "sections": [
+      {
+        "heading": "Zwei Register im Alltag",
+        "text": "Mit Familie und Freunden spricht man in Gjakova klar Gegisch: „Kam me ardh nesër“, „Ku ke kon?“. Im Amt, in den Nachrichten, in der Schule und in Briefen wechselt man ins Standard-Albanisch: „Do të vij nesër“, „Ku keni qenë?“. Das ist kein Widerspruch, sondern ganz normal, ähnlich wie Dialekt und Hochdeutsch in der Schweiz oder in Bayern.",
+        "tip": "Wer Gegisch versteht und Standard lesen kann, kommt überall zurecht. Genau das trainierst du hier."
+      },
+      {
+        "heading": "Die Zeiten verraten den Dialekt",
+        "text": "Hörst du **kam me shku** oder **tue punue**, spricht jemand Gegisch. **Do të shkoj** und **duke punuar** klingen nach Standard oder nach Tirana und dem Süden. Auch die kurzen Partizipien (punue, ba, kon) sind ein sicheres Zeichen für Kosovo und Nordalbanien."
+      },
+      {
+        "heading": "Schreiben wie man spricht",
+        "text": "Gegisch hat keine feste Rechtschreibung. In Chats, Liedtexten und auf Social Media schreiben viele Kosovaren so, wie sie reden: „kam me ardh“, „qka po bon“. In offiziellen Texten, Zeitungen und Schulbüchern steht dagegen immer Standard. Für dich heißt das: Gegisch zum Reden mit der Familie, Standard zum Lesen und für Formulare."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Die Uhren des Großvaters",
+    "paragraphs": [
+      {
+        "de": "Mein Großvater Rexhep hatte früher einen kleinen Laden in der Çarshia e Madhe. Er reparierte Uhren. Jeden Morgen öffnete er den Laden um sieben, trank einen Kaffee und arbeitete bis zum Abend.",
+        "gj": "Gjyshi im Rexhepi dikur kishte ni dyqan t'vogël n'Çarshi t'Madhe. Ai rregullonte sahata. Çdo mëngjes e hapte dyqanin n'orën shtatë, pinte ni kafe dhe punonte deri n'mramje.",
+        "st": "Gjyshi im Rexhepi dikur kishte një dyqan të vogël në Çarshinë e Madhe. Ai rregullonte orë. Çdo mëngjes e hapte dyqanin në orën shtatë, pinte një kafe dhe punonte deri në mbrëmje.",
+        "to": "Gjyshi im Rexhepi dikur kishte një dyqan të vogël në Çarshinë e Madhe. Ai rregullonte orë. Çdo mëngjes e hapte dyqanin në orën shtatë, pinte një kafe dhe punonte gjer në mbrëmje."
+      },
+      {
+        "de": "Er hatte dort schon viele Jahre gearbeitet, als der Basar abbrannte. Nachdem alles verbrannt war, baute er den Laden mit seinen eigenen Händen wieder auf. „Ich habe schon Schlimmeres gesehen“, sagte er.",
+        "gj": "Ai kishte punue aty shum vjet, kur çarshia u dogj. Mbasi u dogj krejt, ai e ndërtoi prap dyqanin me duart e veta. „Kam pa edhe ma keq“, tha ai.",
+        "st": "Ai kishte punuar aty shumë vite, kur çarshia u dogj. Pasi u dogj gjithçka, ai e ndërtoi përsëri dyqanin me duart e veta. „Kam parë edhe më keq“, tha ai.",
+        "to": "Ai kishte punuar aty shumë vjet, kur çarshia u dogj. Pasi u dogj gjithçka, ai e ndërtoi prapë dyqanin me duart e veta. „Kam parë edhe më keq“, tha ai."
+      },
+      {
+        "de": "Heute ist er achtzig und arbeitet nicht mehr. Aber er sitzt jeden Tag im Laden, während mein Onkel arbeitet. Gerade repariert er wieder eine alte Uhr, nur zum Spaß.",
+        "gj": "Sot ai i ka tetëdhjet vjet dhe s'punon ma. Por rri çdo ditë n'dyqan, derisa punon daja. Tash po e rregullon prap ni sahat t'vjetër, veç për qef.",
+        "st": "Sot ai është tetëdhjetë vjeç dhe nuk punon më. Por rri çdo ditë në dyqan, ndërsa punon daja. Tani po rregullon përsëri një orë të vjetër, vetëm për qejf.",
+        "to": "Sot ai është tetëdhjetë vjeç dhe s'punon më. Por rri çdo ditë në dyqan, ndërsa punon daja. Tani po rregullon prapë një orë të vjetër, vetëm për qejf."
+      },
+      {
+        "de": "Als ich ihn diesen Sommer besuchte, schaute er mich lange an und sagte: „Wie groß du geworden bist! Und Albanisch hast du ja auch gelernt!“",
+        "gj": "Kur e vizitova kët verë, m'kqyri gjatë dhe m'tha: „Sa je rrit! Edhe shqip paske mësue!“",
+        "st": "Kur e vizitova këtë verë, më shikoi gjatë dhe më tha: „Sa je rritur! Edhe shqip paske mësuar!“",
+        "to": "Kur e vizitova këtë verë, më pa gjatë dhe më tha: „Sa je rritur! Edhe shqip paske mësuar!“"
+      },
+      {
+        "de": "Nächstes Jahr wird er mir sein Handwerk beibringen. „Wenn du zurückkommst, reparieren wir zusammen eine Uhr“, sagt er. Wenn ich mehr Zeit hätte, würde ich das ganze Jahr bleiben.",
+        "gj": "Vitin tjetër ka me ma mësue zanatin. „Kur t'kthehesh, kemi me rregullue bashkë ni sahat“, thotë ai. Me pas ma shum koh, kisha me ndejt krejt vitin.",
+        "st": "Vitin tjetër do të ma mësojë zanatin. „Kur të kthehesh, do të rregullojmë bashkë një orë“, thotë ai. Po të kisha më shumë kohë, do të rrija gjithë vitin.",
+        "to": "Vitin tjetër do ma mësojë zanatin. „Kur të kthehesh, do rregullojmë bashkë një orë“, thotë ai. Po të kisha më shumë kohë, do rrija gjithë vitin."
+      }
+    ],
+    "questions": [
+      {
+        "de": "Was war der Großvater von Beruf?",
+        "options": ["Bäcker", "Uhrmacher", "Silberschmied"],
+        "answer": 1
+      },
+      {
+        "de": "Was passierte mit seinem Laden?",
+        "options": ["Er wurde verkauft", "Er brannte ab und wurde wieder aufgebaut", "Er wurde zu einem Café"],
+        "answer": 1
+      },
+      {
+        "de": "Was macht der Großvater heute?",
+        "options": ["Er sitzt jeden Tag im Laden", "Er lebt in Deutschland", "Er arbeitet als Lehrer"],
+        "answer": 0
+      },
+      {
+        "de": "Was hat er für nächstes Jahr vor?",
+        "options": ["Den Laden zu schließen", "Dem Enkel sein Handwerk beizubringen", "Nach Tirana zu ziehen"],
+        "answer": 1
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Was hast du letztes Jahr zum ersten Mal gemacht?",
+      "gj": "Çka ke ba vjet për herë t'parë?",
+      "st": "Çfarë bëre vjet për herë të parë?",
+      "to": "Ç'bëre vjet për herë të parë?"
+    },
+    {
+      "de": "Was hast du als Kind jeden Sommer gemacht?",
+      "gj": "Çka bojshe çdo verë kur ishe fmijë?",
+      "st": "Çfarë bëje çdo verë kur ishe fëmijë?",
+      "to": "Ç'bëje çdo verë kur ishe i vogël?"
+    },
+    {
+      "de": "Was wirst du in fünf Jahren machen?",
+      "gj": "Çka ke me ba mbas pes vjetësh?",
+      "st": "Çfarë do të bësh pas pesë vitesh?",
+      "to": "Ç'do bësh pas pesë vjetësh?"
+    },
+    {
+      "de": "Was würdest du machen, wenn du ein Jahr frei hättest?",
+      "gj": "Çka kishe me ba, me pas ni vit t'lirë?",
+      "st": "Çfarë do të bëje, po të kishe një vit të lirë?",
+      "to": "Ç'do bëje, po të kishe një vit të lirë?"
+    },
+    {
+      "de": "Wann sprichst du eher Dialekt und wann eher Standard?",
+      "gj": "Kur flet ma shum dialekt, e kur ma shum standard?",
+      "st": "Kur flet më shumë dialekt dhe kur më shumë standard?",
+      "to": "Kur flet më shumë dialekt dhe kur më shumë standard?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "zeitformen-p01",
+      "gj": "Koha osht flori.",
+      "st": "Koha është flori.",
+      "to": "Koha është flori.",
+      "literal": "Die Zeit ist Gold.",
+      "meaning": "Zeit ist kostbar, verschwende sie nicht.",
+      "german": "Zeit ist Geld."
+    },
+    {
+      "id": "zeitformen-p02",
+      "gj": "Punën e sotme mos e lë për nesër.",
+      "st": "Punën e sotme mos e lër për nesër.",
+      "to": "Punën e sotme mos e lër për nesër.",
+      "literal": "Die Arbeit von heute lass nicht für morgen.",
+      "meaning": "Erledige Dinge sofort, statt sie aufzuschieben.",
+      "german": "Was du heute kannst besorgen, das verschiebe nicht auf morgen."
+    },
+    {
+      "id": "zeitformen-p03",
+      "gj": "Koha e humbun s'kthehet ma.",
+      "st": "Koha e humbur nuk kthehet më.",
+      "to": "Koha e humbur s'kthehet më.",
+      "literal": "Die verlorene Zeit kehrt nicht mehr zurück.",
+      "meaning": "Was vorbei ist, kannst du nicht nachholen, also nutze die Zeit jetzt.",
+      "german": "Verlorene Zeit holt man nie wieder ein.",
+      "note": "„Humbun“ ist das gegische Partizip von „humbur“ (verloren)."
+    }
+  ]
+}

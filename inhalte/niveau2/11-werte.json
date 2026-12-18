@@ -1,0 +1,928 @@
+{
+  "id": "werte",
+  "level": 2,
+  "order": 11,
+  "title": "Werte",
+  "titleSq": "Vlerat",
+  "description": "Du lernst, über Besa, Ehre, Respekt und Verantwortung zu sprechen, abstrakte Nomen im Genitiv zu verbinden und Relativsätze mit „që“ und „i cili“ zu bauen.",
+  "icon": "heart-handshake",
+  "words": [
+    {
+      "id": "werte-001",
+      "de": "die Besa (das Ehrenwort)",
+      "gj": "besë",
+      "st": "besë",
+      "to": "besë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Er hat seine Besa gehalten, obwohl es nicht leicht war.",
+        "gj": "E ka mbajt besën, edhe pse s'ishte e leht.",
+        "st": "E ka mbajtur besën, edhe pse nuk ishte e lehtë.",
+        "to": "E ka mbajtur besën, edhe pse s'ishte e lehtë."
+      },
+      "coach": "Besa ist mehr als ein Versprechen: Es ist dein Ehrenwort und oft auch ein Schutzversprechen für andere. „E mbajti besën“ ist im Kosovo und in Albanien eines der schönsten Komplimente.",
+      "pron": "Das End-ë hört man kaum, es klingt fast wie „bes“ mit einem kurzen Nachhall.",
+      "culture": "Besa gilt als Kernbegriff der albanischen Kultur.",
+      "register": "neutral",
+      "alt": { "gj": ["besa", "bes"] }
+    },
+    {
+      "id": "werte-002",
+      "de": "die Ehre",
+      "gj": "nder",
+      "st": "nder",
+      "to": "nder",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ehre kann man nicht mit Geld kaufen.",
+        "gj": "Nderi s'blehet me pare.",
+        "st": "Nderi nuk blihet me para.",
+        "to": "Nderi s'blihet me para."
+      },
+      "coach": "„Nder“ ist männlich: nderi. Zu Gästen sagt man gern „Na nderove!“, du hast uns geehrt. Und „blehet“ statt „blihet“ hörst du typisch im Kosovo.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-003",
+      "de": "die Würde",
+      "gj": "dinjitet",
+      "st": "dinjitet",
+      "to": "dinjitet",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Jeder Mensch hat seine eigene Würde.",
+        "gj": "Secili njeri e ka dinjitetin e vet.",
+        "st": "Çdo njeri e ka dinjitetin e vet.",
+        "to": "Çdo njeri e ka dinjitetin e vet."
+      },
+      "coach": "Ein gehobenes Wort aus Nachrichten, Schule und Reden. Im Alltag sagen Ältere eher „ka nder“, er hat Ehre, wenn sie jemanden mit Würde meinen.",
+      "register": "formell"
+    },
+    {
+      "id": "werte-004",
+      "de": "der Respekt",
+      "gj": "respekt",
+      "st": "respekt",
+      "to": "respekt",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Hab Respekt vor den Älteren.",
+        "gj": "Ki respekt për ma t'vjetrit.",
+        "st": "Ki respekt për më të vjetrit.",
+        "to": "Ki respekt për më të vjetrit."
+      },
+      "coach": "Respekt zeigst du Älteren ganz praktisch: aufstehen, wenn sie hereinkommen, zuerst grüßen, nicht unterbrechen. „Me respekt“ steht auch gern am Ende einer Nachricht.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-005",
+      "de": "die Achtung, Ehrerbietung",
+      "gj": "nderim",
+      "st": "nderim",
+      "to": "nderim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Er sprach mit großer Achtung von seinem Lehrer.",
+        "gj": "Foli me shum nderim për mësuesin e vet.",
+        "st": "Foli me shumë nderim për mësuesin e vet.",
+        "to": "Foli me shumë nderim për mësuesin e vet."
+      },
+      "coach": "„Nderim“ kommt von „nder“ und klingt feierlicher als „respekt“. Unter einem formellen Brief steht oft „Me nderime“, mit Hochachtung.",
+      "register": "formell"
+    },
+    {
+      "id": "werte-006",
+      "de": "das Vertrauen",
+      "gj": "besim",
+      "st": "besim",
+      "to": "besim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Vertrauen gewinnt man langsam und verliert es schnell.",
+        "gj": "Besimi fitohet ngadalë e humbet shpejt.",
+        "st": "Besimi fitohet ngadalë dhe humbet shpejt.",
+        "to": "Besimi fitohet ngadalë dhe humbet shpejt."
+      },
+      "coach": "„Besim“ heißt Vertrauen, aber auch Glaube. Hör genau hin: Darin steckt „besa“. Wer seine Besa hält, gewinnt Vertrauen.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-007",
+      "de": "vertrauen, glauben",
+      "gj": "me besue",
+      "st": "të besosh",
+      "to": "të besosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich vertraue dir voll und ganz, Bruder.",
+        "gj": "Un t'besoj plotësisht, vlla.",
+        "st": "Unë të besoj plotësisht, vëlla.",
+        "to": "Unë të besoj plotësisht, mor vëlla."
+      },
+      "coach": "Wem du vertraust, steht im Dativ: „I besoj“, ich vertraue ihm oder ihr. „S'të besoj“ heißt ganz schlicht: Das glaube ich dir nicht.",
+      "register": "neutral",
+      "alt": { "gj": ["me besu", "me i besue"] }
+    },
+    {
+      "id": "werte-008",
+      "de": "die Treue",
+      "gj": "besnikëri",
+      "st": "besnikëri",
+      "to": "besnikëri",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Treue ist für ihn heilig.",
+        "gj": "Besnikëria për te osht e shenjtë.",
+        "st": "Besnikëria për të është e shenjtë.",
+        "to": "Besnikëria për të është e shenjtë."
+      },
+      "coach": "Auch hier steckt „besë“ drin: Treu ist, wer seine Besa hält. Gesprochen hörst du im Kosovo manchmal „besnikni“, geschrieben meist „besnikëri“.",
+      "register": "neutral",
+      "alt": { "gj": ["besnikni", "besnikri"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "werte-009",
+      "de": "treu",
+      "gj": "besnik",
+      "st": "besnik",
+      "to": "besnik",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Er ist seit der Schulzeit ein treuer Freund.",
+        "gj": "Osht shok besnik qysh prej shkollës.",
+        "st": "Është shok besnik që nga shkolla.",
+        "to": "Është shok besnik që nga shkolla."
+      },
+      "coach": "Weiblich heißt es „besnike“. Ein „mik besnik“ ist der Freund, der um drei Uhr nachts kommt, wenn dein Auto liegen bleibt.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-010",
+      "de": "die Gerechtigkeit",
+      "gj": "drejtësi",
+      "st": "drejtësi",
+      "to": "drejtësi",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Menschen wollen Gerechtigkeit.",
+        "gj": "Njerëzit e duen drejtësinë.",
+        "st": "Njerëzit e duan drejtësinë.",
+        "to": "Njerëzit e duan drejtësinë."
+      },
+      "coach": "Alles kommt von „i drejtë“, gerade und gerecht. „Ke t'drejtë“ heißt du hast recht, und „drejtësia“ ist die Gerechtigkeit, auch die Justiz.",
+      "register": "neutral",
+      "alt": { "gj": ["drejtsi"] }
+    },
+    {
+      "id": "werte-011",
+      "de": "die Freiheit",
+      "gj": "liri",
+      "st": "liri",
+      "to": "liri",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Freiheit bedeutet auch Verantwortung.",
+        "gj": "Liria don me thanë edhe përgjegjësi.",
+        "st": "Liria do të thotë edhe përgjegjësi.",
+        "to": "Liria do të thotë edhe përgjegjësi."
+      },
+      "coach": "„Liri“ hörst du in Liedern und Reden. Im Alltag begegnet dir eher „i lirë“: frei, aber auch billig. „A osht e lirë?“ fragst du im Café, ob der Stuhl frei ist.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-012",
+      "de": "die Verantwortung",
+      "gj": "përgjegjësi",
+      "st": "përgjegjësi",
+      "to": "përgjegjësi",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Das ist deine Verantwortung, nicht meine.",
+        "gj": "Kjo osht përgjegjësia jote, jo e jemja.",
+        "st": "Kjo është përgjegjësia jote, jo e imja.",
+        "to": "Kjo është përgjegjësia jote, jo e imja."
+      },
+      "coach": "„Marr përgjegjësi“ heißt Verantwortung übernehmen. Ein großes Lob ist „njeri i përgjegjshëm“, ein verantwortungsvoller Mensch.",
+      "pron": "gj klingt wie ein weiches dj, etwa wie in „Adieu“ schnell gesprochen.",
+      "register": "neutral",
+      "alt": { "gj": ["përgjegjsi"] }
+    },
+    {
+      "id": "werte-013",
+      "de": "die Pflicht, Aufgabe",
+      "gj": "detyrë",
+      "st": "detyrë",
+      "to": "detyrë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Es ist unsere Pflicht, den Eltern zu helfen.",
+        "gj": "Detyra jonë osht me i ndihmue prindt.",
+        "st": "Detyra jonë është t'i ndihmojmë prindërit.",
+        "to": "Detyra jonë është t'i ndihmojmë prindërit."
+      },
+      "coach": "„Detyrë“ ist auch die Hausaufgabe. Wenn sich jemand bei dir bedankt, kannst du bescheiden sagen: „E kam për detyrë“, das ist meine Pflicht.",
+      "register": "neutral",
+      "alt": { "gj": ["detyr"] }
+    },
+    {
+      "id": "werte-014",
+      "de": "die Gastfreundschaft",
+      "gj": "mikpritje",
+      "st": "mikpritje",
+      "to": "mikpritje",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Gastfreundschaft in Gjakova ist bekannt.",
+        "gj": "Mikpritja n'Gjakovë osht e njoftun.",
+        "st": "Mikpritja në Gjakovë është e njohur.",
+        "to": "Mikpritja në Gjakovë është e njohur."
+      },
+      "coach": "Zusammengesetzt aus „mik“ (Freund, Gast) und „pres“ (empfangen). Den Gast nennt man im Kosovo im Alltag oft auch „mysafir“.",
+      "culture": "Ein Kanun-Spruch sagt: Das Haus des Albaners gehört Gott und dem Gast.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-015",
+      "de": "die Toleranz",
+      "gj": "tolerancë",
+      "st": "tolerancë",
+      "to": "tolerancë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "In Gjakova leben Muslime und Christen mit viel Toleranz zusammen.",
+        "gj": "N'Gjakovë myslimanët e t'krishterët jetojnë me shum tolerancë.",
+        "st": "Në Gjakovë myslimanët dhe të krishterët jetojnë me shumë tolerancë.",
+        "to": "Në Gjakovë myslimanët dhe të krishterët jetojnë me shumë tolerancë."
+      },
+      "coach": "Ein Wort aus Schule und Nachrichten. Im Alltag sagt man eher „mirëkuptim“, gegenseitiges Verständnis.",
+      "register": "neutral",
+      "alt": { "gj": ["toleranc"] }
+    },
+    {
+      "id": "werte-016",
+      "de": "die Solidarität",
+      "gj": "solidaritet",
+      "st": "solidaritet",
+      "to": "solidaritet",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Nach dem Brand zeigten die Nachbarn Solidarität.",
+        "gj": "Pas zjarrit, fqinjt treguen solidaritet.",
+        "st": "Pas zjarrit, fqinjët treguan solidaritet.",
+        "to": "Pas zjarrit, fqinjët treguan solidaritet."
+      },
+      "coach": "Klingt fast wie im Deutschen. Im Viertel sagt man es einfacher: „Jemi qitu për ty“, wir sind für dich da.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-017",
+      "de": "die Großzügigkeit",
+      "gj": "bujari",
+      "st": "bujari",
+      "to": "bujari",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Seine Großzügigkeit kennt die ganze Stadt.",
+        "gj": "Bujarinë e tij e njeh krejt qyteti.",
+        "st": "Bujarinë e tij e njeh gjithë qyteti.",
+        "to": "Bujarinë e tij e njeh gjithë qyteti."
+      },
+      "coach": "Das Adjektiv ist „bujar“, großzügig. Wer im Café für alle zahlt, hört „Sa bujar je!“, halb Lob, halb Spaß.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-018",
+      "de": "respektieren",
+      "gj": "me respektue",
+      "st": "të respektosh",
+      "to": "të respektosh",
+      "pos": "verb",
+      "example": {
+        "de": "Respektiere die Meinung der anderen.",
+        "gj": "Respektoje mendimin e t'tjerëve.",
+        "st": "Respektoje mendimin e të tjerëve.",
+        "to": "Respektoje mendimin e të tjerëve."
+      },
+      "coach": "Gegisch mit -ue: me respektue. „E respektoj shum“ sagst du über jemanden, den du sehr schätzt, etwa einen Lehrer oder den Nachbarn.",
+      "register": "neutral",
+      "alt": { "gj": ["me respektu"] }
+    },
+    {
+      "id": "werte-019",
+      "de": "sein Wort halten",
+      "gj": "me e mbajt fjalën",
+      "st": "ta mbash fjalën",
+      "to": "ta mbash fjalën",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ein guter Mensch hält sein Wort.",
+        "gj": "Njeriu i mirë e mban fjalën.",
+        "st": "Njeriu i mirë e mban fjalën.",
+        "to": "Njeriu i mirë e mban fjalën."
+      },
+      "coach": "Wörtlich: das Wort festhalten. Das Gegenteil ist „e theu fjalën“, er hat sein Wort gebrochen, und das vergisst im Kosovo niemand so schnell.",
+      "register": "neutral",
+      "alt": { "gj": ["me e mbajtë fjalën", "me mbajt fjalën"] }
+    },
+    {
+      "id": "werte-020",
+      "de": "das Versprechen",
+      "gj": "premtim",
+      "st": "premtim",
+      "to": "premtim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ich habe ihr ein Versprechen gegeben.",
+        "gj": "I kam dhanë ni premtim.",
+        "st": "I kam dhënë një premtim.",
+        "to": "I kam dhënë një premtim."
+      },
+      "coach": "Vor Wahlen hörst du oft „premtime boshe“, leere Versprechen. Unter Freunden sagt man lieber „ta jap fjalën“, ich gebe dir mein Wort.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-021",
+      "de": "versprechen",
+      "gj": "me premtue",
+      "st": "të premtosh",
+      "to": "të premtosh",
+      "pos": "verb",
+      "example": {
+        "de": "Versprich mir, dass du kommst.",
+        "gj": "M'premto që ki me ardh.",
+        "st": "Më premto se do të vish.",
+        "to": "Më premto se do vish."
+      },
+      "coach": "Gegisch -ue, Standard -uar: premtue, premtuar. Wer es wirklich ernst meint, sagt nicht nur „premtoj“, sondern „ta jap besën“.",
+      "register": "neutral",
+      "alt": { "gj": ["me premtu"] }
+    },
+    {
+      "id": "werte-022",
+      "de": "die Scham, Schande",
+      "gj": "turp",
+      "st": "turp",
+      "to": "turp",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Es ist keine Schande, um Hilfe zu bitten.",
+        "gj": "S'osht turp me kërkue ndihmë.",
+        "st": "Nuk është turp të kërkosh ndihmë.",
+        "to": "S'është turp të kërkosh ndihmë."
+      },
+      "coach": "„Turp t'kesh!“ heißt „Schäm dich!“ und ist ziemlich hart. Ist dir etwas peinlich, sagst du einfach „Më vjen turp“.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-023",
+      "de": "der Stolz",
+      "gj": "krenari",
+      "st": "krenari",
+      "to": "krenari",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Eltern schauten ihre Tochter voller Stolz an.",
+        "gj": "Prindt e shikojshin çikën me krenari.",
+        "st": "Prindërit e shikonin vajzën me krenari.",
+        "to": "Prindërit e shikonin çupën me krenari."
+      },
+      "coach": "Das Adjektiv ist „krenar“, stolz: „Jam krenar për ty“. Das hören Kinder im Kosovo bei jedem guten Zeugnis, gern vor der ganzen Verwandtschaft.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-024",
+      "de": "stolz sein",
+      "gj": "me u krenue",
+      "st": "të krenohesh",
+      "to": "të krenohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Die Familie ist stolz auf ihre Tochter.",
+        "gj": "Familja krenohet me çikën e vet.",
+        "st": "Familja krenohet me vajzën e saj.",
+        "to": "Familja krenohet me çupën e saj."
+      },
+      "coach": "„Krenohem me ty“ und „jam krenar për ty“ heißen beide: Ich bin stolz auf dich. Die erste Form klingt etwas feierlicher.",
+      "register": "neutral",
+      "alt": { "gj": ["me u krenu"] }
+    },
+    {
+      "id": "werte-025",
+      "de": "der Kanun (Gewohnheitsrecht)",
+      "gj": "kanun",
+      "st": "kanun",
+      "to": "kanun",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Kanun ist ein altes Gewohnheitsrecht.",
+        "gj": "Kanuni osht ni e drejtë e vjetër zakonore.",
+        "st": "Kanuni është një e drejtë e vjetër zakonore.",
+        "to": "Kanuni është një e drejtë e vjetër zakonore."
+      },
+      "coach": "Der Kanun ist altes, lange mündlich überliefertes Gewohnheitsrecht. Heute gilt er nicht als Gesetz, aber Sprüche daraus, etwa über den Gast und die Besa, kennt fast jeder.",
+      "culture": "Am bekanntesten ist der Kanun des Lekë Dukagjini.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-026",
+      "de": "ein Ehrenmann, ehrenhafter Mensch",
+      "gj": "njeri i nderit",
+      "st": "njeri i nderit",
+      "to": "njeri i nderit",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Frag ihn, er ist ein Mensch der Ehre.",
+        "gj": "Pyete atë, osht njeri i nderit.",
+        "st": "Pyete atë, është njeri i nderit.",
+        "to": "Pyete atë, është njeri i nderit."
+      },
+      "coach": "Eines der höchsten Lobe, für Männer wie für Frauen. Grammatisch ein Genitiv mit „i“, weil „njeri“ männlich ist.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-027",
+      "de": "Ehrenwort! Ehrlich!",
+      "gj": "Për besë!",
+      "st": "Për besë!",
+      "to": "Për besë!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ehrlich, ich habe es nicht gewusst!",
+        "gj": "Për besë, s'e kam ditë!",
+        "st": "Për besë, nuk e kam ditur!",
+        "to": "Për besë, s'e kam ditur!"
+      },
+      "coach": "Unter Freunden ganz alltäglich, so wie „ehrlich!“ oder „ich schwör“. Noch feierlicher ist „Ta jap besën!“, ich gebe dir mein Ehrenwort.",
+      "register": "locker",
+      "alt": { "gj": ["Per bese!", "Për besë"] }
+    },
+    {
+      "id": "werte-028",
+      "de": "die Familie",
+      "gj": "familje",
+      "st": "familje",
+      "to": "familje",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Bei uns steht die Familie an erster Stelle.",
+        "gj": "Te na familja vjen e para.",
+        "st": "Te ne familja vjen e para.",
+        "to": "Tek ne familja vjen e para."
+      },
+      "coach": "Familie heißt bei uns meist Großfamilie, mit Onkeln, Tanten und Cousins. „Qysh o familja?“ ist eine der ersten Fragen nach jeder Begrüßung.",
+      "register": "neutral"
+    },
+    {
+      "id": "werte-029",
+      "de": "ehrlich, aufrichtig",
+      "gj": "i sinqert",
+      "st": "i sinqertë",
+      "to": "i sinqertë",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Sei bitte ehrlich zu mir.",
+        "gj": "T'lutem, ji i sinqert me mu.",
+        "st": "Të lutem, ji i sinqertë me mua.",
+        "to": "Të lutem, ji i sinqertë me mua."
+      },
+      "coach": "„Me t'thanë t'sinqertën …“ heißt: Ehrlich gesagt … So leitest du im Kosovo eine unbequeme Meinung freundlich ein.",
+      "pron": "q klingt wie ein weiches tj, etwa wie in „tja“, nur weicher.",
+      "register": "neutral",
+      "alt": { "gj": ["i sinqertë"] }
+    },
+    {
+      "id": "werte-030",
+      "de": "die Ehrlichkeit, Rechtschaffenheit",
+      "gj": "ndershmëri",
+      "st": "ndershmëri",
+      "to": "ndershmëri",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Ende gewinnt immer die Ehrlichkeit.",
+        "gj": "N'fund fiton gjithmonë ndershmëria.",
+        "st": "Në fund fiton gjithmonë ndershmëria.",
+        "to": "Në fund fiton gjithmonë ndershmëria."
+      },
+      "coach": "Von „i ndershëm“, ehrlich und anständig. Darin steckt wieder „nder“: Ehrlichkeit und Ehre gehören im Albanischen zusammen.",
+      "register": "neutral",
+      "alt": { "gj": ["ndershmni"] },
+      "tags": ["pruefen"]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "werte-s01",
+      "de": "Wer sein Wort gibt, muss es halten.",
+      "gj": "Kush e jep fjalën, duhet me e mbajt.",
+      "st": "Kush e jep fjalën, duhet ta mbajë.",
+      "to": "Kush e jep fjalën, duhet ta mbajë.",
+      "note": "Gegisch „duhet me e mbajt“ (Infinitiv), Standard „duhet ta mbajë“ (të + e = ta)."
+    },
+    {
+      "id": "werte-s02",
+      "de": "Mein Großvater war ein Mann von Ehre.",
+      "gj": "Gjyshi jem ishte burrë i nderit.",
+      "st": "Gjyshi im ishte burrë i nderit.",
+      "to": "Gjyshi im ishte burrë i nderit.",
+      "note": "„Jem“ statt „im“ (mein) ist typisch gegisch und im Kosovo überall zu hören."
+    },
+    {
+      "id": "werte-s03",
+      "de": "Respekt muss man sich mit Arbeit verdienen.",
+      "gj": "Respekti duhet me u fitue me punë.",
+      "st": "Respekti duhet të fitohet me punë.",
+      "to": "Respekti duhet të fitohet me punë.",
+      "note": "Passiv mit „u“: gegisch „me u fitue“, Standard „të fitohet“."
+    },
+    {
+      "id": "werte-s04",
+      "de": "Bei uns ist der Gast heilig.",
+      "gj": "Te na mysafiri osht i shenjtë.",
+      "st": "Te ne mysafiri është i shenjtë.",
+      "to": "Tek ne mysafiri është i shenjtë."
+    },
+    {
+      "id": "werte-s05",
+      "de": "Es gibt keine Freiheit ohne Verantwortung.",
+      "gj": "S'ka liri pa përgjegjësi.",
+      "st": "Nuk ka liri pa përgjegjësi.",
+      "to": "S'ka liri pa përgjegjësi."
+    },
+    {
+      "id": "werte-s06",
+      "de": "Ich schäme mich für meinen Fehler.",
+      "gj": "Më vjen turp për gabimin tem.",
+      "st": "Më vjen turp për gabimin tim.",
+      "to": "Më vjen turp për gabimin tim.",
+      "note": "„Tem“ ist die gegische Form von „tim“ (meinen)."
+    },
+    {
+      "id": "werte-s07",
+      "de": "Wer die Wahrheit sagt, hat keine Angst.",
+      "gj": "Njeriu që e thotë t'vërtetën s'ka frikë.",
+      "st": "Njeriu që thotë të vërtetën nuk ka frikë.",
+      "to": "Njeriu që thotë të vërtetën s'ka frikë.",
+      "note": "Relativsatz mit „që“: Der Mensch, der die Wahrheit sagt …"
+    },
+    {
+      "id": "werte-s08",
+      "de": "Die Familie, in der ich aufwuchs, ist groß.",
+      "gj": "Familja n'të cilën jam rrit osht e madhe.",
+      "st": "Familja në të cilën jam rritur është e madhe.",
+      "to": "Familja ku jam rritur është e madhe.",
+      "note": "Nach einer Präposition steht „të cilën“, im Gespräch reicht oft einfach „ku“ (wo)."
+    },
+    {
+      "id": "werte-s09",
+      "de": "Wir sind stolz auf unsere Stadt.",
+      "gj": "Na krenohemi me qytetin tonë.",
+      "st": "Ne jemi krenarë për qytetin tonë.",
+      "to": "Ne jemi krenarë për qytetin tonë."
+    },
+    {
+      "id": "werte-s10",
+      "de": "Ich verspreche dir, dass ich morgen komme.",
+      "gj": "T'premtoj që nesër kam me ardh.",
+      "st": "Të premtoj se nesër do të vij.",
+      "to": "Të premtoj se nesër do vij."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "werte-c01",
+      "de": "Er ist ein Mensch der Ehre.",
+      "gj": { "text": "Ai osht njeri ___ nderit.", "answer": "i", "distractors": ["e", "të"] },
+      "st": { "text": "Ai është njeri ___ nderit.", "answer": "i", "distractors": ["e", "të"] },
+      "to": { "text": "Ai është njeri ___ nderit.", "answer": "i", "distractors": ["e", "të"] },
+      "explanation": "Der Verbindungsartikel richtet sich nach dem ersten Nomen: „njeri“ ist männlich und steht im Nominativ, also „i“."
+    },
+    {
+      "id": "werte-c02",
+      "de": "Das ist eine Frage der Ehre.",
+      "gj": { "text": "Kjo osht çështje ___ nderit.", "answer": "e", "distractors": ["i", "së"] },
+      "st": { "text": "Kjo është çështje ___ nderit.", "answer": "e", "distractors": ["i", "së"] },
+      "to": { "text": "Kjo është çështje ___ nderit.", "answer": "e", "distractors": ["i", "së"] },
+      "explanation": "„Çështje“ (Frage, Angelegenheit) ist weiblich, darum heißt der Verbindungsartikel „e“."
+    },
+    {
+      "id": "werte-c03",
+      "de": "Der Freund, der mir geholfen hat, heißt Arben.",
+      "gj": { "text": "Shoku ___ m'ndihmoi quhet Arben.", "answer": "që", "distractors": ["ku", "se"] },
+      "st": { "text": "Shoku ___ më ndihmoi quhet Arben.", "answer": "që", "distractors": ["ku", "se"] },
+      "to": { "text": "Shoku ___ më ndihmoi quhet Arben.", "answer": "që", "distractors": ["ku", "se"] },
+      "explanation": "„Që“ ist das unveränderliche Relativpronomen (der, die, das). „Ku“ heißt wo, „se“ heißt dass."
+    },
+    {
+      "id": "werte-c04",
+      "de": "Die Frau, die uns geholfen hat, ist unsere Nachbarin.",
+      "gj": { "text": "Gruaja, e ___ na ndihmoi, osht fqinja jonë.", "answer": "cila", "distractors": ["cili", "cilët"] },
+      "st": { "text": "Gruaja, e ___ na ndihmoi, është fqinja jonë.", "answer": "cila", "distractors": ["cili", "cilët"] },
+      "to": { "text": "Gruaja, e ___ na ndihmoi, është fqinja jonë.", "answer": "cila", "distractors": ["cili", "cilët"] },
+      "explanation": "„I cili“ passt sich an: weiblich Singular heißt es „e cila“, männlich „i cili“, Plural „të cilët“ oder „të cilat“."
+    },
+    {
+      "id": "werte-c05",
+      "de": "Ich werde mein Wort halten.",
+      "gj": { "text": "Kam ___ e mbajt fjalën.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Unë ___ ta mbaj fjalën.", "answer": "do", "distractors": ["kam", "me"] },
+      "to": { "text": "Unë ___ ta mbaj fjalën.", "answer": "do", "distractors": ["kam", "me"] },
+      "explanation": "Zukunft in Gjakova: „kam me“ + Infinitiv. Im Standard und im Süden: „do“ + Konjunktiv (ta = të + e)."
+    },
+    {
+      "id": "werte-c06",
+      "de": "In Gjakova ist die Gastfreundschaft bekannt.",
+      "gj": { "text": "N'Gjakovë ___ osht e njoftun.", "answer": "mikpritja", "distractors": ["drejtësia", "krenaria"] },
+      "st": { "text": "Në Gjakovë ___ është e njohur.", "answer": "mikpritja", "distractors": ["drejtësia", "krenaria"] },
+      "to": { "text": "Në Gjakovë ___ është e njohur.", "answer": "mikpritja", "distractors": ["drejtësia", "krenaria"] },
+      "explanation": "Gastfreundschaft heißt „mikpritje“, aus „mik“ (Gast, Freund) und „pres“ (empfangen)."
+    },
+    {
+      "id": "werte-c07",
+      "de": "Es ist keine Schande, Fehler zu machen.",
+      "gj": { "text": "S'osht ___ me gabue.", "answer": "turp", "distractors": ["nder", "besë"] },
+      "st": { "text": "Nuk është ___ të gabosh.", "answer": "turp", "distractors": ["nder", "besë"] },
+      "to": { "text": "S'është ___ të gabosh.", "answer": "turp", "distractors": ["nder", "besë"] },
+      "explanation": "„Turp“ ist Scham oder Schande. „S'osht turp“ heißt: Das ist keine Schande."
+    },
+    {
+      "id": "werte-c08",
+      "de": "Wir müssen die Alten respektieren.",
+      "gj": { "text": "Duhet ___ respektue pleqtë.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Duhet ___ respektojmë pleqtë.", "answer": "të", "distractors": ["me", "do"] },
+      "to": { "text": "Duhet ___ respektojmë pleqtë.", "answer": "të", "distractors": ["me", "do"] },
+      "explanation": "Nach „duhet“ steht gegisch der Infinitiv „me respektue“, im Standard der Konjunktiv „të respektojmë“."
+    },
+    {
+      "id": "werte-c09",
+      "de": "Ein treuer Freund lässt dich nie allein.",
+      "gj": { "text": "Ni shok ___ s't'lë kurr vetëm.", "answer": "besnik", "distractors": ["krenar", "bujar"] },
+      "st": { "text": "Një shok ___ nuk të lë kurrë vetëm.", "answer": "besnik", "distractors": ["krenar", "bujar"] },
+      "to": { "text": "Një shok ___ s'të lë kurrë vetëm.", "answer": "besnik", "distractors": ["krenar", "bujar"] },
+      "explanation": "„Besnik“ heißt treu. „Krenar“ ist stolz, „bujar“ großzügig, beides passt nicht zu „lässt dich nie allein“."
+    },
+    {
+      "id": "werte-c10",
+      "de": "Ich habe ihm vertraut.",
+      "gj": { "text": "I kam ___.", "answer": "besue", "distractors": ["besuar", "besoj"] },
+      "st": { "text": "I kam ___.", "answer": "besuar", "distractors": ["besue", "besoj"] },
+      "to": { "text": "I kam ___.", "answer": "besuar", "distractors": ["besue", "besoj"] },
+      "explanation": "Das Partizip endet gegisch auf -ue (besue), im Standard auf -uar (besuar)."
+    }
+  ],
+  "dialog": {
+    "title": "Ein Versprechen halten",
+    "setting": "Du hast deinem Freund Besnik versprochen, am Samstag beim Umzug seiner Familie in Gjakova zu helfen. Am Freitagabend ruft er an.",
+    "lines": [
+      { "speaker": "Besniku", "de": "Hallo, kommst du morgen, wie abgemacht?", "gj": "Alo, a vjen nesër, si u morëm vesh?", "st": "Alo, a vjen nesër, siç u morëm vesh?", "to": "Alo, mor, vjen nesër, siç u morëm vesh?" },
+      { "speaker": "Ti", "you": true, "de": "Natürlich, ich habe es dir versprochen.", "gj": "Sigurisht, ta kam premtue.", "st": "Sigurisht, ta kam premtuar.", "to": "Sigurisht, ta kam premtuar." },
+      { "speaker": "Besniku", "de": "Ich frage nur, weil morgen ein großes Spiel läuft.", "gj": "Veç po pyes, se nesër luhet ni ndeshje e madhe.", "st": "Vetëm po pyes, sepse nesër luhet një ndeshje e madhe.", "to": "Vetëm po pyes, se nesër luhet një ndeshje e madhe." },
+      { "speaker": "Ti", "you": true, "de": "Das Spiel kann warten. Wort ist Wort.", "gj": "Ndeshja pret. Fjala osht fjalë.", "st": "Ndeshja mund të presë. Fjala është fjalë.", "to": "Ndeshja mund të presë. Fjala është fjalë." },
+      { "speaker": "Besniku", "de": "Bravo! Du bist ein Mensch der Besa.", "gj": "Aferim! Ti je njeri i besës.", "st": "Të lumtë! Ti je njeri i besës.", "to": "Të lumtë, mor! Ti je njeri i besës." },
+      { "speaker": "Besniku", "de": "Um wie viel Uhr kannst du kommen?", "gj": "N'sa sahat mundesh me ardh?", "st": "Në çfarë ore mund të vish?", "to": "Në ç'orë mund të vish?" },
+      { "speaker": "Ti", "you": true, "de": "Um acht bin ich bei euch, mit meinem Bruder.", "gj": "N'tetë jam te ju, me vllaun.", "st": "Në tetë jam te ju, me vëllanë.", "to": "Në tetë jam tek ju, me vëllanë." },
+      { "speaker": "Besniku", "de": "Dein Bruder auch? Das werde ich nicht vergessen.", "gj": "Edhe vllau? Kët s'kam me e harrue.", "st": "Edhe vëllai? Këtë nuk do ta harroj.", "to": "Edhe vëllai? Këtë s'do ta harroj." },
+      { "speaker": "Ti", "you": true, "de": "Wir sind Freunde. Heute ich, morgen du.", "gj": "Jemi shokë. Sot un, nesër ti.", "st": "Jemi shokë. Sot unë, nesër ti.", "to": "Jemi shokë. Sot unë, nesër ti." },
+      { "speaker": "Besniku", "de": "Meine Mutter macht Flija für alle.", "gj": "Nana ka me bo flija për krejt.", "st": "Nëna do të bëjë fli për të gjithë.", "to": "Nëna do bëjë fli për të gjithë." },
+      { "speaker": "Ti", "you": true, "de": "Okay, dann komme ich ganz sicher! Bis morgen.", "gj": "Ani, ahere vij patjetër! Shihemi nesër.", "st": "Mirë, atëherë vij patjetër! Shihemi nesër.", "to": "Mirë, atëherë vij patjetër! Shihemi nesër." },
+      { "speaker": "Besniku", "de": "Bis morgen, und danke!", "gj": "Shihemi, e faleminderit!", "st": "Shihemi, dhe faleminderit!", "to": "Shihemi, rrofsh!" }
+    ]
+  },
+  "grammar": {
+    "title": "Abstrakte Nomen, Genitiv und Relativsätze",
+    "intro": "Wer über Werte spricht, braucht abstrakte Nomen wie besim, liri oder përgjegjësi, verbindet sie im Genitiv (njeri i nderit) und erklärt mit Relativsätzen, was er meint.",
+    "sections": [
+      {
+        "heading": "Abstrakte Nomen erkennen",
+        "text": "Viele Werte-Wörter entstehen aus Verben oder Adjektiven. Typische Endungen: **-im** aus Verben (besoj → besim, premtoj → premtim, nderoj → nderim), **-i / -ësi / -ëri** aus Adjektiven (i lirë → liri, i drejtë → drejtësi, besnik → besnikëri). Wörter auf **-im** sind männlich, die auf **-i** weiblich.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["vertrauen → Vertrauen", "me besue → besim", "të besosh → besim", "të besosh → besim"],
+            ["versprechen → Versprechen", "me premtue → premtim", "të premtosh → premtim", "të premtosh → premtim"],
+            ["frei → Freiheit", "i lirë → liri", "i lirë → liri", "i lirë → liri"],
+            ["gerecht → Gerechtigkeit", "i drejtë → drejtësi", "i drejtë → drejtësi", "i drejtë → drejtësi"],
+            ["großzügig → Großzügigkeit", "bujar → bujari", "bujar → bujari", "bujar → bujari"],
+            ["treu → Treue", "besnik → besnikëri", "besnik → besnikëri", "besnik → besnikëri"]
+          ]
+        },
+        "examples": [
+          { "de": "Ohne Vertrauen gibt es keine Freundschaft.", "gj": "Pa besim s'ka miqësi.", "st": "Pa besim nuk ka miqësi.", "to": "Pa besim s'ka miqësi." }
+        ],
+        "tip": "Gesprochen wird -ëri im Kosovo oft zu -ni (pleqëri → pleqni). Geschrieben siehst du bei abstrakten Wörtern meist die Standardform."
+      },
+      {
+        "heading": "Genitiv: njeri i nderit, fjala e besës",
+        "text": "Der Genitiv hängt mit einem kleinen Artikel am ersten Nomen: **i** nach männlichem Singular, **e** nach weiblichem Singular und nach dem Plural. Das zweite Nomen steht in der Genitivform: nderi → i **nderit**, besa → e **besës**, familja → e **familjes**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ein Mensch der Ehre", "njeri i nderit", "njeri i nderit", "njeri i nderit"],
+            ["das Wort der Besa", "fjala e besës", "fjala e besës", "fjala e besës"],
+            ["die Werte der Familie", "vlerat e familjes", "vlerat e familjes", "vlerat e familjes"],
+            ["die Würde des Menschen", "dinjiteti i njeriut", "dinjiteti i njeriut", "dinjiteti i njeriut"],
+            ["das Haus des Vaters", "shpia e babës", "shtëpia e babait", "shtëpia e babait"]
+          ]
+        },
+        "examples": [
+          { "de": "Das ist eine Frage der Ehre.", "gj": "Kjo osht çështje e nderit.", "st": "Kjo është çështje e nderit.", "to": "Kjo është çështje e nderit." },
+          { "de": "Die Werte der Familie sind mir wichtig.", "gj": "Vlerat e familjes m'jan t'rëndësishme.", "st": "Vlerat e familjes më janë të rëndësishme.", "to": "Vlerat e familjes më janë të rëndësishme." }
+        ],
+        "tip": "Schau auf das erste Wort: männlich → i, weiblich oder Plural → e. Nach Präpositionen wie „në emër“ (im Namen) steht „të“: në emër të lirisë."
+      },
+      {
+        "heading": "Relativsätze mit „që“",
+        "text": "**Që** ist das Allzweck-Relativpronomen: Es bleibt immer gleich, egal ob männlich, weiblich oder Plural. Im Gespräch in Gjakova benutzt du fast nur „që“.",
+        "examples": [
+          { "de": "Der Mensch, der sein Wort hält, wird respektiert.", "gj": "Njeriu që e mban fjalën respektohet.", "st": "Njeriu që e mban fjalën respektohet.", "to": "Njeriu që e mban fjalën respektohet." },
+          { "de": "Das Versprechen, das du gegeben hast, ist Besa.", "gj": "Premtimi që e ke dhanë osht besë.", "st": "Premtimi që ke dhënë është besë.", "to": "Premtimi që ke dhënë është besë." }
+        ],
+        "tip": "Im Kosovo wird nach „që“ das Objekt gern noch einmal mit einem Kurzpronomen gezeigt: „që e ke dhanë“. Das ist normal und nicht falsch."
+      },
+      {
+        "heading": "„i cili, e cila“: der formelle Relativsatz",
+        "text": "**I cili** passt sich an Geschlecht und Zahl an und klingt schriftlich und formell. Nach Präpositionen ist es fast Pflicht: në të cilën (in der), me të cilin (mit dem).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["der (m. Sg.)", "i cili", "i cili", "i cili"],
+            ["die (f. Sg.)", "e cila", "e cila", "e cila"],
+            ["die (m. Pl.)", "të cilët", "të cilët", "të cilët"],
+            ["die (f. Pl.)", "të cilat", "të cilat", "të cilat"],
+            ["in der (f.)", "n'të cilën", "në të cilën", "në të cilën"]
+          ]
+        },
+        "examples": [
+          { "de": "Mein Onkel, der in Zürich lebt, kommt im Sommer.", "gj": "Daja jem, i cili jeton n'Zyrih, vjen n'verë.", "st": "Daja im, i cili jeton në Cyrih, vjen në verë.", "to": "Daja im, i cili jeton në Cyrih, vjen në verë." }
+        ],
+        "tip": "Im Alltag reicht „që“. „I cili“ hörst du in Nachrichten, Reden und Briefen. Wer es richtig benutzt, klingt gebildet."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Besa, der Gast und das gegebene Wort",
+    "intro": "Wenn Albaner über Werte sprechen, fällt fast immer ein Wort: Besa. Dazu gehören die Gastfreundschaft und das Halten des gegebenen Wortes.",
+    "sections": [
+      {
+        "heading": "Besa: das gegebene Wort",
+        "text": "**Besa** heißt Ehrenwort, Vertrauen und Schutzversprechen zugleich. Wer Besa gibt, hält sie, auch wenn es etwas kostet. Im Alltag hörst du sie überall: „Ta jap besën“ (ich gebe dir mein Ehrenwort), „Për besë!“ (ehrlich!) oder als härtestes Urteil „S'ka besë“, auf ihn ist kein Verlass.",
+        "examples": [
+          { "de": "Das gegebene Wort ist Besa.", "gj": "Fjala e dhanun osht besë.", "st": "Fjala e dhënë është besë.", "to": "Fjala e dhënë është besë." }
+        ],
+        "tip": "Versprich nur, was du halten kannst. Ein ehrliches „S'po muj“ (ich kann nicht) ist besser als eine gebrochene Besa."
+      },
+      {
+        "heading": "Der Gast im Kanun",
+        "text": "Der **Kanun** ist altes Gewohnheitsrecht, das lange mündlich weitergegeben wurde. Am bekanntesten ist der Kanun des Lekë Dukagjini. Heute ist er kein geltendes Recht, aber manche Sprüche leben weiter, vor allem über den Gast: „Shpia e shqiptarit osht e Zotit dhe e mikut“, das Haus des Albaners gehört Gott und dem Gast. Darum wird jeder Gast mit Kaffee, Essen und dem besten Platz empfangen.",
+        "examples": [
+          { "de": "Das Haus des Albaners gehört Gott und dem Gast.", "gj": "Shpia e shqiptarit osht e Zotit dhe e mikut.", "st": "Shtëpia e shqiptarit është e Zotit dhe e mikut.", "to": "Shtëpia e shqiptarit është e Zotit dhe e mikut." }
+        ]
+      },
+      {
+        "heading": "Besa im Zweiten Weltkrieg",
+        "text": "Während des Zweiten Weltkriegs versteckten in Albanien viele muslimische und christliche Familien Jüdinnen und Juden, Einheimische wie Geflüchtete, und beriefen sich dabei auf die Besa. Albanien gilt als eines der wenigen Länder Europas, in denen nach dem Krieg mehr Juden lebten als vorher. Die Gedenkstätte Yad Vashem in Jerusalem hat viele Albanerinnen und Albaner als „Gerechte unter den Völkern“ geehrt.",
+        "tip": "Wenn du jemanden in Gjakova fragst, was Besa bedeutet, bekommst du oft genau diese Geschichte erzählt, mit sichtbarem Stolz."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Die Besa des Enkels",
+    "paragraphs": [
+      {
+        "de": "Drilon lebt seit fünf Jahren in Stuttgart. Im Frühling rief ihn seine Großmutter aus Gjakova an. Im Juli war ihr achtzigster Geburtstag, und sie fragte: „Kommst du zum Fest?“ Drilon antwortete, ohne nachzudenken: „Ich gebe dir mein Ehrenwort, Großmutter.“",
+        "gj": "Driloni prej pesë vjetësh jeton n'Shtutgart. N'pranverë e thirri gjyshja prej Gjakove. N'korrik ishte ditëlindja e saj e tetëdhjetë, dhe ajo e pyeti: „A ki me ardh n'festë?“ Driloni u përgjigj pa mendue: „Ta jap besën, gjyshe.“",
+        "st": "Driloni jeton prej pesë vjetësh në Shtutgart. Në pranverë e thirri gjyshja nga Gjakova. Në korrik ishte ditëlindja e saj e tetëdhjetë, dhe ajo e pyeti: „A do të vish në festë?“ Driloni u përgjigj pa menduar: „Ta jap besën, gjyshe.“",
+        "to": "Driloni jeton prej pesë vjetësh në Shtutgart. Në pranverë e mori në telefon gjyshja nga Gjakova. Në korrik ishte ditëlindja e saj e tetëdhjetë, dhe ajo e pyeti: „Do vish në festë?“ Driloni u përgjigj pa menduar: „Ta jap besën, gjyshe.“"
+      },
+      {
+        "de": "Im Juli kam die schlechte Nachricht: Sein Flug wurde gestrichen. Alle anderen Flüge waren voll. Seine Kollegen sagten: „Deine Großmutter wird dich verstehen. Fahr nächstes Mal.“",
+        "gj": "N'korrik erdh lajmi i keq: fluturimi i tij u anulue. Krejt fluturimet tjera ishin plot. Kolegët i thanë: „Gjyshja ka me t'kuptue. Shko herën tjetër.“",
+        "st": "Në korrik erdhi lajmi i keq: fluturimi i tij u anulua. Të gjitha fluturimet e tjera ishin plot. Kolegët i thanë: „Gjyshja do të të kuptojë. Shko herën tjetër.“",
+        "to": "Në korrik erdhi lajmi i keq: fluturimi i tij u anulua. Të gjitha fluturimet e tjera ishin plot. Kolegët i thanë: „Gjyshja do të kuptojë. Shko herën tjetër.“"
+      },
+      {
+        "de": "Aber Drilon dachte an die Worte seines Vaters: „Das gegebene Wort ist Besa.“ Am Freitagabend packte er das Auto und fuhr los. Die Fahrt dauerte fast zwanzig Stunden, quer durch halb Europa.",
+        "gj": "Por Driloni mendoi për fjalët e babës: „Fjala e dhanun osht besë.“ T'premten n'mramje e mbushi veturën dhe u nis. Rruga zgjati gati njëzet orë, nëpër gjysmën e Evropës.",
+        "st": "Por Driloni mendoi për fjalët e babait: „Fjala e dhënë është besë.“ Të premten në mbrëmje mbushi makinën dhe u nis. Rruga zgjati gati njëzet orë, nëpër gjysmën e Evropës.",
+        "to": "Por Driloni mendoi për fjalët e babait: „Fjala e dhënë është besë.“ Të premten në mbrëmje mbushi makinën dhe u nis. Rruga zgjati gati njëzet orë, nëpër gjysmën e Evropës."
+      },
+      {
+        "de": "Am Samstagmittag stand er vor dem Haus der Großmutter, müde, aber glücklich. Die Großmutter weinte vor Freude. Vor allen Gästen sagte sie: „Mein Enkel ist ein Mensch der Ehre. Er hat seine Besa gehalten.“",
+        "gj": "T'shtunën n'drekë ishte para shpisë s'gjyshes, i lodhun, por i lumtun. Gjyshja qau prej gëzimit. Para krejt mysafirëve tha: „Nipi jem osht njeri i nderit. E mbajti besën.“",
+        "st": "Të shtunën në drekë ishte para shtëpisë së gjyshes, i lodhur, por i lumtur. Gjyshja qau nga gëzimi. Para të gjithë mysafirëve tha: „Nipi im është njeri i nderit. E mbajti besën.“",
+        "to": "Të shtunën në drekë ishte para shtëpisë së gjyshes, i lodhur, por i lumtur. Gjyshja qau nga gëzimi. Para të gjithë mysafirëve tha: „Nipi im është njeri i nderit. E mbajti besën.“"
+      },
+      {
+        "de": "Später fragte ihn ein Cousin: „Hat es sich gelohnt, zwanzig Stunden zu fahren?“ Drilon lachte: „Flüge gibt es jedes Jahr. Den achtzigsten Geburtstag der Großmutter nur einmal.“",
+        "gj": "Ma vonë e pyeti ni kushëri: „A ia vlejti me ngas njëzet orë?“ Driloni qeshi: „Fluturime ka çdo vjet. Ditëlindja e tetëdhjetë e gjyshes vjen veç ni herë.“",
+        "st": "Më vonë e pyeti një kushëri: „A ia vlente të ngasje njëzet orë?“ Driloni qeshi: „Fluturime ka çdo vit. Ditëlindja e tetëdhjetë e gjyshes vjen vetëm një herë.“",
+        "to": "Më vonë e pyeti një kushëri: „Ia vlente të ngasje njëzet orë?“ Driloni qeshi: „Fluturime ka çdo vit. Ditëlindja e tetëdhjetë e gjyshes vjen vetëm një herë.“"
+      }
+    ],
+    "questions": [
+      {
+        "de": "Was hat Drilon seiner Großmutter versprochen?",
+        "options": ["Zu ihrem achtzigsten Geburtstag zu kommen", "Ihr ein Auto zu kaufen", "Nach Gjakova zu ziehen"],
+        "answer": 0
+      },
+      {
+        "de": "Warum fuhr Drilon mit dem Auto?",
+        "options": ["Weil er nicht gern fliegt", "Weil sein Flug gestrichen wurde", "Weil sein Vater es verlangte"],
+        "answer": 1
+      },
+      {
+        "de": "Was sagte die Großmutter vor den Gästen?",
+        "options": ["Dass ihr Enkel zu spät kam", "Dass ihr Enkel ein Mensch der Ehre ist", "Dass sie bald nach Stuttgart fährt"],
+        "answer": 1
+      },
+      {
+        "de": "Was meint Drilon mit seiner Antwort an den Cousin?",
+        "options": ["Manche Momente gibt es nur einmal", "Autofahren ist billiger als Fliegen", "Er fliegt nie wieder"],
+        "answer": 0
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Was bedeutet Besa für dich?",
+      "gj": "Çka don me thanë besa për ty?",
+      "st": "Çfarë do të thotë besa për ty?",
+      "to": "Ç'do të thotë besa për ty?"
+    },
+    {
+      "de": "Hast du schon einmal ein Versprechen gebrochen? Was ist passiert?",
+      "gj": "A e ke thye ndonjiherë ni premtim? Çka ka ndodh?",
+      "st": "A e ke thyer ndonjëherë një premtim? Çfarë ka ndodhur?",
+      "to": "E ke thyer ndonjëherë një premtim? Ç'ka ndodhur?"
+    },
+    {
+      "de": "Welcher Wert ist dir am wichtigsten: Freiheit, Familie oder Gerechtigkeit?",
+      "gj": "Cila vlerë osht ma e rëndësishme për ty: liria, familja apo drejtësia?",
+      "st": "Cila vlerë është më e rëndësishme për ty: liria, familja apo drejtësia?",
+      "to": "Cila vlerë është më e rëndësishme për ty: liria, familja apo drejtësia?"
+    },
+    {
+      "de": "Welche Werte haben Deutschland und der Kosovo gemeinsam, und wo gibt es Unterschiede?",
+      "gj": "Çfarë vlerash kanë t'përbashkëta Gjermania dhe Kosova, e ku ka dallime?",
+      "st": "Çfarë vlerash kanë të përbashkëta Gjermania dhe Kosova, dhe ku ka dallime?",
+      "to": "Ç'vlera kanë të përbashkëta Gjermania dhe Kosova, dhe ku ka dallime?"
+    },
+    {
+      "de": "Muss man Älteren immer recht geben, um sie zu respektieren?",
+      "gj": "A duhet gjithmonë me ua dhanë t'drejtën ma t'vjetërve, për me i respektue?",
+      "st": "A duhet t'u japësh gjithmonë të drejtë më të vjetërve, që t'i respektosh?",
+      "to": "Duhet t'u japësh gjithmonë të drejtë më të vjetërve, që t'i respektosh?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "werte-p01",
+      "gj": "Fjala e dhanun osht besë.",
+      "st": "Fjala e dhënë është besë.",
+      "to": "Fjala e dhënë është besë.",
+      "literal": "Das gegebene Wort ist Besa.",
+      "meaning": "Ein Versprechen hält man, egal was es kostet.",
+      "german": "Ein Mann, ein Wort.",
+      "note": "„Dhanun“ ist die gegische Form von „dhënë“ (gegeben)."
+    },
+    {
+      "id": "werte-p02",
+      "gj": "Miku i mirë njihet n'ditë t'vështirë.",
+      "st": "Miku i mirë njihet në ditë të vështirë.",
+      "to": "Miku i mirë njihet në ditë të vështirë.",
+      "literal": "Den guten Freund erkennt man am schweren Tag.",
+      "meaning": "Wahre Freundschaft und Treue zeigen sich erst, wenn es schwierig wird.",
+      "german": "Freunde erkennt man in der Not."
+    },
+    {
+      "id": "werte-p03",
+      "gj": "Shpia e shqiptarit osht e Zotit dhe e mikut.",
+      "st": "Shtëpia e shqiptarit është e Zotit dhe e mikut.",
+      "to": "Shtëpia e shqiptarit është e Zotit dhe e mikut.",
+      "literal": "Das Haus des Albaners gehört Gott und dem Gast.",
+      "meaning": "Der Gast ist heilig und wird mit allem empfangen, was das Haus hat.",
+      "note": "Ein bekannter Spruch aus dem Kanun, bis heute Sinnbild der albanischen Gastfreundschaft."
+    }
+  ]
+}

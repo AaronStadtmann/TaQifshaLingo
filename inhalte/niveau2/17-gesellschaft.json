@@ -1,0 +1,911 @@
+{
+  "id": "gesellschaft",
+  "level": 2,
+  "order": 17,
+  "title": "Gesellschaft",
+  "titleSq": "Shoqëria",
+  "description": "Du lernst, über Jugend, Diaspora, Gleichberechtigung, Umwelt und Wandel im Kosovo zu sprechen, mit unpersönlichen Formen wie „thuhet se“, dem Passiv und Angaben wie „shumica“ oder „një e treta“.",
+  "icon": "globe",
+  "words": [
+    {
+      "id": "gesellschaft-001",
+      "de": "die Gesellschaft",
+      "gj": "shoqni",
+      "st": "shoqëri",
+      "to": "shoqëri",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Unsere Gesellschaft verändert sich schnell.",
+        "gj": "Shoqnia jonë po ndryshon shpejt.",
+        "st": "Shoqëria jonë po ndryshon shpejt.",
+        "to": "Shoqëria jonë po ndryshon shpejt."
+      },
+      "coach": "Gesprochen sagt man im Kosovo oft „shoqni“, genau wie „Shqipni“ statt „Shqipëri“. Geschrieben, etwa in der Zeitung, steht meist „shoqëri“. Und Vorsicht: „shoqëri“ heißt auch Freundeskreis.",
+      "register": "neutral",
+      "alt": { "gj": ["shoqëri", "shoqni"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gesellschaft-002",
+      "de": "die Bevölkerung",
+      "gj": "popullsi",
+      "st": "popullsi",
+      "to": "popullsi",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Bevölkerung des Kosovo ist sehr jung.",
+        "gj": "Popullsia e Kosovës osht shum e re.",
+        "st": "Popullsia e Kosovës është shumë e re.",
+        "to": "Popullsia e Kosovës është shumë e re."
+      },
+      "coach": "Von „popull“, Volk. Das Wort hörst du in Nachrichten und Statistiken. Im Gespräch sagt man einfacher „njerëzit“, die Leute.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-003",
+      "de": "die Jugend",
+      "gj": "rini",
+      "st": "rini",
+      "to": "rini",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Abend sitzt die Jugend in den Cafés.",
+        "gj": "N'mramje rinia rri n'kafiteri.",
+        "st": "Në mbrëmje rinia rri në kafene.",
+        "to": "Në mbrëmje rinia rri në kafene."
+      },
+      "coach": "„Rinia“ ist die Jugend als Gruppe, ein einzelner junger Mensch ist „i ri“ oder „e re“. Im Kosovo heißt das Café oft „kafiteri“, in Albanien „kafene“ oder einfach „lokal“.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-004",
+      "de": "die Generation",
+      "gj": "brez",
+      "st": "brez",
+      "to": "brez",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Jede Generation hat ihre eigenen Sorgen.",
+        "gj": "Secili brez i ka hallet e veta.",
+        "st": "Çdo brez i ka hallet e veta.",
+        "to": "Çdo brez i ka hallet e veta."
+      },
+      "coach": "„Brez“ heißt wörtlich auch Gürtel. „Brezi i ri“ ist die junge Generation, und Ältere sagen gern seufzend: „Ky brez s'osht si na.“",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-005",
+      "de": "die Diaspora",
+      "gj": "mërgatë",
+      "st": "mërgatë",
+      "to": "mërgatë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Im Sommer kehrt die Diaspora in den Kosovo zurück.",
+        "gj": "N'verë mërgata kthehet n'Kosovë.",
+        "st": "Në verë mërgata kthehet në Kosovë.",
+        "to": "Në verë mërgata kthehet në Kosovë."
+      },
+      "coach": "Im Kosovo hörst du „mërgata“ und genauso oft „diaspora“. Die Menschen darin heißen „mërgimtarë“. Ältere sagen für das Leben in der Fremde auch „gurbet“.",
+      "register": "neutral",
+      "alt": { "gj": ["mërgata", "diasporë", "diaspora"] }
+    },
+    {
+      "id": "gesellschaft-006",
+      "de": "die Auswanderung",
+      "gj": "emigrim",
+      "st": "emigrim",
+      "to": "emigrim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Die Auswanderung hat viele Familien getrennt.",
+        "gj": "Emigrimi i ka nda shum familje.",
+        "st": "Emigrimi i ka ndarë shumë familje.",
+        "to": "Emigrimi i ka ndarë shumë familje."
+      },
+      "coach": "„Emigrim“ ist das neutrale Wort aus den Nachrichten. Im Alltag sagt man einfach „ka ik jashtë“, er ist ins Ausland gegangen.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-007",
+      "de": "auswandern",
+      "gj": "me emigrue",
+      "st": "të emigrosh",
+      "to": "të emigrosh",
+      "pos": "verb",
+      "example": {
+        "de": "Viele junge Leute wollen auswandern.",
+        "gj": "Shum t'rinj duen me emigrue.",
+        "st": "Shumë të rinj duan të emigrojnë.",
+        "to": "Shumë të rinj duan të emigrojnë."
+      },
+      "coach": "Gegisch mit -ue: me emigrue. Lockerer klingt „me ikë jashtë“, ins Ausland gehen. Diese Frage hörst du im Kosovo in fast jeder Familie.",
+      "register": "neutral",
+      "alt": { "gj": ["me emigru"] }
+    },
+    {
+      "id": "gesellschaft-008",
+      "de": "die Stadt",
+      "gj": "qytet",
+      "st": "qytet",
+      "to": "qytet",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Das Leben in der Stadt ist teurer.",
+        "gj": "Jeta n'qytet osht ma e shtrejtë.",
+        "st": "Jeta në qytet është më e shtrenjtë.",
+        "to": "Jeta në qytet është më e shtrenjtë."
+      },
+      "coach": "„Qytet“ ist männlich: qyteti. Wer aus Gjakova kommt, ist „gjakovar“ oder „gjakovare“, und darauf sind die Leute stolz.",
+      "pron": "q klingt wie ein weiches tj, etwa wie in „tja“, nur weicher.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-009",
+      "de": "das Dorf",
+      "gj": "fshat",
+      "st": "fshat",
+      "to": "fshat",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Meine Großeltern leben noch im Dorf.",
+        "gj": "Gjyshi e gjyshja hala jetojnë n'fshat.",
+        "st": "Gjyshi dhe gjyshja ende jetojnë në fshat.",
+        "to": "Gjyshi dhe gjyshja ende jetojnë në fshat."
+      },
+      "coach": "Viele Familien in Gjakova haben noch Verwandte im Dorf. Am Wochenende fährt man „n'fshat“, zu frischem Brot, Käse und viel Arbeit im Garten.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-010",
+      "de": "die Gleichberechtigung",
+      "gj": "barazi",
+      "st": "barazi",
+      "to": "barazi",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Gleichberechtigung zwischen Frauen und Männern ist wichtig.",
+        "gj": "Barazia mes grave e burrave osht e rëndësishme.",
+        "st": "Barazia mes grave dhe burrave është e rëndësishme.",
+        "to": "Barazia mes grave dhe burrave është e rëndësishme."
+      },
+      "coach": "Von „i barabartë“, gleich. In Nachrichten heißt es oft „barazia gjinore“, Gleichstellung der Geschlechter.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-011",
+      "de": "die Frau",
+      "gj": "grue",
+      "st": "grua",
+      "to": "grua",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Heute arbeiten immer mehr Frauen.",
+        "gj": "Sot gjithnjë ma shum gra punojnë.",
+        "st": "Sot gjithnjë e më shumë gra punojnë.",
+        "to": "Sot gjithnjë e më shumë gra punojnë."
+      },
+      "coach": "Gegisch „grue“, Standard „grua“, der Plural heißt überall „gra“. Achtung: „gruaja ime“ bedeutet auch „meine Ehefrau“.",
+      "register": "neutral",
+      "alt": { "gj": ["grua"] }
+    },
+    {
+      "id": "gesellschaft-012",
+      "de": "das Recht (Anspruch)",
+      "gj": "e drejtë",
+      "st": "e drejtë",
+      "to": "e drejtë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Frauen kämpfen für ihre Rechte.",
+        "gj": "Gratë luftojnë për t'drejtat e veta.",
+        "st": "Gratë luftojnë për të drejtat e tyre.",
+        "to": "Gratë luftojnë për të drejtat e tyre."
+      },
+      "coach": "Dasselbe Wort steckt in „ke t'drejtë“, du hast recht. Die Menschenrechte heißen „t'drejtat e njeriut“.",
+      "register": "neutral",
+      "alt": { "gj": ["t'drejtë", "e drejt"] }
+    },
+    {
+      "id": "gesellschaft-013",
+      "de": "die Religion",
+      "gj": "fe",
+      "st": "fe",
+      "to": "fe",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "In Gjakova leben Menschen verschiedener Religionen.",
+        "gj": "N'Gjakovë jetojnë njerëz t'feve t'ndryshme.",
+        "st": "Në Gjakovë jetojnë njerëz të feve të ndryshme.",
+        "to": "Në Gjakovë jetojnë njerëz të feve të ndryshme."
+      },
+      "coach": "Kurz und weiblich: feja. Unter Nachbarn gratuliert man sich zu Bajram genauso wie zu Weihnachten, egal welcher Religion man selbst angehört.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-014",
+      "de": "die Umwelt",
+      "gj": "mjedis",
+      "st": "mjedis",
+      "to": "mjedis",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Wir müssen die Umwelt schützen.",
+        "gj": "Duhet me e mbrojt mjedisin.",
+        "st": "Duhet ta mbrojmë mjedisin.",
+        "to": "Duhet ta mbrojmë mjedisin."
+      },
+      "coach": "„Mjedis“ ist männlich: mjedisi. Das Thema kommt im Winter oft auf, wenn über die Luft in den Städten geredet wird.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-015",
+      "de": "der Verkehr",
+      "gj": "trafik",
+      "st": "trafik",
+      "to": "trafik",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Am Abend ist der Verkehr in Prishtina schrecklich.",
+        "gj": "N'mramje trafiku n'Prishtinë osht i tmerrshëm.",
+        "st": "Në mbrëmje trafiku në Prishtinë është i tmerrshëm.",
+        "to": "Në mbrëmje trafiku në Prishtinë është i tmerrshëm."
+      },
+      "coach": "„Trafik“ verstehen alle. Im Sommer, wenn die Diaspora mit dem Auto kommt, ist es das Lieblingsthema beim Kaffee.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-016",
+      "de": "die Gesundheit",
+      "gj": "shëndet",
+      "st": "shëndet",
+      "to": "shëndet",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Gesundheit ist wichtiger als Geld.",
+        "gj": "Shëndeti osht ma i rëndësishëm se paret.",
+        "st": "Shëndeti është më i rëndësishëm se paratë.",
+        "to": "Shëndeti është më i rëndësishëm se paratë."
+      },
+      "coach": "Beim Abschied wünscht man „Shëndet!“ oder „Me shëndet!“. Das Gesundheitswesen heißt „shëndetësia“.",
+      "pron": "ë wie das kurze e in „bitte“, Betonung hinten: shën-DET.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-017",
+      "de": "die Armut",
+      "gj": "varfni",
+      "st": "varfëri",
+      "to": "varfëri",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Viele Familien leben in Armut.",
+        "gj": "Shum familje jetojnë n'varfni.",
+        "st": "Shumë familje jetojnë në varfëri.",
+        "to": "Shumë familje jetojnë në varfëri."
+      },
+      "coach": "Von „i varfër“, arm. Gegisch wird -ëri gesprochen oft zu -ni, darum „varfni“. In der Schrift siehst du auch im Kosovo meist „varfëri“.",
+      "register": "neutral",
+      "alt": { "gj": ["varfëri", "varfri"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gesellschaft-018",
+      "de": "das Ehrenamt, die Freiwilligenarbeit",
+      "gj": "punë vullnetare",
+      "st": "punë vullnetare",
+      "to": "punë vullnetare",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Am Wochenende macht sie Freiwilligenarbeit.",
+        "gj": "N'fundjavë bon punë vullnetare.",
+        "st": "Në fundjavë bën punë vullnetare.",
+        "to": "Në fundjavë bën punë vullnetare."
+      },
+      "coach": "Von „vullnet“, Wille. Freiwillig heißt also: aus eigenem Willen. Das Adverb ist „vullnetarisht“.",
+      "register": "neutral",
+      "alt": { "gj": ["pun vullnetare"] }
+    },
+    {
+      "id": "gesellschaft-019",
+      "de": "der/die Freiwillige",
+      "gj": "vullnetar",
+      "st": "vullnetar",
+      "to": "vullnetar",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Die Freiwilligen haben den Park geputzt.",
+        "gj": "Vullnetarët e pastruen parkun.",
+        "st": "Vullnetarët e pastruan parkun.",
+        "to": "Vullnetarët e pastruan parkun."
+      },
+      "coach": "Eine Freiwillige ist „vullnetare“. Hör auf die gegische Verbform: „pastruen“ statt „pastruan“, wie bei „punue“ und „punuar“.",
+      "pron": "ll ist ein dunkles l, wie im englischen „full“.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-020",
+      "de": "das Viertel, die Nachbarschaft",
+      "gj": "lagje",
+      "st": "lagje",
+      "to": "lagje",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "In unserem Viertel helfen sich die Nachbarn.",
+        "gj": "N'lagjen tonë fqinjt ndihmojnë njani-tjetrin.",
+        "st": "Në lagjen tonë fqinjët ndihmojnë njëri-tjetrin.",
+        "to": "Në lagjen tonë fqinjët ndihmojnë njëri-tjetrin."
+      },
+      "coach": "In der „lagje“ kennt jeder jeden, und wer ein Problem hat, klopft beim „fqinji“, dem Nachbarn. „Njani-tjetrin“ ist die gegische Form von „njëri-tjetrin“, einander.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-021",
+      "de": "der Zusammenhalt, die Einigkeit",
+      "gj": "bashkim",
+      "st": "bashkim",
+      "to": "bashkim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Zusammenhalt der Familie ist unsere Stärke.",
+        "gj": "Bashkimi i familjes osht forca jonë.",
+        "st": "Bashkimi i familjes është forca jonë.",
+        "to": "Bashkimi i familjes është forca jonë."
+      },
+      "coach": "Von „bashkë“, zusammen. „Bashkimi bën fuqinë“, Einigkeit macht stark, hörst du in Reden und bei Sportfesten.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-022",
+      "de": "der Wandel, die Veränderung",
+      "gj": "ndryshim",
+      "st": "ndryshim",
+      "to": "ndryshim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Wandel kam sehr schnell.",
+        "gj": "Ndryshimi erdh shum shpejt.",
+        "st": "Ndryshimi erdhi shumë shpejt.",
+        "to": "Ndryshimi erdhi shumë shpejt."
+      },
+      "coach": "Im Kosovo hörst du auch „ndërrim“, vor allem, wenn sich etwas Konkretes ändert, etwa das Wetter oder die Wohnung.",
+      "register": "neutral",
+      "alt": { "gj": ["ndërrim"] }
+    },
+    {
+      "id": "gesellschaft-023",
+      "de": "sich verändern",
+      "gj": "me ndryshue",
+      "st": "të ndryshosh",
+      "to": "të ndryshosh",
+      "pos": "verb",
+      "example": {
+        "de": "Gjakova hat sich sehr verändert.",
+        "gj": "Gjakova ka ndryshue shum.",
+        "st": "Gjakova ka ndryshuar shumë.",
+        "to": "Gjakova ka ndryshuar shumë."
+      },
+      "coach": "Dieser Satz fällt bei jedem Sommerbesuch. Umgangssprachlich sagt man im Kosovo oft „ka ndërrue“, beides passt.",
+      "register": "neutral",
+      "alt": { "gj": ["me ndryshu", "me ndërrue"] }
+    },
+    {
+      "id": "gesellschaft-024",
+      "de": "modern",
+      "gj": "modern",
+      "st": "modern",
+      "to": "modern",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Die neuen Lokale sind sehr modern.",
+        "gj": "Lokalet e reja jan shum moderne.",
+        "st": "Lokalet e reja janë shumë moderne.",
+        "to": "Lokalet e reja janë shumë moderne."
+      },
+      "coach": "Weiblich und im Plural heißt es „moderne“. „Lokal“ nennt man im Kosovo und in Albanien fast jedes Café oder jede Bar.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-025",
+      "de": "traditionell",
+      "gj": "tradicional",
+      "st": "tradicional",
+      "to": "tradicional",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Meine Tante kocht noch traditionell.",
+        "gj": "Tezja hala gatuan n'mënyrë tradicionale.",
+        "st": "Tezja ende gatuan në mënyrë tradicionale.",
+        "to": "Tezja ende gatuan në mënyrë tradicionale."
+      },
+      "coach": "„N'mënyrë tradicionale“ heißt auf traditionelle Art. Bei Hochzeiten in Gjakova mischt sich beides: moderne Musik und traditionelle Tänze.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-026",
+      "de": "der Einwohner",
+      "gj": "banor",
+      "st": "banor",
+      "to": "banor",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Gjakova hat weniger Einwohner als Prishtina.",
+        "gj": "Gjakova ka ma pak banorë se Prishtina.",
+        "st": "Gjakova ka më pak banorë se Prishtina.",
+        "to": "Gjakova ka më pak banorë se Prishtina."
+      },
+      "coach": "Von „banoj“, wohnen. Eine Einwohnerin ist „banore“. Im Gespräch fragt man einfacher: „Sa njerëz jetojnë aty?“",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-027",
+      "de": "die Mehrheit",
+      "gj": "shumicë",
+      "st": "shumicë",
+      "to": "shumicë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Mehrheit der Nachbarn war dafür.",
+        "gj": "Shumica e fqinjve ishte pro.",
+        "st": "Shumica e fqinjëve ishte pro.",
+        "to": "Shumica e fqinjëve ishte pro."
+      },
+      "coach": "Von „shumë“, viel. Das Gegenteil ist „pakicë“, die Minderheit, von „pak“, wenig. So kannst du dir beide leicht merken.",
+      "register": "neutral"
+    },
+    {
+      "id": "gesellschaft-028",
+      "de": "Prozent",
+      "gj": "për qind",
+      "st": "për qind",
+      "to": "për qind",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Das Handy ist zwanzig Prozent billiger.",
+        "gj": "Telefoni osht njëzet për qind ma i lirë.",
+        "st": "Telefoni është njëzet për qind më i lirë.",
+        "to": "Telefoni është njëzet për qind më i lirë."
+      },
+      "coach": "Wörtlich: für hundert. Oft siehst du es auch zusammengeschrieben, „përqind“. Beim Rabatt im Basar ist das die wichtigste Zahl.",
+      "register": "neutral",
+      "alt": { "gj": ["përqind"], "st": ["përqind"], "to": ["përqind"] }
+    },
+    {
+      "id": "gesellschaft-029",
+      "de": "die Minderheit",
+      "gj": "pakicë",
+      "st": "pakicë",
+      "to": "pakicë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Auch die Minderheiten haben ihre Rechte.",
+        "gj": "Edhe pakicat i kanë t'drejtat e veta.",
+        "st": "Edhe pakicat i kanë të drejtat e tyre.",
+        "to": "Edhe pakicat i kanë të drejtat e tyre."
+      },
+      "coach": "„Pakicë“ kommt von „pak“, wenig. Im Kosovo heißen die Minderheiten in offiziellen Texten oft „komunitetet“, die Gemeinschaften.",
+      "register": "formell"
+    },
+    {
+      "id": "gesellschaft-030",
+      "de": "zurückkehren",
+      "gj": "me u kthye",
+      "st": "të kthehesh",
+      "to": "të kthehesh",
+      "pos": "verb",
+      "example": {
+        "de": "Nach zehn Jahren ist sie nach Gjakova zurückgekehrt.",
+        "gj": "Pas dhjet vjetësh u kthye n'Gjakovë.",
+        "st": "Pas dhjetë vjetësh u kthye në Gjakovë.",
+        "to": "Pas dhjetë vjetësh u kthye në Gjakovë."
+      },
+      "coach": "Wer zurückkommt, hört „Mirë se u ktheve!“, willkommen zurück. Das gegische Partizip ist kurz: „kthye“ statt „kthyer“.",
+      "register": "neutral",
+      "alt": { "gj": ["me u kthy", "me u kthyer"] }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "gesellschaft-s01",
+      "de": "Man sagt, dass sich Gjakova sehr verändert hat.",
+      "gj": "Thuhet se Gjakova ka ndryshue shum.",
+      "st": "Thuhet se Gjakova ka ndryshuar shumë.",
+      "to": "Thuhet se Gjakova ka ndryshuar shumë.",
+      "note": "„Thuhet se“ heißt „man sagt, dass“, eine unpersönliche Passivform."
+    },
+    {
+      "id": "gesellschaft-s02",
+      "de": "Über die Diaspora wird viel gesprochen.",
+      "gj": "Për mërgatën flitet shum.",
+      "st": "Për mërgatën flitet shumë.",
+      "to": "Për mërgatën flitet shumë."
+    },
+    {
+      "id": "gesellschaft-s03",
+      "de": "Die neue Brücke wurde letztes Jahr gebaut.",
+      "gj": "Ura e re u ndërtue vjet.",
+      "st": "Ura e re u ndërtua vjet.",
+      "to": "Ura e re u ndërtua vjet.",
+      "note": "Passiv der Vergangenheit mit „u“: gegisch „u ndërtue“, Standard „u ndërtua“. „Vjet“ heißt letztes Jahr."
+    },
+    {
+      "id": "gesellschaft-s04",
+      "de": "Die Mehrheit der jungen Leute lebt in der Stadt.",
+      "gj": "Shumica e t'rinjve jeton n'qytet.",
+      "st": "Shumica e të rinjve jeton në qytet.",
+      "to": "Shumica e të rinjve jeton në qytet."
+    },
+    {
+      "id": "gesellschaft-s05",
+      "de": "Ein Drittel meiner Klasse lebt in Deutschland.",
+      "gj": "Ni e treta e klasës teme jeton n'Gjermani.",
+      "st": "Një e treta e klasës sime jeton në Gjermani.",
+      "to": "Një e treta e klasës sime jeton në Gjermani.",
+      "note": "„Teme“ ist die gegische Form von „sime“ (meiner)."
+    },
+    {
+      "id": "gesellschaft-s06",
+      "de": "Fast jede Familie hat jemanden im Ausland.",
+      "gj": "Gati çdo familje ka dikë n'mërgim.",
+      "st": "Pothuajse çdo familje ka dikë në mërgim.",
+      "to": "Pothuajse çdo familje ka dikë në mërgim."
+    },
+    {
+      "id": "gesellschaft-s07",
+      "de": "Die Frauen fordern mehr Gleichberechtigung.",
+      "gj": "Gratë kërkojnë ma shum barazi.",
+      "st": "Gratë kërkojnë më shumë barazi.",
+      "to": "Gratë kërkojnë më shumë barazi."
+    },
+    {
+      "id": "gesellschaft-s08",
+      "de": "Wir müssen unsere Umwelt sauber halten.",
+      "gj": "Duhet me e mbajt mjedisin t'pastër.",
+      "st": "Duhet ta mbajmë mjedisin të pastër.",
+      "to": "Duhet ta mbajmë mjedisin të pastër."
+    },
+    {
+      "id": "gesellschaft-s09",
+      "de": "Die Mieten sind um zwanzig Prozent gestiegen.",
+      "gj": "Qiratë jan rrit me njëzet për qind.",
+      "st": "Qiratë janë rritur me njëzet për qind.",
+      "to": "Qiratë janë rritur me njëzet për qind.",
+      "note": "„Um … Prozent“ heißt „me … për qind“."
+    },
+    {
+      "id": "gesellschaft-s10",
+      "de": "In unserem Viertel kennt jeder jeden.",
+      "gj": "N'lagjen tonë krejt njihen me njani-tjetrin.",
+      "st": "Në lagjen tonë të gjithë njihen me njëri-tjetrin.",
+      "to": "Në lagjen tonë të gjithë njihen me njëri-tjetrin."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "gesellschaft-c01",
+      "de": "Man sagt, dass die Mieten steigen.",
+      "gj": { "text": "___ se qiratë po rriten.", "answer": "Thuhet", "distractors": ["Thotë", "Tha"] },
+      "st": { "text": "___ se qiratë po rriten.", "answer": "Thuhet", "distractors": ["Thotë", "Tha"] },
+      "to": { "text": "___ se qiratë po rriten.", "answer": "Thuhet", "distractors": ["Thotë", "Tha"] },
+      "explanation": "„Thuhet“ ist die unpersönliche Passivform: man sagt. „Thotë“ heißt er/sie sagt, „tha“ er/sie sagte."
+    },
+    {
+      "id": "gesellschaft-c02",
+      "de": "Die Schule wurde nach dem Krieg neu gebaut.",
+      "gj": { "text": "Shkolla u ___ prapë mas luftës.", "answer": "ndërtue", "distractors": ["ndërtua", "ndërtoi"] },
+      "st": { "text": "Shkolla u ___ përsëri pas luftës.", "answer": "ndërtua", "distractors": ["ndërtue", "ndërtoi"] },
+      "to": { "text": "Shkolla u ___ përsëri pas luftës.", "answer": "ndërtua", "distractors": ["ndërtue", "ndërtoi"] },
+      "explanation": "Passiv der Vergangenheit: „u“ + Verbform. Gegisch endet sie auf -ue (u ndërtue), im Standard auf -ua (u ndërtua). „Ndërtoi“ wäre aktiv: er baute."
+    },
+    {
+      "id": "gesellschaft-c03",
+      "de": "Ein Drittel der Schüler kommt mit dem Bus.",
+      "gj": { "text": "Ni e ___ e nxënësve vjen me autobus.", "answer": "treta", "distractors": ["tretë", "tri"] },
+      "st": { "text": "Një e ___ e nxënësve vjen me autobus.", "answer": "treta", "distractors": ["tretë", "tri"] },
+      "to": { "text": "Një e ___ e nxënësve vjen me autobus.", "answer": "treta", "distractors": ["tretë", "tri"] },
+      "explanation": "Brüche bildest du mit „një e“ + bestimmter Ordnungszahl: një e treta (ein Drittel), një e katërta (ein Viertel)."
+    },
+    {
+      "id": "gesellschaft-c04",
+      "de": "Die Preise sind um zehn Prozent gestiegen.",
+      "gj": { "text": "Çmimet jan rrit ___ dhjet për qind.", "answer": "me", "distractors": ["në", "nga"] },
+      "st": { "text": "Çmimet janë rritur ___ dhjetë për qind.", "answer": "me", "distractors": ["në", "nga"] },
+      "to": { "text": "Çmimet janë rritur ___ dhjetë për qind.", "answer": "me", "distractors": ["në", "nga"] },
+      "explanation": "„Um … Prozent“ steigen oder fallen heißt „me … për qind“."
+    },
+    {
+      "id": "gesellschaft-c05",
+      "de": "Im Sommer kehrt die Diaspora in den Kosovo zurück.",
+      "gj": { "text": "N'verë ___ kthehet n'Kosovë.", "answer": "mërgata", "distractors": ["rinia", "pakica"] },
+      "st": { "text": "Në verë ___ kthehet në Kosovë.", "answer": "mërgata", "distractors": ["rinia", "pakica"] },
+      "to": { "text": "Në verë ___ kthehet në Kosovë.", "answer": "mërgata", "distractors": ["rinia", "pakica"] },
+      "explanation": "„Mërgata“ ist die Diaspora, die Menschen, die im Ausland leben. „Rinia“ ist die Jugend, „pakica“ die Minderheit."
+    },
+    {
+      "id": "gesellschaft-c06",
+      "de": "Über die Umwelt wird wenig gesprochen.",
+      "gj": { "text": "Për mjedisin ___ pak.", "answer": "flitet", "distractors": ["flet", "foli"] },
+      "st": { "text": "Për mjedisin ___ pak.", "answer": "flitet", "distractors": ["flet", "foli"] },
+      "to": { "text": "Për mjedisin ___ pak.", "answer": "flitet", "distractors": ["flet", "foli"] },
+      "explanation": "„Flitet“ ist unpersönlich: es wird gesprochen, man spricht. „Flet“ braucht eine Person (er/sie spricht)."
+    },
+    {
+      "id": "gesellschaft-c07",
+      "de": "Viele junge Leute wollen auswandern.",
+      "gj": { "text": "Shum t'rinj duen ___ emigrue.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Shumë të rinj duan ___ emigrojnë.", "answer": "të", "distractors": ["me", "do"] },
+      "to": { "text": "Shumë të rinj duan ___ emigrojnë.", "answer": "të", "distractors": ["me", "do"] },
+      "explanation": "Nach „duan“ (sie wollen) steht gegisch der Infinitiv mit „me“, im Standard der Konjunktiv mit „të“."
+    },
+    {
+      "id": "gesellschaft-c08",
+      "de": "Meine Tante ist eine moderne Frau.",
+      "gj": { "text": "Tezja osht ni ___ moderne.", "answer": "grue", "distractors": ["grua", "gra"] },
+      "st": { "text": "Tezja është një ___ moderne.", "answer": "grua", "distractors": ["grue", "gra"] },
+      "to": { "text": "Tezja është një ___ moderne.", "answer": "grua", "distractors": ["grue", "gra"] },
+      "explanation": "Gegisch heißt es „grue“, im Standard „grua“ (ue statt ua). „Gra“ ist der Plural, passt nach „ni / një“ nicht."
+    },
+    {
+      "id": "gesellschaft-c09",
+      "de": "Die Mehrheit der Nachbarn war dagegen.",
+      "gj": { "text": "___ e fqinjve ishte kundër.", "answer": "Shumica", "distractors": ["Pakica", "Popullsia"] },
+      "st": { "text": "___ e fqinjëve ishte kundër.", "answer": "Shumica", "distractors": ["Pakica", "Popullsia"] },
+      "to": { "text": "___ e fqinjëve ishte kundër.", "answer": "Shumica", "distractors": ["Pakica", "Popullsia"] },
+      "explanation": "„Shumica“ (von „shumë“, viel) ist die Mehrheit, „pakica“ (von „pak“, wenig) die Minderheit."
+    },
+    {
+      "id": "gesellschaft-c10",
+      "de": "Gjakova hat sich sehr verändert.",
+      "gj": { "text": "Gjakova ka ___ shum.", "answer": "ndryshue", "distractors": ["ndryshuar", "ndryshon"] },
+      "st": { "text": "Gjakova ka ___ shumë.", "answer": "ndryshuar", "distractors": ["ndryshue", "ndryshon"] },
+      "to": { "text": "Gjakova ka ___ shumë.", "answer": "ndryshuar", "distractors": ["ndryshue", "ndryshon"] },
+      "explanation": "Im Perfekt steht das Partizip: gegisch auf -ue (ndryshue), im Standard auf -uar (ndryshuar)."
+    }
+  ],
+  "dialog": {
+    "title": "Zurück in Gjakova",
+    "setting": "Du hast zwölf Jahre in Deutschland gelebt und bist jetzt nach Gjakova zurückgezogen. Mit deiner Tante spazierst du durch die Stadt zur Çarshia e Madhe.",
+    "lines": [
+      { "speaker": "Tezja", "de": "Na, erkennst du Gjakova noch wieder?", "gj": "Hë, a po e njeh hala Gjakovën?", "st": "Hë, a po e njeh ende Gjakovën?", "to": "Hë, moj, e njeh ende Gjakovën?" },
+      { "speaker": "Ti", "you": true, "de": "Kaum! So viele neue Gebäude und Cafés.", "gj": "Mezi! Sa shum ndërtesa t'reja e kafiteri.", "st": "Mezi! Sa shumë ndërtesa të reja dhe kafene.", "to": "Mezi! Sa shumë ndërtesa të reja dhe kafene." },
+      { "speaker": "Tezja", "de": "Man sagt, Gjakova hat jetzt mehr Cafés als Häuser.", "gj": "Thuhet se Gjakova tash ka ma shum kafiteri se shpi.", "st": "Thuhet se Gjakova tani ka më shumë kafene se shtëpi.", "to": "Thonë se Gjakova tani ka më shumë kafene se shtëpi." },
+      { "speaker": "Ti", "you": true, "de": "Und wer sitzt darin? Fast nur junge Leute.", "gj": "E kush rri aty? Gati veç t'rinjtë.", "st": "Dhe kush rri aty? Pothuajse vetëm të rinjtë.", "to": "Dhe kush rri aty? Pothuajse vetëm të rinjtë." },
+      { "speaker": "Tezja", "de": "Ja, die Jugend ist hier, aber die meisten denken ans Auswandern.", "gj": "Po, rinia osht qitu, por shumica mendojnë me ikë jashtë.", "st": "Po, rinia është këtu, por shumica mendojnë të ikin jashtë.", "to": "Po, rinia është këtu, por shumica mendojnë të ikin jashtë." },
+      { "speaker": "Ti", "you": true, "de": "Ich verstehe sie. Aber ich bin zurückgekommen, weil meine Familie hier ist.", "gj": "I kuptoj. Por un u ktheva, se qitu e kam familjen.", "st": "I kuptoj. Por unë u ktheva, sepse këtu e kam familjen.", "to": "I kuptoj. Por unë u ktheva, se këtu e kam familjen." },
+      { "speaker": "Tezja", "de": "Bravo! Und was hat sich deiner Meinung nach am meisten verändert?", "gj": "Aferim! E çka ka ndryshue ma s'shumti, sipas teje?", "st": "Të lumtë! Dhe çfarë ka ndryshuar më së shumti, sipas teje?", "to": "Të lumtë, moj! Po ç'ka ndryshuar më shumë, sipas teje?" },
+      { "speaker": "Ti", "you": true, "de": "Die Frauen. Viele haben jetzt ihr eigenes Geschäft.", "gj": "Gratë. Shum prej tyne tash e kanë biznesin e vet.", "st": "Gratë. Shumë prej tyre tani kanë biznesin e vet.", "to": "Gratë. Shumë prej tyre tani kanë biznesin e vet." },
+      { "speaker": "Tezja", "de": "Ja, zu meiner Zeit war das selten. Heute ist es normal.", "gj": "Po, n'kohën teme kjo ishte rrallë. Sot osht normale.", "st": "Po, në kohën time kjo ishte e rrallë. Sot është normale.", "to": "Po, në kohën time kjo ishte e rrallë. Sot është normale." },
+      { "speaker": "Ti", "you": true, "de": "Aber der Verkehr! Es gibt viel zu viele Autos.", "gj": "Por trafiku! Ka shumë e shumë vetura.", "st": "Por trafiku! Ka shumë e shumë makina.", "to": "Por trafiku! Ka shumë e shumë makina." },
+      { "speaker": "Tezja", "de": "Im Sommer, wenn die Diaspora kommt, ist es noch schlimmer.", "gj": "N'verë, kur vjen mërgata, osht edhe ma keq.", "st": "Në verë, kur vjen mërgata, është edhe më keq.", "to": "Në verë, kur vjen mërgata, është edhe më keq." },
+      { "speaker": "Ti", "you": true, "de": "Ich weiß, ich war jahrelang ein Teil davon!", "gj": "E di, vite me radhë kam kon pjesë e saj!", "st": "E di, për vite me radhë kam qenë pjesë e saj!", "to": "E di, për vite me radhë kam qenë pjesë e saj!" },
+      { "speaker": "Tezja", "de": "Jetzt gehörst du wieder zu uns. Willkommen zurück!", "gj": "Tash je prapë e jona. Mirë se u ktheve!", "st": "Tani je sërish e jona. Mirë se u ktheve!", "to": "Tani je prapë e jona, moj. Mirë se u ktheve!" },
+      { "speaker": "Ti", "you": true, "de": "Danke, Tante. Komm, trinken wir einen Macchiato im Basar.", "gj": "Faleminderit, teze. Hajt t'pijmë ni makiato n'çarshi.", "st": "Faleminderit, teze. Hajde të pimë një makiato në pazar.", "to": "Rrofsh, teze. Hajde të pimë një makiato në pazar." }
+    ]
+  },
+  "grammar": {
+    "title": "Unpersönliche Formen, Passiv und Mengen",
+    "intro": "Wer über Gesellschaft spricht, sagt oft „man sagt“, „es wird viel geredet“ oder „die Mehrheit“. Dafür braucht das Albanische Passivformen auf -het und das kleine „u“.",
+    "sections": [
+      {
+        "heading": "Man sagt: thuhet, flitet, dihet",
+        "text": "Ein deutsches „man“ gibt es nicht. Stattdessen nimmt man die **Passivform auf -het / -et**: thuhet (man sagt), flitet (man spricht), dihet (man weiß). Sie steht in der 3. Person Singular und braucht kein Subjekt.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["man sagt, dass …", "thuhet se … / thonë që …", "thuhet se …", "thonë se …"],
+            ["man spricht viel über …", "flitet shum për …", "flitet shumë për …", "flitet shumë për …"],
+            ["man weiß nicht", "s'dihet", "nuk dihet", "s'dihet"],
+            ["man sieht, dass …", "shihet që …", "shihet se …", "duket se …"],
+            ["es wird viel gebaut", "ndërtohet shum", "ndërtohet shumë", "ndërtohet shumë"]
+          ]
+        },
+        "examples": [
+          { "de": "Man sagt, dass die Mieten steigen.", "gj": "Thuhet se qiratë po rriten.", "st": "Thuhet se qiratë po rriten.", "to": "Thonë se qiratë po rriten." },
+          { "de": "In Gjakova wird viel gebaut.", "gj": "N'Gjakovë ndërtohet shum.", "st": "Në Gjakovë ndërtohet shumë.", "to": "Në Gjakovë ndërtohet shumë." }
+        ],
+        "tip": "Im Alltag sagt man oft einfach „thonë që“ (sie sagen). „Thuhet se“ klingt nach Nachrichten, ist aber überall verständlich."
+      },
+      {
+        "heading": "Passiv der Vergangenheit: u ndërtua",
+        "text": "Für „wurde gebaut, wurde eröffnet“ setzt du **u** vor die Vergangenheitsform. Gegisch endet sie bei Verben auf -oj meist auf **-ue**, im Standard auf **-ua**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["wurde gebaut", "u ndërtue", "u ndërtua", "u ndërtua"],
+            ["wurde wieder aufgebaut", "u rindërtue", "u rindërtua", "u rindërtua"],
+            ["wurde gegründet", "u themelue", "u themelua", "u themelua"],
+            ["wurde eröffnet", "u hap", "u hap", "u hap"],
+            ["wurde gemacht, wurde zu", "u ba", "u bë", "u bë"]
+          ]
+        },
+        "examples": [
+          { "de": "Der Große Basar wurde nach 1999 wieder aufgebaut.", "gj": "Çarshia e Madhe u rindërtue mas vitit 1999.", "st": "Çarshia e Madhe u rindërtua pas vitit 1999.", "to": "Çarshia e Madhe u rindërtua pas vitit 1999." }
+        ],
+        "tip": "„U“ ist dein Signal für Passiv oder Reflexiv: u kthye (er kehrte zurück), u ba (es wurde gemacht), u nis (er brach auf)."
+      },
+      {
+        "heading": "Mengen und Anteile",
+        "text": "Anteile bildest du mit dem **Genitiv**: shumica **e** të rinjve (die Mehrheit der jungen Leute). Brüche: **një e treta** (ein Drittel), **një e katërta** (ein Viertel), **gjysma** (die Hälfte). Prozent heißt **për qind**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["die Mehrheit", "shumica", "shumica", "shumica"],
+            ["die Minderheit", "pakica", "pakica", "pakica"],
+            ["die Hälfte", "gjysma", "gjysma", "gjysma"],
+            ["ein Drittel", "ni e treta", "një e treta", "një e treta"],
+            ["ein Viertel", "ni e katërta", "një e katërta", "një e katërta"],
+            ["zehn Prozent", "dhjet për qind", "dhjetë për qind", "dhjetë për qind"],
+            ["fast alle", "gati krejt", "pothuajse të gjithë", "pothuajse të gjithë"]
+          ]
+        },
+        "examples": [
+          { "de": "Die Hälfte der Klasse lebt im Ausland.", "gj": "Gjysma e klasës jeton jashtë.", "st": "Gjysma e klasës jeton jashtë vendit.", "to": "Gjysma e klasës jeton jashtë vendit." },
+          { "de": "Ein Viertel der Gruppe kam zu spät.", "gj": "Ni e katërta e grupit erdh vonë.", "st": "Një e katërta e grupit erdhi vonë.", "to": "Një e katërta e grupit erdhi vonë." }
+        ],
+        "tip": "Nach „shumica“ hörst du das Verb im Singular und im Plural: „shumica jeton“ und „shumica jetojnë“. Im Standard ist der Singular üblicher."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Ein junges Land mit vielen Gesichtern",
+    "intro": "Der Kosovo ist jung, viele Familien leben verteilt auf mehrere Länder, und in Gjakova stehen Moscheen, Tekken und Kirchen nicht weit voneinander.",
+    "sections": [
+      {
+        "heading": "Eine sehr junge Bevölkerung",
+        "text": "Der Kosovo hat eine der jüngsten Bevölkerungen Europas. Das merkst du sofort: Abends sind die Cafés voller junger Leute, viele sprechen gut Englisch oder Deutsch. Gleichzeitig denken viele über das Auswandern nach, und in fast jeder Familie wird darüber gesprochen.",
+        "examples": [
+          { "de": "Überall siehst du junge Leute.", "gj": "Kudo i sheh t'rinjtë.", "st": "Kudo i sheh të rinjtë.", "to": "Kudo i sheh të rinjtë." }
+        ]
+      },
+      {
+        "heading": "Die Diaspora: mërgata",
+        "text": "Sehr viele Menschen aus dem Kosovo leben im Ausland, vor allem in **Deutschland** und in der **Schweiz**. Im Sommer kommen sie heim: Die Straßen sind voll, es wird geheiratet, und die Cafés sind bis spät geöffnet. Für viele Familien ist die Unterstützung aus der Diaspora eine wichtige Hilfe.",
+        "examples": [
+          { "de": "Wann kommt ihr dieses Jahr?", "gj": "Kur po vini këtë vit?", "st": "Kur do të vini këtë vit?", "to": "Kur do vini këtë vit?" }
+        ],
+        "tip": "Kommst du aus Deutschland, fragt man dich sofort: „Ku jeton n'Gjermani?“ Fast jeder hat dort einen Cousin."
+      },
+      {
+        "heading": "Religionen in Gjakova",
+        "text": "Laut Zensus 2011 sind in Gjakova etwa **82 % Muslime** und **17 % Christen**, vor allem Katholiken. Es gibt alte Moscheen wie die Hadum-Moschee am Basar, Tekken von Sufi-Orden, darunter Bektashi, und katholische Kirchen wie St. Antonius. Unter Nachbarn gratuliert man sich zu Bajram und zu Weihnachten.",
+        "examples": [
+          { "de": "Frohes Fest!", "gj": "Gëzuar festën!", "st": "Gëzuar festën!", "to": "Gëzuar festën!" }
+        ],
+        "tip": "„Për qind“ sprichst du nach der Zahl: tetëdhjetë e dy për qind, zweiundachtzig Prozent."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Freiwillige an der Krena",
+    "paragraphs": [
+      {
+        "de": "Jeden zweiten Samstag treffen sich in Gjakova junge Freiwillige an der Krena, dem Fluss, der durch die Stadt fließt. Sie sammeln Plastikflaschen, Tüten und alten Müll.",
+        "gj": "Çdo dy t'shtuna, n'Gjakovë takohen vullnetarë t'rinj te lumi Krena, që rrjedh nëpër qytet. Mbledhin shishe plastike, qese e mbeturina t'vjetra.",
+        "st": "Çdo dy të shtuna, në Gjakovë takohen vullnetarë të rinj te lumi Krena, që rrjedh nëpër qytet. Mbledhin shishe plastike, qese dhe mbeturina të vjetra.",
+        "to": "Çdo dy të shtuna, në Gjakovë takohen vullnetarë të rinj te lumi Krena, që rrjedh nëpër qytet. Mbledhin shishe plastike, qese dhe mbeturina të vjetra."
+      },
+      {
+        "de": "Die Gruppe wurde vor drei Jahren von Blerta gegründet. Sie ist zweiundzwanzig und studiert Biologie. „Über die Umwelt wird viel geredet, aber wenig getan“, sagt sie. „Deshalb haben wir angefangen.“",
+        "gj": "Grupi u themelue para tri vjetësh prej Blertës. Ajo i ka njëzet e dy vjet dhe studion biologji. „Për mjedisin flitet shum, por bohet pak“, thotë ajo. „Andaj e kemi fillue.“",
+        "st": "Grupi u themelua para tre vjetësh nga Blerta. Ajo është njëzet e dy vjeçe dhe studion biologji. „Për mjedisin flitet shumë, por bëhet pak“, thotë ajo. „Prandaj e kemi filluar.“",
+        "to": "Grupi u themelua para tre vjetësh nga Blerta. Ajo është njëzet e dy vjeçe dhe studion biologji. „Për mjedisin flitet shumë, por bëhet pak“, thotë ajo. „Prandaj e kemi filluar.“"
+      },
+      {
+        "de": "Am Anfang waren sie nur fünf. Heute machen mehr als vierzig junge Leute mit, die Mehrheit Schüler und Studenten. Auch einige Rentner kommen, und fast die Hälfte der Gruppe sind Mädchen.",
+        "gj": "N'fillim ishin veç pesë. Sot marrin pjesë ma shum se dyzet t'rinj, shumica nxënës e studentë. Vijnë edhe disa pensionistë, dhe gati gjysma e grupit jan çika.",
+        "st": "Në fillim ishin vetëm pesë. Sot marrin pjesë më shumë se dyzet të rinj, shumica nxënës dhe studentë. Vijnë edhe disa pensionistë, dhe pothuajse gjysma e grupit janë vajza.",
+        "to": "Në fillim ishin vetëm pesë. Sot marrin pjesë më shumë se dyzet të rinj, shumica nxënës dhe studentë. Vijnë edhe disa pensionistë, dhe pothuajse gjysma e grupit janë çupa."
+      },
+      {
+        "de": "Nicht alle verstehen sie. „Warum macht ihr das umsonst?“, fragen manche Nachbarn. Blerta lacht: „Weil es unsere Stadt ist. Wenn wir es nicht machen, wer dann?“",
+        "gj": "Jo krejt i kuptojnë. „Pse e boni kët falas?“ pyesin disa fqinj. Blerta qesh: „Se osht qyteti ynë. Nëse s'e bojmë na, kush ka me e ba?“",
+        "st": "Jo të gjithë i kuptojnë. „Pse e bëni këtë falas?“ pyesin disa fqinjë. Blerta qesh: „Sepse është qyteti ynë. Nëse nuk e bëjmë ne, kush do ta bëjë?“",
+        "to": "Jo të gjithë i kuptojnë. „Pse e bëni këtë falas?“ pyesin disa fqinjë. Blerta qesh: „Se është qyteti ynë. Nëse s'e bëjmë ne, kush do ta bëjë?“"
+      },
+      {
+        "de": "Langsam verändert sich etwas. Die Gemeinde hat neue Mülleimer aufgestellt, und in der Schule wird jetzt über Recycling gesprochen. Man sagt, dass im Sommer sogar Leute aus der Diaspora mitmachen wollen.",
+        "gj": "Ngadalë diçka po ndryshon. Komuna ka vendos kosha t'rinj për mbeturina, dhe n'shkollë tash flitet për riciklim. Thuhet se n'verë edhe njerëz prej mërgatës duen me marrë pjesë.",
+        "st": "Ngadalë diçka po ndryshon. Komuna ka vendosur kosha të rinj për mbeturina, dhe në shkollë tani flitet për riciklim. Thuhet se në verë edhe njerëz nga mërgata duan të marrin pjesë.",
+        "to": "Ngadalë diçka po ndryshon. Komuna ka vendosur kosha të rinj për mbeturina, dhe në shkollë tani flitet për riciklim. Thonë se në verë edhe njerëz nga mërgata duan të marrin pjesë."
+      }
+    ],
+    "questions": [
+      {
+        "de": "Was machen die Freiwilligen an der Krena?",
+        "options": ["Sie angeln", "Sie sammeln Müll", "Sie bauen eine Brücke"],
+        "answer": 1
+      },
+      {
+        "de": "Warum hat Blerta die Gruppe gegründet?",
+        "options": ["Weil über die Umwelt viel geredet, aber wenig getan wird", "Weil die Gemeinde sie dafür bezahlt", "Weil sie Biologie langweilig findet"],
+        "answer": 0
+      },
+      {
+        "de": "Wer macht in der Gruppe mit?",
+        "options": ["Nur Studenten aus Prishtina", "Vor allem Schüler und Studenten, dazu einige Rentner", "Nur Leute aus der Diaspora"],
+        "answer": 1
+      },
+      {
+        "de": "Was hat sich in der Stadt verändert?",
+        "options": ["Es gibt neue Mülleimer, und in der Schule ist Recycling ein Thema", "Der Fluss wurde zugeschüttet", "Die Cafés sind jetzt leer"],
+        "answer": 0
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Würdest du lieber in der Stadt oder auf dem Dorf leben? Warum?",
+      "gj": "Ku kishe me preferue me jetue: n'qytet apo n'fshat? Pse?",
+      "st": "Ku do të preferoje të jetoje: në qytet apo në fshat? Pse?",
+      "to": "Ku do preferoje të jetoje: në qytet apo në fshat? Pse?"
+    },
+    {
+      "de": "Warum wandern so viele junge Menschen aus, und was könnte sie halten?",
+      "gj": "Pse emigrojnë kaq shum t'rinj, e çka mundet me i mbajt?",
+      "st": "Pse emigrojnë kaq shumë të rinj, dhe çfarë mund t'i mbajë?",
+      "to": "Pse emigrojnë kaq shumë të rinj, dhe ç'mund t'i mbajë?"
+    },
+    {
+      "de": "Wie hat sich die Rolle der Frauen in den letzten Jahren verändert?",
+      "gj": "Qysh ka ndryshue roli i grave n'vitet e fundit?",
+      "st": "Si ka ndryshuar roli i grave në vitet e fundit?",
+      "to": "Si ka ndryshuar roli i grave në vitet e fundit?"
+    },
+    {
+      "de": "Hast du schon einmal ehrenamtlich gearbeitet? Wo?",
+      "gj": "A ke punue ndonjiherë vullnetarisht? Ku?",
+      "st": "A ke punuar ndonjëherë vullnetarisht? Ku?",
+      "to": "Ke punuar ndonjëherë vullnetarisht? Ku?"
+    },
+    {
+      "de": "Was bedeutet Heimat für jemanden, der zwischen zwei Ländern lebt?",
+      "gj": "Çka don me thanë vendlindja për dikë që jeton mes dy shteteve?",
+      "st": "Çfarë do të thotë vendlindja për dikë që jeton mes dy shteteve?",
+      "to": "Ç'do të thotë vendlindja për dikë që jeton mes dy shteteve?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "gesellschaft-p01",
+      "gj": "Dora dorën e lan, t'dyja faqen.",
+      "st": "Dora dorën lan, të dyja faqen.",
+      "to": "Dora dorën lan, të dyja faqen.",
+      "literal": "Die Hand wäscht die Hand, beide zusammen das Gesicht.",
+      "meaning": "Wer sich gegenseitig hilft, kommt gemeinsam weiter. Zusammenhalt nützt allen.",
+      "german": "Eine Hand wäscht die andere."
+    },
+    {
+      "id": "gesellschaft-p02",
+      "gj": "Shko me t'mirët, që t'bohesh si ata.",
+      "st": "Shko me të mirët, që të bëhesh si ata.",
+      "to": "Shko me të mirët, që të bëhesh si ata.",
+      "literal": "Geh mit den Guten, damit du wie sie wirst.",
+      "meaning": "Die Menschen, mit denen du Zeit verbringst, prägen dich.",
+      "german": "Sag mir, mit wem du gehst, und ich sage dir, wer du bist.",
+      "note": "„Bohesh“ ist die gegische Form von „bëhesh“ (du wirst)."
+    }
+  ]
+}

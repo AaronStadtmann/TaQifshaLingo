@@ -1,0 +1,838 @@
+{
+  "id": "tradition",
+  "level": 2,
+  "order": 10,
+  "title": "Tradition",
+  "titleSq": "Traditat",
+  "description": "Du lernst die Wörter rund um Hochzeit, Bajram, Weihnachten und Musik und die richtigen Segenswünsche mit dem Optativ für jedes Fest.",
+  "icon": "landmark",
+  "words": [
+    {
+      "id": "tradition-001",
+      "de": "die Hochzeit",
+      "gj": "dasëm",
+      "st": "dasmë",
+      "to": "dasmë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Im August haben wir drei Hochzeiten.",
+        "gj": "N'gusht kemi tri dasma.",
+        "st": "Në gusht kemi tri dasma.",
+        "to": "Në gusht kemi tri dasma."
+      },
+      "coach": "Im Kosovo sagt man „dasëm“, bestimmt „dasma“. Im Sommer, wenn die Diaspora zu Hause ist, sind die Wochenenden voller Hochzeiten.",
+      "register": "neutral",
+      "alt": { "gj": ["dasmë"] }
+    },
+    {
+      "id": "tradition-002",
+      "de": "die Braut",
+      "gj": "nuse",
+      "st": "nuse",
+      "to": "nuse",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Braut ist wunderschön.",
+        "gj": "Nusja osht shum e bukur.",
+        "st": "Nusja është shumë e bukur.",
+        "to": "Nusja është shumë e bukur."
+      },
+      "coach": "„Nuse“ ist die Braut, aber auch die Schwiegertochter, die ins Haus kommt. Eine frisch verheiratete Frau heißt noch lange „nusja e re“.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-003",
+      "de": "der Bräutigam",
+      "gj": "dhandër",
+      "st": "dhëndër",
+      "to": "dhëndër",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Bräutigam holt die Braut mit Musik ab.",
+        "gj": "Dhandri e merr nusen me muzikë.",
+        "st": "Dhëndri e merr nusen me muzikë.",
+        "to": "Dhëndri e merr nusen me muzikë."
+      },
+      "coach": "Im Kosovo hörst du oft „dhandri“ mit a, im Standard „dhëndri“. „Dhëndër“ heißt auch Schwiegersohn, ganz wie „nuse“ auch Schwiegertochter heißt.",
+      "pron": "dh wie das englische „th“ in „this“.",
+      "register": "neutral",
+      "alt": { "gj": ["dhëndër"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "tradition-004",
+      "de": "der Henna-Abend",
+      "gj": "nata e kanës",
+      "st": "nata e kanës",
+      "to": "nata e kanës",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Am Henna-Abend singen die Frauen.",
+        "gj": "Natën e kanës grat këndojnë.",
+        "st": "Natën e kanës gratë këndojnë.",
+        "to": "Natën e kanës gratë këndojnë."
+      },
+      "coach": "„Kana“ ist Henna. Vor der Hochzeit wird bei der Braut gefeiert, gesungen und getanzt. In Gjakova ist dieser Abend für viele fast so wichtig wie die Hochzeit selbst.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-005",
+      "de": "die Verlobung",
+      "gj": "fejesë",
+      "st": "fejesë",
+      "to": "fejesë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Verlobung war im Winter.",
+        "gj": "Fejesa ishte n'dimën.",
+        "st": "Fejesa ishte në dimër.",
+        "to": "Fejesa ishte në dimër."
+      },
+      "coach": "Vor der Hochzeit kommt die Verlobung, oft mit einem Fest für beide Familien. Bestimmt heißt es „fejesa“.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-006",
+      "de": "sich verloben",
+      "gj": "me u fejue",
+      "st": "të fejohesh",
+      "to": "të fejohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Mein Cousin hat sich verlobt.",
+        "gj": "Djali i dajës osht fejue.",
+        "st": "Djali i dajës është fejuar.",
+        "to": "Djali i dajës është fejuar."
+      },
+      "coach": "Reflexiv mit „u“: osht fejue, er hat sich verlobt. Diese Nachricht macht in der Familie schneller die Runde als jede Zeitung.",
+      "register": "neutral",
+      "alt": { "gj": ["me u feju"] }
+    },
+    {
+      "id": "tradition-007",
+      "de": "heiraten",
+      "gj": "me u martue",
+      "st": "të martohesh",
+      "to": "të martohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Sie werden im Juli heiraten.",
+        "gj": "Kanë me u martue n'korrik.",
+        "st": "Do të martohen në korrik.",
+        "to": "Do martohen në korrik."
+      },
+      "coach": "Die Frage „A je martue?“, bist du verheiratet, kommt in Gjakova schneller, als dir lieb ist. Lächeln und „hala jo“ sagen hilft.",
+      "register": "neutral",
+      "alt": { "gj": ["me u martu"] }
+    },
+    {
+      "id": "tradition-008",
+      "de": "die Geburt",
+      "gj": "lindje",
+      "st": "lindje",
+      "to": "lindje",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Zur Geburt des Jungen kam die ganze Familie.",
+        "gj": "Për lindjen e djalit erdh krejt familja.",
+        "st": "Për lindjen e djalit erdhi gjithë familja.",
+        "to": "Për lindjen e djalit erdhi gjithë familja."
+      },
+      "coach": "„Lindje“ heißt auch Osten, wo die Sonne geboren wird. Der Geburtstag ist „ditëlindje“, wörtlich Tag der Geburt.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-009",
+      "de": "Bajram",
+      "gj": "Bajram",
+      "st": "Bajram",
+      "to": "Bajram",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Zu Bajram besuchen wir alle Verwandten.",
+        "gj": "Për Bajram i vizitojmë krejt t'afërmit.",
+        "st": "Për Bajram i vizitojmë të gjithë të afërmit.",
+        "to": "Për Bajram i vizitojmë të gjithë të afërmit."
+      },
+      "coach": "Zu Bajram geht man von Haus zu Haus, und überall gibt es Süßes und Kaffee. Auch Nachbarn, die nicht fasten, kommen gern zum Gratulieren.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-010",
+      "de": "Weihnachten",
+      "gj": "Krishtlindje",
+      "st": "Krishtlindje",
+      "to": "Krishtlindje",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Zu Weihnachten gratulieren wir unseren Nachbarn.",
+        "gj": "Për Krishtlindje i urojmë fqinjët.",
+        "st": "Për Krishtlindje i urojmë fqinjët.",
+        "to": "Për Krishtlindje i urojmë fqinjët."
+      },
+      "coach": "Meist im Plural: „Krishtlindjet“. Wörtlich „Christi Geburt“, Krisht + lindje. Der Gruß dazu: Gëzuar Krishtlindjet!",
+      "register": "neutral",
+      "alt": { "gj": ["Krishtlindjet"], "st": ["Krishtlindjet"], "to": ["Krishtlindjet"] }
+    },
+    {
+      "id": "tradition-011",
+      "de": "Neujahr",
+      "gj": "Viti i Ri",
+      "st": "Viti i Ri",
+      "to": "Viti i Ri",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Neujahr feiern wir mit der ganzen Familie.",
+        "gj": "Vitin e Ri e festojmë me krejt familjen.",
+        "st": "Vitin e Ri e festojmë me gjithë familjen.",
+        "to": "Vitin e Ri e festojmë me gjithë familjen."
+      },
+      "coach": "Neujahr feiern im Kosovo und in Albanien praktisch alle, egal welcher Religion. Der Wunsch dazu: Gëzuar Vitin e Ri!",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-012",
+      "de": "das Fest, die Feier",
+      "gj": "festë",
+      "st": "festë",
+      "to": "festë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Das war ein wunderschönes Fest!",
+        "gj": "Kjo ishte ni festë shum e bukur!",
+        "st": "Kjo ishte një festë shumë e bukur!",
+        "to": "Kjo ishte një festë shumë e bukur!"
+      },
+      "coach": "„Festë“ ist Fest und Feiertag zugleich. „Festat“ im Plural sind die Feiertage, zum Beispiel rund um Neujahr: Festa t'gëzuara!",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-013",
+      "de": "feiern",
+      "gj": "me festue",
+      "st": "të festosh",
+      "to": "të festosh",
+      "pos": "verb",
+      "example": {
+        "de": "Wo feiert ihr dieses Jahr Bajram?",
+        "gj": "Ku keni me e festue Bajramin kët vit?",
+        "st": "Ku do ta festoni Bajramin këtë vit?",
+        "to": "Ku do ta festoni Bajramin këtë vit?"
+      },
+      "coach": "Gegisch wie immer mit „me“ und -ue: me festue. Im Standard heißt „wir feiern“ einfach „festojmë“.",
+      "register": "neutral",
+      "alt": { "gj": ["me festu"] }
+    },
+    {
+      "id": "tradition-014",
+      "de": "die Tradition",
+      "gj": "traditë",
+      "st": "traditë",
+      "to": "traditë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Diese Tradition ist sehr alt.",
+        "gj": "Kjo traditë osht shum e vjetër.",
+        "st": "Kjo traditë është shumë e vjetër.",
+        "to": "Kjo traditë është shumë e vjetër."
+      },
+      "coach": "Fast wie im Deutschen, nur weiblich: tradita. Im Alltag sagen Ältere in Gjakova lieber „adet“.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-015",
+      "de": "der Brauch, die Sitte",
+      "gj": "adet",
+      "st": "zakon",
+      "to": "zakon",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Bei uns ist es Brauch, Kaffee anzubieten.",
+        "gj": "Te na osht adet me qitë kafe.",
+        "st": "Te ne është zakon të shtrosh kafe.",
+        "to": "Te ne është zakon të nxjerrësh kafe."
+      },
+      "coach": "„Adet“ kommt aus dem Türkischen und ist im Kosovo sehr lebendig. „Zakon“ verstehen alle, es klingt etwas mehr nach Buch und Albanien.",
+      "register": "locker",
+      "alt": { "gj": ["zakon"], "st": ["adet"], "to": ["adet"] }
+    },
+    {
+      "id": "tradition-016",
+      "de": "die Tracht",
+      "gj": "veshje popullore",
+      "st": "veshje popullore",
+      "to": "veshje popullore",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Am Henna-Abend trägt die Braut eine Tracht.",
+        "gj": "Natën e kanës nusja vesh veshje popullore.",
+        "st": "Natën e kanës nusja vesh veshje popullore.",
+        "to": "Natën e kanës nusja vesh veshje popullore."
+      },
+      "coach": "Wörtlich „Volkskleidung“. Du hörst auch „veshje tradicionale“. Jede Gegend hat ihre eigene Tracht, Kenner sehen sofort, woher jemand kommt.",
+      "register": "neutral",
+      "alt": { "gj": ["veshje tradicionale"], "st": ["veshje tradicionale"], "to": ["veshje tradicionale"] }
+    },
+    {
+      "id": "tradition-017",
+      "de": "die weiße Filzkappe (Qeleshe)",
+      "gj": "plis",
+      "st": "qeleshe",
+      "to": "qeleshe",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Großvater trägt einen weißen Plis.",
+        "gj": "Gjyshi im mban ni plis t'bardhë.",
+        "st": "Gjyshi im mban një qeleshe të bardhë.",
+        "to": "Gjyshi im mban një qeleshe të bardhë."
+      },
+      "coach": "Im Kosovo sagt man „plis“, in Albanien „qeleshe“. Gemeint ist dieselbe weiße Filzkappe, für die Gjakova früher berühmt war. Achtung: „plis“ ist männlich, „qeleshe“ weiblich.",
+      "pron": "q in „qeleshe“ wie ein weiches „tj“.",
+      "register": "neutral",
+      "alt": { "gj": ["qeleshe"], "st": ["plis"], "to": ["plis"] }
+    },
+    {
+      "id": "tradition-018",
+      "de": "das Lied",
+      "gj": "kangë",
+      "st": "këngë",
+      "to": "këngë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Dieses Lied singt man auf jeder Hochzeit.",
+        "gj": "Kët kangë e këndojnë n'çdo dasëm.",
+        "st": "Këtë këngë e këndojnë në çdo dasmë.",
+        "to": "Këtë këngë e këndojnë në çdo dasmë."
+      },
+      "coach": "Gegisch wird aus „ë“ vor n oft ein a: kangë statt këngë. Auf Hochzeiten in Gjakova gibt es Lieder, die wirklich jeder mitsingt.",
+      "register": "neutral",
+      "alt": { "gj": ["këngë", "kang"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "tradition-019",
+      "de": "der Reigen, der Volkstanz",
+      "gj": "valle",
+      "st": "valle",
+      "to": "valle",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Alle halten sich an den Händen und tanzen den Reigen.",
+        "gj": "T'gjithë kapen për dore e kcejnë valle.",
+        "st": "Të gjithë kapen për dore dhe kërcejnë valle.",
+        "to": "Të gjithë kapen për dore dhe kërcejnë valle."
+      },
+      "coach": "Bei der „valle“ hält man sich an den Händen, vorne führt jemand mit einem Tuch. Keine Angst: Einfach mitgehen, die Schritte lernst du unterwegs.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-020",
+      "de": "tanzen",
+      "gj": "me kcye",
+      "st": "të kërcesh",
+      "to": "të kërcesh",
+      "pos": "verb",
+      "example": {
+        "de": "Komm, lass uns tanzen!",
+        "gj": "Hajde, t'kcejmë!",
+        "st": "Hajde, të kërcejmë!",
+        "to": "Eja, të kërcejmë!"
+      },
+      "coach": "Im Kosovo heißt „ich tanze“ meist „kcej“, im Standard „kërcej“. Auf einer Hochzeit wirst du diese Einladung garantiert hören.",
+      "register": "locker",
+      "alt": { "gj": ["me kcy", "me kërcye"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "tradition-021",
+      "de": "die große Trommel",
+      "gj": "tupan",
+      "st": "tupan",
+      "to": "tupan",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ohne Trommel ist es keine richtige Hochzeit.",
+        "gj": "Pa tupan s'osht dasëm e vërtetë.",
+        "st": "Pa tupan nuk është dasmë e vërtetë.",
+        "to": "Pa tupan s'është dasmë e vërtetë."
+      },
+      "coach": "Der „tupan“ ist eine große Trommel, die mit zwei Stöcken geschlagen wird. Wenn du ihn hörst, weißt du: Irgendwo in der Straße wird gefeiert.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-022",
+      "de": "die Sharki (Langhalslaute)",
+      "gj": "sharki",
+      "st": "sharki",
+      "to": "sharki",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Mein Onkel spielt Sharki auf jeder Feier.",
+        "gj": "Daja i bie sharkisë n'çdo festë.",
+        "st": "Daja i bie sharkisë në çdo festë.",
+        "to": "Daja i bie sharkisë në çdo festë."
+      },
+      "coach": "Ein Instrument spielen heißt „i bie“, wörtlich „ihm schlagen“: i bie sharkisë, i bie çiftelisë. Die Sharki ist im Kosovo und im Norden sehr beliebt.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-023",
+      "de": "die Çifteli (zweisaitige Laute)",
+      "gj": "çifteli",
+      "st": "çifteli",
+      "to": "çifteli",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Çifteli hat nur zwei Saiten.",
+        "gj": "Çiftelia i ka veç dy tela.",
+        "st": "Çiftelia ka vetëm dy tela.",
+        "to": "Çiftelia ka vetëm dy tela."
+      },
+      "coach": "„Çift“ heißt Paar, also das Instrument mit dem Saitenpaar. Sie gehört zur Musik des Nordens und des Kosovo.",
+      "pron": "ç wie das deutsche „tsch“.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-024",
+      "de": "Herzlichen Glückwunsch!",
+      "gj": "Urime!",
+      "st": "Urime!",
+      "to": "Urime!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Herzlichen Glückwunsch zur Verlobung!",
+        "gj": "Urime për fejesë!",
+        "st": "Urime për fejesën!",
+        "to": "Urime për fejesën!"
+      },
+      "coach": "Passt fast immer: Hochzeit, Geburt, Prüfung, neues Auto. Die Antwort ist „Faleminderit“ oder herzlicher „Rrnofsh“.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-025",
+      "de": "Prost! / Frohes Fest!",
+      "gj": "Gëzuar!",
+      "st": "Gëzuar!",
+      "to": "Gëzuar!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Frohe Weihnachten und ein frohes neues Jahr!",
+        "gj": "Gëzuar Krishtlindjet dhe Vitin e Ri!",
+        "st": "Gëzuar Krishtlindjet dhe Vitin e Ri!",
+        "to": "Gëzuar Krishtlindjet dhe Vitin e Ri!"
+      },
+      "coach": "Allein beim Anstoßen heißt „Gëzuar!“ Prost. Mit einem Fest dahinter wird es zum Festgruß: Gëzuar Bajramin, Gëzuar ditëlindjen.",
+      "register": "neutral"
+    },
+    {
+      "id": "tradition-026",
+      "de": "Auf viele Jahre!",
+      "gj": "Për shum vjet!",
+      "st": "Për shumë vjet!",
+      "to": "Për shumë vjet!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Alles Gute zum Geburtstag, auf viele Jahre!",
+        "gj": "Urime ditëlindjen, për shum vjet!",
+        "st": "Urime ditëlindjen, për shumë vjet!",
+        "to": "Urime ditëlindjen, për shumë vjet!"
+      },
+      "coach": "Der Allround-Wunsch für Geburtstage und Feiertage. Wer ihn hört, antwortet gern: „Edhe ti!“, du auch.",
+      "register": "neutral",
+      "alt": { "gj": ["Për shumë vjet!"] }
+    },
+    {
+      "id": "tradition-027",
+      "de": "Mögen sie Nachkommen haben! (Hochzeitswunsch)",
+      "gj": "T'trashëgohen!",
+      "st": "Të trashëgohen!",
+      "to": "Të trashëgohen!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Herzlichen Glückwunsch, mögen sie glücklich werden!",
+        "gj": "Urime, t'trashëgohen!",
+        "st": "Urime, të trashëgohen!",
+        "to": "Urime, të trashëgohen!"
+      },
+      "coach": "Der klassische Hochzeitswunsch an die Familie des Paares. Direkt zum Paar sagst du „U trashëgofshi!“. Bist du ledig, hörst du oft zurück: „Me radhë!“, du bist als Nächstes dran.",
+      "register": "neutral",
+      "alt": { "gj": ["Të trashëgohen!", "U trashëgofshi!"] }
+    },
+    {
+      "id": "tradition-028",
+      "de": "Danke! (wörtlich: Mögest du leben!)",
+      "gj": "Rrnofsh!",
+      "st": "Rrofsh!",
+      "to": "Rrofsh!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Danke für das Geschenk!",
+        "gj": "Rrnofsh për dhuratën!",
+        "st": "Rrofsh për dhuratën!",
+        "to": "Rrofsh për dhuratën, moj!"
+      },
+      "coach": "Herzlicher als „faleminderit“. Im Kosovo hörst du die gegische Form „rrnofsh“ von „me rrnue“, leben. Für mehrere Leute: Rrnofshi!",
+      "pron": "rr kräftig gerollt.",
+      "register": "locker",
+      "alt": { "gj": ["Rrofsh!"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "tradition-029",
+      "de": "Gesegneten Bajram!",
+      "gj": "Bajrami i bekuem!",
+      "st": "Bajrami i bekuar!",
+      "to": "Bajrami i bekuar!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Gesegneten Bajram dir und deiner Familie!",
+        "gj": "Bajrami i bekuem, ty dhe familjes!",
+        "st": "Bajrami i bekuar, ty dhe familjes!",
+        "to": "Bajrami i bekuar, ty dhe familjes!"
+      },
+      "coach": "Diesen Gruß sagst du zu Bajram allen, auch wenn du selbst nicht feierst. Geschrieben sieht man im Kosovo meist die Standardform „i bekuar“, gesprochen oft „i bekuem“.",
+      "register": "neutral",
+      "alt": { "gj": ["Bajrami i bekuar!", "Gëzuar Bajramin!"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "tradition-030",
+      "de": "Wohl bekomm's! (wörtlich: Möge es dir guttun!)",
+      "gj": "T'boftë mirë!",
+      "st": "Të bëftë mirë!",
+      "to": "Të bëftë mirë!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Du hast aufgegessen? Wohl bekomm's!",
+        "gj": "E hangre krejt? T'boftë mirë!",
+        "st": "E hëngre të gjithë? Të bëftë mirë!",
+        "to": "E hëngre të gjithë? Të bëftë mirë!"
+      },
+      "coach": "Das sagt die Gastgeberin, wenn du fertig gegessen hast. Die Antwort: „Faleminderit, edhe juve!“. Gegisch wird aus „bëftë“ einfach „boftë“, wie „bon“ statt „bën“.",
+      "register": "neutral",
+      "alt": { "gj": ["Të bëftë mirë!", "T'bëftë mirë!"] },
+      "tags": ["pruefen"]
+    }
+  ],
+  "sentences": [
+    { "id": "tradition-s01", "de": "Man hat uns zur Hochzeit eingeladen.", "gj": "Na kanë ftue n'dasëm.", "st": "Na kanë ftuar në dasmë.", "to": "Na kanë ftuar në dasmë.", "note": "Gegisches Kurzpartizip: ftue statt ftuar." },
+    { "id": "tradition-s02", "de": "In Gjakova dauert eine Hochzeit mehrere Tage.", "gj": "N'Gjakovë dasma zgjat disa ditë.", "st": "Në Gjakovë dasma zgjat disa ditë.", "to": "Në Gjakovë dasma zgjat disa ditë." },
+    { "id": "tradition-s03", "de": "Am Henna-Abend tanzen die Frauen bis spät.", "gj": "Natën e kanës grat kcejnë deri vonë.", "st": "Natën e kanës gratë kërcejnë deri vonë.", "to": "Natën e kanës gratë kërcejnë gjer vonë.", "note": "„Natën“ im Akkusativ heißt „am Abend“, ohne Präposition." },
+    { "id": "tradition-s04", "de": "Der Bräutigam holt die Braut mit Musik ab.", "gj": "Dhandri e merr nusen me muzikë.", "st": "Dhëndri e merr nusen me muzikë.", "to": "Dhëndri e merr nusen me muzikë.", "note": "„E merr nusen“: Das Objekt wird mit „e“ doppelt genannt." },
+    { "id": "tradition-s05", "de": "Meine Großmutter macht Baklava für das Fest.", "gj": "Gjyshja bon bakllava për festë.", "st": "Gjyshja bën bakllava për festë.", "to": "Gjyshja bën bakllava për festë." },
+    { "id": "tradition-s06", "de": "Am Feiertag sind alle Geschäfte geschlossen.", "gj": "N'ditë feste krejt dyqanet jan t'mbyllura.", "st": "Në ditë feste të gjitha dyqanet janë të mbyllura.", "to": "Në ditë feste të gjitha dyqanet janë të mbyllura." },
+    { "id": "tradition-s07", "de": "Mein Großvater trägt den Plis an Festtagen.", "gj": "Gjyshi e mban plisin për festa.", "st": "Gjyshi e mban qeleshen për festa.", "to": "Gjyshi e mban qeleshen për festa.", "note": "Kosovo „plis“, Albanien „qeleshe“: dieselbe weiße Filzkappe." },
+    { "id": "tradition-s08", "de": "Wir singen alte Lieder und tanzen Reigen.", "gj": "Këndojmë kangë t'vjetra dhe kcejmë valle.", "st": "Këndojmë këngë të vjetra dhe kërcejmë valle.", "to": "Këndojmë këngë të vjetra dhe kërcejmë valle." },
+    { "id": "tradition-s09", "de": "Herzlichen Glückwunsch, und auf viele Jahre!", "gj": "Urime, dhe për shum vjet!", "st": "Urime, dhe për shumë vjet!", "to": "Urime, dhe për shumë vjet!" },
+    { "id": "tradition-s10", "de": "Zu Bajram ziehen die Kinder neue Kleider an.", "gj": "Për Bajram fmijët veshin rroba t'reja.", "st": "Për Bajram fëmijët veshin rroba të reja.", "to": "Për Bajram kalamajtë veshin rroba të reja.", "note": "„Kalama“ (Kinder) ist typisch für den Süden." }
+  ],
+  "cloze": [
+    {
+      "id": "tradition-c01",
+      "de": "Danke, mögest du so lange leben wie die Berge!",
+      "gj": { "text": "Faleminderit, ___ sa malet!", "answer": "rrnofsh", "distractors": ["rron", "rrove"] },
+      "st": { "text": "Faleminderit, ___ sa malet!", "answer": "rrofsh", "distractors": ["rron", "rrove"] },
+      "to": { "text": "Faleminderit, ___ sa malet!", "answer": "rrofsh", "distractors": ["rron", "rroftë"] },
+      "explanation": "Ein Wunsch an „du“ steht im Optativ mit der Endung -fsh: rrofsh, gegisch rrnofsh. „Rron“ wäre nur eine Feststellung, „rroftë“ gilt für „er“."
+    },
+    {
+      "id": "tradition-c02",
+      "de": "Möge es Ihnen gut bekommen!",
+      "gj": { "text": "Ju ___ mirë!", "answer": "boftë", "distractors": ["bon", "boni"] },
+      "st": { "text": "Ju ___ mirë!", "answer": "bëftë", "distractors": ["bën", "boftë"] },
+      "to": { "text": "Ju ___ mirë!", "answer": "bëftë", "distractors": ["bën", "bëri"] },
+      "explanation": "Optativ 3. Person: Stamm + -ftë. Gegisch heißt es „boftë“ wie „bon“, im Standard „bëftë“ wie „bën“."
+    },
+    {
+      "id": "tradition-c03",
+      "de": "Mögt ihr Nachkommen haben! (zum Brautpaar)",
+      "gj": { "text": "U ___!", "answer": "trashëgofshi", "distractors": ["trashëgoheni", "trashëguat"] },
+      "st": { "text": "U ___!", "answer": "trashëgofshi", "distractors": ["trashëgoheni", "trashëguat"] },
+      "to": { "text": "U ___!", "answer": "trashëgofshi", "distractors": ["trashëgoheni", "trashëguat"] },
+      "explanation": "Für „ihr“ endet der Optativ auf -fshi: u trashëgofshi. Das ist der feste Hochzeitswunsch direkt an das Paar."
+    },
+    {
+      "id": "tradition-c04",
+      "de": "So ist es bei uns Brauch.",
+      "gj": { "text": "Kështu osht ___ te na.", "answer": "adet", "distractors": ["festë", "valle"] },
+      "st": { "text": "Kështu është ___ te ne.", "answer": "zakon", "distractors": ["festë", "valle"] },
+      "to": { "text": "Kështu është ___ te ne.", "answer": "zakon", "distractors": ["festë", "dasmë"] },
+      "explanation": "„Brauch“ heißt im Kosovo meist „adet“ (aus dem Türkischen), im Standard und in Albanien „zakon“."
+    },
+    {
+      "id": "tradition-c05",
+      "de": "Der Großvater trägt eine weiße Filzkappe.",
+      "gj": { "text": "Gjyshi mban ni ___ t'bardhë.", "answer": "plis", "distractors": ["këmishë", "xhaketë"] },
+      "st": { "text": "Gjyshi mban një ___ të bardhë.", "answer": "qeleshe", "distractors": ["këmishë", "xhaketë"] },
+      "to": { "text": "Gjyshi mban një ___ të bardhë.", "answer": "qeleshe", "distractors": ["këmishë", "xhaketë"] },
+      "explanation": "Die weiße Filzkappe heißt im Kosovo „plis“, in Albanien und im Standard „qeleshe“."
+    },
+    {
+      "id": "tradition-c06",
+      "de": "Der Bräutigam tanzt mit seinen Freunden.",
+      "gj": { "text": "___ kcen me shokët.", "answer": "Dhandri", "distractors": ["Nusja", "Daja"] },
+      "st": { "text": "___ kërcen me shokët.", "answer": "Dhëndri", "distractors": ["Nusja", "Daja"] },
+      "to": { "text": "___ kërcen me shokët.", "answer": "Dhëndri", "distractors": ["Nusja", "Daja"] },
+      "explanation": "Der Bräutigam ist „dhëndri“, im Kosovo gesprochen „dhandri“. „Nusja“ ist die Braut."
+    },
+    {
+      "id": "tradition-c07",
+      "de": "Sie werden im August heiraten.",
+      "gj": { "text": "Kanë ___ u martue n'gusht.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "___ të martohen në gusht.", "answer": "Do", "distractors": ["Kanë", "Me"] },
+      "to": { "text": "___ martohen në gusht.", "answer": "Do", "distractors": ["Kanë", "Po"] },
+      "explanation": "Zukunft: gegisch „kanë me“ + Infinitiv, Standard „do të“ + Konjunktiv, im Süden nur „do“."
+    },
+    {
+      "id": "tradition-c08",
+      "de": "Gott möge dir helfen!",
+      "gj": { "text": "Zoti t'___!", "answer": "ndihmoftë", "distractors": ["ndihmon", "ndihmoi"] },
+      "st": { "text": "Zoti të ___!", "answer": "ndihmoftë", "distractors": ["ndihmon", "ndihmoi"] },
+      "to": { "text": "Zoti të ___!", "answer": "ndihmoftë", "distractors": ["ndihmon", "ndihmoi"] },
+      "explanation": "Segenswünsche mit „Zoti“ stehen im Optativ: ndihmoftë (möge helfen). „Ndihmon“ ist Präsens, „ndihmoi“ Aorist."
+    },
+    {
+      "id": "tradition-c09",
+      "de": "Bleib gesund! (wörtlich: Mögest du wohl sein!)",
+      "gj": { "text": "___ mirë!", "answer": "Qofsh", "distractors": ["Je", "Ishe"] },
+      "st": { "text": "___ mirë!", "answer": "Qofsh", "distractors": ["Je", "Ishe"] },
+      "to": { "text": "___ mirë!", "answer": "Qofsh", "distractors": ["Je", "Ishe"] },
+      "explanation": "„Sein“ hat einen unregelmäßigen Optativ: qofsh (mögest du sein). „Je“ heißt nur „du bist“."
+    },
+    {
+      "id": "tradition-c10",
+      "de": "Am Henna-Abend singen die Frauen alte Lieder.",
+      "gj": { "text": "Natën e ___ grat këndojnë kangë t'vjetra.", "answer": "kanës", "distractors": ["vallës", "tupanit"] },
+      "st": { "text": "Natën e ___ gratë këndojnë këngë të vjetra.", "answer": "kanës", "distractors": ["valles", "tupanit"] },
+      "to": { "text": "Natën e ___ gratë këndojnë këngë të vjetra.", "answer": "kanës", "distractors": ["valles", "tupanit"] },
+      "explanation": "Der Henna-Abend heißt „nata e kanës“, von „kana“ (Henna) im Genitiv."
+    }
+  ],
+  "dialog": {
+    "title": "Eine Einladung zur Hochzeit",
+    "setting": "Deine Cousine Teuta ruft dich an. Sie hat große Neuigkeiten aus der Familie.",
+    "lines": [
+      { "speaker": "Teuta", "de": "Hallo! Ich habe gute Nachrichten: Mein Bruder heiratet im August!", "gj": "Tung! Kam ni lajm t'mirë: vllau po martohet n'gusht!", "st": "Tungjatjeta! Kam një lajm të mirë: vëllai po martohet në gusht!", "to": "Ç'kemi, mor! Kam një lajm të mirë: vëllai po martohet në gusht!" },
+      { "speaker": "Ti", "you": true, "de": "Wirklich? Herzlichen Glückwunsch! Mögen sie glücklich werden!", "gj": "Vërtet? Urime! T'trashëgohen!", "st": "Vërtet? Urime! Të trashëgohen!", "to": "Vërtet? Urime! Të trashëgohen!" },
+      { "speaker": "Teuta", "de": "Danke! Du bist natürlich eingeladen. Die Hochzeit ist am fünfzehnten August.", "gj": "Rrnofsh! Ty t'kemi ftue, sigurisht. Dasma osht m'pesëmbëdhjetë gusht.", "st": "Rrofsh! Ty të kemi ftuar, sigurisht. Dasma është më pesëmbëdhjetë gusht.", "to": "Rrofsh! Ty të kemi ftuar, sigurisht. Dasma është më pesëmbëdhjetë gusht." },
+      { "speaker": "Ti", "you": true, "de": "Gern! Gibt es auch einen Henna-Abend?", "gj": "Me qef! A ka edhe natë t'kanës?", "st": "Me kënaqësi! A ka edhe natë të kanës?", "to": "Me gjithë qejf! Ka edhe natë të kanës?" },
+      { "speaker": "Teuta", "de": "Ja, am Donnerstag vor der Hochzeit. Da werden wir viel tanzen!", "gj": "Po, t'enjten para dasmës. Atëherë kemi me kcye shum!", "st": "Po, të enjten para dasmës. Atëherë do të kërcejmë shumë!", "to": "Po, të enjten para dasmës. Atëherë do kërcejmë shumë!" },
+      { "speaker": "Ti", "you": true, "de": "Ich kann keinen Reigen tanzen, aber ich werde es lernen.", "gj": "S'di me kcye valle, po kam me mësue.", "st": "Nuk di të kërcej valle, por do të mësoj.", "to": "S'di të kërcej valle, po do mësoj." },
+      { "speaker": "Teuta", "de": "Keine Sorge, alle helfen dir. Und zieh etwas Schönes an!", "gj": "S'ka gajle, t'gjithë t'ndihmojnë. E vish diçka t'bukur!", "st": "Mos u shqetëso, të gjithë të ndihmojnë. Dhe vish diçka të bukur!", "to": "Mos u merakos, mor, të gjithë të ndihmojnë. Dhe vish diçka të bukur!" },
+      { "speaker": "Ti", "you": true, "de": "Soll ich ein Geschenk mitbringen? Was ist hier Brauch?", "gj": "A duhet me sjell dhuratë? Çka osht adet qitu?", "st": "A duhet të sjell dhuratë? Çfarë është zakon këtu?", "to": "Duhet të sjell dhuratë? Ç'është zakon këtu?" },
+      { "speaker": "Teuta", "de": "Viele schenken Geld. Aber das Wichtigste ist, dass du kommst.", "gj": "Shumica dhurojnë pare. Po ma e rëndësishmja osht me ardh ti.", "st": "Shumica dhurojnë para. Por më e rëndësishmja është që të vish ti.", "to": "Shumica dhurojnë lekë. Po më e rëndësishmja është të vish ti." },
+      { "speaker": "Ti", "you": true, "de": "Dann sehen wir uns auf der Hochzeit. Grüß deinen Bruder von mir!", "gj": "Atëherë shihemi n'dasëm. Çoji t'fala vllaut!", "st": "Atëherë shihemi në dasmë. Bëji të fala vëllait!", "to": "Atëherë shihemi në dasmë. Të fala vëllait!" },
+      { "speaker": "Teuta", "de": "Mach ich. Danke, dass du kommst!", "gj": "Ani. Rrnofsh që po vjen!", "st": "Patjetër. Faleminderit që po vjen!", "to": "Patjetër. Rrofsh që po vjen, mor!" }
+    ]
+  },
+  "grammar": {
+    "title": "Der Optativ: die Form der Wünsche",
+    "intro": "Fast alle albanischen Segenswünsche stehen im Optativ, der Wunschform: „Rrofsh!“ heißt wörtlich „Mögest du leben!“. Du brauchst ihn vor allem für Glückwünsche, Segen und feste Formeln. Die Endungen sind in allen drei Formen gleich, gegisch ändert sich nur der Verbstamm.",
+    "sections": [
+      {
+        "heading": "Die wichtigsten Wunschformeln",
+        "text": "Diese Formeln hörst du bei jeder Hochzeit, jedem Besuch und jedem Fest. Sie sind fest, du lernst sie am besten als Ganzes.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Mögest du leben! (Danke!)", "Rrnofsh!", "Rrofsh!", "Rrofsh!"],
+            ["Mögest du wohl sein!", "Qofsh mirë!", "Qofsh mirë!", "Qofsh mirë!"],
+            ["Möge es dir guttun!", "T'boftë mirë!", "Të bëftë mirë!", "Të bëftë mirë!"],
+            ["Gott möge dir helfen!", "Zoti t'ndihmoftë!", "Zoti të ndihmoftë!", "Zoti të ndihmoftë!"],
+            ["Mögt ihr Nachkommen haben!", "U trashëgofshi!", "U trashëgofshi!", "U trashëgofshi!"],
+            ["Mögest du Glück haben!", "Paç fat!", "Paç fat!", "Paç fat!"]
+          ]
+        },
+        "examples": [
+          { "de": "Danke für alles, mögest du lange leben!", "gj": "Rrnofsh për krejt!", "st": "Rrofsh për të gjitha!", "to": "Rrofsh për të gjitha, mor!" },
+          { "de": "Viel Glück bei der Prüfung!", "gj": "Paç fat n'provim!", "st": "Paç fat në provim!", "to": "Paç fat në provim!" }
+        ],
+        "tip": "„Rrofsh“ ist im Süden ein ganz normales Danke. In Gjakova klingt „rrnofsh“ besonders herzlich, etwa wenn dir jemand hilft."
+      },
+      {
+        "heading": "So bildest du den Optativ",
+        "text": "Nimm den Verbstamm und hänge **-fsha, -fsh, -ftë, -fshim, -fshi, -fshin** an. Am häufigsten brauchst du **-fsh** (du), **-ftë** (er, sie, es) und **-fshi** (ihr). Gegisch ändert sich nur der Stamm: **bon** wird zu **bofsh**, Standard **bën** zu **bëfsh**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["möge ich machen", "bofsha", "bëfsha", "bëfsha"],
+            ["mögest du machen", "bofsh", "bëfsh", "bëfsh"],
+            ["möge er / sie machen", "boftë", "bëftë", "bëftë"],
+            ["mögen wir machen", "bofshim", "bëfshim", "bëfshim"],
+            ["mögt ihr machen", "bofshi", "bëfshi", "bëfshi"],
+            ["mögen sie machen", "bofshin", "bëfshin", "bëfshin"]
+          ]
+        },
+        "examples": [
+          { "de": "Möge es euch gut bekommen!", "gj": "Ju boftë mirë!", "st": "Ju bëftë mirë!", "to": "Ju bëftë mirë!" },
+          { "de": "Möge er glücklich sein!", "gj": "Qoftë i lumtun!", "st": "Qoftë i lumtur!", "to": "Qoftë i lumtur!" }
+        ],
+        "tip": "Zwei unregelmäßige Verben musst du extra lernen: „jam“ (sein) wird zu qofsh / qoftë, „kam“ (haben) zu paç / pastë."
+      },
+      {
+        "heading": "Glückwünsche für jede Gelegenheit",
+        "text": "Nicht alle Wünsche nutzen den Optativ. Viele beginnen mit **Urime** (Glückwunsch) oder **Gëzuar** (froh). Wichtig ist, dass du zum richtigen Anlass den richtigen Satz hast.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Hochzeit", "Urime, t'trashëgohen!", "Urime, të trashëgohen!", "Urime, të trashëgohen!"],
+            ["Geburtstag", "Për shum vjet!", "Për shumë vjet!", "Për shumë vjet!"],
+            ["Bajram", "Bajrami i bekuem!", "Bajrami i bekuar!", "Bajrami i bekuar!"],
+            ["Weihnachten", "Gëzuar Krishtlindjet!", "Gëzuar Krishtlindjet!", "Gëzuar Krishtlindjet!"],
+            ["Neujahr", "Gëzuar Vitin e Ri!", "Gëzuar Vitin e Ri!", "Gëzuar Vitin e Ri!"],
+            ["neues Auto, neue Wohnung", "E gëzofsh!", "E gëzofsh!", "E gëzofsh!"]
+          ]
+        },
+        "examples": [
+          { "de": "Ein neues Auto? Viel Freude damit!", "gj": "Veturë t're? E gëzofsh!", "st": "Makinë e re? E gëzofsh!", "to": "Makinë e re? E gëzofsh!" }
+        ],
+        "tip": "Im Kosovo heißt das Auto „veturë“, in Albanien „makinë“. Der Wunsch „E gëzofsh!“ ist überall gleich."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Feste in Gjakova",
+    "intro": "Gjakova feiert gern und laut. Hochzeiten, religiöse Feste und Neujahr prägen das Jahr, und viele Bräuche verbinden Familien, Nachbarn und die Diaspora.",
+    "sections": [
+      {
+        "heading": "Sommer ist Hochzeitszeit",
+        "text": "Wenn im Juli und August die Diaspora aus Deutschland und der Schweiz nach Hause kommt, beginnt die Hochzeitssaison. Hochzeiten (dasma) sind groß und laut und dauern oft mehrere Tage. Dazu gehört bei vielen Familien der Henna-Abend (nata e kanës) bei der Braut, mit Liedern, Tanz und Tracht. Am Hochzeitstag holt der Bräutigam mit Familie, Freunden und Musik die Braut ab.",
+        "tip": "Bist du eingeladen, sag zu und tanz mindestens eine Valle mit. Das zählt mehr als das perfekte Geschenk."
+      },
+      {
+        "heading": "Bajram und Weihnachten nebeneinander",
+        "text": "In Gjakova leben Muslime und Katholiken seit langer Zeit zusammen, es gibt alte Tekken (Sufi-Häuser) und katholische Kirchen. Im Kosovo sind sowohl Bajram als auch Weihnachten Feiertage. Viele Nachbarn gratulieren sich gegenseitig: „Bajrami i bekuar!“ zum einen Fest, „Gëzuar Krishtlindjet!“ zum anderen. Neujahr feiern praktisch alle gemeinsam.",
+        "tip": "Gratulieren ist nie falsch. Ein freundlicher Festgruß an Nachbarn und Kollegen gehört in Gjakova einfach dazu."
+      },
+      {
+        "heading": "Plis und Handwerk",
+        "text": "Gjakova war berühmt für sein Handwerk: Silberschmiede mit eigenem Filigran-Stil, Schneider, Gerber und die Hersteller der weißen Filzkappe, im Kosovo „plis“, in Albanien „qeleshe“ genannt. Die Handwerker waren in Zünften (esnaf) organisiert. Bis heute trägt man den Plis zu Festen und zur Tracht, und in der Çarshia e Madhe findest du noch Läden mit traditionellem Handwerk."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Eine Hochzeit im August",
+    "paragraphs": [
+      {
+        "de": "Jeden Sommer kommt Leart mit seiner Familie aus Deutschland nach Gjakova. Dieses Jahr ist der Sommer besonders: Seine Cousine Drita heiratet.",
+        "gj": "Çdo verë Learti vjen me familjen prej Gjermanisë n'Gjakovë. Kët vit vera osht e veçantë: kushërira e tij Drita po martohet.",
+        "st": "Çdo verë Learti vjen me familjen nga Gjermania në Gjakovë. Këtë vit vera është e veçantë: kushërira e tij Drita po martohet.",
+        "to": "Çdo verë Learti vjen me familjen nga Gjermania në Gjakovë. Këtë vit vera është e veçantë: kushërira e tij Drita po martohet."
+      },
+      {
+        "de": "Zwei Tage vor der Hochzeit ist der Henna-Abend im Haus der Braut. Die Frauen singen alte Lieder, und die Braut trägt eine Tracht. Leart staunt: „So viele Lieder habe ich noch nie gehört!“",
+        "gj": "Dy ditë para dasmës osht nata e kanës n'shpi t'nuses. Grat këndojnë kangë t'vjetra, e nusja vesh veshje popullore. Learti habitet: „Kaq shum kangë s'kam ndëgjue kurr!“",
+        "st": "Dy ditë para dasmës është nata e kanës në shtëpinë e nuses. Gratë këndojnë këngë të vjetra, dhe nusja vesh veshje popullore. Learti habitet: „Kaq shumë këngë nuk kam dëgjuar kurrë!“",
+        "to": "Dy ditë para dasmës është nata e kanës në shtëpinë e nuses. Gratë këndojnë këngë të vjetra, dhe nusja vesh veshje popullore. Learti habitet: „Kaq shumë këngë s'kam dëgjuar kurrë!“"
+      },
+      {
+        "de": "Am Hochzeitstag kommt der Bräutigam mit Freunden und Musik, um die Braut abzuholen. Die Trommel ist so laut, dass die ganze Straße herauskommt. Alle rufen: „Herzlichen Glückwunsch! Mögen sie glücklich werden!“",
+        "gj": "Ditën e dasmës dhandri vjen me shokë e muzikë me e marrë nusen. Tupani osht aq i fortë, sa del krejt rruga. T'gjithë thërrasin: „Urime! T'trashëgohen!“",
+        "st": "Ditën e dasmës dhëndri vjen me shokë dhe muzikë për të marrë nusen. Tupani është aq i fortë, sa del gjithë rruga. Të gjithë thërrasin: „Urime! Të trashëgohen!“",
+        "to": "Ditën e dasmës dhëndri vjen me shokë dhe muzikë për të marrë nusen. Tupani është aq i fortë, sa del gjithë rruga. Të gjithë thërrasin: „Urime! Të trashëgohen!“"
+      },
+      {
+        "de": "Im Saal tanzen alle den Reigen. Learts Großvater trägt seinen weißen Plis und tanzt ganz vorne. „Möget ihr lange leben!“, sagt er zum Brautpaar.",
+        "gj": "N'sallë t'gjithë kcejnë valle. Gjyshi i Leartit e mban plisin e bardhë dhe kcen n'krye t'vallës. „Rrnofshi!“, u thotë ai çiftit.",
+        "st": "Në sallë të gjithë kërcejnë valle. Gjyshi i Leartit mban qeleshen e bardhë dhe kërcen në krye të valles. „Rrofshi!“, u thotë ai çiftit.",
+        "to": "Në sallë të gjithë kërcejnë valle. Gjyshi i Leartit mban qeleshen e bardhë dhe kërcen në krye të valles. „Rrofshi!“, u thotë ai çiftit."
+      },
+      {
+        "de": "Spät in der Nacht fragt Leart seine Mutter: „Wann ist die nächste Hochzeit?“ Sie lacht: „Nächste Woche, bei den Nachbarn. Im August gibt es hier fast jede Woche eine.“",
+        "gj": "Vonë natën Learti e pyet nanën: „Kur o dasma tjetër?“ Ajo qesh: „Javën tjetër, te fqinjët. N'gusht qitu ka dasëm thuajse çdo javë.“",
+        "st": "Vonë natën Learti e pyet nënën: „Kur është dasma tjetër?“ Ajo qesh: „Javën tjetër, te fqinjët. Në gusht këtu ka dasmë pothuajse çdo javë.“",
+        "to": "Vonë natën Learti e pyet nënën: „Kur është dasma tjetër?“ Ajo qesh: „Javën tjetër, te fqinjët. Në gusht këtu ka dasmë pothuajse çdo javë.“"
+      }
+    ],
+    "questions": [
+      {
+        "de": "Wer heiratet in diesem Sommer?",
+        "options": ["Learts Bruder", "Learts Cousine Drita", "Learts Nachbarin"],
+        "answer": 1
+      },
+      {
+        "de": "Wo findet der Henna-Abend statt?",
+        "options": ["Im Haus der Braut", "In einem Café", "In Deutschland"],
+        "answer": 0
+      },
+      {
+        "de": "Was trägt der Großvater beim Tanzen?",
+        "options": ["Einen Anzug mit Krawatte", "Einen weißen Plis", "Eine rote Mütze"],
+        "answer": 1
+      },
+      {
+        "de": "Was antwortet die Mutter auf Learts Frage?",
+        "options": ["Es gibt keine Hochzeiten mehr", "Nächste Woche ist die nächste Hochzeit", "Erst im Winter"],
+        "answer": 1
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Welches Fest ist dir am wichtigsten, und warum?",
+      "gj": "Cila festë osht ma e rëndësishme për ty, e pse?",
+      "st": "Cila festë është më e rëndësishme për ty, dhe pse?",
+      "to": "Cila festë është më e rëndësishme për ty, dhe pse?"
+    },
+    {
+      "de": "Wie wird in deiner Familie Hochzeit gefeiert?",
+      "gj": "Qysh bohet dasma n'familjen tande?",
+      "st": "Si bëhet dasma në familjen tënde?",
+      "to": "Si bëhet dasma në familjen tënde?"
+    },
+    {
+      "de": "Sind große Hochzeiten noch nötig oder eine zu große Ausgabe?",
+      "gj": "A jan dasmat e mëdha hala t'nevojshme, apo harxhim i tepërt?",
+      "st": "A janë dasmat e mëdha ende të nevojshme, apo shpenzim i tepërt?",
+      "to": "A janë dasmat e mëdha akoma të nevojshme, apo shpenzim i tepërt?"
+    },
+    {
+      "de": "Welche Tradition möchtest du an deine Kinder weitergeben?",
+      "gj": "Cilën traditë don me ua përcjell fmijëve t'tu?",
+      "st": "Cilën traditë dëshiron t'ua përcjellësh fëmijëve të tu?",
+      "to": "Cilën traditë do t'ua përcjellësh fëmijëve të tu?"
+    },
+    {
+      "de": "Gratulierst du Freunden auch zu Festen, die du selbst nicht feierst?",
+      "gj": "A u uron edhe shokëve për festa që ti vetë s'i feston?",
+      "st": "A u uron edhe shokëve për festa që ti vetë nuk i feston?",
+      "to": "U uron edhe shokëve për festa që ti vetë s'i feston?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "tradition-p01",
+      "gj": "Shpia e shqiptarit osht e Zotit dhe e mikut.",
+      "st": "Shtëpia e shqiptarit është e Zotit dhe e mikut.",
+      "to": "Shtëpia e shqiptarit është e Zotit dhe e mikut.",
+      "literal": "Das Haus des Albaners gehört Gott und dem Gast.",
+      "meaning": "Gastfreundschaft ist heilig, jeder Gast wird aufgenommen und geehrt.",
+      "note": "Ein bekannter Spruch aus dem Kanun, dem alten Gewohnheitsrecht."
+    },
+    {
+      "id": "tradition-p02",
+      "gj": "Çdo vend e ka adetin e vet.",
+      "st": "Çdo vend ka zakonin e vet.",
+      "to": "Çdo vend ka zakonin e vet.",
+      "literal": "Jeder Ort hat seinen eigenen Brauch.",
+      "meaning": "Bräuche sind überall anders, und man respektiert die des Ortes, an dem man ist.",
+      "german": "Andere Länder, andere Sitten."
+    }
+  ]
+}
