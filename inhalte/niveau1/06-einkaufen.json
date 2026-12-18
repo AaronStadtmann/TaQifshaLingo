@@ -1,0 +1,942 @@
+{
+  "id": "einkaufen",
+  "level": 1,
+  "order": 6,
+  "title": "Einkaufen",
+  "titleSq": "Pazari",
+  "description": "Du lernst, auf dem Markt und im Laden nach Preisen zu fragen, Mengen zu bestellen, mit Euro oder Lek zu zahlen und freundlich zu handeln.",
+  "icon": "shopping-basket",
+  "words": [
+    {
+      "id": "einkaufen-001",
+      "de": "der Markt",
+      "gj": "pazar",
+      "st": "treg",
+      "to": "pazar",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Am Samstag gehe ich auf den Markt.",
+        "gj": "T'shtunën shkoj n'pazar.",
+        "st": "Të shtunën shkoj në treg.",
+        "to": "Të shtunën vete në pazar."
+      },
+      "coach": "Im Kosovo heißt der Markt fast immer „pazar“, ein Wort aus dem Türkischen. In Zeitungen und im Standard liest du „treg“, im Süden Albaniens hörst du beides.",
+      "register": "neutral",
+      "alt": { "st": ["pazar"], "to": ["treg"] }
+    },
+    {
+      "id": "einkaufen-002",
+      "de": "der Laden",
+      "gj": "dyqan",
+      "st": "dyqan",
+      "to": "dyqan",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ist der Laden heute offen?",
+        "gj": "A osht dyqani i hapun sot?",
+        "st": "A është dyqani i hapur sot?",
+        "to": "Është i hapur dyqani sot?"
+      },
+      "coach": "„Dyqan“ ist jeder kleine Laden, vom Bäcker bis zum Handyshop. In der Çarshia von Gjakova reiht sich ein Laden an den nächsten.",
+      "pron": "y wie ü, q wie ein weiches tj, im Kosovo fast wie tsch: „dü-TJAN“.",
+      "register": "neutral"
+    },
+    {
+      "id": "einkaufen-003",
+      "de": "kaufen",
+      "gj": "me ble",
+      "st": "të blesh",
+      "to": "të blesh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich will Brot und Käse kaufen.",
+        "gj": "Du me ble buk edhe djath.",
+        "st": "Dua të blej bukë dhe djathë.",
+        "to": "Dua të blej bukë dhe djathë."
+      },
+      "coach": "Ein kurzes, leichtes Verb: Ich kaufe heißt überall „blej“, ich kaufte „bleva“. In Gjakova setzt du einfach „me“ davor: me ble.",
+      "register": "neutral"
+    },
+    {
+      "id": "einkaufen-004",
+      "de": "verkaufen",
+      "gj": "me shit",
+      "st": "të shesësh",
+      "to": "të shesësh",
+      "pos": "verb",
+      "example": {
+        "de": "Er verkauft Obst auf dem Markt.",
+        "gj": "Ai shet pemë n'pazar.",
+        "st": "Ai shet fruta në treg.",
+        "to": "Ai shet fruta në pazar."
+      },
+      "coach": "Ich verkaufe heißt „shes“, er verkauft „shet“. Der Verkäufer ist der „shitës“, die Verkäuferin die „shitëse“.",
+      "register": "neutral",
+      "alt": { "gj": ["me shitë", "me shitun"] }
+    },
+    {
+      "id": "einkaufen-005",
+      "de": "zahlen",
+      "gj": "me pague",
+      "st": "të paguash",
+      "to": "të paguash",
+      "pos": "verb",
+      "example": {
+        "de": "Ich will mit Karte zahlen.",
+        "gj": "Du me pague me kartelë.",
+        "st": "Dua të paguaj me kartë.",
+        "to": "Dua të paguaj me kartë."
+      },
+      "coach": "Die Bankkarte heißt im Kosovo oft „kartelë“, in Albanien „kartë“. Im Café mit Freunden streitet man gern freundlich darum, wer zahlen darf.",
+      "register": "neutral",
+      "alt": { "gj": ["me pagu", "me paguar"] }
+    },
+    {
+      "id": "einkaufen-006",
+      "de": "der Preis",
+      "gj": "çmim",
+      "st": "çmim",
+      "to": "çmim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Preis ist hier sehr gut.",
+        "gj": "Çmimi qitu osht shum i mir.",
+        "st": "Çmimi këtu është shumë i mirë.",
+        "to": "Çmimi këtu është shumë i mirë."
+      },
+      "coach": "„Çmimi“ ist der Preis. Auf den Preisschildern im Kosovo steht er in Euro, in Albanien in Lek.",
+      "pron": "ç wie tsch in „Tschüss“: „tschmim“.",
+      "register": "neutral"
+    },
+    {
+      "id": "einkaufen-007",
+      "de": "billig",
+      "gj": "i lir",
+      "st": "i lirë",
+      "to": "i lirë",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Im Sommer ist das Obst billig.",
+        "gj": "N'verë pemët jan t'lira.",
+        "st": "Në verë frutat janë të lira.",
+        "to": "Në verë frutat janë të lira."
+      },
+      "coach": "„I lirë“ heißt billig und auch frei. Ein billiger Preis ist „çmim i lirë“, ein freier Tag „ditë e lirë“. Bei Frauen und im Plural: e lirë, të lira.",
+      "register": "neutral",
+      "alt": { "gj": ["i lirë", "lir"] }
+    },
+    {
+      "id": "einkaufen-008",
+      "de": "teuer",
+      "gj": "i shtrejt",
+      "st": "i shtrenjtë",
+      "to": "i shtrenjtë",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Das Handy ist sehr teuer.",
+        "gj": "Telefoni osht shum i shtrejt.",
+        "st": "Telefoni është shumë i shtrenjtë.",
+        "to": "Telefoni është shumë i shtrenjtë."
+      },
+      "coach": "„Shum shtrejt!“ hörst du auf jedem Markt im Kosovo, meist mit einem Grinsen. „Shum“ heißt dabei auch „zu“: zu teuer.",
+      "pron": "Im Standard steht nj wie in „Cognac“: „SCHTREN-jt“. In Gjakova fällt das n weg: „schtrejt“.",
+      "register": "neutral",
+      "alt": { "gj": ["i shtrenjtë", "i shtrejtë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "einkaufen-009",
+      "de": "das Geld",
+      "gj": "pare",
+      "st": "para",
+      "to": "para",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich habe kein Geld dabei.",
+        "gj": "S'kam pare me vete.",
+        "st": "Nuk kam para me vete.",
+        "to": "S'kam para me vete."
+      },
+      "coach": "„Pare“ ist typisch Kosovo, im Standard heißt es „para“. Beide stehen im Plural: „paret“ in Gjakova, „paratë“ im Standard, das Geld.",
+      "register": "neutral",
+      "alt": { "gj": ["para"], "st": ["të holla"] }
+    },
+    {
+      "id": "einkaufen-010",
+      "de": "der Euro",
+      "gj": "euro",
+      "st": "euro",
+      "to": "euro",
+      "pos": "nomen",
+      "example": {
+        "de": "Ein Kaffee kostet einen Euro.",
+        "gj": "Ni kafe kushton ni euro.",
+        "st": "Një kafe kushton një euro.",
+        "to": "Një kafe bën një euro."
+      },
+      "coach": "Im Kosovo zahlst du mit Euro, genau wie in Deutschland. Die Mehrzahl bleibt gleich: ni euro, dy euro, dhjet euro.",
+      "register": "neutral"
+    },
+    {
+      "id": "einkaufen-011",
+      "de": "der Lek (Geld in Albanien)",
+      "gj": "lek",
+      "st": "lek",
+      "to": "lek",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Das Brot kostet achtzig Lek.",
+        "gj": "Buka kushton tetëdhjet lekë.",
+        "st": "Buka kushton tetëdhjetë lekë.",
+        "to": "Buka bën tetëdhjetë lekë."
+      },
+      "coach": "Der Lek ist das Geld in Albanien, Mehrzahl „lekë“. Viele rechnen dort noch in alten Lek: Sagt jemand „tausend“, meint er oft hundert neue Lek.",
+      "register": "neutral",
+      "alt": { "gj": ["lekë"], "st": ["lekë"], "to": ["lekë"] }
+    },
+    {
+      "id": "einkaufen-012",
+      "de": "das Wechselgeld",
+      "gj": "kusur",
+      "st": "kusur",
+      "to": "kusur",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Vergiss dein Wechselgeld nicht!",
+        "gj": "Mos e harro kusurin!",
+        "st": "Mos e harro kusurin!",
+        "to": "Mos e harro kusurin!"
+      },
+      "coach": "„Kusur“ kommt aus dem Türkischen und ist im Kosovo und in Albanien Alltag. Willst du Trinkgeld geben, sagst du einfach „Mbaje kusurin!“.",
+      "register": "neutral"
+    },
+    {
+      "id": "einkaufen-013",
+      "de": "die Kasse",
+      "gj": "kasë",
+      "st": "arkë",
+      "to": "arkë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Entschuldigung, wo ist hier die Kasse?",
+        "gj": "M'falni, ku osht kasa qitu?",
+        "st": "Më falni, ku është arka këtu?",
+        "to": "Më falni, ku është arka këtu?"
+      },
+      "coach": "Im Supermarkt im Kosovo hörst du oft „kasa“, im Standard und in Albanien heißt sie „arka“. Verstanden wird beides.",
+      "register": "neutral",
+      "alt": { "gj": ["arkë", "kasa", "kas"], "st": ["kasë"], "to": ["kasë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "einkaufen-014",
+      "de": "das Kilo",
+      "gj": "kilo",
+      "st": "kilogram",
+      "to": "kile",
+      "pos": "nomen",
+      "example": {
+        "de": "Ein Kilo Tomaten, bitte.",
+        "gj": "Ni kilo domate, ju lutem.",
+        "st": "Një kilogram domate, ju lutem.",
+        "to": "Një kile domate, ju lutem."
+      },
+      "coach": "Im Kosovo sagst du „kilo“ wie im Deutschen. Im Süden Albaniens hörst du „kile“, auf dem Etikett steht einfach „kg“.",
+      "register": "neutral",
+      "alt": { "st": ["kilo", "kile"], "to": ["kilo", "kilogram"] }
+    },
+    {
+      "id": "einkaufen-015",
+      "de": "ein halbes Kilo",
+      "gj": "gjysë kilo",
+      "st": "gjysmë kilogrami",
+      "to": "gjysmë kile",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ein halbes Kilo weißen Käse, bitte.",
+        "gj": "Gjysë kilo djath t'bardhë, ju lutem.",
+        "st": "Gjysmë kilogrami djathë të bardhë, ju lutem.",
+        "to": "Gjysmë kile djathë të bardhë, ju lutem."
+      },
+      "coach": "„Gjysmë“ heißt halb, in Gjakova hörst du oft „gjysë“. Die Ware kommt direkt dahinter, ganz ohne „von“.",
+      "pron": "gj wie ein weiches dj, im Kosovo fast wie dsch; y wie ü: „DSCHÜ-se“.",
+      "register": "neutral",
+      "alt": { "gj": ["gjysmë kilo", "gjys kilo"], "st": ["gjysmë kilogram", "gjysmë kilo"], "to": ["gjysmë kilo"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "einkaufen-016",
+      "de": "das Stück",
+      "gj": "copë",
+      "st": "copë",
+      "to": "copë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Was kostet ein Stück?",
+        "gj": "Sa kushton ni copë?",
+        "st": "Sa kushton një copë?",
+        "to": "Sa bën një copë?"
+      },
+      "coach": "Mit „copë“ zählst du alles, was man nicht wiegt: dy copë byrek, tri copë sapun. Nach der Zahl bleibt es einfach „copë“.",
+      "pron": "c wie z in „Zeit“: „TSO-pe“.",
+      "register": "neutral",
+      "alt": { "gj": ["cop"] }
+    },
+    {
+      "id": "einkaufen-017",
+      "de": "die Tüte",
+      "gj": "qese",
+      "st": "qese",
+      "to": "qese",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Brauchst du eine Tüte?",
+        "gj": "A t'duhet ni qese?",
+        "st": "A të duhet një qese?",
+        "to": "Të duhet një qese?"
+      },
+      "coach": "Auf dem Markt packt dir der Verkäufer alles sofort in eine „qese“. Die Mehrzahl bleibt gleich: dy qese.",
+      "pron": "q wie ein weiches tj, im Kosovo fast wie tsch: „TJE-se“.",
+      "register": "neutral"
+    },
+    {
+      "id": "einkaufen-018",
+      "de": "die Größe (Nummer)",
+      "gj": "numër",
+      "st": "numër",
+      "to": "numër",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Hast du das eine Nummer größer?",
+        "gj": "A e ke ni numër ma t'madh?",
+        "st": "A e keni një numër më të madh?",
+        "to": "E keni një numër më të madh?"
+      },
+      "coach": "Bei Schuhen und Kleidung fragt man im Kosovo nach der „Nummer“. In Albanien hörst du für Kleidergrößen auch „masë“.",
+      "register": "neutral",
+      "alt": { "gj": ["numri"], "st": ["masë", "madhësi"], "to": ["masë"] }
+    },
+    {
+      "id": "einkaufen-019",
+      "de": "die Farbe",
+      "gj": "ngjyrë",
+      "st": "ngjyrë",
+      "to": "ngjyrë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Hast du das auch in einer anderen Farbe?",
+        "gj": "A e ke edhe n'ngjyrë tjetër?",
+        "st": "A e keni edhe në ngjyrë tjetër?",
+        "to": "E keni edhe në ngjyrë tjetër?"
+      },
+      "coach": "Drei Farben für den Anfang: i zi (schwarz), i bardhë (weiß), i kuq (rot). Das Wort sieht schwer aus, sprich es einfach „ndjü-re“.",
+      "pron": "ngj wie „ndj“, y wie ü: „NDJÜ-re“.",
+      "register": "neutral",
+      "alt": { "gj": ["ngjyr"] }
+    },
+    {
+      "id": "einkaufen-020",
+      "de": "anprobieren",
+      "gj": "me provue",
+      "st": "të provosh",
+      "to": "të provosh",
+      "pos": "verb",
+      "example": {
+        "de": "Darf ich das Hemd anprobieren?",
+        "gj": "A muj me e provue këmishën?",
+        "st": "A mund ta provoj këmishën?",
+        "to": "Mund ta provoj këmishën?"
+      },
+      "coach": "„Me provue“ heißt anprobieren, probieren und versuchen. „A muj?“ (Kann ich? Darf ich?) ist typisch Kosovo, im Standard sagst du „A mund?“.",
+      "register": "neutral",
+      "alt": { "gj": ["me provu", "me provuar"] }
+    },
+    {
+      "id": "einkaufen-021",
+      "de": "frisch",
+      "gj": "i freskët",
+      "st": "i freskët",
+      "to": "i freskët",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Sind die Tomaten frisch?",
+        "gj": "A jan domatet t'freskëta?",
+        "st": "A janë domatet të freskëta?",
+        "to": "Janë të freskëta domatet?"
+      },
+      "coach": "Diese Frage gehört auf dem Markt einfach dazu. Die Antwort ist natürlich immer: „Po, bash t'sotme!“ (Ja, ganz frisch von heute!)",
+      "register": "neutral"
+    },
+    {
+      "id": "einkaufen-022",
+      "de": "der Apfel",
+      "gj": "mollë",
+      "st": "mollë",
+      "to": "mollë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Diese Äpfel sind sehr süß.",
+        "gj": "Këto mollë jan shum t'ambla.",
+        "st": "Këto mollë janë shumë të ëmbla.",
+        "to": "Këto mollë janë shumë të ëmbla."
+      },
+      "coach": "Die Mehrzahl bleibt gleich: ni mollë, dy mollë. Erst mit Artikel ändert sich etwas: mollët, die Äpfel.",
+      "pron": "ll ist ein dunkles l wie im englischen „well“: „MOLL-le“.",
+      "register": "neutral",
+      "alt": { "gj": ["moll"] }
+    },
+    {
+      "id": "einkaufen-023",
+      "de": "die Weintrauben",
+      "gj": "rrush",
+      "st": "rrush",
+      "to": "rrush",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Im September sind die Trauben süß.",
+        "gj": "N'shtator rrushi osht i ambël.",
+        "st": "Në shtator rrushi është i ëmbël.",
+        "to": "Në shtator rrushi është i ëmbël."
+      },
+      "coach": "„Rrush“ steht in der Einzahl und meint trotzdem die ganzen Trauben, so wie „Obst“ im Deutschen.",
+      "pron": "rr ist ein stark gerolltes r: „rrusch“.",
+      "register": "neutral"
+    },
+    {
+      "id": "einkaufen-024",
+      "de": "zwanzig",
+      "gj": "njizet",
+      "st": "njëzet",
+      "to": "njëzet",
+      "pos": "zahl",
+      "example": {
+        "de": "Die Schuhe kosten zwanzig Euro.",
+        "gj": "Këpucët kushtojn njizet euro.",
+        "st": "Këpucët kushtojnë njëzet euro.",
+        "to": "Këpucët bëjnë njëzet euro."
+      },
+      "coach": "Zwanzig ist eine Ausnahme ohne „-dhjetë“, genau wie vierzig (dyzet). In Gjakova hörst du „nji“ wie in „nji“ für eins.",
+      "register": "neutral",
+      "alt": { "gj": ["njëzet", "nizet"] }
+    },
+    {
+      "id": "einkaufen-025",
+      "de": "hundert",
+      "gj": "njiqind",
+      "st": "njëqind",
+      "to": "njëqind",
+      "pos": "zahl",
+      "example": {
+        "de": "Ich habe nur hundert Euro dabei.",
+        "gj": "Kam veç njiqind euro me vete.",
+        "st": "Kam vetëm njëqind euro me vete.",
+        "to": "Kam vetëm njëqind euro me vete."
+      },
+      "coach": "Hunderter baust du einfach: dyqind (200), treqind (300), pesqind (500). „Veç“ heißt im Kosovo „nur“.",
+      "pron": "q wie ein weiches tj: „nji-TJIND“.",
+      "register": "neutral",
+      "alt": { "gj": ["njëqind", "niqind"] }
+    },
+    {
+      "id": "einkaufen-026",
+      "de": "tausend",
+      "gj": "ni mijë",
+      "st": "një mijë",
+      "to": "një mijë",
+      "pos": "zahl",
+      "example": {
+        "de": "Das Auto kostet fünftausend Euro.",
+        "gj": "Vetura kushton pes mijë euro.",
+        "st": "Makina kushton pesë mijë euro.",
+        "to": "Makina bën pesë mijë euro."
+      },
+      "coach": "„Mijë“ bleibt gleich: dy mijë, pes mijë. Und pass auf: Das Auto heißt im Kosovo „veturë“, in Albanien „makinë“.",
+      "register": "neutral",
+      "alt": { "gj": ["një mijë", "nji mijë", "ni mij"] }
+    },
+    {
+      "id": "einkaufen-027",
+      "de": "Was kostet das?",
+      "gj": "Sa kushton?",
+      "st": "Sa kushton?",
+      "to": "Sa bën?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Was kostet ein Kilo Äpfel?",
+        "gj": "Sa kushton ni kilo mollë?",
+        "st": "Sa kushton një kilogram mollë?",
+        "to": "Sa bën një kile mollë?"
+      },
+      "coach": "Die wichtigste Frage auf dem Pazar. In Gjakova hörst du auch „Sa bon?“, im Süden Albaniens fast nur „Sa bën?“, wörtlich „Wie viel macht es?“.",
+      "register": "neutral",
+      "alt": { "gj": ["Sa bon?", "Sa kushton kjo?"], "to": ["Sa kushton?"] }
+    },
+    {
+      "id": "einkaufen-028",
+      "de": "Wie viel macht das zusammen?",
+      "gj": "Sa bon krejt?",
+      "st": "Sa bën gjithsej?",
+      "to": "Sa bën gjithsej?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Danke, wie viel macht das alles zusammen?",
+        "gj": "Falemnderit, sa bon krejt bashkë?",
+        "st": "Faleminderit, sa bën gjithsej?",
+        "to": "Rrofsh, sa bën gjithsej?"
+      },
+      "coach": "„Krejt“ heißt im Kosovo „alles, ganz“. Damit bittest du am Ende des Einkaufs: Rechne bitte alles zusammen.",
+      "register": "neutral",
+      "alt": { "gj": ["Sa bojn krejt?", "Sa bon krejt bashkë?"], "st": ["Sa bëjnë gjithsej?"], "to": ["Sa bëjnë gjithsej?"] }
+    },
+    {
+      "id": "einkaufen-029",
+      "de": "Lass mir etwas nach!",
+      "gj": "Ma lsho pak!",
+      "st": "Ma ul pak çmimin!",
+      "to": "Ma lësho pak!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Das ist viel, lass mir etwas nach!",
+        "gj": "Osht shum, ma lsho pak!",
+        "st": "Është shumë, ma ul pak çmimin!",
+        "to": "Është shumë, mor, ma lësho pak!"
+      },
+      "coach": "Auf dem Markt darfst du so freundlich handeln, im Supermarkt lieber nicht. Mit einem Lächeln und „baca“ oder „teta“ dazu klappt es viel öfter.",
+      "register": "locker",
+      "alt": { "gj": ["Ma lësho pak!", "Lshoma pak!"], "st": ["Ma lësho pak!"], "to": ["Ma ul pak çmimin!"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "einkaufen-030",
+      "de": "Stimmt so! (Behalte das Wechselgeld.)",
+      "gj": "Mbaje kusurin!",
+      "st": "Mbaje kusurin!",
+      "to": "Mbaje kusurin!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Hier sind fünf Euro, stimmt so.",
+        "gj": "Ja pes euro, mbaje kusurin.",
+        "st": "Ja pesë euro, mbaje kusurin.",
+        "to": "Ja pesë euro, mbaje kusurin."
+      },
+      "coach": "So gibst du Trinkgeld, im Café, im Taxi oder auf dem Markt. Wörtlich heißt es: „Behalte das Wechselgeld!“",
+      "register": "locker"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "einkaufen-s01",
+      "de": "Ich möchte ein Kilo Äpfel, bitte.",
+      "gj": "Du ni kilo mollë, ju lutem.",
+      "st": "Dua një kilogram mollë, ju lutem.",
+      "to": "Dua një kile mollë, ju lutem.",
+      "note": "Mengenangabe ohne „von“: ni kilo mollë, wörtlich „ein Kilo Äpfel“."
+    },
+    {
+      "id": "einkaufen-s02",
+      "de": "Was kostet ein halbes Kilo Käse?",
+      "gj": "Sa kushton gjysë kilo djath?",
+      "st": "Sa kushton gjysmë kilogrami djathë?",
+      "to": "Sa bën gjysmë kile djathë?",
+      "note": "Im Süden fragt man gern „Sa bën?“, im Kosovo und im Standard „Sa kushton?“."
+    },
+    {
+      "id": "einkaufen-s03",
+      "de": "Die Tomaten sind heute sehr billig.",
+      "gj": "Domatet jan shum t'lira sot.",
+      "st": "Domatet janë shumë të lira sot.",
+      "to": "Domatet janë shumë të lira sot.",
+      "note": "Plural feminin: të lira. In Gjakova „jan“ statt „janë“."
+    },
+    {
+      "id": "einkaufen-s04",
+      "de": "Das Hemd ist mir zu teuer.",
+      "gj": "Këmisha m'duket shum e shtrejt.",
+      "st": "Këmisha më duket shumë e shtrenjtë.",
+      "to": "Këmisha më duket shumë e shtrenjtë.",
+      "note": "Wörtlich „Das Hemd scheint mir sehr teuer.“ Feminin: e shtrejt / e shtrenjtë."
+    },
+    {
+      "id": "einkaufen-s05",
+      "de": "Darf ich die Jacke anprobieren?",
+      "gj": "A muj me e provue xhaketën?",
+      "st": "A mund ta provoj xhaketën?",
+      "to": "Mund ta provoj xhaketën?",
+      "note": "Gjakova: a muj me e provue (Infinitiv mit me). Standard: a mund ta provoj (ta = të + e)."
+    },
+    {
+      "id": "einkaufen-s06",
+      "de": "Kann ich mit Karte zahlen?",
+      "gj": "A muj me pague me kartelë?",
+      "st": "A mund të paguaj me kartë?",
+      "to": "Mund të paguaj me kartë?",
+      "note": "Im Kosovo heißt die Bankkarte oft „kartelë“, in Albanien „kartë“."
+    },
+    {
+      "id": "einkaufen-s07",
+      "de": "Ich habe kein Geld dabei.",
+      "gj": "S'kam pare me vete.",
+      "st": "Nuk kam para me vete.",
+      "to": "S'kam para me vete.",
+      "note": "pare (Kosovo) = para (Standard). „Me vete“ heißt „bei mir, dabei“."
+    },
+    {
+      "id": "einkaufen-s08",
+      "de": "Morgen werde ich ein Geschenk kaufen.",
+      "gj": "Nesër kam me ble ni dhuratë.",
+      "st": "Nesër do të blej një dhuratë.",
+      "to": "Nesër do blej një dhuratë.",
+      "note": "Zukunft: kam me ble (Gjakova), do të blej (Standard), do blej (Süden)."
+    },
+    {
+      "id": "einkaufen-s09",
+      "de": "Hast du das auch in einer anderen Farbe?",
+      "gj": "A e ke këtë edhe n'ngjyrë tjetër?",
+      "st": "A e ke këtë edhe në ngjyrë tjetër?",
+      "to": "E ke këtë edhe në ngjyrë tjetër?",
+      "note": "„E“ vor dem Verb kündigt das Objekt „këtë“ (das hier) an."
+    },
+    {
+      "id": "einkaufen-s10",
+      "de": "Im Kosovo zahlt man mit Euro.",
+      "gj": "N'Kosovë paguhet me euro.",
+      "st": "Në Kosovë paguhet me euro.",
+      "to": "Në Kosovë paguhet me euro.",
+      "note": "„Paguhet“ heißt „man zahlt“, wörtlich „es wird gezahlt“."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "einkaufen-c01",
+      "de": "Das kostet zwanzig Euro.",
+      "gj": { "text": "Kjo kushton ___ euro.", "answer": "njizet", "distractors": ["dyzet", "dymbëdhjet"] },
+      "st": { "text": "Kjo kushton ___ euro.", "answer": "njëzet", "distractors": ["dyzet", "njizet"] },
+      "to": { "text": "Kjo bën ___ euro.", "answer": "njëzet", "distractors": ["dyzet", "dymbëdhjetë"] },
+      "explanation": "Zwanzig heißt in Gjakova „njizet“, im Standard und im Süden „njëzet“. „Dyzet“ ist vierzig, „dymbëdhjetë“ zwölf."
+    },
+    {
+      "id": "einkaufen-c02",
+      "de": "Was kostet ein Kilo Äpfel?",
+      "gj": { "text": "Sa ___ ni kilo mollë?", "answer": "kushton", "distractors": ["kushtojn", "kushtoj"] },
+      "st": { "text": "Sa ___ një kilogram mollë?", "answer": "kushton", "distractors": ["kushtojnë", "kushtoj"] },
+      "to": { "text": "Sa ___ një kile mollë?", "answer": "kushton", "distractors": ["kushtojnë", "kushtoj"] },
+      "explanation": "Richtig ist „kushton“, weil „ein Kilo“ Einzahl ist. Für mehrere Dinge sagst du „Sa kushtojnë mollët?“ (Was kosten die Äpfel?)."
+    },
+    {
+      "id": "einkaufen-c03",
+      "de": "Auf dem Markt gibt es viele Läden.",
+      "gj": { "text": "N'pazar ka shum ___.", "answer": "dyqane", "distractors": ["dyqan", "dyqani"] },
+      "st": { "text": "Në treg ka shumë ___.", "answer": "dyqane", "distractors": ["dyqan", "dyqani"] },
+      "to": { "text": "Në pazar ka shumë ___.", "answer": "dyqane", "distractors": ["dyqan", "dyqani"] },
+      "explanation": "Viele maskuline Wörter bilden den Plural mit -e: dyqan → dyqane. „Dyqani“ ist dagegen „der Laden“ in der Einzahl."
+    },
+    {
+      "id": "einkaufen-c04",
+      "de": "Ich brauche zwei Hemden.",
+      "gj": { "text": "M'duhen dy ___.", "answer": "këmisha", "distractors": ["këmishë", "këmishën"] },
+      "st": { "text": "Më duhen dy ___.", "answer": "këmisha", "distractors": ["këmishë", "këmishën"] },
+      "to": { "text": "Më duhen dy ___.", "answer": "këmisha", "distractors": ["këmishë", "këmishën"] },
+      "explanation": "Feminine Wörter auf -ë bilden den Plural oft mit -a: këmishë → këmisha. „Këmishën“ wäre „das Hemd“ als Objekt."
+    },
+    {
+      "id": "einkaufen-c05",
+      "de": "Morgen werde ich Schuhe kaufen.",
+      "gj": { "text": "Nesër kam ___ ble këpucë.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Nesër ___ të blej këpucë.", "answer": "do", "distractors": ["kam", "me"] },
+      "to": { "text": "Nesër ___ blej këpucë.", "answer": "do", "distractors": ["kam", "me"] },
+      "explanation": "Die Zukunft bildet man in Gjakova mit „kam me“ + Infinitiv, im Standard mit „do të“ + Verb, im Süden oft nur mit „do“."
+    },
+    {
+      "id": "einkaufen-c06",
+      "de": "Darf ich es anprobieren?",
+      "gj": { "text": "A muj me e ___?", "answer": "provue", "distractors": ["provoj", "provosh"] },
+      "st": { "text": "A mund ta ___?", "answer": "provoj", "distractors": ["provue", "provosh"] },
+      "to": { "text": "Mund ta ___?", "answer": "provoj", "distractors": ["provue", "provojë"] },
+      "explanation": "Nach „me“ steht in Gjakova das kurze Partizip „provue“. Im Standard folgt auf „ta“ die Verbform der Person: ich → provoj."
+    },
+    {
+      "id": "einkaufen-c07",
+      "de": "Behalte das Wechselgeld!",
+      "gj": { "text": "Mbaje ___!", "answer": "kusurin", "distractors": ["kusuri", "kusur"] },
+      "st": { "text": "Mbaje ___!", "answer": "kusurin", "distractors": ["kusuri", "kusur"] },
+      "to": { "text": "Mbaje ___!", "answer": "kusurin", "distractors": ["kusuri", "kusur"] },
+      "explanation": "Das Wechselgeld ist hier bestimmtes Objekt, darum -in: kusuri → kusurin. „Mbaje“ enthält schon das kleine „e“ für „es“."
+    },
+    {
+      "id": "einkaufen-c08",
+      "de": "Ich habe kein Geld dabei.",
+      "gj": { "text": "S'kam ___ me vete.", "answer": "pare", "distractors": ["pazar", "çmim"] },
+      "st": { "text": "Nuk kam ___ me vete.", "answer": "para", "distractors": ["pare", "treg"] },
+      "to": { "text": "S'kam ___ me vete.", "answer": "para", "distractors": ["pare", "pazar"] },
+      "explanation": "Geld heißt im Kosovo „pare“, im Standard und im Süden „para“. Beide Wörter stehen immer im Plural."
+    },
+    {
+      "id": "einkaufen-c09",
+      "de": "Hast du das eine Nummer größer?",
+      "gj": { "text": "A e ke ni numër ___ t'madh?", "answer": "ma", "distractors": ["më", "shum"] },
+      "st": { "text": "A e keni një numër ___ të madh?", "answer": "më", "distractors": ["ma", "shumë"] },
+      "to": { "text": "E keni një numër ___ të madh?", "answer": "më", "distractors": ["ma", "shumë"] },
+      "explanation": "Den Komparativ (größer, billiger) bildest du in Gjakova mit „ma“, im Standard und im Süden mit „më“."
+    },
+    {
+      "id": "einkaufen-c10",
+      "de": "In Albanien zahlt man mit Lek.",
+      "gj": { "text": "N'Shqipni paguhet me ___.", "answer": "lekë", "distractors": ["euro", "dollarë"] },
+      "st": { "text": "Në Shqipëri paguhet me ___.", "answer": "lekë", "distractors": ["euro", "dollarë"] },
+      "to": { "text": "Në Shqipëri paguhet me ___.", "answer": "lekë", "distractors": ["euro", "dollarë"] },
+      "explanation": "In Albanien zahlt man mit Lek (Mehrzahl „lekë“), im Kosovo mit Euro. Achte auch auf Shqipni (Gjakova) und Shqipëri (Standard)."
+    }
+  ],
+  "dialog": {
+    "title": "Obst kaufen auf dem Pazar",
+    "setting": "Samstagmorgen auf dem Markt in Gjakova. Du willst Obst für die Familie deines Freundes kaufen, ein älterer Verkäufer winkt dich an seinen Stand.",
+    "lines": [
+      {
+        "speaker": "Shitësi",
+        "de": "Bitte schön! Was brauchst du?",
+        "gj": "Bujrum! Çka t'duhet?",
+        "st": "Urdhëro! Çfarë të duhet?",
+        "to": "Urdhëro, mor! Ç'të duhet?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Guten Tag! Sind die Äpfel frisch?",
+        "gj": "Mirëdita! A jan mollët t'freskëta?",
+        "st": "Mirëdita! A janë mollët të freskëta?",
+        "to": "Mirëdita! Janë të freskëta mollët?"
+      },
+      {
+        "speaker": "Shitësi",
+        "de": "Ganz frisch, ich habe sie heute aus dem Dorf gebracht!",
+        "gj": "Bash t'freskëta, sot i kam pru prej katundit!",
+        "st": "Shumë të freskëta, sot i kam sjellë nga fshati!",
+        "to": "Fare të freskëta, sot i kam sjellë nga fshati!"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Was kostet ein Kilo?",
+        "gj": "Sa kushton ni kilo?",
+        "st": "Sa kushton një kilogram?",
+        "to": "Sa bën një kile?"
+      },
+      {
+        "speaker": "Shitësi",
+        "de": "Einen Euro das Kilo, die Trauben zwei.",
+        "gj": "Ni euro për kilo, rrushi dy.",
+        "st": "Një euro për kilogram, rrushi dy.",
+        "to": "Një euro kilja, rrushi dy."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Okay, gib mir zwei Kilo Äpfel und ein halbes Kilo Trauben.",
+        "gj": "Ani, m'jep dy kilo mollë edhe gjysë kilo rrush.",
+        "st": "Mirë, më jep dy kilogramë mollë dhe gjysmë kilogrami rrush.",
+        "to": "Mirë, më jep dy kile mollë dhe gjysmë kile rrush."
+      },
+      {
+        "speaker": "Shitësi",
+        "de": "Sehr gut. Sonst noch etwas?",
+        "gj": "Shum mir. Edhe diçka tjetër?",
+        "st": "Shumë mirë. Diçka tjetër?",
+        "to": "Shumë mirë. Gjë tjetër?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Nein, danke. Wie viel macht das zusammen?",
+        "gj": "Jo, falemnderit. Sa bon krejt?",
+        "st": "Jo, faleminderit. Sa bën gjithsej?",
+        "to": "Jo, rrofsh. Sa bën gjithsej?"
+      },
+      {
+        "speaker": "Shitësi",
+        "de": "Drei Euro zusammen.",
+        "gj": "Tre euro krejt.",
+        "st": "Tre euro gjithsej.",
+        "to": "Tre euro gjithsej."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Lass mir ein bisschen nach, Onkel!",
+        "gj": "Ma lsho pak, baca!",
+        "st": "Ma ul pak çmimin, xhaxhi!",
+        "to": "Ma lësho pak, xhaxhi!"
+      },
+      {
+        "speaker": "Shitësi",
+        "de": "Na gut, für dich zwei Euro fünfzig. Wohl bekomm's!",
+        "gj": "Hajt, për ty dy euro e pesdhjet. Me shnet!",
+        "st": "Mirë, për ty dy euro e pesëdhjetë. Me shëndet!",
+        "to": "Hajde, për ty dy euro e pesëdhjetë. Me shëndet!"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Danke! Hier sind drei Euro, stimmt so.",
+        "gj": "Falemnderit! Ja tre euro, mbaje kusurin.",
+        "st": "Faleminderit! Ja tre euro, mbaje kusurin.",
+        "to": "Rrofsh! Ja tre euro, mbaje kusurin."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Zahlen bis 1000, Mengen und Plural",
+    "intro": "Auf dem Markt brauchst du drei Dinge: Zahlen für die Preise, Mengen wie „ni kilo“ und den Plural für alles, was du mehrfach kaufst.",
+    "sections": [
+      {
+        "heading": "Zahlen von 11 bis 1000",
+        "text": "Die Zahlen 11 bis 19 sind „Zahl auf zehn“: **një-mbë-dhjetë** heißt wörtlich „eins auf zehn“. Die Zehner enden auf **-dhjetë**, nur **njëzet** (20) und **dyzet** (40) sind eigene Wörter. Zehner und Einer verbindest du mit **e**: njëzet e pesë = 25. In Gjakova fällt das End-ë weg, und „një“ wird zu **nji**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["11", "njimbëdhjet", "njëmbëdhjetë", "njëmbëdhjetë"],
+            ["12", "dymbëdhjet", "dymbëdhjetë", "dymbëdhjetë"],
+            ["15", "pesëmbëdhjet", "pesëmbëdhjetë", "pesëmbëdhjetë"],
+            ["20", "njizet", "njëzet", "njëzet"],
+            ["25", "njizet e pes", "njëzet e pesë", "njëzet e pesë"],
+            ["30", "tridhjet", "tridhjetë", "tridhjetë"],
+            ["40", "dyzet", "dyzet", "dyzet"],
+            ["50", "pesdhjet", "pesëdhjetë", "pesëdhjetë"],
+            ["100", "njiqind", "njëqind", "njëqind"],
+            ["200", "dyqind", "dyqind", "dyqind"],
+            ["500", "pesqind", "pesëqind", "pesëqind"],
+            ["1000", "ni mijë", "një mijë", "një mijë"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Das kostet fünfundzwanzig Euro.",
+            "gj": "Kjo kushton njizet e pes euro.",
+            "st": "Kjo kushton njëzet e pesë euro.",
+            "to": "Kjo bën njëzet e pesë euro."
+          },
+          {
+            "de": "Zwei Euro fünfzig, bitte.",
+            "gj": "Dy euro e pesdhjet, ju lutem.",
+            "st": "Dy euro e pesëdhjetë, ju lutem.",
+            "to": "Dy euro e pesëdhjetë, ju lutem."
+          }
+        ],
+        "tip": "Das kleine „e“ ist dein Kleber: Es verbindet Zehner und Einer (njëzet e pesë) und Euro und Cent (dy euro e pesëdhjetë)."
+      },
+      {
+        "heading": "Mengen: ni kilo mollë",
+        "text": "Nach einer Mengenangabe folgt die Ware **direkt und ohne Artikel**, ein „von“ gibt es nicht: ni kilo mollë (ein Kilo Äpfel), ni copë byrek (ein Stück Byrek). Für „Kilo“ sagt man im Kosovo **kilo**, im Standard **kilogram**, im Süden **kile**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ein Kilo Äpfel", "ni kilo mollë", "një kilogram mollë", "një kile mollë"],
+            ["zwei Kilo Tomaten", "dy kilo domate", "dy kilogramë domate", "dy kile domate"],
+            ["ein halbes Kilo Käse", "gjysë kilo djath", "gjysmë kilogrami djathë", "gjysmë kile djathë"],
+            ["ein Stück Byrek", "ni copë byrek", "një copë byrek", "një copë byrek"],
+            ["eine Flasche Wasser", "ni shishe uj", "një shishe ujë", "një shishe ujë"],
+            ["ein Liter Milch", "ni litër qumësht", "një litër qumësht", "një litër qumësht"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Ich möchte ein Kilo Äpfel.",
+            "gj": "Du ni kilo mollë.",
+            "st": "Dua një kilogram mollë.",
+            "to": "Dua një kile mollë."
+          },
+          {
+            "de": "Gib mir eine Flasche Wasser.",
+            "gj": "M'jep ni shishe uj.",
+            "st": "Më jep një shishe ujë.",
+            "to": "Më jep një shishe ujë."
+          }
+        ],
+        "tip": "Menge + Ware, fertig. Wie im Deutschen „ein Kilo Äpfel“, nur noch einfacher."
+      },
+      {
+        "heading": "Plural regelmäßiger Nomen",
+        "text": "Viele maskuline Wörter auf Konsonant bekommen **-e**: dyqan → dyqane. Feminine Wörter auf -ë bekommen oft **-a**: këmishë → këmisha. Manche bleiben gleich: mollë, domate, qese. Mit bestimmtem Artikel hängt man **-t** oder **-et** an: mollët (die Äpfel), dyqanet (die Läden).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Laden → Läden", "dyqan → dyqane", "dyqan → dyqane", "dyqan → dyqane"],
+            ["Preis → Preise", "çmim → çmime", "çmim → çmime", "çmim → çmime"],
+            ["Hemd → Hemden", "këmishë → këmisha", "këmishë → këmisha", "këmishë → këmisha"],
+            ["Farbe → Farben", "ngjyrë → ngjyra", "ngjyrë → ngjyra", "ngjyrë → ngjyra"],
+            ["Apfel → Äpfel", "mollë → mollë", "mollë → mollë", "mollë → mollë"],
+            ["die Äpfel", "mollët", "mollët", "mollët"],
+            ["die Läden", "dyqanet", "dyqanet", "dyqanet"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Auf dem Markt gibt es viele Läden.",
+            "gj": "N'pazar ka shum dyqane.",
+            "st": "Në treg ka shumë dyqane.",
+            "to": "Në pazar ka shumë dyqane."
+          },
+          {
+            "de": "Die Äpfel sind frisch.",
+            "gj": "Mollët jan t'freskëta.",
+            "st": "Mollët janë të freskëta.",
+            "to": "Mollët janë të freskëta."
+          }
+        ],
+        "tip": "Die Pluralendungen sind in allen drei Formen gleich. Den Dialekt hörst du am Verb: jan (Gjakova), janë (Standard)."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Pazar, Euro und Lek",
+    "intro": "Einkaufen ist im Kosovo mehr als Bezahlen: Man grüßt, fragt, probiert, handelt ein bisschen und geht selten ohne ein paar Worte.",
+    "sections": [
+      {
+        "heading": "Der Basar von Gjakova",
+        "text": "Die **Çarshia e Madhe** (Großer Basar) ist einer der größten alten Basare im Balkan. Nach dem Brand von 1999 wurde sie im alten Stil wieder aufgebaut. Heute findest du dort Handwerk, Läden und viele Cafés. Obst und Gemüse kaufst du auf dem **pazar**, wo Händler und Bauern ihre Ware frisch anbieten.",
+        "tip": "Grüß beim Hineingehen mit „Mirëdita!“. Ein kurzer Gruß öffnet im Laden viele Türen."
+      },
+      {
+        "heading": "Handeln mit Gefühl",
+        "text": "Auf dem Markt und in kleinen Läden ist ein bisschen Handeln normal, im Supermarkt und in der Apotheke nicht. Wichtig ist der Ton: freundlich, mit einem Lächeln, gern mit **baca** (zu einem älteren Mann) oder **teta** (zu einer älteren Frau). Oft rundet der Verkäufer ab oder legt noch etwas dazu.",
+        "examples": [
+          {
+            "de": "Lass mir ein bisschen nach!",
+            "gj": "Ma lsho pak!",
+            "st": "Ma ul pak çmimin!",
+            "to": "Ma lësho pak!"
+          }
+        ]
+      },
+      {
+        "heading": "Euro im Kosovo, Lek in Albanien",
+        "text": "Im Kosovo zahlst du mit **Euro**, genau wie in Deutschland. In Albanien ist die Währung der **Lek** (Mehrzahl lekë). Viele Menschen in Albanien nennen Preise noch in alten Lek, die zehnmal kleiner sind: „Njëmijë lekë“ kann dann hundert neue Lek bedeuten.",
+        "tip": "Klingt ein Preis in Albanien viel zu hoch, frag einfach nach: „Lekë të reja apo të vjetra?“ (Neue oder alte Lek?)"
+      }
+    ]
+  },
+  "proverbs": [
+    {
+      "id": "einkaufen-p01",
+      "gj": "Ruaj paret e bardha për ditë t'zezë.",
+      "st": "Ruaj paranë e bardhë për ditë të zezë.",
+      "to": "Ruaj paranë e bardhë për ditë të zezë.",
+      "literal": "Bewahre das weiße Geld für den schwarzen Tag.",
+      "meaning": "Leg in guten Zeiten etwas zur Seite, damit du in schlechten Zeiten nicht ohne dastehst.",
+      "german": "Spare in der Zeit, so hast du in der Not.",
+      "note": "„Weißes Geld“ sind die ehrlich verdienten, gesparten Münzen. Großeltern geben diesen Rat gern weiter."
+    }
+  ]
+}

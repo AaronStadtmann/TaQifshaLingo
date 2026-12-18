@@ -1,0 +1,1074 @@
+{
+  "id": "wirtschaft-politik",
+  "level": 2,
+  "order": 18,
+  "title": "Wirtschaft & Politik",
+  "titleSq": "Ekonomia dhe politika",
+  "description": "Du verstehst Nachrichten über Preise, Steuern und Wahlen, kennst die Wörter für Ämter im Kosovo und in Albanien und gibst wieder, was jemand gesagt hat.",
+  "icon": "newspaper",
+  "words": [
+    {
+      "id": "wirtschaft-politik-001",
+      "de": "die Wirtschaft",
+      "gj": "ekonomi",
+      "st": "ekonomi",
+      "to": "ekonomi",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Wirtschaft des Landes wächst langsam.",
+        "gj": "Ekonomia e vendit po rritet ngadal.",
+        "st": "Ekonomia e vendit po rritet ngadalë.",
+        "to": "Ekonomia e vendit po rritet ngadalë."
+      },
+      "coach": "„Ekonomia“ hörst du jeden Abend in den Nachrichten. Im Alltag heißt „me bo ekonomi“ einfach sparen, das sagt deine Oma garantiert.",
+      "pron": "Betonung auf der letzten Silbe: e-ko-no-MI.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-002",
+      "de": "die Politik",
+      "gj": "politikë",
+      "st": "politikë",
+      "to": "politikë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Im Café reden alle über Politik.",
+        "gj": "N'kafene krejt flasin për politikë.",
+        "st": "Në kafene të gjithë flasin për politikë.",
+        "to": "Në kafene të gjithë flasin për politikë."
+      },
+      "coach": "Politik ist im Kosovo Café-Thema Nummer eins, gleich nach Fußball. Wird es zu hitzig, sagt jemand freundlich: „Hajt, lene politikën.“",
+      "register": "neutral",
+      "alt": { "gj": ["politik"] }
+    },
+    {
+      "id": "wirtschaft-politik-003",
+      "de": "die Regierung",
+      "gj": "qeveri",
+      "st": "qeveri",
+      "to": "qeveri",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Regierung hat ein neues Gesetz vorgeschlagen.",
+        "gj": "Qeveria ka propozue ni ligj t'ri.",
+        "st": "Qeveria ka propozuar një ligj të ri.",
+        "to": "Qeveria ka propozuar një ligj të ri."
+      },
+      "coach": "Mit Artikel heißt es „qeveria“. Der Chef der Regierung ist der „kryeministri“, wörtlich Hauptminister.",
+      "pron": "q wie weiches tj, im Kosovo fast wie tsch: tje-ve-RI.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-004",
+      "de": "das Parlament",
+      "gj": "kuvend",
+      "st": "kuvend",
+      "to": "kuvend",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Heute Abend zeigen sie die Sitzung des Parlaments im Fernsehen.",
+        "gj": "Sonte e japin seancën e Kuvendit n'televizor.",
+        "st": "Sonte e japin seancën e Kuvendit në televizor.",
+        "to": "Sonte e japin seancën e Kuvendit në televizor."
+      },
+      "coach": "Offiziell heißt das Parlament im Kosovo und in Albanien „Kuvendi“, ursprünglich einfach Versammlung. Im Alltag sagen viele auch „parlamenti“.",
+      "register": "neutral",
+      "alt": { "gj": ["parlament"], "st": ["parlament"], "to": ["parlament"] }
+    },
+    {
+      "id": "wirtschaft-politik-005",
+      "de": "der Minister",
+      "gj": "ministër",
+      "st": "ministër",
+      "to": "ministër",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Minister hat heute eine Pressekonferenz gegeben.",
+        "gj": "Ministri sot ka mbajt ni konferencë për media.",
+        "st": "Ministri sot ka mbajtur një konferencë për shtyp.",
+        "to": "Ministri sot mbajti një konferencë për shtyp."
+      },
+      "coach": "Die Ministerin heißt „ministrja“. Im Kosovo sagt man „konferencë për media“, in Albanien eher „konferencë për shtyp“, beides heißt Pressekonferenz.",
+      "pron": "Betonung auf NIS, das ë am Ende ist fast stumm: mi-NIS-tër.",
+      "register": "formell"
+    },
+    {
+      "id": "wirtschaft-politik-006",
+      "de": "der Präsident",
+      "gj": "president",
+      "st": "president",
+      "to": "president",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Präsident wird morgen Gjakova besuchen.",
+        "gj": "Presidenti nesër ka me e vizitue Gjakovën.",
+        "st": "Presidenti nesër do ta vizitojë Gjakovën.",
+        "to": "Presidenti nesër do ta vizitojë Gjakovën."
+      },
+      "coach": "Eine Präsidentin heißt „presidentja“. Bei offiziellen Anlässen hörst du „zoti President“ oder „zonja Presidente“, im Café einfach „presidenti“.",
+      "register": "formell"
+    },
+    {
+      "id": "wirtschaft-politik-007",
+      "de": "die Wahlen",
+      "gj": "zgjedhjet",
+      "st": "zgjedhjet",
+      "to": "zgjedhjet",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Wann sind die nächsten Wahlen?",
+        "gj": "Kur jan zgjedhjet e ardhshme?",
+        "st": "Kur janë zgjedhjet e ardhshme?",
+        "to": "Kur janë zgjedhjet e ardhshme?"
+      },
+      "coach": "„Me zgjedh“ heißt auswählen, die Wahlen sind „zgjedhjet“, meist im Plural. Gemeindewahlen heißen „zgjedhjet lokale“.",
+      "pron": "zgj wie s plus weiches dj, dh wie das engl. th in „this“: SDJE-dhjet.",
+      "register": "neutral",
+      "alt": { "gj": ["zgjedhje"], "st": ["zgjedhje"], "to": ["zgjedhje"] }
+    },
+    {
+      "id": "wirtschaft-politik-008",
+      "de": "wählen, abstimmen",
+      "gj": "me votue",
+      "st": "të votosh",
+      "to": "të votosh",
+      "pos": "verb",
+      "example": {
+        "de": "Gehst du am Sonntag wählen?",
+        "gj": "A po shkon me votue t'dielën?",
+        "st": "A do të shkosh të votosh të dielën?",
+        "to": "Do vesh të votosh të dielën?"
+      },
+      "coach": "„Me votue“ heißt die Stimme abgeben, die Stimme selbst ist „vota“. Die Wahl ist geheim, also fragst du höflich nicht, wen jemand gewählt hat.",
+      "register": "neutral",
+      "alt": { "gj": ["me votu"] }
+    },
+    {
+      "id": "wirtschaft-politik-009",
+      "de": "die Partei",
+      "gj": "parti",
+      "st": "parti",
+      "to": "parti",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Im Kosovo gibt es viele Parteien.",
+        "gj": "N'Kosovë ka shum parti.",
+        "st": "Në Kosovë ka shumë parti.",
+        "to": "Në Kosovë ka shumë parti."
+      },
+      "coach": "Der Plural bleibt gleich: ni parti, shum parti, mit Artikel „partitë“. Ein Mitglied heißt „anëtar i partisë“.",
+      "pron": "Betonung auf der letzten Silbe: par-TI.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-010",
+      "de": "die Opposition",
+      "gj": "opozitë",
+      "st": "opozitë",
+      "to": "opozitë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "In jeder Demokratie braucht es eine Opposition.",
+        "gj": "N'çdo demokraci duhet me pas opozitë.",
+        "st": "Në çdo demokraci duhet të ketë opozitë.",
+        "to": "Në çdo demokraci duhet të ketë opozitë."
+      },
+      "coach": "In den Nachrichten hörst du oft „pozita dhe opozita“: Die „pozita“ sind die Regierungsparteien. Eselsbrücke: Position und Opposition.",
+      "register": "neutral",
+      "alt": { "gj": ["opozit"] }
+    },
+    {
+      "id": "wirtschaft-politik-011",
+      "de": "das Gesetz",
+      "gj": "ligj",
+      "st": "ligj",
+      "to": "ligj",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Das neue Gesetz tritt im Januar in Kraft.",
+        "gj": "Ligji i ri hyn n'fuqi n'janar.",
+        "st": "Ligji i ri hyn në fuqi në janar.",
+        "to": "Ligji i ri hyn në fuqi në janar."
+      },
+      "coach": "„Hyn në fuqi“, tritt in Kraft, ist ein typischer Nachrichtensatz. Was erlaubt ist, nennt man „e ligjshme“, legal.",
+      "pron": "gj wie weiches dj, im Kosovo fast wie dsch: LIDJ.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-012",
+      "de": "die Gemeinde",
+      "gj": "komunë",
+      "st": "komunë",
+      "to": "bashki",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich muss wegen eines Dokuments zur Gemeinde.",
+        "gj": "Duhet me shku n'komunë për ni dokument.",
+        "st": "Duhet të shkoj në komunë për një dokument.",
+        "to": "Duhet të vete në bashki për një dokument."
+      },
+      "coach": "Im Kosovo heißt die Gemeinde „komuna“, in Albanien „bashkia“. Wer in Gjakova sagt „po shkoj n'komunë“, meint meistens: Papiere holen und Geduld mitbringen.",
+      "register": "neutral",
+      "alt": { "gj": ["komun"], "st": ["bashki"], "to": ["komunë"] }
+    },
+    {
+      "id": "wirtschaft-politik-013",
+      "de": "der Bürgermeister",
+      "gj": "kryetari i komunës",
+      "st": "kryetari i komunës",
+      "to": "kryetari i bashkisë",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Bürgermeister hat die neue Straße eröffnet.",
+        "gj": "Kryetari i komunës e ka hap rrugën e re.",
+        "st": "Kryetari i komunës e ka hapur rrugën e re.",
+        "to": "Kryetari i bashkisë e ka hapur rrugën e re."
+      },
+      "coach": "Wörtlich „der Vorsitzende der Gemeinde“. Im Kosovo sagt man im Alltag einfach „kryetari“, in Albanien heißt er auch kurz „kryebashkiaku“.",
+      "register": "neutral",
+      "alt": { "gj": ["kryetari"], "st": ["kryetari i bashkisë"], "to": ["kryebashkiaku"] }
+    },
+    {
+      "id": "wirtschaft-politik-014",
+      "de": "die Steuer",
+      "gj": "tatim",
+      "st": "tatim",
+      "to": "taksë",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Jeder muss Steuern zahlen.",
+        "gj": "Secili duhet me pague tatim.",
+        "st": "Secili duhet të paguajë tatim.",
+        "to": "Secili duhet të paguajë taksa."
+      },
+      "coach": "Im Kosovo sagt man „tatimi“, in Albanien im Alltag eher „taksa“. Die Mehrwertsteuer heißt in beiden Ländern TVSH, gesprochen „të-vë-shë-hë“.",
+      "register": "neutral",
+      "alt": { "st": ["taksë"], "to": ["tatim"] }
+    },
+    {
+      "id": "wirtschaft-politik-015",
+      "de": "der Preis",
+      "gj": "çmim",
+      "st": "çmim",
+      "to": "çmim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Die Preise im Supermarkt sind stark gestiegen.",
+        "gj": "Çmimet n'market jan rrit shum.",
+        "st": "Çmimet në supermarket janë rritur shumë.",
+        "to": "Çmimet në supermarket janë rritur shumë."
+      },
+      "coach": "„Çmim“ ist der Preis im Laden und auch der Preis in einem Wettbewerb. Im Chat schreiben viele Kosovaren „qmim“, weil ç und q dort fast gleich klingen.",
+      "pron": "ç wie tsch in „Tschüss“: TSCHMIM.",
+      "register": "neutral",
+      "alt": { "gj": ["qmim"] }
+    },
+    {
+      "id": "wirtschaft-politik-016",
+      "de": "die Inflation",
+      "gj": "inflacion",
+      "st": "inflacion",
+      "to": "inflacion",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Wegen der Inflation reicht das Gehalt nicht mehr.",
+        "gj": "Për shkak t'inflacionit, rroga s'po mjafton ma.",
+        "st": "Për shkak të inflacionit, paga nuk mjafton më.",
+        "to": "Për shkak të inflacionit, rroga s'mjafton më."
+      },
+      "coach": "Ein Nachrichtenwort. Im Café sagt man es einfacher: „Krejt u bo shtrejt“, alles ist teuer geworden.",
+      "pron": "c wie z in „Zeit“: in-fla-tsi-ON.",
+      "register": "formell"
+    },
+    {
+      "id": "wirtschaft-politik-017",
+      "de": "die Arbeitslosigkeit",
+      "gj": "papunësi",
+      "st": "papunësi",
+      "to": "papunësi",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Arbeitslosigkeit ist oft ein Thema in den Nachrichten.",
+        "gj": "Papunësia shpesh osht temë n'lajme.",
+        "st": "Papunësia shpesh është temë në lajme.",
+        "to": "Papunësia shpesh është temë në lajme."
+      },
+      "coach": "Gebaut aus „pa“ (ohne) und „punë“ (Arbeit). Wer arbeitslos ist, sagt im Kosovo einfach „jam pa punë“.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-018",
+      "de": "die Investition",
+      "gj": "investim",
+      "st": "investim",
+      "to": "investim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Die Gemeinde braucht neue Investitionen.",
+        "gj": "Komuna ka nevojë për investime t'reja.",
+        "st": "Komuna ka nevojë për investime të reja.",
+        "to": "Bashkia ka nevojë për investime të reja."
+      },
+      "coach": "Das Verb heißt „me investue“. Viele Familien aus der Diaspora investieren in ein Haus oder ein kleines Geschäft in der Heimat.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-019",
+      "de": "das Unternehmen, die Firma",
+      "gj": "biznes",
+      "st": "ndërmarrje",
+      "to": "firmë",
+      "pos": "nomen",
+      "example": {
+        "de": "Mein Onkel hat eine kleine Firma in Gjakova.",
+        "gj": "Daja ka ni biznes t'vogël n'Gjakovë.",
+        "st": "Daja ka një ndërmarrje të vogël në Gjakovë.",
+        "to": "Daja ka një firmë të vogël në Gjakovë."
+      },
+      "coach": "Im Kosovo ist jede Firma ein „biznes“, vom Kiosk bis zur Fabrik. Im Standard heißt es „ndërmarrje“, in Albanien im Alltag oft „firmë“ oder „kompani“.",
+      "register": "neutral",
+      "alt": { "gj": ["firmë", "ndërmarrje", "firm"], "st": ["firmë", "kompani", "biznes"], "to": ["kompani", "ndërmarrje", "biznes"] }
+    },
+    {
+      "id": "wirtschaft-politik-020",
+      "de": "der Export",
+      "gj": "eksport",
+      "st": "eksport",
+      "to": "eksport",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Export ist sehr wichtig für die Wirtschaft.",
+        "gj": "Eksporti osht shum me rëndësi për ekonominë.",
+        "st": "Eksporti është shumë i rëndësishëm për ekonominë.",
+        "to": "Eksporti është shumë i rëndësishëm për ekonominë."
+      },
+      "coach": "Das Gegenstück ist „import“. In Gjakova siehst du über vielen kleinen Läden Schilder mit „Import-Eksport“. Die Verben heißen „me eksportue“ und „me importue“.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-021",
+      "de": "die Grenze",
+      "gj": "kufi",
+      "st": "kufi",
+      "to": "kufi",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "An der Grenze haben wir zwei Stunden gewartet.",
+        "gj": "N'kufi kemi prit dy sahat.",
+        "st": "Në kufi kemi pritur dy orë.",
+        "to": "Në kufi pritëm dy orë."
+      },
+      "coach": "Im Sommer stehen die Autos der Diaspora oft lange an der Grenze. Der Zoll heißt „dogana“, der Pass „pasaporta“.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-022",
+      "de": "das Visum",
+      "gj": "vizë",
+      "st": "vizë",
+      "to": "vizë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Brauchst du ein Visum für die Schweiz?",
+        "gj": "A t'duhet vizë për Zvicër?",
+        "st": "A të duhet vizë për në Zvicër?",
+        "to": "Të duhet vizë për në Zvicër?"
+      },
+      "coach": "„Viza“ war im Kosovo lange ein großes Alltagsthema. Seit 2024 reisen Bürger des Kosovo für kurze Aufenthalte ohne Visum in den Schengen-Raum.",
+      "pron": "z wie das weiche s in „Sonne“: VI-së.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-023",
+      "de": "die Europäische Union (EU)",
+      "gj": "Bashkimi Evropian",
+      "st": "Bashkimi Evropian",
+      "to": "Bashkimi Evropian",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Deutschland ist Mitglied der Europäischen Union.",
+        "gj": "Gjermania osht anëtare e Bashkimit Evropian.",
+        "st": "Gjermania është anëtare e Bashkimit Evropian.",
+        "to": "Gjermania është anëtare e Bashkimit Evropian."
+      },
+      "coach": "Abgekürzt „BE“, gesprochen „bë-E“. Du liest auch oft „Europian“ statt „Evropian“, beide Schreibweisen sind üblich.",
+      "register": "formell",
+      "alt": { "gj": ["BE", "Bashkimi Europian"], "st": ["BE", "Bashkimi Europian"], "to": ["BE", "Bashkimi Europian"] }
+    },
+    {
+      "id": "wirtschaft-politik-024",
+      "de": "der Euro",
+      "gj": "euro",
+      "st": "euro",
+      "to": "euro",
+      "pos": "nomen",
+      "example": {
+        "de": "Im Kosovo bezahlt man mit Euro.",
+        "gj": "N'Kosovë paguhet me euro.",
+        "st": "Në Kosovë paguhet me euro.",
+        "to": "Në Kosovë paguhet me euro."
+      },
+      "coach": "Im Kosovo zahlst du mit Euro, obwohl das Land nicht in der EU ist. Der Plural bleibt gleich: ni euro, dy euro.",
+      "pron": "eu wird getrennt gesprochen, e-u: E-u-ro.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-025",
+      "de": "das Geld",
+      "gj": "pare",
+      "st": "para",
+      "to": "lekë",
+      "pos": "nomen",
+      "example": {
+        "de": "Diesen Monat habe ich kein Geld mehr.",
+        "gj": "Kët muej s'kam ma pare.",
+        "st": "Këtë muaj nuk kam më para.",
+        "to": "Këtë muaj s'kam më lekë."
+      },
+      "coach": "Drei Wörter, ein Geld: In Gjakova sagt man „pare“ (aus dem Türkischen), im Standard „para“, in Albanien im Alltag „lekë“, nach der Währung Lek.",
+      "register": "locker",
+      "alt": { "gj": ["para"], "to": ["para"] }
+    },
+    {
+      "id": "wirtschaft-politik-026",
+      "de": "das Gehalt, der Lohn",
+      "gj": "rrogë",
+      "st": "pagë",
+      "to": "rrogë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Monatsende kommt das Gehalt.",
+        "gj": "N'fund t'muejit vjen rroga.",
+        "st": "Në fund të muajit vjen paga.",
+        "to": "Në fund të muajit vjen rroga."
+      },
+      "coach": "„Rroga“ sagen im Alltag alle, im Kosovo wie in Albanien. In Verträgen und Nachrichten steht „paga“. Die Rente heißt „pensioni“.",
+      "pron": "rr stark gerollt wie im Bayrischen: RRO-ga.",
+      "register": "neutral",
+      "alt": { "gj": ["rrog", "pagë"], "st": ["rrogë"], "to": ["pagë"] }
+    },
+    {
+      "id": "wirtschaft-politik-027",
+      "de": "die Nachrichten",
+      "gj": "lajmet",
+      "st": "lajmet",
+      "to": "lajmet",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Um sieben Uhr schauen wir die Nachrichten.",
+        "gj": "N'ora shtatë i kqyrim lajmet.",
+        "st": "Në orën shtatë i shikojmë lajmet.",
+        "to": "Në orën shtatë i shohim lajmet."
+      },
+      "coach": "Die Nachrichten im Kosovo, etwa auf RTK, laufen in Standardsprache mit Kosovo-Akzent. Perfekt zum Üben, denn danach diskutiert die ganze Familie auf Gegisch weiter.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-028",
+      "de": "der Bürger",
+      "gj": "qytetar",
+      "st": "qytetar",
+      "to": "qytetar",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Die Gemeinde hat die Bürger zu einem Treffen eingeladen.",
+        "gj": "Komuna i ka ftue qytetarët n'ni takim.",
+        "st": "Komuna i ka ftuar qytetarët në një takim.",
+        "to": "Bashkia i ka ftuar qytetarët në një takim."
+      },
+      "coach": "Kommt von „qytet“ (Stadt), so wie im Deutschen der Bürger von der Burg kommt. Die Bürgerin heißt „qytetare“.",
+      "pron": "q wie weiches tj, y wie ü: tjü-te-TAR.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-029",
+      "de": "laut, gemäß",
+      "gj": "sipas",
+      "st": "sipas",
+      "to": "sipas",
+      "pos": "praeposition",
+      "example": {
+        "de": "Laut Gesetz muss jede Firma Steuern zahlen.",
+        "gj": "Sipas ligjit, çdo biznes duhet me pague tatim.",
+        "st": "Sipas ligjit, çdo ndërmarrje duhet të paguajë tatim.",
+        "to": "Sipas ligjit, çdo firmë duhet të paguajë taksa."
+      },
+      "coach": "Nach „sipas“ steht der Ablativ: sipas ligjit, sipas lajmeve. Damit nennst du die Quelle, ohne selbst Partei zu ergreifen, ideal für neutrale Gespräche.",
+      "register": "neutral"
+    },
+    {
+      "id": "wirtschaft-politik-030",
+      "de": "Alles ist teurer geworden.",
+      "gj": "Krejt u bo shtrejt.",
+      "st": "Gjithçka u shtrenjtua.",
+      "to": "Çdo gjë u shtrenjtua.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Alles ist teurer geworden, sogar das Brot.",
+        "gj": "Krejt u bo shtrejt, edhe buka.",
+        "st": "Gjithçka u shtrenjtua, edhe buka.",
+        "to": "Çdo gjë u shtrenjtua, edhe buka."
+      },
+      "coach": "Diesen Satz hörst du in jedem Café in Gjakova, ganz egal, wer gerade regiert. „U bo“ ist gegisch für „u bë“, wurde. Die passende Antwort: „Bash ashtu.“",
+      "register": "locker",
+      "alt": { "gj": ["Krejt u bë shtrejt.", "Krejt u shtrejtu."], "st": ["Çdo gjë u shtrenjtua."], "to": ["Gjithçka u shtrenjtua."] },
+      "tags": ["pruefen"]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "wirtschaft-politik-s01",
+      "de": "Am Sonntag gehen wir alle wählen.",
+      "gj": "T'dielën kemi me shku krejt me votue.",
+      "st": "Të dielën do të shkojmë të gjithë të votojmë.",
+      "to": "Të dielën do vemi të gjithë të votojmë.",
+      "note": "Zweimal „me“ hintereinander ist in Gjakova ganz normal: „kemi me shku“ ist die Zukunft, „me votue“ der Infinitiv."
+    },
+    {
+      "id": "wirtschaft-politik-s02",
+      "de": "Der Minister sagte, dass die Preise sinken werden.",
+      "gj": "Ministri tha që çmimet kanë me ra.",
+      "st": "Ministri tha se çmimet do të bien.",
+      "to": "Ministri tha se çmimet do bien.",
+      "note": "Indirekte Rede: Nach „tha se“ (sagte, dass) steht der normale Indikativ. In Gjakova sagt man meist „tha që“."
+    },
+    {
+      "id": "wirtschaft-politik-s03",
+      "de": "Das Unternehmen braucht mehr Arbeiter.",
+      "gj": "Biznesit i duhen ma shum punëtorë.",
+      "st": "Ndërmarrjes i duhen më shumë punëtorë.",
+      "to": "Firmës i duhen më shumë punëtorë.",
+      "note": "„Mir ist nötig“: Wer etwas braucht, steht im Dativ, das Verb „duhen“ richtet sich nach dem, was gebraucht wird."
+    },
+    {
+      "id": "wirtschaft-politik-s04",
+      "de": "Die Regierung erklärte, dass sie neue Schulen baut.",
+      "gj": "Qeveria deklaroi që po ndërton shkolla t'reja.",
+      "st": "Qeveria deklaroi se po ndërton shkolla të reja.",
+      "to": "Qeveria deklaroi se po ndërton shkolla të reja.",
+      "note": "„Deklaroi se“ (erklärte, dass) ist typische Nachrichtensprache. Im Gespräch reicht „tha“."
+    },
+    {
+      "id": "wirtschaft-politik-s05",
+      "de": "Wer arbeitet, muss Steuern zahlen.",
+      "gj": "Kush punon, duhet me pague tatim.",
+      "st": "Kush punon, duhet të paguajë tatim.",
+      "to": "Kush punon, duhet të paguajë taksa."
+    },
+    {
+      "id": "wirtschaft-politik-s06",
+      "de": "Das Gehalt reicht nicht bis zum Monatsende.",
+      "gj": "Rroga s'po mjafton deri n'fund t'muejit.",
+      "st": "Paga nuk mjafton deri në fund të muajit.",
+      "to": "Rroga s'mjafton deri në fund të muajit.",
+      "note": "„Muej“ ist die gegische Form von „muaj“ (Monat): ue statt ua, wie bei grue und grua."
+    },
+    {
+      "id": "wirtschaft-politik-s07",
+      "de": "Die Gemeinde investiert in neue Straßen.",
+      "gj": "Komuna po investon n'rrugë t'reja.",
+      "st": "Komuna po investon në rrugë të reja.",
+      "to": "Bashkia po investon në rrugë të reja."
+    },
+    {
+      "id": "wirtschaft-politik-s08",
+      "de": "Nach den Wahlen wird das Parlament die Regierung wählen.",
+      "gj": "Pas zgjedhjeve, Kuvendi ka me e votue qeverinë.",
+      "st": "Pas zgjedhjeve, Kuvendi do ta votojë qeverinë.",
+      "to": "Pas zgjedhjeve, Kuvendi do ta votojë qeverinë.",
+      "note": "Das Objektpronomen „e“ steht in Gjakova zwischen „me“ und dem Verb: ka me e votue. Im Standard verschmilzt es mit „të“ zu „ta“."
+    },
+    {
+      "id": "wirtschaft-politik-s09",
+      "de": "Ich lese jeden Morgen die Nachrichten auf dem Handy.",
+      "gj": "Un i lexoj lajmet çdo mëngjes n'telefon.",
+      "st": "Unë i lexoj lajmet çdo mëngjes në telefon.",
+      "to": "Unë i lexoj lajmet çdo mëngjes në telefon."
+    },
+    {
+      "id": "wirtschaft-politik-s10",
+      "de": "Die Opposition ist mit dem Budget nicht einverstanden.",
+      "gj": "Opozita nuk pajtohet me buxhetin.",
+      "st": "Opozita nuk pajtohet me buxhetin.",
+      "to": "Opozita s'është dakord me buxhetin.",
+      "note": "Im Kosovo sagt man „pajtohem“, in Albanien eher „jam dakord“."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "wirtschaft-politik-c01",
+      "de": "Morgen werde ich wählen.",
+      "gj": { "text": "Nesër kam ___ votue.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Nesër ___ të votoj.", "answer": "do", "distractors": ["kam", "me"] },
+      "to": { "text": "Nesër ___ votoj.", "answer": "do", "distractors": ["kam", "me"] },
+      "explanation": "Die Zukunft bildet man in Gjakova mit „kam me“ + Infinitiv, im Standard mit „do të“ + Konjunktiv, im Süden oft nur mit „do“."
+    },
+    {
+      "id": "wirtschaft-politik-c02",
+      "de": "Der Minister sagte, dass die Preise sinken.",
+      "gj": { "text": "Ministri tha ___ çmimet po bien.", "answer": "që", "distractors": ["sepse", "nëse"] },
+      "st": { "text": "Ministri tha ___ çmimet po bien.", "answer": "se", "distractors": ["sepse", "nëse"] },
+      "to": { "text": "Ministri tha ___ çmimet po bien.", "answer": "se", "distractors": ["sepse", "nëse"] },
+      "explanation": "Die indirekte Rede leitet man nach „tha“ (sagte) mit „se“ ein, in Gjakova meist mit „që“. „Sepse“ heißt weil, „nëse“ heißt wenn."
+    },
+    {
+      "id": "wirtschaft-politik-c03",
+      "de": "Ich muss wegen eines Dokuments zur Gemeinde.",
+      "gj": { "text": "Duhet me shku te ___ për ni dokument.", "answer": "komuna", "distractors": ["bashkia", "qeveria"] },
+      "st": { "text": "Duhet të shkoj te ___ për një dokument.", "answer": "komuna", "distractors": ["kufiri", "qeveria"] },
+      "to": { "text": "Duhet të vete te ___ për një dokument.", "answer": "bashkia", "distractors": ["komuna", "qeveria"] },
+      "explanation": "Die Gemeinde heißt im Kosovo „komuna“, in Albanien „bashkia“. Nach „te“ (zu, bei) steht die bestimmte Form im Nominativ."
+    },
+    {
+      "id": "wirtschaft-politik-c04",
+      "de": "Der Bürgermeister der Gemeinde hat gesprochen.",
+      "gj": { "text": "Kryetari ___ komunës ka fol.", "answer": "i", "distractors": ["e", "të"] },
+      "st": { "text": "Kryetari ___ komunës ka folur.", "answer": "i", "distractors": ["e", "të"] },
+      "to": { "text": "Kryetari ___ bashkisë ka folur.", "answer": "i", "distractors": ["e", "të"] },
+      "explanation": "Der Genitiv-Artikel richtet sich nach dem Wort davor: „kryetari“ ist männlich und bestimmt, also „i“. Nach einem weiblichen Wort stünde „e“."
+    },
+    {
+      "id": "wirtschaft-politik-c05",
+      "de": "Die Sitzung des Parlaments beginnt um zehn.",
+      "gj": { "text": "Seanca ___ Kuvendit fillon n'dhjetë.", "answer": "e", "distractors": ["i", "së"] },
+      "st": { "text": "Seanca ___ Kuvendit fillon në orën dhjetë.", "answer": "e", "distractors": ["i", "së"] },
+      "to": { "text": "Seanca ___ Kuvendit fillon në orën dhjetë.", "answer": "e", "distractors": ["i", "së"] },
+      "explanation": "„Seanca“ ist weiblich und steht im Nominativ, deshalb verbindet „e“ mit dem Genitiv „Kuvendit“. „Së“ käme nur nach einem weiblichen Wort, das selbst im Genitiv steht."
+    },
+    {
+      "id": "wirtschaft-politik-c06",
+      "de": "Jeder Bürger hat das Recht zu wählen.",
+      "gj": { "text": "Çdo qytetar ka t'drejtë ___ votue.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Çdo qytetar ka të drejtë ___ votojë.", "answer": "të", "distractors": ["me", "do"] },
+      "to": { "text": "Çdo qytetar ka të drejtë ___ votojë.", "answer": "të", "distractors": ["me", "do"] },
+      "explanation": "Nach „ka të drejtë“ (hat das Recht) folgt im Standard „të“ + Konjunktiv, in Gjakova der Infinitiv mit „me“: ka t'drejtë me votue."
+    },
+    {
+      "id": "wirtschaft-politik-c07",
+      "de": "Ich habe kein Geld mehr.",
+      "gj": { "text": "S'kam ma ___.", "answer": "pare", "distractors": ["lekë", "rrogë"] },
+      "st": { "text": "Nuk kam më ___.", "answer": "para", "distractors": ["pare", "çmim"] },
+      "to": { "text": "S'kam më ___.", "answer": "lekë", "distractors": ["pare", "tatim"] },
+      "explanation": "Geld heißt in Gjakova „pare“, im Standard „para“ und in Albanien im Alltag „lekë“ nach der Währung. „Rrogë“ ist das Gehalt, „çmim“ der Preis, „tatim“ die Steuer."
+    },
+    {
+      "id": "wirtschaft-politik-c08",
+      "de": "Alles ist teurer als letztes Jahr.",
+      "gj": { "text": "Krejt osht ___ shtrejt se vjet.", "answer": "ma", "distractors": ["më", "shum"] },
+      "st": { "text": "Gjithçka është ___ e shtrenjtë se vjet.", "answer": "më", "distractors": ["ma", "shumë"] },
+      "to": { "text": "Gjithçka është ___ e shtrenjtë se vjet.", "answer": "më", "distractors": ["ma", "shumë"] },
+      "explanation": "Den Komparativ bildest du im Standard mit „më“, in Gjakova mit „ma“. Das „se“ danach heißt hier „als“."
+    },
+    {
+      "id": "wirtschaft-politik-c09",
+      "de": "Laut den Nachrichten steigen die Preise.",
+      "gj": { "text": "___ lajmeve, çmimet po rriten.", "answer": "Sipas", "distractors": ["Prej", "Për"] },
+      "st": { "text": "___ lajmeve, çmimet po rriten.", "answer": "Sipas", "distractors": ["Nga", "Për"] },
+      "to": { "text": "___ lajmeve, çmimet po rriten.", "answer": "Sipas", "distractors": ["Nga", "Për"] },
+      "explanation": "„Sipas“ (laut, gemäß) nennt die Quelle und verlangt den Ablativ: sipas lajmeve. „Prej“ und „nga“ heißen von, aus."
+    },
+    {
+      "id": "wirtschaft-politik-c10",
+      "de": "In Albanien bezahlt man mit Lek.",
+      "gj": { "text": "N'Shqipni paguhet me ___.", "answer": "lekë", "distractors": ["euro", "franga"] },
+      "st": { "text": "Në Shqipëri paguhet me ___.", "answer": "lekë", "distractors": ["euro", "franga"] },
+      "to": { "text": "Në Shqipëri paguhet me ___.", "answer": "lekë", "distractors": ["euro", "franga"] },
+      "explanation": "Albanien hat eine eigene Währung, den Lek (Plural lekë). Im Kosovo zahlt man dagegen mit Euro."
+    }
+  ],
+  "dialog": {
+    "title": "Nachrichten beim Makiato",
+    "setting": "Du sitzt mit deinem Freund Besnik in einem Café in Gjakova. Er liest auf dem Handy die Nachrichten, ihr redet über Preise und die Gemeindewahlen.",
+    "lines": [
+      {
+        "speaker": "Besniku",
+        "de": "Hast du heute die Nachrichten gelesen?",
+        "gj": "A i ke lexue lajmet sot?",
+        "st": "A i ke lexuar lajmet sot?",
+        "to": "I ke lexuar lajmet sot?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Nur kurz. Was gibt es Neues?",
+        "gj": "Veç pak. Çka ka t're?",
+        "st": "Vetëm pak. Çfarë ka të re?",
+        "to": "Vetëm pak. Ç'ka të re?"
+      },
+      {
+        "speaker": "Besniku",
+        "de": "Laut der Zeitung steigen die Preise wieder, vor allem beim Brot.",
+        "gj": "Sipas gazetës, çmimet po rriten prap, sidomos buka.",
+        "st": "Sipas gazetës, çmimet po rriten përsëri, sidomos buka.",
+        "to": "Sipas gazetës, çmimet po rriten prapë, sidomos buka."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ja, alles ist teurer geworden. Was sagt die Regierung?",
+        "gj": "Po, krejt u bo shtrejt. Çka thotë qeveria?",
+        "st": "Po, gjithçka u shtrenjtua. Çfarë thotë qeveria?",
+        "to": "Po, çdo gjë u shtrenjtua. Ç'thotë qeveria?"
+      },
+      {
+        "speaker": "Besniku",
+        "de": "Der Minister sagte, dass die Preise im Sommer sinken werden.",
+        "gj": "Ministri tha që çmimet kanë me ra n'verë.",
+        "st": "Ministri tha se çmimet do të bien në verë.",
+        "to": "Ministri tha se çmimet do bien në verë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Wir werden sehen. Und was gibt es Neues über die Wahlen?",
+        "gj": "Kemi me pa. E për zgjedhjet çka ka t're?",
+        "st": "Do ta shohim. Po për zgjedhjet çfarë ka të re?",
+        "to": "Do ta shohim. Po për zgjedhjet ç'ka të re?"
+      },
+      {
+        "speaker": "Besniku",
+        "de": "Die Gemeindewahlen sind in zwei Monaten. Die Parteien stellen jetzt ihre Kandidaten vor.",
+        "gj": "Zgjedhjet lokale jan pas dy muejsh. Partitë tash po i prezantojnë kandidatët.",
+        "st": "Zgjedhjet lokale janë pas dy muajsh. Partitë tani po i prezantojnë kandidatët.",
+        "to": "Zgjedhjet lokale janë pas dy muajsh. Partitë tani po i prezantojnë kandidatët."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Und wer wird Bürgermeister in Gjakova?",
+        "gj": "E kush ka me u bo kryetar i komunës n'Gjakovë?",
+        "st": "Dhe kush do të bëhet kryetar i komunës në Gjakovë?",
+        "to": "Po kush do bëhet kryetar i komunës në Gjakovë?"
+      },
+      {
+        "speaker": "Besniku",
+        "de": "Das entscheiden die Bürger am Wahltag, nicht wir im Café.",
+        "gj": "Kët e vendosin qytetarët ditën e zgjedhjeve, jo na n'kafe.",
+        "st": "Këtë e vendosin qytetarët ditën e zgjedhjeve, jo ne në kafene.",
+        "to": "Këtë e vendosin qytetarët ditën e zgjedhjeve, jo ne në kafene."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Da hast du recht. Gehst du wählen?",
+        "gj": "Ki t'drejtë. A po shkon me votue?",
+        "st": "Ke të drejtë. A do të shkosh të votosh?",
+        "to": "Ke të drejtë. Do vesh të votosh?"
+      },
+      {
+        "speaker": "Besniku",
+        "de": "Natürlich, jede Stimme zählt.",
+        "gj": "Normal, çdo votë ka vlerë.",
+        "st": "Sigurisht, çdo votë ka vlerë.",
+        "to": "Sigurisht, çdo votë ka rëndësi."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Dann gehen wir zusammen, und danach trinken wir einen Makiato.",
+        "gj": "Hajt, shkojmë bashkë, e mandej pimë ni makiato.",
+        "st": "Atëherë shkojmë bashkë, dhe pastaj pimë një makiato.",
+        "to": "Atëherë vemi bashkë, dhe pastaj pimë një makiato."
+      },
+      {
+        "speaker": "Besniku",
+        "de": "Okay, aber ohne Politik!",
+        "gj": "Ani, po pa politikë!",
+        "st": "Mirë, por pa politikë!",
+        "to": "Mirë, mor, po pa politikë!"
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Nachrichtensprache: Nomen, Genitivketten, indirekte Rede",
+    "intro": "Nachrichten klingen anders als das Gespräch im Café: viele Nomen, lange Genitivketten und Sätze wie „Der Minister sagte, dass …“. Wer diese drei Muster kennt, versteht Schlagzeilen viel schneller.",
+    "sections": [
+      {
+        "heading": "Nomen auf -im, -je und -si",
+        "text": "Nachrichten lieben Nomen. Viele entstehen aus Verben mit **-im** (investoj → investim, ndërtoj → ndërtim), mit **-je** (zgjedh → zgjedhje, zgjidh → zgjidhje) oder bei Eigenschaften mit **-si** (papunë → papunësi). Die Nomen sind in allen drei Formen gleich, nur die Verben daneben sind in Gjakova gegisch.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["investieren → die Investition", "me investue → investim", "të investosh → investim", "të investosh → investim"],
+            ["bauen → der Bau", "me ndërtue → ndërtim", "të ndërtosh → ndërtim", "të ndërtosh → ndërtim"],
+            ["ändern → die Änderung", "me ndryshue → ndryshim", "të ndryshosh → ndryshim", "të ndryshosh → ndryshim"],
+            ["wählen → die Wahl", "me zgjedh → zgjedhje", "të zgjedhësh → zgjedhje", "të zgjedhësh → zgjedhje"],
+            ["lösen → die Lösung", "me zgjidh → zgjidhje", "të zgjidhësh → zgjidhje", "të zgjidhësh → zgjidhje"],
+            ["arbeitslos → die Arbeitslosigkeit", "pa punë → papunësi", "i papunë → papunësi", "i papunë → papunësi"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Der Bau der Straße beginnt im Mai.",
+            "gj": "Ndërtimi i rrugës fillon n'maj.",
+            "st": "Ndërtimi i rrugës fillon në maj.",
+            "to": "Ndërtimi i rrugës fillon në maj."
+          },
+          {
+            "de": "Im Gespräch: Sie werden die Straße im Mai bauen.",
+            "gj": "Kanë me e ndërtue rrugën n'maj.",
+            "st": "Do ta ndërtojnë rrugën në maj.",
+            "to": "Do ta ndërtojnë rrugën në maj."
+          }
+        ],
+        "tip": "Die Nachrichten sagen „ndërtimi i rrugës“, im Café sagt man „kanë me e ndërtue rrugën“. Verstehen solltest du beides, zum Sprechen reicht das Verb."
+      },
+      {
+        "heading": "Genitivketten: i, e, të, së",
+        "text": "In den Nachrichten hängen oft mehrere Genitive hintereinander. Das kleine Wort vor dem Genitiv richtet sich nach dem Nomen davor: nach einem männlichen **i**, nach einem weiblichen **e**. Steht dieses Nomen selbst schon im Genitiv, wird daraus **të** (männlich) oder **së** (weiblich).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["der Bürgermeister der Gemeinde", "kryetari i komunës", "kryetari i komunës", "kryetari i bashkisë"],
+            ["die Sitzung des Parlaments", "seanca e Kuvendit", "seanca e Kuvendit", "seanca e Kuvendit"],
+            ["die Wirtschaft des Landes", "ekonomia e vendit", "ekonomia e vendit", "ekonomia e vendit"],
+            ["die Rede des Parlamentspräsidenten", "fjalimi i kryetarit të Kuvendit", "fjalimi i kryetarit të Kuvendit", "fjalimi i kryetarit të Kuvendit"],
+            ["der Sprecher der Regierung des Kosovo", "zëdhënësi i qeverisë së Kosovës", "zëdhënësi i qeverisë së Kosovës", "zëdhënësi i qeverisë së Kosovës"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Der Bürgermeister der Gemeinde Gjakova hat heute gesprochen.",
+            "gj": "Kryetari i komunës së Gjakovës ka fol sot.",
+            "st": "Kryetari i komunës së Gjakovës ka folur sot.",
+            "to": "Kryetari i komunës së Gjakovës ka folur sot."
+          }
+        ],
+        "tip": "Die Reihenfolge ist wie im Deutschen: der Sprecher, der Regierung, des Kosovo. Du musst nur auf das kleine i, e, të oder së achten."
+      },
+      {
+        "heading": "Indirekte Rede: tha se, deklaroi se",
+        "text": "Nachrichten berichten ständig, was jemand gesagt hat. Danach steht der normale **Indikativ**, ganz ohne Konjunktiv wie im Deutschen („er sagte, er sei“). Im Standard leitet **se** den Nebensatz ein, in Gjakova meist **që**. Mit **sipas** (laut) nennst du die Quelle.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["er / sie sagte, dass …", "tha që …", "tha se …", "tha se …"],
+            ["er / sie erklärte, dass …", "deklaroi që …", "deklaroi se …", "deklaroi se …"],
+            ["er / sie teilte mit, dass …", "njoftoi që …", "njoftoi se …", "njoftoi se …"],
+            ["er / sie betonte, dass …", "theksoi që …", "theksoi se …", "theksoi se …"],
+            ["laut den Nachrichten", "sipas lajmeve", "sipas lajmeve", "sipas lajmeve"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Die Ministerin sagte, dass die Steuern gleich bleiben werden.",
+            "gj": "Ministrja tha që tatimet kanë me mbet t'njejta.",
+            "st": "Ministrja tha se tatimet do të mbeten të njëjta.",
+            "to": "Ministrja tha se taksat do mbeten të njëjta."
+          },
+          {
+            "de": "Die Gemeinde teilte mit, dass die Straße im Sommer fertig wird.",
+            "gj": "Komuna njoftoi që rruga ka me u kry n'verë.",
+            "st": "Komuna njoftoi se rruga do të përfundojë në verë.",
+            "to": "Bashkia njoftoi se rruga do mbarojë në verë."
+          }
+        ],
+        "tip": "Im Gespräch reicht „tha“. Wörter wie „deklaroi“ und „theksoi“ hörst du fast nur in den Nachrichten, verstehen solltest du sie trotzdem."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Ämter und Geld: Kosovo und Albanien",
+    "intro": "Kosovo und Albanien teilen eine Sprache, aber nicht alle Wörter für Ämter, Steuern und Geld. Hier lernst du die wichtigsten Unterschiede, ganz ohne Parteipolitik.",
+    "sections": [
+      {
+        "heading": "Gleiche Sprache, andere Ämter",
+        "text": "Laut einer Studie im International Journal of the Sociology of Language (2006) unterscheiden sich Kosovo und Albanien im Wortschatz vor allem bei Politik, Technik und Fachbegriffen. Im Alltag merkst du das besonders bei der Verwaltung: Im Kosovo gehst du zur **komuna**, in Albanien zur **bashkia**. Das Parlament heißt dagegen in beiden Ländern **Kuvendi**.",
+        "table": {
+          "headers": ["Deutsch", "Kosovo", "Albanien"],
+          "rows": [
+            ["die Gemeinde", "komuna", "bashkia"],
+            ["der Bürgermeister", "kryetari i komunës", "kryetari i bashkisë, kryebashkiaku"],
+            ["die Steuer", "tatimi", "taksa, tatimi"],
+            ["die Pressekonferenz", "konferenca për media", "konferenca për shtyp"],
+            ["das Geld (im Alltag)", "paret", "lekët"],
+            ["das Parlament", "Kuvendi", "Kuvendi"]
+          ]
+        },
+        "tip": "Verstanden werden alle Wörter in beiden Ländern. Wer in Tirana „komuna“ sagt, verrät nur sofort, woher er kommt."
+      },
+      {
+        "heading": "Euro und Lek",
+        "text": "Im Kosovo bezahlst du mit **Euro**, obwohl das Land nicht zur EU gehört. Vor dem Euro war dort die D-Mark im Umlauf, Ältere sprechen manchmal noch von „marka“. Albanien hat eine eigene Währung, den **Lek** (Plural lekë). Darum heißt Geld in Albanien im Alltag oft einfach „lekë“, im Kosovo dagegen „pare“.",
+        "examples": [
+          {
+            "de": "Wie viel kostet das in Euro?",
+            "gj": "Sa kushton kjo n'euro?",
+            "st": "Sa kushton kjo në euro?",
+            "to": "Sa bën kjo në euro?"
+          }
+        ],
+        "tip": "In Albanien nennen manche Ältere Preise noch in „lekë të vjetra“, alten Lek. Dann klingt alles zehnmal so teuer, also lieber kurz nachfragen."
+      },
+      {
+        "heading": "Nachrichten auf Standard, Diskussion auf Gegisch",
+        "text": "Die Nachrichten im Kosovo, etwa auf **RTK** (Radio Televizioni i Kosovës), laufen in Standardsprache mit Kosovo-Akzent. Diskutiert wird danach im Café auf Gegisch. Über Politik redet man gern, aber mit Gästen und Älteren bleibt man höflich. Wer neutral bleiben will, sagt einfach: „Secili e ka mendimin e vet“, jeder hat seine eigene Meinung.",
+        "examples": [
+          {
+            "de": "Jeder hat seine eigene Meinung.",
+            "gj": "Secili e ka mendimin e vet.",
+            "st": "Secili e ka mendimin e vet.",
+            "to": "Secili e ka mendimin e vet."
+          },
+          {
+            "de": "Lass die Politik, trinken wir einen Kaffee.",
+            "gj": "Lene politikën, hajt me pi ni kafe.",
+            "st": "Lëre politikën, hajde të pimë një kafe.",
+            "to": "Lëre politikën, mor, hajde të pimë një kafe."
+          }
+        ],
+        "tip": "Die Abendnachrichten sind gutes Hörtraining: deutlich gesprochen und in Standard. Im Café danach hörst du dieselben Themen auf Gjakova-Art."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Ein Abend mit den Nachrichten",
+    "paragraphs": [
+      {
+        "de": "Jeden Abend um acht schaltet Familie Krasniqi in Gjakova den Fernseher ein. Der Großvater verpasst die Nachrichten nie. Im Fernsehen spricht man Standard, aber zu Hause redet man so wie in Gjakova.",
+        "gj": "Çdo mramje n'ora tetë, familja Krasniqi n'Gjakovë e ndez televizorin. Gjyshi kurr s'i humb lajmet. N'televizor flitet gjuha standarde, po n'shpi flitet si n'Gjakovë.",
+        "st": "Çdo mbrëmje në orën tetë, familja Krasniqi në Gjakovë ndez televizorin. Gjyshi nuk i humb kurrë lajmet. Në televizor flitet gjuha standarde, por në shtëpi flitet si në Gjakovë.",
+        "to": "Çdo mbrëmje në orën tetë, familja Krasniqi në Gjakovë ndez televizorin. Gjyshi s'i humb kurrë lajmet. Në televizor flitet gjuha standarde, po në shtëpi flitet si në Gjakovë."
+      },
+      {
+        "de": "Zuerst geht es um die Preise. Laut einem Bericht ist der Preis für Brot und Öl gestiegen. Die Mutter sagt: „Ja, das sehe ich jeden Tag im Laden.“",
+        "gj": "Së pari flitet për çmimet. Sipas ni raporti, çmimi i bukës dhe i vajit osht rrit. Nana thotë: „Po, e shoh çdo ditë n'market.“",
+        "st": "Së pari flitet për çmimet. Sipas një raporti, çmimi i bukës dhe i vajit është rritur. Nëna thotë: „Po, e shoh çdo ditë në dyqan.“",
+        "to": "Së pari flitet për çmimet. Sipas një raporti, çmimi i bukës dhe i vajit është rritur. Mamaja thotë: „Po, e shoh çdo ditë në dyqan.“"
+      },
+      {
+        "de": "Dann spricht eine Ministerin über ein neues Gesetz. Sie erklärt, dass kleine Unternehmen weniger Steuern zahlen werden. Die Opposition sagt, dass das Gesetz nicht ausreicht.",
+        "gj": "Mandej ni ministre flet për ni ligj t'ri. Ajo deklaron që bizneset e vogla kanë me pague ma pak tatim. Opozita thotë që ligji nuk mjafton.",
+        "st": "Pastaj një ministre flet për një ligj të ri. Ajo deklaron se ndërmarrjet e vogla do të paguajnë më pak tatime. Opozita thotë se ligji nuk mjafton.",
+        "to": "Pastaj një ministre flet për një ligj të ri. Ajo deklaron se firmat e vogla do paguajnë më pak taksa. Opozita thotë se ligji s'mjafton."
+      },
+      {
+        "de": "Später geht es um die Gemeindewahlen. Ein Reporter fragt junge Leute in Gjakova, ob sie wählen gehen. Eine Studentin sagt: „Ja, natürlich, das sind meine ersten Wahlen.“",
+        "gj": "Ma von flitet për zgjedhjet lokale. Ni gazetar i pyet t'rinjtë n'Gjakovë a kanë me dalë me votue. Ni studente thotë: „Po, normal, këto jan zgjedhjet e mia t'para.“",
+        "st": "Më vonë flitet për zgjedhjet lokale. Një gazetar i pyet të rinjtë në Gjakovë nëse do të dalin të votojnë. Një studente thotë: „Po, sigurisht, këto janë zgjedhjet e mia të para.“",
+        "to": "Më vonë flitet për zgjedhjet lokale. Një gazetar i pyet të rinjtë në Gjakovë nëse do dalin të votojnë. Një studente thotë: „Po, si s'ka, këto janë zgjedhjet e mia të para.“"
+      },
+      {
+        "de": "Der Großvater lacht. „Früher haben wir mit D-Mark bezahlt, heute mit Euro“, sagt er. „Die Preise ändern sich, aber die Gespräche im Café bleiben gleich.“",
+        "gj": "Gjyshi qesh. „Dikur kemi pague me marka, tash me euro“, thotë ai. „Çmimet ndërrojnë, po muhabeti n'kafe mbetet i njejtë.“",
+        "st": "Gjyshi qesh. „Dikur paguanim me marka, sot me euro“, thotë ai. „Çmimet ndryshojnë, por bisedat në kafene mbeten të njëjta.“",
+        "to": "Gjyshi qesh. „Dikur paguanim me marka, sot me euro“, thotë ai. „Çmimet ndryshojnë, po llafet në kafene mbeten të njëjta.“"
+      },
+      {
+        "de": "Dann schaltet die Mutter den Fernseher aus. „Genug Politik für heute“, sagt sie, „jetzt trinken wir Tee.“ So endet bei den Krasniqis fast jeder Abend: mit Tee und vielen Meinungen.",
+        "gj": "Mandej nana e fik televizorin. „Boll politikë për sot“, thotë ajo, „tash pijmë çaj.“ Ashtu përfundon te Krasniqët pothuajse çdo mramje: me çaj dhe me shum mendime.",
+        "st": "Pastaj nëna fik televizorin. „Mjaft politikë për sot“, thotë ajo, „tani pimë çaj.“ Kështu mbaron te Krasniqët pothuajse çdo mbrëmje: me çaj dhe me shumë mendime.",
+        "to": "Pastaj mamaja fik televizorin. „Mjaft politikë për sot“, thotë ajo, „tani pimë çaj.“ Kështu mbaron te Krasniqët pothuajse çdo mbrëmje: me çaj dhe me shumë mendime."
+      }
+    ],
+    "questions": [
+      {
+        "de": "Um wie viel Uhr schaut die Familie Nachrichten?",
+        "options": ["Um sieben", "Um acht", "Um neun"],
+        "answer": 1
+      },
+      {
+        "de": "Was erklärt die Ministerin über kleine Unternehmen?",
+        "options": ["Sie zahlen weniger Steuern", "Sie bekommen Geld von der EU", "Sie müssen schließen"],
+        "answer": 0
+      },
+      {
+        "de": "Womit hat man im Kosovo laut dem Großvater früher bezahlt?",
+        "options": ["Mit Lek", "Mit D-Mark", "Mit Franken"],
+        "answer": 1
+      },
+      {
+        "de": "Was bleibt laut dem Großvater immer gleich?",
+        "options": ["Die Preise", "Die Gespräche im Café", "Die Steuern"],
+        "answer": 1
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Worüber redet man bei euch zu Hause mehr: über Wirtschaft oder über Politik?",
+      "gj": "Për çka flitet ma shum te ju n'shpi: për ekonomi apo për politikë?",
+      "st": "Për çfarë flitet më shumë te ju në shtëpi: për ekonomi apo për politikë?",
+      "to": "Për çfarë flitet më shumë tek ju në shtëpi: për ekonomi apo për politikë?"
+    },
+    {
+      "de": "Welche Preise sind in letzter Zeit am stärksten gestiegen?",
+      "gj": "Cilat çmime jan rrit ma s'shumti kohëve t'fundit?",
+      "st": "Cilat çmime janë rritur më së shumti kohëve të fundit?",
+      "to": "Cilat çmime janë rritur më së shumti kohëve të fundit?"
+    },
+    {
+      "de": "Wie verfolgst du die Nachrichten: im Fernsehen, in der Zeitung oder auf dem Handy?",
+      "gj": "Qysh i ndjek ti lajmet: n'televizor, n'gazetë apo n'telefon?",
+      "st": "Si i ndjek ti lajmet: në televizor, në gazetë apo në telefon?",
+      "to": "Si i ndjek ti lajmet: në televizor, në gazetë apo në telefon?"
+    },
+    {
+      "de": "Redest du gern mit Freunden über Politik? Warum oder warum nicht?",
+      "gj": "A t'pëlqen me fol për politikë me shokë? Pse po, apo pse jo?",
+      "st": "A të pëlqen të flasësh për politikë me shokët? Pse po, apo pse jo?",
+      "to": "Të pëlqen të flasësh për politikë me shokët? Pse po, apo pse jo?"
+    },
+    {
+      "de": "Was sollte eine Gemeinde als Erstes machen, wenn sie mehr Geld hat?",
+      "gj": "Çka duhet me bo ni komunë së pari, nëse ka ma shum pare?",
+      "st": "Çfarë duhet të bëjë një komunë së pari, nëse ka më shumë para?",
+      "to": "Ç'duhet të bëjë një bashki së pari, nëse ka më shumë lekë?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "wirtschaft-politik-p01",
+      "gj": "Pika-pika mbushet pusi.",
+      "st": "Pika-pika mbushet pusi.",
+      "to": "Pika-pika mbushet pusi.",
+      "literal": "Tropfen für Tropfen füllt sich der Brunnen.",
+      "meaning": "Wer regelmäßig ein wenig spart, hat am Ende viel.",
+      "german": "Kleinvieh macht auch Mist."
+    },
+    {
+      "id": "wirtschaft-politik-p02",
+      "gj": "Ruaj paret e bardha për ditë t'zeza.",
+      "st": "Ruaj paranë e bardhë për ditë të zezë.",
+      "to": "Ruaj paranë e bardhë për ditë të zezë.",
+      "literal": "Heb das weiße Geld für schwarze Tage auf.",
+      "meaning": "Spar in guten Zeiten etwas für schlechte Zeiten.",
+      "german": "Spare in der Zeit, so hast du in der Not.",
+      "note": "„Pare“ ist das Kosovo-Wort für Geld, im Standard heißt es „para“."
+    },
+    {
+      "id": "wirtschaft-politik-p03",
+      "gj": "Dora dorën lan, t'dyja faqen.",
+      "st": "Dora dorën lan, të dyja faqen.",
+      "to": "Dora dorën lan, të dyja faqen.",
+      "literal": "Die Hand wäscht die Hand, beide das Gesicht.",
+      "meaning": "Wer zusammenarbeitet, kommt weiter. Zusammenarbeit nützt allen.",
+      "german": "Eine Hand wäscht die andere.",
+      "note": "Im Albanischen klingt der Spruch positiv, nach Teamarbeit. Im Deutschen hat „Eine Hand wäscht die andere“ manchmal einen Beigeschmack von Vetternwirtschaft."
+    }
+  ]
+}

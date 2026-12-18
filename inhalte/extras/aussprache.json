@@ -1,0 +1,244 @@
+{
+  "title": "Aussprache: das albanische Alphabet",
+  "intro": "Das albanische Alphabet hat 36 Buchstaben. Neun davon schreibt man mit zwei Zeichen (dh, gj, ll, nj, rr, sh, th, xh, zh), sie stehen aber jeweils für einen einzigen Laut. Albanisch spricht man fast genau so, wie man es schreibt. Zu jedem Buchstaben findest du einen deutschen Vergleich, ein Beispielwort und, wo es anders klingt, wie man ihn in Gjakova und im Kosovo ausspricht.",
+  "letters": [
+    {
+      "letter": "a",
+      "sound": "wie a in „Vater“, immer klar und offen",
+      "example": "mal",
+      "exampleDe": "Berg",
+      "kosovo": "Wo der Standard ë hat, hört man in Gjakova oft ein a: „nana“ (nëna, Mutter), „kambë“ (këmbë, Bein), „ambël“ (ëmbël, süß). Vor n und m klingt das a oft nasal."
+    },
+    {
+      "letter": "b",
+      "sound": "wie b in „Ball“",
+      "example": "baba",
+      "exampleDe": "Papa"
+    },
+    {
+      "letter": "c",
+      "sound": "wie z in „Zeit“, also „ts“",
+      "example": "copë",
+      "exampleDe": "Stück"
+    },
+    {
+      "letter": "ç",
+      "sound": "wie tsch in „Tschüss“",
+      "example": "çaj",
+      "exampleDe": "Tee",
+      "kosovo": "Im Kosovo klingt ç fast wie q. Darum schreiben viele im Chat „qka“ statt „çka“ (was)."
+    },
+    {
+      "letter": "d",
+      "sound": "wie d in „Dach“",
+      "example": "dorë",
+      "exampleDe": "Hand"
+    },
+    {
+      "letter": "dh",
+      "sound": "wie das stimmhafte englische th in „this“: Zungenspitze zwischen die Zähne und mit Stimme sprechen",
+      "example": "dhomë",
+      "exampleDe": "Zimmer"
+    },
+    {
+      "letter": "e",
+      "sound": "wie e in „Bett“, offen und deutlich, nie verschluckt",
+      "example": "emër",
+      "exampleDe": "Name"
+    },
+    {
+      "letter": "ë",
+      "sound": "wie das unbetonte e in „bitte“; am Wortende kaum hörbar",
+      "example": "bukë",
+      "exampleDe": "Brot",
+      "kosovo": "In Gjakova fällt das ë am Wortende ganz weg und wird oft auch nicht geschrieben: „buk“, „shum“, „mir“. Auch im Wortinneren verschwindet es gern: „fmijë“ statt „fëmijë“."
+    },
+    {
+      "letter": "f",
+      "sound": "wie f in „Fisch“",
+      "example": "fjalë",
+      "exampleDe": "Wort"
+    },
+    {
+      "letter": "g",
+      "sound": "immer hart wie g in „Garten“, auch vor e und i",
+      "example": "gotë",
+      "exampleDe": "Glas"
+    },
+    {
+      "letter": "gj",
+      "sound": "weiches dj, mit der Zunge am Gaumen, ähnlich wie „di“ in „Adieu“ schnell gesprochen; das stimmhafte Gegenstück zu q",
+      "example": "gjuhë",
+      "exampleDe": "Sprache",
+      "kosovo": "Im Kosovo klingt gj fast wie xh (dsch): „gjumë“ (Schlaf) hört sich an wie „xhum“."
+    },
+    {
+      "letter": "h",
+      "sound": "wie h in „Haus“, immer hörbar gehaucht",
+      "example": "herë",
+      "exampleDe": "Mal"
+    },
+    {
+      "letter": "i",
+      "sound": "wie i in „Igel“",
+      "example": "ishull",
+      "exampleDe": "Insel"
+    },
+    {
+      "letter": "j",
+      "sound": "wie j in „ja“",
+      "example": "javë",
+      "exampleDe": "Woche"
+    },
+    {
+      "letter": "k",
+      "sound": "wie k in „Kaffee“, aber mit weniger Hauch",
+      "example": "kafe",
+      "exampleDe": "Kaffee"
+    },
+    {
+      "letter": "l",
+      "sound": "helles l wie in „Licht“",
+      "example": "lule",
+      "exampleDe": "Blume"
+    },
+    {
+      "letter": "ll",
+      "sound": "dunkles, tiefes l wie im englischen „well“",
+      "example": "mollë",
+      "exampleDe": "Apfel"
+    },
+    {
+      "letter": "m",
+      "sound": "wie m in „Mama“",
+      "example": "mish",
+      "exampleDe": "Fleisch"
+    },
+    {
+      "letter": "n",
+      "sound": "wie n in „Nase“",
+      "example": "natë",
+      "exampleDe": "Nacht",
+      "kosovo": "Die Endung -ëri wird in Gjakova zu -ni: „Shqipni“ (Shqipëri, Albanien), „pleqni“ (pleqëri, Alter)."
+    },
+    {
+      "letter": "nj",
+      "sound": "wie gn in „Champagner“ oder ñ im spanischen „Señor“",
+      "example": "njeri",
+      "exampleDe": "Mensch",
+      "kosovo": "„një“ (eins, ein) heißt in Gjakova „ni“, in älterer Schreibung „nji“."
+    },
+    {
+      "letter": "o",
+      "sound": "wie o in „Post“, offen",
+      "example": "orë",
+      "exampleDe": "Uhr, Stunde",
+      "kosovo": "Wo der Standard ë hat, sagt man in Gjakova oft o: „bon“ (bën, er macht), „osht“ (është, ist), „kon“ (qenë, gewesen)."
+    },
+    {
+      "letter": "p",
+      "sound": "wie p in „Papa“, aber mit weniger Hauch",
+      "example": "pak",
+      "exampleDe": "wenig"
+    },
+    {
+      "letter": "q",
+      "sound": "weiches tj, mit der Zunge am Gaumen, ähnlich wie „tj“ in „tja“",
+      "example": "qen",
+      "exampleDe": "Hund",
+      "kosovo": "Im Kosovo klingt q fast wie ç: „qen“ hört sich an wie „çen“."
+    },
+    {
+      "letter": "r",
+      "sound": "kurzes Zungen-r mit einem einzigen Schlag, wie das r in Bayern oder Italien, nicht im Rachen",
+      "example": "mirë",
+      "exampleDe": "gut",
+      "kosovo": "Bei einzelnen alten Wörtern hat das Gegische n, wo der Standard r hat: „rana“ statt „rëra“ (Sand)."
+    },
+    {
+      "letter": "rr",
+      "sound": "kräftig gerolltes r mit mehreren Zungenschlägen, wie im italienischen „terra“",
+      "example": "rrugë",
+      "exampleDe": "Straße"
+    },
+    {
+      "letter": "s",
+      "sound": "immer scharf und stimmlos wie ss in „Wasser“, auch am Wortanfang",
+      "example": "sot",
+      "exampleDe": "heute"
+    },
+    {
+      "letter": "sh",
+      "sound": "wie sch in „Schule“",
+      "example": "shtëpi",
+      "exampleDe": "Haus",
+      "kosovo": "„shtëpi“ heißt in Gjakova kurz „shpi“, „zu Hause“ ist „n'shpi“."
+    },
+    {
+      "letter": "t",
+      "sound": "wie t in „Tee“, aber mit weniger Hauch",
+      "example": "tre",
+      "exampleDe": "drei"
+    },
+    {
+      "letter": "th",
+      "sound": "wie das stimmlose englische th in „think“",
+      "example": "thikë",
+      "exampleDe": "Messer"
+    },
+    {
+      "letter": "u",
+      "sound": "wie u in „Mut“",
+      "example": "ujë",
+      "exampleDe": "Wasser",
+      "kosovo": "Wo der Standard ua hat, sagt man in Gjakova ue: „grue“ (grua, Frau), „mue“ (mua, mich), „punue“ (punuar, gearbeitet)."
+    },
+    {
+      "letter": "v",
+      "sound": "wie w in „Wasser“, nie wie f",
+      "example": "vend",
+      "exampleDe": "Ort, Land"
+    },
+    {
+      "letter": "x",
+      "sound": "stimmhaftes „ds“, wie z im italienischen „zero“",
+      "example": "nxënës",
+      "exampleDe": "Schüler"
+    },
+    {
+      "letter": "xh",
+      "sound": "wie dsch in „Dschungel“",
+      "example": "xhep",
+      "exampleDe": "Hosentasche",
+      "kosovo": "Im Kosovo klingen xh und gj fast gleich."
+    },
+    {
+      "letter": "y",
+      "sound": "wie ü in „über“",
+      "example": "dy",
+      "exampleDe": "zwei"
+    },
+    {
+      "letter": "z",
+      "sound": "weiches, stimmhaftes s wie in „Sonne“ oder „Rose“",
+      "example": "zemër",
+      "exampleDe": "Herz"
+    },
+    {
+      "letter": "zh",
+      "sound": "wie j in „Journal“ oder g in „Garage“",
+      "example": "zhurmë",
+      "exampleDe": "Lärm"
+    }
+  ],
+  "tips": [
+    "Jeder Buchstabe wird gesprochen, es gibt keine stummen Buchstaben außer dem End-ë. Die Doppelbuchstaben dh, gj, ll, nj, rr, sh, th, xh und zh sind jeweils ein einziger Laut.",
+    "Betonung: meist auf der letzten Silbe des Wortstamms. Bei Wörtern auf -ë ist das die vorletzte Silbe (BU-kë, ZE-mër), sonst oft die letzte (shtë-PI, ka-FE). Endungen ändern daran nichts: BU-ka, shtë-PI-a.",
+    "End-ë: Im Standard schreibt man es immer, spricht es aber nur ganz schwach. In Gjakova fällt es ganz weg, dafür wird der Vokal davor oft etwas länger: „buk“ klingt fast wie „buuk“.",
+    "Nasalvokale: Gegisch hat nasale Vokale wie das Französische, vor allem vor n und m, zum Beispiel in „nand“ (neun, Standard nëntë). Geschrieben werden sie ganz normal.",
+    "Lange Vokale: Gegisch unterscheidet kurze und lange Vokale. Zieh betonte Vokale ruhig etwas länger, dann klingst du sofort mehr nach Gjakova.",
+    "Melodie: Nordost-Gegisch klingt tiefer und gedehnter als das Gegische von Shkodra. Gjakova liegt dazwischen. Hör dir Gespräche von Leuten aus Gjakova an und sprich die Melodie nach.",
+    "Deutsche Fallen: s ist immer scharf wie in „Wasser“, z immer weich wie in „Sonne“, c klingt wie das deutsche z, v wie w und g immer hart.",
+    "q und ç, gj und xh: In Gjakova fallen sie fast zusammen, da fällt ein Fehler kaum auf. Im Standard und in Albanien solltest du sie trennen: q und gj werden weicher, weiter vorn am Gaumen gebildet."
+  ]
+}

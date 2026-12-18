@@ -6,3 +6,4 @@ versionen/*.zip
 .DS_Store
 test-results
 screenshots
+tsconfig.tsbuildinfo

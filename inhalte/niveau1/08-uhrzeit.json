@@ -1,0 +1,857 @@
+{
+  "id": "uhrzeit",
+  "level": 1,
+  "order": 8,
+  "title": "Uhrzeit",
+  "titleSq": "Ora dhe koha",
+  "description": "Du fragst nach der Uhrzeit, sagst sie mit halb und Viertel, nennst Wochentage und Monate und machst eine Verabredung aus.",
+  "icon": "clock",
+  "words": [
+    {
+      "id": "uhrzeit-001",
+      "de": "die Uhr, die Stunde",
+      "gj": "sahat",
+      "st": "orë",
+      "to": "orë",
+      "pos": "nomen",
+      "example": {
+        "de": "Wo ist meine Uhr?",
+        "gj": "Ku o sahati jem?",
+        "st": "Ku është ora ime?",
+        "to": "Ku është ora ime?"
+      },
+      "coach": "„Sahat“ kommt aus dem Türkischen und ist im Kosovo überall: Armbanduhr, Wanduhr und locker auch die Stunde. Im Standard und in Albanien sagt man „orë“, das versteht in Gjakova natürlich auch jeder.",
+      "register": "locker",
+      "alt": { "gj": ["orë", "sahati"] }
+    },
+    {
+      "id": "uhrzeit-002",
+      "de": "die Minute",
+      "gj": "minut",
+      "st": "minutë",
+      "to": "minutë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Warte fünf Minuten, ich komme!",
+        "gj": "Prit pes minuta, po vij!",
+        "st": "Prit pesë minuta, po vij!",
+        "to": "Prit pesë minuta, po vij!"
+      },
+      "coach": "Merk dir den Plural: ni minut, dy minuta. Und „pes minuta“ ist unter Freunden im Kosovo eine sehr dehnbare Zeitangabe.",
+      "register": "neutral",
+      "alt": { "gj": ["minutë"] }
+    },
+    {
+      "id": "uhrzeit-003",
+      "de": "die Zeit",
+      "gj": "kohë",
+      "st": "kohë",
+      "to": "kohë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Hast du heute Abend Zeit?",
+        "gj": "A ke kohë sot n'mramje?",
+        "st": "A ke kohë sot në mbrëmje?",
+        "to": "Ke kohë sot në mbrëmje?"
+      },
+      "coach": "„S'kam kohë“ (ich habe keine Zeit) hörst du oft, aber für einen Kaffee ist im Kosovo fast immer Zeit. Lustig: „koha“ heißt auch das Wetter.",
+      "register": "neutral",
+      "alt": { "gj": ["koh"] }
+    },
+    {
+      "id": "uhrzeit-004",
+      "de": "Wie spät ist es?",
+      "gj": "Sa osht sahati?",
+      "st": "Sa është ora?",
+      "to": "Sa është ora?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Entschuldigung, wie spät ist es?",
+        "gj": "Më falni, sa osht sahati?",
+        "st": "Më falni, sa është ora?",
+        "to": "Më falni, sa është ora?"
+      },
+      "coach": "In Gjakova hörst du „Sa osht sahati?“, schnell gesprochen „Sa o sahati?“, und genauso „Sa osht ora?“. Fremde sprichst du mit „Më falni“ an, das ist höflich.",
+      "register": "neutral",
+      "alt": {
+        "gj": ["Sa o sahati?", "Sa osht ora?", "Sa o ora?", "Sa është ora?"],
+        "to": ["Sa ësht ora?"]
+      }
+    },
+    {
+      "id": "uhrzeit-005",
+      "de": "Es ist fünf Uhr.",
+      "gj": "Ora osht pes.",
+      "st": "Ora është pesë.",
+      "to": "Ora është pesë.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Es ist fünf Uhr, ich muss gehen.",
+        "gj": "Ora osht pes, duhet me shku.",
+        "st": "Ora është pesë, duhet të shkoj.",
+        "to": "Ora është pesë, duhet të vete."
+      },
+      "coach": "Bei der Uhrzeit steht „ora“ (die Stunde) vorne und dann nur die Zahl. Ein Wort für „Uhr“ am Ende brauchst du nicht.",
+      "pron": "In Gjakova klingt „pes“ leicht nasal, ein bisschen durch die Nase wie im Französischen.",
+      "register": "neutral",
+      "alt": { "gj": ["Ora osht pesë.", "Ora o pes.", "Sahati osht pes."] }
+    },
+    {
+      "id": "uhrzeit-006",
+      "de": "halb (bei der Uhrzeit)",
+      "gj": "e gjysë",
+      "st": "e gjysmë",
+      "to": "e gjysmë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Der Film beginnt um halb neun.",
+        "gj": "Filmi fillon n'tetë e gjysë.",
+        "st": "Filmi fillon në tetë e gjysmë.",
+        "to": "Filmi fillon në tetë e gjysmë."
+      },
+      "coach": "Vorsicht, Falle: Das deutsche „halb neun“ ist auf Albanisch „tetë e gjysmë“, also acht und eine halbe. Man zählt die halbe Stunde dazu, nicht zur nächsten Stunde hin.",
+      "pron": "gj wie ein weiches dj, im Kosovo fast wie dsch: „dschü-se“.",
+      "register": "neutral",
+      "alt": { "gj": ["e gjysmë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "uhrzeit-007",
+      "de": "das Viertel (Viertelstunde)",
+      "gj": "çerek",
+      "st": "çerek",
+      "to": "çerek",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Es ist Viertel nach drei.",
+        "gj": "Ora osht tre e çerek.",
+        "st": "Ora është tre e çerek.",
+        "to": "Ora është tre e çerek."
+      },
+      "coach": "„Çerek“ kommt aus dem Türkischen und klingt im Kosovo und in Albanien gleich. „E çerek“ ist Viertel nach, „pa ni çerek“ Viertel vor.",
+      "pron": "ç wie tsch in „Tschüss“: „tsche-REK“.",
+      "register": "neutral",
+      "alt": { "gj": ["qerek"] }
+    },
+    {
+      "id": "uhrzeit-008",
+      "de": "um wie viel Uhr?",
+      "gj": "N'sa?",
+      "st": "Në çfarë ore?",
+      "to": "Në ç'orë?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Um wie viel Uhr treffen wir uns am Freitag?",
+        "gj": "N'sa takohemi të premten?",
+        "st": "Në çfarë ore takohemi të premten?",
+        "to": "Në ç'orë takohemi të premten?"
+      },
+      "coach": "In Gjakova reicht ein kurzes „N'sa?“, wörtlich „um wie viel?“. Im Standard fragst du vollständiger „Në çfarë ore?“, das klingt auch im Amt gut.",
+      "register": "locker",
+      "alt": {
+        "gj": ["Në sa?", "N'çfarë ore?", "Në çfarë ore?"],
+        "st": ["Në sa?", "Në ç'orë?"],
+        "to": ["Në sa?", "Në çfarë ore?"]
+      }
+    },
+    {
+      "id": "uhrzeit-009",
+      "de": "der Montag",
+      "gj": "e hanë",
+      "st": "e hënë",
+      "to": "e hënë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Montag beginnt die Schule wieder.",
+        "gj": "Të hanën fillon prap shkolla.",
+        "st": "Të hënën fillon përsëri shkolla.",
+        "to": "Të hënën fillon prapë shkolla."
+      },
+      "coach": "„E hënë“ kommt von „hëna“, dem Mond, wie Montag im Deutschen. Im Gegischen heißt der Mond „hana“, darum sagt man in Gjakova „e hanë“. Geschrieben siehst du meist „e hënë“.",
+      "pron": "Das a in „hanë“ ist nasal, also leicht durch die Nase gesprochen.",
+      "register": "neutral",
+      "alt": { "gj": ["e hënë"] }
+    },
+    {
+      "id": "uhrzeit-010",
+      "de": "der Dienstag",
+      "gj": "e mart",
+      "st": "e martë",
+      "to": "e martë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Dienstag habe ich keine Zeit.",
+        "gj": "Të martën s'kam kohë.",
+        "st": "Të martën nuk kam kohë.",
+        "to": "Të martën s'kam kohë."
+      },
+      "coach": "„E martë“ ist der Tag des Mars, wie „mardi“ im Französischen. In Gjakova verschluckt man das ë am Ende: „e mart“.",
+      "register": "neutral",
+      "alt": { "gj": ["e martë"] }
+    },
+    {
+      "id": "uhrzeit-011",
+      "de": "der Mittwoch",
+      "gj": "e mërkur",
+      "st": "e mërkurë",
+      "to": "e mërkurë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Mittwoch gehe ich auf den Markt.",
+        "gj": "Të mërkurën shkoj n'pazar.",
+        "st": "Të mërkurën shkoj në treg.",
+        "to": "Të mërkurën vete në pazar."
+      },
+      "coach": "„E mërkurë“ ist der Tag des Merkur, wie „mercredi“ im Französischen. Eselsbrücke: Mitte der Woche, Merkur in der Mitte.",
+      "register": "neutral",
+      "alt": { "gj": ["e mërkurë"] }
+    },
+    {
+      "id": "uhrzeit-012",
+      "de": "der Donnerstag",
+      "gj": "e enjte",
+      "st": "e enjte",
+      "to": "e enjte",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Donnerstag kommt Oma zu uns.",
+        "gj": "Të enjten vjen gjyshja te na.",
+        "st": "Të enjten vjen gjyshja tek ne.",
+        "to": "Të enjten vjen gjyshja tek ne."
+      },
+      "coach": "„E enjte“ ist in allen drei Formen gleich, schön einfach. „Të enjten“ heißt am Donnerstag.",
+      "pron": "nj wie gn in „Champagner“: „e EN-nje-te“.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-013",
+      "de": "der Freitag",
+      "gj": "e premte",
+      "st": "e premte",
+      "to": "e premte",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Freitag gehen wir abends aus.",
+        "gj": "Të premten n'mramje dalim.",
+        "st": "Të premten në mbrëmje dalim.",
+        "to": "Të premten në mbrëmje dalim."
+      },
+      "coach": "Freitagabend ist Ausgehzeit: Viele treffen sich auf einen Kaffee oder einen Spaziergang im Zentrum. „Të premten“ heißt am Freitag.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-014",
+      "de": "der Samstag",
+      "gj": "e shtun",
+      "st": "e shtunë",
+      "to": "e shtunë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Samstag schlafe ich bis neun.",
+        "gj": "Të shtunën fle deri n'nand.",
+        "st": "Të shtunën fle deri në nëntë.",
+        "to": "Të shtunën fle deri në nëntë."
+      },
+      "coach": "„E shtunë“ ist der Tag des Saturn, wie das englische „Saturday“. In Gjakova fällt das ë am Ende weg: „e shtun“.",
+      "register": "neutral",
+      "alt": { "gj": ["e shtunë"] }
+    },
+    {
+      "id": "uhrzeit-015",
+      "de": "der Sonntag",
+      "gj": "e diel",
+      "st": "e diel",
+      "to": "e diel",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Sonntag isst die ganze Familie zusammen.",
+        "gj": "Të dielën krejt familja ha bashkë.",
+        "st": "Të dielën gjithë familja ha bashkë.",
+        "to": "Të dielën gjithë familja ha bashkë."
+      },
+      "coach": "„E diel“ ist der Tag der Sonne (dielli), genau wie im Deutschen. Achtung beim Schreiben: die Sonne mit ll, der Sonntag mit einem l.",
+      "pron": "Das l am Ende ist hell wie im Deutschen, das ll in „dielli“ dagegen dunkel wie im englischen „well“.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-016",
+      "de": "der Januar",
+      "gj": "janar",
+      "st": "janar",
+      "to": "janar",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Im Januar ist es in Gjakova kalt.",
+        "gj": "N'janar n'Gjakovë bon ftohtë.",
+        "st": "Në janar në Gjakovë bën ftohtë.",
+        "to": "Në janar në Gjakovë bën ftohtë."
+      },
+      "coach": "Die Monatsnamen sind im Kosovo und in Albanien gleich und werden klein geschrieben. „N'janar“ heißt im Januar.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-017",
+      "de": "der Juli",
+      "gj": "korrik",
+      "st": "korrik",
+      "to": "korrik",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Im Juli kommen die Cousins aus Deutschland.",
+        "gj": "N'korrik vijnë kushërinjtë prej Gjermanisë.",
+        "st": "Në korrik vijnë kushërinjtë nga Gjermania.",
+        "to": "Në korrik vijnë kushërinjtë nga Gjermania."
+      },
+      "coach": "„Korrik“ hängt mit „me korr“ zusammen, ernten: Juli ist der Erntemonat. Im Kosovo ist es auch der Monat, in dem die Diaspora heimkommt.",
+      "pron": "rr ist ein stark gerolltes r.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-018",
+      "de": "der August",
+      "gj": "gusht",
+      "st": "gusht",
+      "to": "gusht",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Im August gibt es viele Hochzeiten.",
+        "gj": "N'gusht ka shum dasma.",
+        "st": "Në gusht ka shumë dasma.",
+        "to": "Në gusht ka shumë dasma."
+      },
+      "coach": "Juli und August sind im Kosovo Hochzeitsmonate, weil die Familien aus dem Ausland zu Hause sind. Plan im August lieber nichts, du wirst bestimmt eingeladen.",
+      "culture": "Hochzeiten (dasma) sind im Kosovo im Juli und August besonders groß und laut.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-019",
+      "de": "der Dezember",
+      "gj": "dhjetor",
+      "st": "dhjetor",
+      "to": "dhjetor",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ende Dezember feiern wir Neujahr.",
+        "gj": "N'fund t'dhjetorit festojmë Vitin e Ri.",
+        "st": "Në fund të dhjetorit festojmë Vitin e Ri.",
+        "to": "Në fund të dhjetorit festojmë Vitin e Ri."
+      },
+      "coach": "„Dhjetor“ steckt voller „dhjetë“, zehn, wie das lateinische December. Den Jahreswechsel (Viti i Ri) feiert man im Kosovo groß, mit Familie und Freunden.",
+      "pron": "dh wie das stimmhafte englische th in „this“.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-020",
+      "de": "heute",
+      "gj": "sot",
+      "st": "sot",
+      "to": "sot",
+      "pos": "adverb",
+      "example": {
+        "de": "Heute ist Mittwoch.",
+        "gj": "Sot osht e mërkur.",
+        "st": "Sot është e mërkurë.",
+        "to": "Sot është e mërkurë."
+      },
+      "coach": "„Sot“ ist kurz und überall gleich. „Sot n'mramje“ heißt heute Abend, im Standard sagt man dafür auch „sonte“.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-021",
+      "de": "morgen",
+      "gj": "nesër",
+      "st": "nesër",
+      "to": "nesër",
+      "pos": "adverb",
+      "example": {
+        "de": "Morgen komme ich um zehn.",
+        "gj": "Nesër kam me ardh n'dhjet.",
+        "st": "Nesër do të vij në dhjetë.",
+        "to": "Nesër do vij në dhjetë."
+      },
+      "coach": "„Nesër“ ist morgen, „pasnesër“ übermorgen. Aufpassen: Der Morgen als Tageszeit heißt „mëngjes“.",
+      "pron": "ë wie das unbetonte e in „bitte“: „NE-ser“.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-022",
+      "de": "gestern",
+      "gj": "dje",
+      "st": "dje",
+      "to": "dje",
+      "pos": "adverb",
+      "example": {
+        "de": "Gestern war ich in Prishtina.",
+        "gj": "Dje kam kon n'Prishtinë.",
+        "st": "Dje isha në Prishtinë.",
+        "to": "Dje isha në Prishtinë."
+      },
+      "coach": "„Dje“ ist ein winziges Wort, gesprochen wie „dje“ in einem Zug. „Pardje“ heißt vorgestern.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-023",
+      "de": "die Woche",
+      "gj": "javë",
+      "st": "javë",
+      "to": "javë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Nächste Woche fahre ich nach Gjakova.",
+        "gj": "Javën tjetër kam me shku n'Gjakovë.",
+        "st": "Javën tjetër do të shkoj në Gjakovë.",
+        "to": "Javën tjetër do vete në Gjakovë."
+      },
+      "coach": "„Javën tjetër“ ist nächste Woche, „këtë javë“ (in Gjakova oft „kët javë“) diese Woche. Das Wochenende heißt im Kosovo meist einfach „vikend“.",
+      "register": "neutral",
+      "alt": { "gj": ["jav"] }
+    },
+    {
+      "id": "uhrzeit-024",
+      "de": "der Monat",
+      "gj": "muaj",
+      "st": "muaj",
+      "to": "muaj",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ich bleibe einen Monat im Kosovo.",
+        "gj": "Kam me ndejt ni muaj n'Kosovë.",
+        "st": "Do të qëndroj një muaj në Kosovë.",
+        "to": "Do rri një muaj në Kosovë."
+      },
+      "coach": "„Muaj“ bleibt im Plural gleich: ni muaj, dy muaj. Gesprochen fast wie „mu-ai“.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-025",
+      "de": "das Jahr",
+      "gj": "vit",
+      "st": "vit",
+      "to": "vit",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ich lerne seit einem Jahr Albanisch.",
+        "gj": "Prej ni viti mësoj shqip.",
+        "st": "Prej një viti mësoj shqip.",
+        "to": "Prej një viti mësoj shqip."
+      },
+      "coach": "„Vit“ ist das Jahr. „Sivjet“ heißt dieses Jahr, „vjet“ letztes Jahr. Fürs Alter sagst du „vjeç“: Jam tridhjet vjeç.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-026",
+      "de": "früh",
+      "gj": "herët",
+      "st": "herët",
+      "to": "herët",
+      "pos": "adverb",
+      "example": {
+        "de": "Morgen muss ich früh aufstehen.",
+        "gj": "Nesër duhet me u çu herët.",
+        "st": "Nesër duhet të ngrihem herët.",
+        "to": "Nesër duhet të ngrihem herët."
+      },
+      "coach": "„Herët“ ist früh, „shum herët“ sehr früh. Das Aufstehen heißt in Gjakova „me u çu“, im Standard „të ngrihesh“.",
+      "pron": "Das ë ist fast stumm: „he-RET“.",
+      "register": "neutral",
+      "alt": { "gj": ["heret"] }
+    },
+    {
+      "id": "uhrzeit-027",
+      "de": "spät",
+      "gj": "vonë",
+      "st": "vonë",
+      "to": "vonë",
+      "pos": "adverb",
+      "example": {
+        "de": "Es ist spät, ich gehe nach Hause.",
+        "gj": "Osht vonë, po shkoj n'shpi.",
+        "st": "Është vonë, po shkoj në shtëpi.",
+        "to": "Është vonë, po vete në shtëpi."
+      },
+      "coach": "„Jam vonë“ heißt: Ich bin spät dran. „Später“ ist in Gjakova „ma vonë“, im Standard „më vonë“.",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-028",
+      "de": "pünktlich",
+      "gj": "n'kohë",
+      "st": "në kohë",
+      "to": "në kohë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Sei morgen bitte pünktlich!",
+        "gj": "Nesër eja n'kohë, të lutem!",
+        "st": "Nesër eja në kohë, të lutem!",
+        "to": "Nesër eja në kohë, mor, të lutem!"
+      },
+      "coach": "„N'kohë“ heißt wörtlich „in der Zeit“. Willst du es ganz genau, sag „bash n'pes“ (genau um fünf). Das Adjektiv „pünktlich“ heißt im Standard „i përpiktë“.",
+      "register": "neutral",
+      "alt": { "gj": ["në kohë"] }
+    },
+    {
+      "id": "uhrzeit-029",
+      "de": "vor (zeitlich)",
+      "gj": "para",
+      "st": "para",
+      "to": "para",
+      "pos": "praeposition",
+      "example": {
+        "de": "Ich komme vor dem Mittagessen.",
+        "gj": "Kam me ardh para drekës.",
+        "st": "Do të vij para drekës.",
+        "to": "Do vij para drekës."
+      },
+      "coach": "„Para“ heißt vor: para drekës, para ni ore. Bei der Uhrzeit sagst du aber „pa“: pes pa ni çerek. Und Achtung, „para“ heißt auch Geld!",
+      "register": "neutral"
+    },
+    {
+      "id": "uhrzeit-030",
+      "de": "nach (zeitlich)",
+      "gj": "mbas",
+      "st": "pas",
+      "to": "pas",
+      "pos": "praeposition",
+      "example": {
+        "de": "Nach dem Abendessen gehen wir spazieren.",
+        "gj": "Mbas darkës dalim xhiro.",
+        "st": "Pas darkës dalim për shëtitje.",
+        "to": "Pas darkës dalim xhiro."
+      },
+      "coach": "In Gjakova hörst du „mbas“, im Standard „pas“. Beides versteht jeder, und auch im Kosovo sagen viele „pas“. Danach kommt der Ablativ: mbas darkës, mbas punës.",
+      "register": "neutral",
+      "alt": { "gj": ["pas"] }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "uhrzeit-s01",
+      "de": "Wie spät ist es jetzt?",
+      "gj": "Sa osht sahati tash?",
+      "st": "Sa është ora tani?",
+      "to": "Sa është ora tani?",
+      "note": "tash (Gjakova) = tani (Standard) = jetzt. „Sahati“ ist das Alltagswort im Kosovo, „ora“ das Standardwort."
+    },
+    {
+      "id": "uhrzeit-s02",
+      "de": "Es ist halb zehn.",
+      "gj": "Ora osht nand e gjysë.",
+      "st": "Ora është nëntë e gjysmë.",
+      "to": "Ora është nëntë e gjysmë.",
+      "note": "Deutsch „halb zehn“ = Albanisch „neun und halb“: nand e gjysë / nëntë e gjysmë."
+    },
+    {
+      "id": "uhrzeit-s03",
+      "de": "Es ist Viertel vor fünf.",
+      "gj": "Ora osht pes pa ni çerek.",
+      "st": "Ora është pesë pa një çerek.",
+      "to": "Ora është pesë pa një çerek.",
+      "note": "„pa“ heißt ohne: fünf ohne ein Viertel = 4:45."
+    },
+    {
+      "id": "uhrzeit-s04",
+      "de": "Wir treffen uns um sechs an der Sahat-kulla.",
+      "gj": "Takohemi n'gjasht te Sahat-kulla.",
+      "st": "Takohemi në gjashtë te Sahat-kulla.",
+      "to": "Takohemi në gjashtë te Sahat-kulla.",
+      "note": "„Um“ bei der Uhrzeit ist n' / në + Zahl. „te“ heißt hier: bei, an."
+    },
+    {
+      "id": "uhrzeit-s05",
+      "de": "Ich arbeite von neun bis fünf.",
+      "gj": "Punoj prej orës nand deri n'pes.",
+      "st": "Punoj nga ora nëntë deri në pesë.",
+      "to": "Punoj nga ora nëntë deri në pesë.",
+      "note": "„prej“ + Ablativ (orës) in Gjakova, „nga“ + Nominativ (ora) im Standard. „bis“ = deri."
+    },
+    {
+      "id": "uhrzeit-s06",
+      "de": "Am Sonntag schlafe ich bis spät.",
+      "gj": "Të dielën fle deri vonë.",
+      "st": "Të dielën fle deri vonë.",
+      "to": "Të dielën fle deri vonë.",
+      "note": "„Am Sonntag“ = të dielën: të + Wochentag mit Endung -n."
+    },
+    {
+      "id": "uhrzeit-s07",
+      "de": "Im August kommt die ganze Familie nach Gjakova.",
+      "gj": "N'gusht vjen krejt familja n'Gjakovë.",
+      "st": "Në gusht vjen gjithë familja në Gjakovë.",
+      "to": "Në gusht vjen gjithë familja në Gjakovë.",
+      "note": "Monate stehen mit n' / në: n'gusht = im August. „Krejt“ heißt im Kosovo ganz, alle."
+    },
+    {
+      "id": "uhrzeit-s08",
+      "de": "Nach dem Mittagessen trinken wir einen Kaffee.",
+      "gj": "Mbas drekës pijmë ni kafe.",
+      "st": "Pas drekës pimë një kafe.",
+      "to": "Pas drekës pimë një kafe.",
+      "note": "mbas (Gjakova) = pas (Standard). pijmë (Gjakova) = pimë (Standard): wir trinken."
+    },
+    {
+      "id": "uhrzeit-s09",
+      "de": "Entschuldige, ich bin ein bisschen spät.",
+      "gj": "Më fal, jam vonue pak.",
+      "st": "Më fal, jam vonuar pak.",
+      "to": "Më fal, jam vonuar pak.",
+      "note": "Partizip auf -ue in Gjakova (vonue), auf -uar im Standard (vonuar)."
+    },
+    {
+      "id": "uhrzeit-s10",
+      "de": "Nächste Woche habe ich keine Zeit.",
+      "gj": "Javën tjetër s'kam kohë.",
+      "st": "Javën tjetër nuk kam kohë.",
+      "to": "Javën tjetër s'kam kohë.",
+      "note": "„s'“ ist die kurze Verneinung, im Gespräch überall üblich. Geschrieben im Standard oft „nuk“."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "uhrzeit-c01",
+      "de": "Wie spät ist es?",
+      "gj": { "text": "Sa ___ sahati?", "answer": "osht", "distractors": ["është", "ka"] },
+      "st": { "text": "Sa ___ ora?", "answer": "është", "distractors": ["osht", "ka"] },
+      "to": { "text": "Sa ___ ora?", "answer": "është", "distractors": ["osht", "ka"] },
+      "explanation": "„Ist“ heißt in Gjakova „osht“ (schnell auch „o“), im Standard und im Süden „është“. „Ka“ heißt „hat“ und passt hier nicht."
+    },
+    {
+      "id": "uhrzeit-c02",
+      "de": "Es ist halb vier.",
+      "gj": { "text": "Ora osht ___ e gjysë.", "answer": "tre", "distractors": ["katër", "dy"] },
+      "st": { "text": "Ora është ___ e gjysmë.", "answer": "tre", "distractors": ["katër", "dy"] },
+      "to": { "text": "Ora është ___ e gjysmë.", "answer": "tre", "distractors": ["katër", "dy"] },
+      "explanation": "Richtig ist „tre“: Albanisch zählt die halbe Stunde zur vollen dazu, „tre e gjysmë“ = drei und halb = 3:30. „Katër e gjysmë“ wäre schon 4:30."
+    },
+    {
+      "id": "uhrzeit-c03",
+      "de": "Es ist Viertel vor zehn.",
+      "gj": { "text": "Ora osht dhjet ___ ni çerek.", "answer": "pa", "distractors": ["e", "para"] },
+      "st": { "text": "Ora është dhjetë ___ një çerek.", "answer": "pa", "distractors": ["e", "para"] },
+      "to": { "text": "Ora është dhjetë ___ një çerek.", "answer": "pa", "distractors": ["e", "para"] },
+      "explanation": "„pa“ heißt ohne: zehn ohne ein Viertel = 9:45. Mit „e“ (und) wäre es Viertel nach zehn, „para“ benutzt man bei der Uhrzeit so nicht."
+    },
+    {
+      "id": "uhrzeit-c04",
+      "de": "Der Film beginnt in zehn Minuten.",
+      "gj": { "text": "Filmi fillon për dhjet ___.", "answer": "minuta", "distractors": ["minutë", "muaj"] },
+      "st": { "text": "Filmi fillon për dhjetë ___.", "answer": "minuta", "distractors": ["minutë", "muaj"] },
+      "to": { "text": "Filmi fillon për dhjetë ___.", "answer": "minuta", "distractors": ["minutë", "muaj"] },
+      "explanation": "Nach einer Zahl steht der Plural: dhjetë minuta. „Minutë“ ist die Einzahl, „muaj“ heißt Monat."
+    },
+    {
+      "id": "uhrzeit-c05",
+      "de": "Am Samstag gehen wir auf den Markt.",
+      "gj": { "text": "___ shtunën shkojmë n'pazar.", "answer": "Të", "distractors": ["E", "Në"] },
+      "st": { "text": "___ shtunën shkojmë në treg.", "answer": "Të", "distractors": ["E", "Në"] },
+      "to": { "text": "___ shtunën vemi në pazar.", "answer": "Të", "distractors": ["E", "Në"] },
+      "explanation": "„Am Samstag“ heißt „të shtunën“: „të“ + Wochentag mit Endung -n. „E shtunë“ ist nur der Name des Tages, „në“ passt vor Wochentagen nicht."
+    },
+    {
+      "id": "uhrzeit-c06",
+      "de": "Heute ist Montag.",
+      "gj": { "text": "Sot osht e ___.", "answer": "hanë", "distractors": ["hënë", "hanën"] },
+      "st": { "text": "Sot është e ___.", "answer": "hënë", "distractors": ["hanë", "hënën"] },
+      "to": { "text": "Sot është e ___.", "answer": "hënë", "distractors": ["hanë", "hënën"] },
+      "explanation": "Als Name des Tages steht der Wochentag ohne Endung: e hënë, in Gjakova „e hanë“ (wie gegisch „hana“, der Mond). Die Form mit -n (të hënën) heißt „am Montag“."
+    },
+    {
+      "id": "uhrzeit-c07",
+      "de": "Ich arbeite von neun bis fünf.",
+      "gj": { "text": "Punoj prej orës nand ___ n'pes.", "answer": "deri", "distractors": ["mbas", "para"] },
+      "st": { "text": "Punoj nga ora nëntë ___ në pesë.", "answer": "deri", "distractors": ["pas", "para"] },
+      "to": { "text": "Punoj nga ora nëntë ___ në pesë.", "answer": "deri", "distractors": ["pas", "para"] },
+      "explanation": "„Bis“ heißt „deri“, bei Uhrzeiten meist mit n' / në dahinter: deri n'pes. „Von“ ist in Gjakova „prej“, im Standard „nga“."
+    },
+    {
+      "id": "uhrzeit-c08",
+      "de": "Nach der Arbeit gehe ich nach Hause.",
+      "gj": { "text": "___ punës shkoj n'shpi.", "answer": "Mbas", "distractors": ["Para", "Deri"] },
+      "st": { "text": "___ punës shkoj në shtëpi.", "answer": "Pas", "distractors": ["Para", "Mbas"] },
+      "to": { "text": "___ punës vete në shtëpi.", "answer": "Pas", "distractors": ["Para", "Mbas"] },
+      "explanation": "„Nach“ heißt in Gjakova „mbas“, im Standard und im Süden „pas“. „Para“ wäre „vor der Arbeit“. Danach steht der Ablativ: punës."
+    },
+    {
+      "id": "uhrzeit-c09",
+      "de": "Der Bus hat heute Verspätung.",
+      "gj": { "text": "Autobusi sot osht ___.", "answer": "vonue", "distractors": ["vonuar", "vonon"] },
+      "st": { "text": "Autobusi sot është ___.", "answer": "vonuar", "distractors": ["vonue", "vonon"] },
+      "to": { "text": "Autobusi sot është ___.", "answer": "vonuar", "distractors": ["vonue", "vonon"] },
+      "explanation": "Das Partizip endet in Gjakova auf -ue (vonue), im Standard und im Süden auf -uar (vonuar). Nach „osht / është“ braucht es das Partizip, nicht „vonon“ (er verspätet)."
+    },
+    {
+      "id": "uhrzeit-c10",
+      "de": "Morgen ist Freitag.",
+      "gj": { "text": "___ osht e premte.", "answer": "Nesër", "distractors": ["Dje", "Sot"] },
+      "st": { "text": "___ është e premte.", "answer": "Nesër", "distractors": ["Dje", "Sot"] },
+      "to": { "text": "___ është e premte.", "answer": "Nesër", "distractors": ["Dje", "Sot"] },
+      "explanation": "„Nesër“ heißt morgen, „sot“ heute und „dje“ gestern. Eselsbrücke: Dje ist das kürzeste Wort, gestern ist schon vorbei."
+    }
+  ],
+  "dialog": {
+    "title": "Wann treffen wir uns?",
+    "setting": "Dein Freund Arbi ruft dich an. Ihr wollt euch diese Woche in Gjakova auf einen Kaffee treffen.",
+    "lines": [
+      { "speaker": "Arbi", "de": "Hallo! Hast du morgen Zeit für einen Kaffee?", "gj": "Alo! A ke kohë nesër për ni kafe?", "st": "Alo! A ke kohë nesër për një kafe?", "to": "Alo, mor! Ke kohë nesër për një kafe?" },
+      { "speaker": "Ti", "you": true, "de": "Morgen kann ich nicht, ich arbeite bis spät.", "gj": "Nesër s'muj, punoj deri vonë.", "st": "Nesër nuk mundem, punoj deri vonë.", "to": "Nesër s'mundem, punoj deri vonë." },
+      { "speaker": "Arbi", "de": "Und am Freitag?", "gj": "Po të premten?", "st": "Po të premten?", "to": "Po të premten?" },
+      { "speaker": "Ti", "you": true, "de": "Freitag passt. Um wie viel Uhr?", "gj": "Të premten bon. N'sa?", "st": "Të premten po. Në çfarë ore?", "to": "Të premten bën. Në ç'orë?" },
+      { "speaker": "Arbi", "de": "Um fünf an der Sahat-kulla?", "gj": "N'pes te Sahat-kulla?", "st": "Në pesë te Sahat-kulla?", "to": "Në pesë te Sahat-kulla?" },
+      { "speaker": "Ti", "you": true, "de": "Fünf ist ein bisschen früh. Ich arbeite bis halb sechs.", "gj": "N'pes osht pak herët. Punoj deri n'pes e gjysë.", "st": "Në pesë është pak herët. Punoj deri në pesë e gjysmë.", "to": "Në pesë është pak herët. Punoj deri në pesë e gjysmë." },
+      { "speaker": "Arbi", "de": "Kein Problem. Und um sechs?", "gj": "S'ka gajle. Po n'gjasht?", "st": "S'ka problem. Po në gjashtë?", "to": "S'ka gjë. Po në gjashtë?" },
+      { "speaker": "Ti", "you": true, "de": "Ja, um sechs passt gut.", "gj": "Po, n'gjasht osht mir.", "st": "Po, në gjashtë është mirë.", "to": "Po, në gjashtë është mirë." },
+      { "speaker": "Arbi", "de": "Aber komm pünktlich, okay?", "gj": "Po eja n'kohë, ani?", "st": "Por eja në kohë, në rregull?", "to": "Po eja në kohë, mor, mirë?" },
+      { "speaker": "Ti", "you": true, "de": "Klar! Ich komme nie zu spät.", "gj": "Sigurisht! Un kurrë s'vonohem.", "st": "Sigurisht! Unë nuk vonohem kurrë.", "to": "Sigurisht! Unë s'vonohem kurrë." },
+      { "speaker": "Arbi", "de": "Haha, das sagst du immer. Bis Freitag!", "gj": "Haha, qashtu thua gjithmonë. Shihemi të premten!", "st": "Haha, kështu thua gjithmonë. Shihemi të premten!", "to": "Haha, kështu thua gjithmonë. Shihemi të premten!" },
+      { "speaker": "Ti", "you": true, "de": "Okay, bis dann!", "gj": "Ani, shihemi!", "st": "Mirë, shihemi!", "to": "Mirë, shihemi, mor!" }
+    ]
+  },
+  "grammar": {
+    "title": "Die Uhrzeit sagen",
+    "intro": "Bei der Uhrzeit beginnt man mit „ora“ (die Stunde) und hängt die Zahl an. Minuten kommen mit „e“ (und) dazu oder mit „pa“ (ohne) weg. Dazu lernst du die Zeitwörter n', para, mbas und prej … deri und wie man „am Montag“ sagt.",
+    "sections": [
+      {
+        "heading": "Volle Stunden: Ora osht pes",
+        "text": "Du fragst **Sa osht sahati?** oder **Sa osht ora?**, im Standard **Sa është ora?**. Die Antwort ist **ora** + Zahl. Ein Wort für „Uhr“ am Ende brauchst du nicht.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Wie spät ist es?", "Sa osht sahati?", "Sa është ora?", "Sa është ora?"],
+            ["Es ist ein Uhr.", "Ora osht ni.", "Ora është një.", "Ora është një."],
+            ["Es ist zwei Uhr.", "Ora osht dy.", "Ora është dy.", "Ora është dy."],
+            ["Es ist fünf Uhr.", "Ora osht pes.", "Ora është pesë.", "Ora është pesë."],
+            ["Es ist neun Uhr.", "Ora osht nand.", "Ora është nëntë.", "Ora është nëntë."],
+            ["Es ist zehn Uhr.", "Ora osht dhjet.", "Ora është dhjetë.", "Ora është dhjetë."]
+          ]
+        },
+        "examples": [
+          { "de": "Entschuldigung, wie spät ist es?", "gj": "Më falni, sa osht sahati?", "st": "Më falni, sa është ora?", "to": "Më falni, sa është ora?" },
+          { "de": "Es ist sechs, wir sind spät dran.", "gj": "Ora osht gjasht, jemi vonë.", "st": "Ora është gjashtë, jemi vonë.", "to": "Ora është gjashtë, jemi vonë." }
+        ],
+        "tip": "Ganz locker reicht in Gjakova auch nur die Zahl: „Sa o sahati?“ – „Pes.“"
+      },
+      {
+        "heading": "Halb, Viertel, Minuten: e und pa",
+        "text": "**e** heißt „und“: Minuten nach der vollen Stunde kommen mit e dazu. **pa** heißt „ohne“: Minuten vor der nächsten Stunde werden abgezogen. Halb heißt in Gjakova **e gjysë**, im Standard **e gjysmë**. Das Viertel ist **çerek**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["3:15 (Viertel nach drei)", "tre e çerek", "tre e çerek", "tre e çerek"],
+            ["3:30 (halb vier)", "tre e gjysë", "tre e gjysmë", "tre e gjysmë"],
+            ["3:45 (Viertel vor vier)", "katër pa ni çerek", "katër pa një çerek", "katër pa një çerek"],
+            ["5:10 (zehn nach fünf)", "pes e dhjet", "pesë e dhjetë", "pesë e dhjetë"],
+            ["5:50 (zehn vor sechs)", "gjasht pa dhjet", "gjashtë pa dhjetë", "gjashtë pa dhjetë"]
+          ]
+        },
+        "examples": [
+          { "de": "Es ist halb fünf.", "gj": "Ora osht katër e gjysë.", "st": "Ora është katër e gjysmë.", "to": "Ora është katër e gjysmë." },
+          { "de": "Es ist Viertel vor zehn.", "gj": "Ora osht dhjet pa ni çerek.", "st": "Ora është dhjetë pa një çerek.", "to": "Ora është dhjetë pa një çerek." }
+        ],
+        "tip": "Achtung Falle: Deutsch „halb vier“ ist Albanisch „tre e gjysmë“, also drei und eine halbe. Albanisch zählt von der vollen Stunde weiter, nicht zur nächsten hin."
+      },
+      {
+        "heading": "Um, vor, nach, von … bis",
+        "text": "**Um** fünf: **n'pes**, im Standard **në pesë** oder förmlicher **në orën pesë**. **Vor**: para. **Nach**: in Gjakova **mbas**, im Standard **pas**. **Von … bis**: in Gjakova meist **prej … deri**, im Standard **nga … deri**. Nach para, mbas / pas und prej steht der Ablativ: para drekës, mbas darkës, prej orës nand.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["um fünf", "n'pes", "në pesë", "në pesë"],
+            ["um halb sieben", "n'gjasht e gjysë", "në gjashtë e gjysmë", "në gjashtë e gjysmë"],
+            ["vor dem Mittagessen", "para drekës", "para drekës", "para drekës"],
+            ["nach dem Abendessen", "mbas darkës", "pas darkës", "pas darkës"],
+            ["von neun bis fünf", "prej orës nand deri n'pes", "nga ora nëntë deri në pesë", "nga ora nëntë deri në pesë"],
+            ["im August", "n'gusht", "në gusht", "në gusht"],
+            ["in zehn Minuten", "për dhjet minuta", "për dhjetë minuta", "për dhjetë minuta"]
+          ]
+        },
+        "examples": [
+          { "de": "Wir treffen uns um sechs.", "gj": "Takohemi n'gjasht.", "st": "Takohemi në gjashtë.", "to": "Takohemi në gjashtë." },
+          { "de": "Ich arbeite von neun bis fünf.", "gj": "Punoj prej orës nand deri n'pes.", "st": "Punoj nga ora nëntë deri në pesë.", "to": "Punoj nga ora nëntë deri në pesë." }
+        ],
+        "tip": "„prej“ will den Ablativ (prej orës), „nga“ den Nominativ (nga ora). Hörst du „prej“ und „mbas“, kommt dein Gegenüber wahrscheinlich aus dem Kosovo."
+      },
+      {
+        "heading": "Wochentage mit të",
+        "text": "Der Name des Tages ist **e hënë, e martë …**, mit kleinem Artikel e davor. Für „am Montag“ wird daraus **të hënën**: të + Wochentag + -n. Für „jeden Sonntag“ sagst du **çdo të diel**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Montag / am Montag", "e hanë / të hanën", "e hënë / të hënën", "e hënë / të hënën"],
+            ["Dienstag / am Dienstag", "e mart / të martën", "e martë / të martën", "e martë / të martën"],
+            ["Mittwoch / am Mittwoch", "e mërkur / të mërkurën", "e mërkurë / të mërkurën", "e mërkurë / të mërkurën"],
+            ["Donnerstag / am Donnerstag", "e enjte / të enjten", "e enjte / të enjten", "e enjte / të enjten"],
+            ["Freitag / am Freitag", "e premte / të premten", "e premte / të premten", "e premte / të premten"],
+            ["Samstag / am Samstag", "e shtun / të shtunën", "e shtunë / të shtunën", "e shtunë / të shtunën"],
+            ["Sonntag / am Sonntag", "e diel / të dielën", "e diel / të dielën", "e diel / të dielën"],
+            ["jeden Sonntag", "çdo të diel", "çdo të diel", "çdo të diel"]
+          ]
+        },
+        "examples": [
+          { "de": "Heute ist Samstag.", "gj": "Sot osht e shtun.", "st": "Sot është e shtunë.", "to": "Sot është e shtunë." },
+          { "de": "Am Sonntag schlafe ich bis spät.", "gj": "Të dielën fle deri vonë.", "st": "Të dielën fle deri vonë.", "to": "Të dielën fle deri vonë." }
+        ],
+        "tip": "Wochentage und Monate schreibt man auf Albanisch klein: e hënë, korrik, gusht."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Sahat-kulla, sahat und die Zeit in Gjakova",
+    "intro": "In Gjakova hat die Zeit einen eigenen Turm und ein Wort aus dem Türkischen. Und unter Freunden nimmt man es mit der Uhr nicht immer ganz genau.",
+    "sections": [
+      {
+        "heading": "Die Sahat-kulla",
+        "text": "Der Uhrturm, die **Sahat-kulla**, stammt aus dem Jahr 1597 und gehört zu den Wahrzeichen von Gjakova, wie die alten Brücken Ura e Terzive und Ura e Tabakëve. Uhrtürme gab es in osmanischer Zeit in vielen Städten des Balkans. Sie zeigten allen die Zeit, lange bevor jeder eine eigene Uhr hatte.",
+        "tip": "„Sahat-kulla“ heißt wörtlich Uhr-Turm: sahat (Uhr) und kulla (Turm)."
+      },
+      {
+        "heading": "Sahat oder ora?",
+        "text": "**Sahat** kommt aus dem Türkischen (saat) und ist im Kosovo das Alltagswort für die Uhr, locker auch für die Stunde: „Sa o sahati?“. In der Schule, in den Nachrichten und in Albanien heißt es **ora**. Beide Wörter versteht jeder.",
+        "examples": [
+          { "de": "Meine Uhr geht nicht.", "gj": "Sahati jem s'punon.", "st": "Ora ime nuk punon.", "to": "Ora ime s'punon." }
+        ]
+      },
+      {
+        "heading": "Pünktlich oder entspannt?",
+        "text": "Bei Verabredungen unter Freunden sieht man die Uhrzeit in Gjakova oft locker. Ein „Vij për pes minuta“ (ich komme in fünf Minuten) kann auch etwas länger dauern, und niemand ärgert sich darüber. Beim Arzt, im Amt, bei der Arbeit und beim Bus zählt dagegen die Uhr.",
+        "tip": "Wenn es wirklich auf die Minute ankommt, sag es dazu: **bash n'pes** (genau um fünf), im Standard **pikërisht në pesë**."
+      }
+    ]
+  },
+  "proverbs": [
+    {
+      "id": "uhrzeit-p01",
+      "gj": "Ma mirë vonë se kurrë.",
+      "st": "Më mirë vonë se kurrë.",
+      "to": "Më mirë vonë se kurrë.",
+      "literal": "Besser spät als nie.",
+      "meaning": "Lieber spät ankommen oder etwas spät tun als gar nicht.",
+      "german": "Besser spät als nie.",
+      "note": "Passt, wenn jemand zu spät zum Kaffee kommt. In Gjakova mit „ma“ für den Komparativ, im Standard „më“."
+    },
+    {
+      "id": "uhrzeit-p02",
+      "gj": "Punën e sotme mos e lë për nesër.",
+      "st": "Punën e sotme mos e lër për nesër.",
+      "to": "Punën e sotme mos e lër për nesër.",
+      "literal": "Die heutige Arbeit lass nicht für morgen.",
+      "meaning": "Erledige, was heute zu tun ist, und schieb es nicht auf.",
+      "german": "Was du heute kannst besorgen, das verschiebe nicht auf morgen."
+    }
+  ]
+}
