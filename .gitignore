@@ -7,3 +7,4 @@ versionen/*.zip
 test-results
 screenshots
 tsconfig.tsbuildinfo
+versionen/*.bundle
