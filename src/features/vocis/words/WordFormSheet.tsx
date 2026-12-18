@@ -43,6 +43,7 @@ export function WordFormSheet({
   topics,
   editing,
   defaultTopicId,
+  initial,
 }: {
   open: boolean;
   onClose: () => void;
@@ -50,10 +51,12 @@ export function WordFormSheet({
   /** gesetzt = bearbeiten */
   editing?: TableWord;
   defaultTopicId?: string;
+  /** vorausgefüllte Felder, z. B. der Suchbegriff als deutsche Bedeutung */
+  initial?: Partial<WordDraft>;
 }) {
   return (
     <Sheet open={open} onClose={onClose} title={editing ? 'Wort bearbeiten' : 'Wort hinzufügen'} wide>
-      <WordForm onDone={onClose} topics={topics} editing={editing} defaultTopicId={defaultTopicId} />
+      <WordForm onDone={onClose} topics={topics} editing={editing} defaultTopicId={defaultTopicId} initial={initial} />
     </Sheet>
   );
 }
@@ -63,15 +66,17 @@ function WordForm({
   topics,
   editing,
   defaultTopicId,
+  initial,
 }: {
   onDone: () => void;
   topics: TopicLike[];
   editing?: TableWord;
   defaultTopicId?: string;
+  initial?: Partial<WordDraft>;
 }) {
   const id = useId();
   const [d, setD] = useState<WordDraft>(() =>
-    editing ? wordToDraft(editing) : emptyDraft(defaultTopicId || CUSTOM_TOPIC_ID),
+    editing ? wordToDraft(editing) : { ...emptyDraft(defaultTopicId || CUSTOM_TOPIC_ID), ...initial },
   );
   const [errors, setErrors] = useState<DraftErrors>({});
   const [showExample, setShowExample] = useState(() => !!(d.exDe || d.exGj || d.exSt || d.exTo));

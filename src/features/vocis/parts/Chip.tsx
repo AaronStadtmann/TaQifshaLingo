@@ -1,4 +1,4 @@
-import type { ReactNode, SelectHTMLAttributes } from 'react';
+import type { ButtonHTMLAttributes, ReactNode, SelectHTMLAttributes } from 'react';
 import { Check, ChevronDown } from 'lucide-react';
 import { cn } from '@/lib/cn';
 
@@ -67,5 +67,39 @@ export function SelectChip({
         aria-hidden
       />
     </span>
+  );
+}
+
+/** Knopf in der Werkzeugleiste: gleiche Form wie die Filter-Chips, 44px hoch */
+export function ToolButton({
+  className,
+  children,
+  active,
+  ...rest
+}: { active?: boolean } & ButtonHTMLAttributes<HTMLButtonElement>) {
+  return (
+    <button
+      type="button"
+      className={cn(base, 'px-3.5 disabled:pointer-events-none disabled:opacity-45', active ? on : idle, className)}
+      {...rest}
+    >
+      {children}
+    </button>
+  );
+}
+
+/** Eintrag in einem Aufklapp-Menü (Popover) */
+export function MenuItem({ className, children, ...rest }: ButtonHTMLAttributes<HTMLButtonElement>) {
+  return (
+    <button
+      type="button"
+      className={cn(
+        'flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-[15px] font-semibold text-ink hover:bg-surface-2 disabled:pointer-events-none disabled:opacity-45',
+        className,
+      )}
+      {...rest}
+    >
+      {children}
+    </button>
   );
 }
