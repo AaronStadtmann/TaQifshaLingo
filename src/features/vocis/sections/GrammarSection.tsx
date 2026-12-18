@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { Link } from 'react-router';
 import { ChevronRight } from 'lucide-react';
 import { DialectTag, dialectText } from '@/components/DialectTag';
@@ -46,8 +45,7 @@ export function GrammarSection() {
 function VerbTableBlock() {
   const storedId = useVocisUi((s) => s.verbId);
   const setVerbId = useVocisUi((s) => s.setVerbId);
-  const [open] = useState(true);
-  if (!verbTable || !open) return null;
+  if (!verbTable) return null;
   const verb = verbTable.verbs.find((v) => v.id === storedId) ?? verbTable.verbs[0];
   return (
     <section aria-labelledby="verb-h" className="flex flex-col gap-3">
