@@ -23,16 +23,24 @@ export function FlipCard({
   direction,
   flipped,
   onFlip,
+  autoFocus,
 }: {
   word: WordRef;
   direction: CardDirection;
   flipped: boolean;
   onFlip: () => void;
+  autoFocus?: boolean;
 }) {
   const reduce = useReducedMotion();
   const dialect = useApp((s) => s.settings.dialect);
   const backRef = useRef<HTMLDivElement>(null);
+  const frontRef = useRef<HTMLButtonElement>(null);
   const meta = wordMeta(word);
+
+  // Neue Karte: Fokus auf die Vorderseite, damit Screenreader sie vorlesen und Tasten sofort gehen
+  useEffect(() => {
+    if (autoFocus) frontRef.current?.focus({ preventScroll: true });
+  }, [autoFocus]);
 
   // Nach dem Umdrehen den Fokus auf die Antwort setzen (Screenreader lesen sie vor, Tasten 1–4 gehen weiter)
   useEffect(() => {
@@ -88,6 +96,7 @@ export function FlipCard({
     return (
       <div className="grid">
         <motion.button
+          ref={frontRef}
           type="button"
           onClick={onFlip}
           inert={flipped}
@@ -126,6 +135,7 @@ export function FlipCard({
         transition={{ type: 'spring', stiffness: 260, damping: 30, mass: 0.9 }}
       >
         <button
+          ref={frontRef}
           type="button"
           onClick={onFlip}
           inert={flipped}

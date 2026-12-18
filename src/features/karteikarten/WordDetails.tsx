@@ -14,17 +14,24 @@ export function WordDetails({
   word,
   moment,
   className,
+  emptyText,
 }: {
   word: WordRef;
   /** wann spricht Foffelli? 'tip' = nur bei „immer“, 'error' = auch bei „nur bei Fehlern“ */
   moment: CoachMoment;
   className?: string;
+  /** Text, wenn es nichts zu zeigen gibt (sonst bleibt der Bereich leer) */
+  emptyText?: string;
 }) {
   const coach = useCoach();
   const dialect = useApp((s) => s.settings.dialect);
   // eigene Wörter haben nicht immer einen Beispielsatz
   const ex = word.example;
   const hasExample = !!ex && !!(ex.gj?.trim() || ex.st?.trim());
+  const showCoach = !!word.coach?.trim() && coach.shouldSpeak(moment);
+  if (!hasExample && !word.pron && !word.culture && !showCoach) {
+    return emptyText ? <p className={cn('text-[14.5px] text-ink-2', className)}>{emptyText}</p> : null;
+  }
   return (
     <div className={cn('flex flex-col gap-4', className)}>
       {hasExample && (
@@ -49,7 +56,7 @@ export function WordDetails({
           </p>
         </div>
       )}
-      {word.coach && coach.shouldSpeak(moment) && <CoachBubble text={word.coach} mood={moment === 'error' ? 'thinking' : 'happy'} />}
+      {showCoach && <CoachBubble text={word.coach} mood={moment === 'error' ? 'thinking' : 'happy'} />}
     </div>
   );
 }
