@@ -130,9 +130,9 @@ export function WordsPane({
           value={query}
           onChange={setQuery}
           label="Wörter suchen"
-          placeholder="Deutsch oder Albanisch suchen (auch ohne ë und ç)"
+          placeholder="Deutsch oder Albanisch suchen"
         />
-        <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
+        <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0">
           <SelectChip
             label="Niveau"
             active={!!filters.level}
@@ -175,8 +175,8 @@ export function WordsPane({
             Eigene Wörter
           </ToggleChip>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <p className="mr-auto text-[15px] font-bold text-ink tabular" aria-live="polite">
+        <div className="flex items-center gap-2 sm:flex-wrap">
+          <p className="mr-auto flex items-center text-[15px] font-bold text-ink tabular" aria-live="polite">
             {countText}
             {(filterCount > 0 || dq.trim()) && (
               <button
@@ -185,7 +185,7 @@ export function WordsPane({
                   resetFilters();
                   onTopicChange('');
                 }}
-                className="ml-3 inline-flex min-h-11 items-center text-sm font-bold text-ink-2 underline decoration-line-strong underline-offset-4 hover:text-ink"
+                className="ml-3 inline-flex min-h-11 items-center whitespace-nowrap text-sm font-bold text-ink-2 underline decoration-line-strong underline-offset-4 hover:text-ink"
               >
                 Filter zurücksetzen
               </button>
@@ -206,10 +206,10 @@ export function WordsPane({
           </SelectChip>
           <Popover
             label="Spalten"
-            button={(p) => (
-              <ToolButton {...p} onClick={p.toggle} aria-haspopup="true">
+            button={({ toggle, open: _o, ...p }) => (
+              <ToolButton {...p} onClick={toggle} aria-haspopup="true" className="max-sm:w-11 max-sm:justify-center max-sm:px-0">
                 <Columns3 size={18} aria-hidden />
-                Spalten
+                <span className="max-sm:sr-only">Spalten</span>
               </ToolButton>
             )}
           >
@@ -230,10 +230,10 @@ export function WordsPane({
           </Popover>
           <Popover
             label="Weitere Aktionen"
-            button={(p) => (
-              <ToolButton {...p} onClick={p.toggle} aria-haspopup="true">
+            button={({ toggle, open: _o, ...p }) => (
+              <ToolButton {...p} onClick={toggle} aria-haspopup="true" className="max-sm:w-11 max-sm:justify-center max-sm:px-0">
                 <Download size={18} aria-hidden />
-                Export
+                <span className="max-sm:sr-only">Export</span>
               </ToolButton>
             )}
           >

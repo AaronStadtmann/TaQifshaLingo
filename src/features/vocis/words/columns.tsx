@@ -66,7 +66,7 @@ export function makeColumns(learnState: (id: string) => LearnState) {
 
 /** Sortier-Auswahl fürs iPhone (dort gibt es keine Spaltenköpfe) */
 export const SORT_OPTIONS: { value: string; label: string; sorting: SortingState }[] = [
-  { value: 'pfad', label: 'Wie im Lernpfad', sorting: [] },
+  { value: 'pfad', label: 'Lernpfad', sorting: [] },
   { value: 'de', label: 'Deutsch A–Z', sorting: [{ id: 'de', desc: false }] },
   { value: 'gj', label: 'Gjakova A–Z', sorting: [{ id: 'gj', desc: false }] },
   { value: 'st', label: 'Standard A–Z', sorting: [{ id: 'st', desc: false }] },

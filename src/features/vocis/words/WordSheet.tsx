@@ -53,7 +53,7 @@ export function WordSheet({
   const pushToast = useApp((s) => s.pushToast);
 
   const meta = w
-    ? [POS_LABEL[w.pos], w.gender ? GENDER_LABEL[w.gender] : null, w.register ? REGISTER_LABEL[w.register] : null].filter(
+    ? [POS_LABEL[w.pos], w.gender ? GENDER_LABEL[w.gender] : null, w.register && w.register !== 'neutral' ? REGISTER_LABEL[w.register] : null].filter(
         Boolean,
       )
     : [];
