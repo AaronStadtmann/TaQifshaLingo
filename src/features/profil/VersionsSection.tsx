@@ -1,16 +1,13 @@
 import { Fragment } from 'react';
 import { ChevronDown, History } from 'lucide-react';
-import changelog from '../../../CHANGELOG.md?raw';
 import { Card } from '@/components/ui/Card';
 import { Pill } from '@/components/ui/Pill';
 import { Section } from './parts';
-import { findEntry, parseChangelog, parseInline, type ChangelogEntry } from './changelog';
+import { findEntry, parseInline, type ChangelogEntry } from './changelog';
 import { formatShortDate } from './stats';
+import { APP_VERSION, BUILD_DATE, CHANGELOG } from './version';
 
-export const CHANGELOG = parseChangelog(changelog);
-export const APP_VERSION = __APP_VERSION__;
-
-function Inline({ text }: { text: string }) {
+export function Inline({ text }: { text: string }) {
   return (
     <>
       {parseInline(text).map((p, i) =>
@@ -59,7 +56,7 @@ function Items({ items }: { items: string[] }) {
 export function VersionsSection() {
   const current = findEntry(CHANGELOG, APP_VERSION);
   const [first, ...older] = current ? [current, ...CHANGELOG.filter((e) => e !== current)] : CHANGELOG;
-  const built = formatShortDate(__BUILD_DATE__);
+  const built = formatShortDate(BUILD_DATE);
 
   return (
     <Section id="versionen" title="Versionen">

@@ -56,7 +56,7 @@ export function BadgesSection() {
         </span>
       }
     >
-      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-4">
         {BADGES.map((b) => {
           const at = earned[b.id];
           const Icon = BADGE_ICONS[b.icon] ?? Star;

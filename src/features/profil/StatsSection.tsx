@@ -6,7 +6,7 @@ import { availableXp, useStats, useToday } from '@/state/selectors';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/lib/cn';
-import { Section } from './parts';
+import { Section, SCROLL_OFFSET } from './parts';
 import { formatNumber, formatShortDate, freezeStatus, weekChart } from './stats';
 
 function Stat({
@@ -182,8 +182,10 @@ function StreakCard() {
   };
 
   return (
-    <Card className="flex flex-col p-4 sm:p-5">
-      <h3 className="text-[17px] font-extrabold text-ink">Serie</h3>
+    <Card id="serie" aria-labelledby="serie-titel" role="region" className={cn('flex flex-col p-4 sm:p-5', SCROLL_OFFSET)}>
+      <h3 id="serie-titel" tabIndex={-1} className="text-[17px] font-extrabold text-ink outline-none">
+        Serie
+      </h3>
       <div className="mt-3 flex items-center gap-3">
         <span
           className={cn(

@@ -4,7 +4,8 @@ import { useApp, type Settings } from '@/state/store';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { copyText } from '@/lib/download';
-import { ChoiceGroup, Section, type ChoiceOption } from './parts';
+import { cn } from '@/lib/cn';
+import { ChoiceGroup, SCROLL_OFFSET, Section, type ChoiceOption } from './parts';
 
 const THEME: ChoiceOption<Settings['theme']>[] = [
   { value: 'light', label: 'Hell', icon: Sun },
@@ -123,28 +124,33 @@ function ReminderRow() {
   const copy = async () => setCopied((await copyText(address)) ? 'ok' : 'fail');
 
   return (
-    <div className="p-4 sm:p-5">
-      <h3 className="flex items-center gap-2 text-[15px] font-bold text-ink">
-        <Bell size={17} aria-hidden className="text-ink-3" />
-        Erinnerung
-      </h3>
-      <p className="mt-0.5 text-sm text-ink-2">
-        Echte Push-Nachrichten gehen ohne Server nicht. Die iPhone-App „Erinnerungen“ kann dich aber jeden Tag erinnern.
-      </p>
-      <div className="mt-3 flex flex-wrap items-center gap-3">
-        <label htmlFor="erinnerung-zeit" className="text-sm font-semibold text-ink-2">
-          Uhrzeit
-        </label>
-        <input
-          id="erinnerung-zeit"
-          type="time"
-          value={time}
-          onChange={(e) => e.target.value && set({ reminderTime: e.target.value })}
-          className="h-11 rounded-xl border border-line-strong bg-surface px-3 text-base font-bold text-ink tabular"
-        />
+    <div id="erinnerung" className={cn('p-4 sm:p-5', SCROLL_OFFSET)}>
+      <div className="grid gap-3 md:grid-cols-[minmax(0,1fr)_minmax(0,23rem)] md:items-center md:gap-8">
+        <div>
+          <h3 id="erinnerung-titel" tabIndex={-1} className="text-[15px] font-bold text-ink outline-none">
+            Erinnerung
+          </h3>
+          <p className="mt-0.5 text-sm text-ink-2">
+            Echte Push-Nachrichten gehen ohne Server nicht. Die iPhone-App „Erinnerungen“ kann dich aber jeden Tag
+            erinnern.
+          </p>
+        </div>
+        <div className="flex items-center gap-3 md:justify-end">
+          <label htmlFor="erinnerung-zeit" className="flex items-center gap-2 text-sm font-semibold text-ink-2">
+            <Bell size={17} aria-hidden className="text-ink-3" />
+            Uhrzeit
+          </label>
+          <input
+            id="erinnerung-zeit"
+            type="time"
+            value={time}
+            onChange={(e) => e.target.value && set({ reminderTime: e.target.value })}
+            className="h-11 rounded-xl border border-line-strong bg-surface px-3 text-base font-bold text-ink tabular"
+          />
+        </div>
       </div>
 
-      <details className="group mt-3 rounded-2xl bg-surface-2">
+      <details className="group mt-4 rounded-2xl bg-surface-2">
         <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 rounded-2xl px-4 py-2 text-[15px] font-bold text-ink [&::-webkit-details-marker]:hidden">
           So richtest du die Erinnerung ein
           <ChevronDown size={18} aria-hidden className="shrink-0 text-ink-3 transition-transform group-open:rotate-180" />
@@ -153,7 +159,7 @@ function ReminderRow() {
           <ol className="flex list-decimal flex-col gap-2 pl-5 text-[14.5px] leading-snug text-ink-2 marker:font-bold marker:text-ink-3">
             <li>Öffne auf dem iPhone die App „Erinnerungen“ und tippe auf „Neue Erinnerung“. Titel zum Beispiel: „Albanisch üben“.</li>
             <li>
-              Öffne die Details, schalte „Uhrzeit“ ein und stell <strong className="font-bold text-ink tabular">{time} Uhr</strong> ein.
+              Öffne die Details, schalte „Datum“ und „Uhrzeit“ ein und stell <strong className="font-bold text-ink tabular">{time} Uhr</strong> ein.
             </li>
             <li>Bei „Wiederholen“ wählst du „Täglich“.</li>
             <li>Bei „URL“ fügst du die Adresse der App ein:</li>

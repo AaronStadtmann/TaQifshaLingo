@@ -81,8 +81,9 @@ function optionClass(active: boolean, dialect?: DialectKey) {
 }
 
 /**
- * Auswahl als Segment-Leiste, gebaut aus echten Radio-Feldern
- * (Pfeiltasten, Bildschirmleser und Formular-Beschriftung funktionieren von selbst).
+ * Auswahl als Segment-Leiste aus echten Radio-Feldern
+ * (Pfeiltasten, Bildschirmleser und Beschriftung funktionieren von selbst).
+ * Ab mittlerer Breite stehen Titel und Schalter nebeneinander wie in den Systemeinstellungen.
  */
 export function ChoiceGroup<T extends string>({
   name,
@@ -91,6 +92,7 @@ export function ChoiceGroup<T extends string>({
   value,
   options,
   onChange,
+  stacked,
 }: {
   name: string;
   legend: string;
@@ -98,18 +100,30 @@ export function ChoiceGroup<T extends string>({
   value: T;
   options: ChoiceOption<T>[];
   onChange: (v: T) => void;
+  /** Titel immer über dem Schalter (statt daneben) */
+  stacked?: boolean;
 }) {
+  const legendId = `${name}-titel`;
   const descId = description ? `${name}-hinweis` : undefined;
   return (
-    <fieldset aria-describedby={descId} className="min-w-0">
-      <legend className="text-[15px] font-bold text-ink">{legend}</legend>
-      {description && (
-        <p id={descId} className="mt-0.5 text-sm text-ink-2">
-          {description}
+    <div
+      role="radiogroup"
+      aria-labelledby={legendId}
+      aria-describedby={descId}
+      className={cn('grid gap-3', !stacked && 'md:grid-cols-[minmax(0,1fr)_minmax(0,23rem)] md:items-center md:gap-8')}
+    >
+      <div>
+        <p id={legendId} className="text-[15px] font-bold text-ink">
+          {legend}
         </p>
-      )}
+        {description && (
+          <p id={descId} className="mt-0.5 text-sm text-ink-2">
+            {description}
+          </p>
+        )}
+      </div>
       <div
-        className="mt-3 grid gap-1 rounded-2xl border border-line bg-surface-2 p-1"
+        className="grid gap-1 rounded-2xl border border-line bg-surface-2 p-1"
         style={{ gridTemplateColumns: `repeat(${options.length}, minmax(0, 1fr))` }}
       >
         {options.map((o) => {
@@ -132,9 +146,9 @@ export function ChoiceGroup<T extends string>({
                 checked={active}
                 onChange={() => onChange(o.value)}
               />
+              {Icon && <Icon size={17} strokeWidth={2.1} aria-hidden className="mb-1 shrink-0" />}
               <span className="inline-flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
                 {o.dialect && <OutlineTag d={o.dialect} />}
-                {Icon && <Icon size={16} strokeWidth={2.1} aria-hidden className="shrink-0" />}
                 <span className={cn(o.dialect === 'to' && 'italic')}>{o.label}</span>
               </span>
               {o.sub && (
@@ -144,7 +158,7 @@ export function ChoiceGroup<T extends string>({
           );
         })}
       </div>
-    </fieldset>
+    </div>
   );
 }
 
