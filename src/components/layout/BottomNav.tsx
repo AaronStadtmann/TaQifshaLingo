@@ -32,7 +32,7 @@ export function BottomNav() {
               <Icon size={22} strokeWidth={1.9} aria-hidden />
               <span className="truncate">{label}</span>
               {to === '/karteikarten' && due > 0 && (
-                <span className="absolute right-[18%] top-1.5 grid h-[18px] min-w-[18px] place-items-center rounded-full bg-gj px-1 text-[10px] font-extrabold text-white tabular">
+                <span className="absolute right-[18%] top-1.5 grid h-[18px] min-w-[18px] place-items-center rounded-full bg-gj px-1 text-[11px] font-extrabold text-white tabular">
                   {due > 99 ? '99+' : due}
                 </span>
               )}

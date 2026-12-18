@@ -1,9 +1,8 @@
 /**
- * Hinweis „Neu in vX“: erscheint einmal pro neuer Version (lastSeenVersion), nicht beim allerersten Start.
+ * Hinweis „Neu in vX“ (steht außerhalb des Routers, darum ein normaler Link): erscheint einmal pro neuer Version (lastSeenVersion), nicht beim allerersten Start.
  * Wird in App.tsx eingehängt.
  */
 import { useState } from 'react';
-import { Link } from 'react-router';
 import { Sheet } from '@/components/ui/Sheet';
 import { Button } from '@/components/ui/Button';
 import { Foffelli } from '@/components/coach/Foffelli';
@@ -40,13 +39,13 @@ export function WhatsNew() {
       title={`Neu in Version ${APP_VERSION}`}
       footer={
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <Link
-            to="/profil/versionen"
+          <a
+            href="#/profil/versionen"
             onClick={close}
             className="inline-flex h-11 items-center rounded-xl px-2 text-sm font-bold text-brand-soft-ink underline underline-offset-2"
           >
             Alle Versionen
-          </Link>
+          </a>
           <Button onClick={close}>Alles klar</Button>
         </div>
       }

@@ -49,7 +49,7 @@ export function OutlineTag({ d }: { d: DialectKey }) {
   return (
     <abbr
       title={DIALECT_TITLE[d]}
-      className="inline-grid h-[18px] min-w-[26px] place-items-center rounded-md border border-current px-1 text-[10px] font-extrabold not-italic tracking-wider no-underline"
+      className="inline-grid h-[18px] min-w-[26px] place-items-center rounded-md border border-current px-1 text-[11px] font-extrabold not-italic tracking-wider no-underline"
     >
       {DIALECT_SHORT[d]}
     </abbr>

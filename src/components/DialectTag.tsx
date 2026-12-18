@@ -10,7 +10,7 @@ export function DialectTag({ d, className, solid }: { d: DialectKey; className?:
     <abbr
       title={title[d]}
       className={cn(
-        'inline-grid h-[18px] min-w-[26px] place-items-center rounded-md px-1 text-[10px] font-extrabold no-underline tracking-wider',
+        'inline-grid h-[18px] min-w-[26px] place-items-center rounded-md px-1 text-[11px] font-extrabold no-underline tracking-wider',
         d === 'gj'
           ? solid
             ? 'bg-gj text-white'

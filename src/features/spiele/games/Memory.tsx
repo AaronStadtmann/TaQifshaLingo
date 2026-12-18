@@ -141,7 +141,7 @@ export function Memory({ dialect, words, onDone }: GameProps) {
                   >
                     {c.text}
                   </span>
-                  <span className="flex h-4 items-center text-[10px] font-extrabold uppercase tracking-wider text-ink-3">
+                  <span className="flex h-4 items-center text-[11px] font-extrabold uppercase tracking-wider text-ink-3">
                     {isMatched ? <Check size={14} className="text-ok-ink" aria-hidden /> : c.side === 'sq' ? dialect.toUpperCase() : 'DE'}
                   </span>
                 </motion.div>

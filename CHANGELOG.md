@@ -3,6 +3,17 @@
 Alle Versionen von TaqifshaLingo. Vor jeder größeren Änderung wird eine Kopie gesichert
 (`pnpm version:snapshot`, Git-Tag + ZIP in `versionen/`).
 
+## v0.2.0 – Erste vollständige Version (18.12.2026)
+
+- Lernpfad mit 10 Etappen und 29 Themen, die sich nacheinander öffnen
+- Lektionen mit 8 Übungsarten und Fehlererklärung nach jeder Antwort
+- Karteikarten mit Wiederholungsplan (kommt zurück, wenn du es fast vergessen hast)
+- 6 Spiele und eine Wochen-Herausforderung
+- Vocis: Suche, Filter, eigene Wörter, Import und Export
+- Verbtabelle, Aussprache-Hilfen und Sprichwörter
+- Profil mit Statistik, Abzeichen, Einstellungen und Sicherung
+- Coach Foffelli, Willkommen-Seiten beim ersten Start und App-Symbol
+
 ## v0.1.0 – Grundgerüst (17.12.2026)
 
 - Projekt mit React, TypeScript, Vite, Tailwind und PWA (offline, installierbar)

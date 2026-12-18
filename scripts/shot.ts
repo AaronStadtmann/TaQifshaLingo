@@ -48,7 +48,9 @@ await ctx.addInitScript(
         localStorage.setItem('taqifshalingo-theme', theme);
         localStorage.setItem('__shot_seeded', '1');
       }
-    } catch {}
+    } catch {
+      // localStorage nicht verfügbar
+    }
   },
   [JSON.stringify(state), dark ? 'dark' : 'light'] as const,
 );
