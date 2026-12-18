@@ -11,6 +11,7 @@ import { GamePage } from '@/features/spiele/GamePage';
 import { VocisPage } from '@/features/vocis/VocisPage';
 import { ProfilPage } from '@/features/profil/ProfilPage';
 import { Onboarding } from '@/features/profil/Onboarding';
+import { WhatsNew } from '@/features/profil/WhatsNew';
 import { LessonPage } from '@/features/lektion/LessonPage';
 import { ReadingPage } from '@/features/lesen/ReadingPage';
 import { Foffelli } from '@/components/coach/Foffelli';
@@ -70,6 +71,7 @@ export default function App() {
     <>
       <RouterProvider router={router} />
       {!onboardingDone && <Onboarding />}
+      {onboardingDone && <WhatsNew />}
       <Toasts />
       <UpdateBanner />
     </>
