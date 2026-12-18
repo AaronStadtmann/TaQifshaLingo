@@ -14,6 +14,8 @@ import { GAMES } from './meta';
 import { unavailableReason } from './logic/availability';
 import { isGameId, xpForGame, type GameId } from './logic/scoring';
 import { Blitzrunde } from './games/Blitzrunde';
+import { Memory } from './games/Memory';
+import { BlauOderRot } from './games/BlauOderRot';
 import { GameFrame } from './ui/GameFrame';
 import { useGameWords } from './ui/useGameWords';
 import { useWeekly } from './ui/useWeekly';
@@ -21,6 +23,8 @@ import type { GameProps, GameResult } from './ui/types';
 
 const GAME_COMPONENTS: Partial<Record<GameId, ComponentType<GameProps>>> = {
   blitzrunde: Blitzrunde,
+  memory: Memory,
+  'blau-oder-rot': BlauOderRot,
 };
 
 type Phase = 'start' | 'play' | 'result';
