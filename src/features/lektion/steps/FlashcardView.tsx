@@ -18,12 +18,7 @@ export function FlashcardView({ step, dialect, onComplete, footer }: StepViewPro
   return (
     <div className="flex flex-col gap-4">
       <h2 className="text-[22px] font-extrabold tracking-[-0.02em] text-ink sm:text-[26px]">Weißt du es noch?</h2>
-      <button
-        type="button"
-        onClick={() => setFlipped((f) => !f)}
-        aria-label={flipped ? 'Karte zurückdrehen' : 'Karte umdrehen'}
-        className="relative min-h-[320px] w-full text-left [perspective:1200px]"
-      >
+      <div className="relative min-h-[320px] w-full text-left [perspective:1200px]">
         <motion.div
           className="relative h-full min-h-[320px] w-full [transform-style:preserve-3d]"
           animate={reduce ? undefined : { rotateY: flipped ? 180 : 0 }}
@@ -33,6 +28,7 @@ export function FlashcardView({ step, dialect, onComplete, footer }: StepViewPro
             className="absolute inset-0 flex flex-col items-center justify-center gap-3 rounded-3xl border-2 border-line-strong bg-surface p-6 text-center shadow-[var(--shadow-card)] [backface-visibility:hidden]"
             style={reduce ? { display: flipped ? 'none' : 'flex' } : undefined}
             aria-hidden={flipped}
+            onClick={() => setFlipped(true)}
           >
             <span className="text-xs font-extrabold text-ink-3">{POS_LABEL[w.pos]}</span>
             <span className="text-[36px] font-extrabold leading-tight tracking-[-0.02em] text-ink">{w.de}</span>
@@ -51,7 +47,7 @@ export function FlashcardView({ step, dialect, onComplete, footer }: StepViewPro
             </div>
           </div>
         </motion.div>
-      </button>
+      </div>
       {footer &&
         createPortal(
           flipped ? (
