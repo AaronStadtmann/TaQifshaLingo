@@ -1,0 +1,743 @@
+{
+  "id": "wege",
+  "level": 1,
+  "order": 9,
+  "title": "Wege",
+  "titleSq": "Rrugët",
+  "description": "Du lernst, in Gjakova nach dem Weg zu fragen, Wege mit links, rechts und geradeaus zu beschreiben und wichtige Orte der Stadt zu finden.",
+  "icon": "map",
+  "words": [
+    {
+      "id": "wege-001",
+      "de": "die Straße / der Weg",
+      "gj": "rrugë",
+      "st": "rrugë",
+      "to": "rrugë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Diese Straße geht zum Zentrum.",
+        "gj": "Kjo rrugë shkon n'qendër.",
+        "st": "Kjo rrugë shkon në qendër.",
+        "to": "Kjo rrugë shkon në qendër."
+      },
+      "coach": "„Rrugë“ ist Straße und Weg zugleich. Straßennamen kennt im Alltag kaum jemand, man erklärt den Weg lieber mit Moschee, Brücke oder Café.",
+      "pron": "rr stark gerollt: „rru-ge“.",
+      "register": "neutral",
+      "alt": { "gj": ["rrug", "rruga"], "st": ["rruga"], "to": ["rruga"] }
+    },
+    {
+      "id": "wege-002",
+      "de": "der Platz",
+      "gj": "shesh",
+      "st": "shesh",
+      "to": "shesh",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Wir treffen uns auf dem Platz.",
+        "gj": "Takohemi n'shesh.",
+        "st": "Takohemi në shesh.",
+        "to": "Takohemi në shesh."
+      },
+      "coach": "Auf dem „shesh“ trifft sich abends die halbe Stadt. Mit Artikel heißt es „sheshi“.",
+      "register": "neutral",
+      "alt": { "gj": ["sheshi"], "st": ["sheshi"], "to": ["sheshi"] }
+    },
+    {
+      "id": "wege-003",
+      "de": "die Brücke",
+      "gj": "urë",
+      "st": "urë",
+      "to": "urë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die alte Brücke ist sehr schön.",
+        "gj": "Ura e vjetër osht shum e bukur.",
+        "st": "Ura e vjetër është shumë e bukur.",
+        "to": "Ura e vjetër është shumë e bukur."
+      },
+      "coach": "Gjakova ist stolz auf ihre alten Steinbrücken, allen voran die Ura e Terzive. Mit Artikel heißt es „ura“.",
+      "register": "neutral",
+      "alt": { "gj": ["ura", "ur"], "st": ["ura"], "to": ["ura"] }
+    },
+    {
+      "id": "wege-004",
+      "de": "die Moschee",
+      "gj": "xhami",
+      "st": "xhami",
+      "to": "xhami",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Der Basar liegt rund um die Moschee.",
+        "gj": "Çarshia osht rreth xhamisë.",
+        "st": "Pazari është rreth xhamisë.",
+        "to": "Pazari është rreth xhamisë."
+      },
+      "coach": "Moscheen sind perfekte Orientierungspunkte, ihre Minarette siehst du von weit. Die bekannteste in Gjakova ist die Hadum-Moschee am Basar.",
+      "pron": "xh wie dsch in „Dschungel“: „dscha-MI“.",
+      "register": "neutral",
+      "alt": { "gj": ["xhamia"], "st": ["xhamia"], "to": ["xhamia"] }
+    },
+    {
+      "id": "wege-005",
+      "de": "die Kirche",
+      "gj": "kishë",
+      "st": "kishë",
+      "to": "kishë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Kirche ist neben der Schule.",
+        "gj": "Kisha osht ngat shkollës.",
+        "st": "Kisha është pranë shkollës.",
+        "to": "Kisha është pranë shkollës."
+      },
+      "coach": "In Gjakova gibt es auch katholische Kirchen, zum Beispiel die Kirche St. Antonius. Auch sie dienen gut als Wegmarke.",
+      "register": "neutral",
+      "alt": { "gj": ["kisha", "kish"], "st": ["kisha"], "to": ["kisha"] }
+    },
+    {
+      "id": "wege-006",
+      "de": "der Basar (Altstadt)",
+      "gj": "çarshi",
+      "st": "pazar",
+      "to": "pazar",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich gehe in den Basar, kommst du mit?",
+        "gj": "Po shkoj n'çarshi, a po vjen?",
+        "st": "Po shkoj në pazar, a vjen?",
+        "to": "Po vete në pazar, vjen?"
+      },
+      "coach": "„Çarshia“ ist in Gjakova die alte Basarstraße, die Çarshia e Madhe. In Albanien sagt man für den alten Basar meist „pazar“.",
+      "pron": "ç wie tsch: „tschar-SCHI“.",
+      "register": "neutral",
+      "alt": { "gj": ["çarshia", "qarshi"], "st": ["çarshi", "pazari"], "to": ["çarshi", "pazari"] }
+    },
+    {
+      "id": "wege-007",
+      "de": "der Busbahnhof",
+      "gj": "stacioni i autobusëve",
+      "st": "stacioni i autobusëve",
+      "to": "stacioni i autobusëve",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Wie komme ich zum Busbahnhof?",
+        "gj": "Qysh me shku te stacioni i autobusëve?",
+        "st": "Si të shkoj te stacioni i autobusëve?",
+        "to": "Si të vete te stacioni i autobusëve?"
+      },
+      "coach": "Meist sagt man einfach „stacioni“. Jeder Taxifahrer weiß dann, was du meinst.",
+      "pron": "c wie z in „Zeit“: „sta-tsi-O-ni“.",
+      "register": "neutral",
+      "alt": { "gj": ["stacioni", "stacioni i autobusave"], "st": ["stacioni"], "to": ["stacioni"] }
+    },
+    {
+      "id": "wege-008",
+      "de": "das Krankenhaus",
+      "gj": "spital",
+      "st": "spital",
+      "to": "spital",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Das Krankenhaus ist nicht weit von hier.",
+        "gj": "Spitali s'osht larg prej qitu.",
+        "st": "Spitali nuk është larg nga këtu.",
+        "to": "Spitali s'është larg nga këtu."
+      },
+      "coach": "Hoffentlich brauchst du es nie, aber das Wort solltest du kennen. Mit Artikel: „spitali“.",
+      "register": "neutral",
+      "alt": { "gj": ["spitali"], "st": ["spitali"], "to": ["spitali"] }
+    },
+    {
+      "id": "wege-009",
+      "de": "die Apotheke",
+      "gj": "barnatore",
+      "st": "farmaci",
+      "to": "farmaci",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Gibt es hier in der Nähe eine Apotheke?",
+        "gj": "A ka ndonji barnatore ngat?",
+        "st": "A ka ndonjë farmaci afër?",
+        "to": "Ka ndonjë farmaci afër?"
+      },
+      "coach": "Echter Unterschied: Im Kosovo steht „barnatore“ über der Tür, von „barna“ (Medikamente). In Albanien heißt sie „farmaci“.",
+      "register": "neutral",
+      "alt": { "gj": ["barnatorja", "farmaci"], "st": ["barnatore", "farmacia"], "to": ["farmacia", "barnatore"] }
+    },
+    {
+      "id": "wege-010",
+      "de": "die Schule",
+      "gj": "shkollë",
+      "st": "shkollë",
+      "to": "shkollë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Schule ist hinter der Moschee.",
+        "gj": "Shkolla osht mbrapa xhamisë.",
+        "st": "Shkolla është prapa xhamisë.",
+        "to": "Shkolla është prapa xhamisë."
+      },
+      "coach": "Mit Artikel „shkolla“. Kinder sagen im Kosovo oft „n'shkollë“ wie „nschkolle“.",
+      "pron": "ll wie im englischen „well“: „schkol-le“.",
+      "register": "neutral",
+      "alt": { "gj": ["shkolla", "shkoll"], "st": ["shkolla"], "to": ["shkolla"] }
+    },
+    {
+      "id": "wege-011",
+      "de": "links",
+      "gj": "majtas",
+      "st": "majtas",
+      "to": "majtas",
+      "pos": "adverb",
+      "example": {
+        "de": "An der Moschee biegst du links ab.",
+        "gj": "Te xhamia kthehu majtas.",
+        "st": "Te xhamia kthehu majtas.",
+        "to": "Te xhamia kthehu majtas."
+      },
+      "coach": "Eselsbrücke: „majtas“ und „Mai“ fangen gleich an, und im Mai zeigt die linke Hand zum Kalender. Gleich in allen drei Formen.",
+      "register": "neutral",
+      "alt": { "gj": ["n'të majtë"], "st": ["në të majtë"], "to": ["në të majtë"] }
+    },
+    {
+      "id": "wege-012",
+      "de": "rechts",
+      "gj": "djathtas",
+      "st": "djathtas",
+      "to": "djathtas",
+      "pos": "adverb",
+      "example": {
+        "de": "Die Apotheke ist rechts.",
+        "gj": "Barnatorja osht djathtas.",
+        "st": "Farmacia është djathtas.",
+        "to": "Farmacia është djathtas."
+      },
+      "coach": "„Djathtas“ kommt von „i djathtë“, recht. Klingt ein bisschen wie „djath“ (Käse), hat aber nichts damit zu tun.",
+      "pron": "dj wie weiches dj, th wie englisch „think“: „djath-tas“.",
+      "register": "neutral",
+      "alt": { "gj": ["n'të djathtë"], "st": ["në të djathtë"], "to": ["në të djathtë"] }
+    },
+    {
+      "id": "wege-013",
+      "de": "geradeaus",
+      "gj": "drejt",
+      "st": "drejt",
+      "to": "drejt",
+      "pos": "adverb",
+      "example": {
+        "de": "Geh hier geradeaus bis zur Brücke.",
+        "gj": "Shko drejt qitu deri te ura.",
+        "st": "Shko drejt këtu deri te ura.",
+        "to": "Shko drejt këtu deri te ura."
+      },
+      "coach": "„Drejt“ heißt geradeaus und auch direkt. Mit Handbewegung nach vorn versteht es jeder.",
+      "register": "neutral",
+      "alt": { "gj": ["drejt e përpara"], "st": ["drejt e përpara"], "to": ["drejt e përpara"] }
+    },
+    {
+      "id": "wege-014",
+      "de": "hier",
+      "gj": "qitu",
+      "st": "këtu",
+      "to": "këtu",
+      "pos": "adverb",
+      "example": {
+        "de": "Warte hier, ich komme gleich.",
+        "gj": "Prit qitu, po vij menjiherë.",
+        "st": "Prit këtu, po vij menjëherë.",
+        "to": "Prit këtu, po vij menjëherë."
+      },
+      "coach": "„Qitu“ ist typisch Kosovo, im Standard „këtu“. Wer „qitu“ sagt, kommt garantiert nicht aus Tirana.",
+      "pron": "q wie weiches tj, im Kosovo fast tsch: „tschi-tu“.",
+      "register": "neutral",
+      "alt": { "gj": ["këtu"] }
+    },
+    {
+      "id": "wege-015",
+      "de": "dort",
+      "gj": "atje",
+      "st": "atje",
+      "to": "atje",
+      "pos": "adverb",
+      "example": {
+        "de": "Siehst du den Uhrturm dort?",
+        "gj": "A e sheh Sahat-kullën atje?",
+        "st": "A e sheh Sahat-kullën atje?",
+        "to": "E sheh Sahat-kullën atje?"
+      },
+      "coach": "„Atje“ ist weiter weg, „aty“ eher in der Nähe des anderen. Zeigen mit dem Kinn ist im Kosovo übrigens ganz normal.",
+      "register": "neutral",
+      "alt": { "gj": ["aty", "andej"], "st": ["aty"], "to": ["aty"] }
+    },
+    {
+      "id": "wege-016",
+      "de": "nah / in der Nähe",
+      "gj": "ngat",
+      "st": "afër",
+      "to": "afër",
+      "pos": "adverb",
+      "example": {
+        "de": "Das Café ist ganz nah.",
+        "gj": "Kafeneja osht fort ngat.",
+        "st": "Kafeneja është shumë afër.",
+        "to": "Kafeneja është shumë afër."
+      },
+      "coach": "Im Kosovo hörst du „ngat“ und „afër“, im Standard nur „afër“. Achtung: „ngat“ heißt in Gjakova nah, sag also nicht „afër“ und „ngat“ gleichzeitig.",
+      "register": "neutral",
+      "alt": { "gj": ["afër"], "st": ["pranë"], "to": ["pranë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "wege-017",
+      "de": "weit",
+      "gj": "larg",
+      "st": "larg",
+      "to": "larg",
+      "pos": "adverb",
+      "example": {
+        "de": "Die Brücke ist ein bisschen weit von hier.",
+        "gj": "Ura osht pak larg prej qitu.",
+        "st": "Ura është pak larg nga këtu.",
+        "to": "Ura është pak larg nga këtu."
+      },
+      "coach": "„Larg“ ist überall gleich. Sagt jemand im Kosovo „s'osht larg“, rechne trotzdem mit einem kleinen Spaziergang.",
+      "register": "neutral"
+    },
+    {
+      "id": "wege-018",
+      "de": "Wo ist das Zentrum?",
+      "gj": "Ku o qendra?",
+      "st": "Ku është qendra?",
+      "to": "Ku është qendra?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Entschuldigung, wo ist das Zentrum?",
+        "gj": "Më falni, ku o qendra?",
+        "st": "Më falni, ku është qendra?",
+        "to": "Më falni, ku është qendra?"
+      },
+      "coach": "Mit „Ku o …?“ fragst du in Gjakova nach jedem Ort: Ku o ura? Ku o barnatorja? „O“ ist die ganz kurze Form von „osht“.",
+      "register": "neutral",
+      "alt": { "gj": ["Ku osht qendra?", "Ku është qendra?"] }
+    },
+    {
+      "id": "wege-019",
+      "de": "Wohin gehst du?",
+      "gj": "Kah po shkon?",
+      "st": "Ku po shkon?",
+      "to": "Ku po vete?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Hallo Arta, wohin gehst du?",
+        "gj": "Tung Arta, kah po shkon?",
+        "st": "Tung Arta, ku po shkon?",
+        "to": "Tung, moj Arta, ku po vete?"
+      },
+      "coach": "„Kah“ heißt im Kosovo wohin. Die Frage ist kein Ausfragen, sondern ein Gruß im Vorbeigehen. Eine kurze Antwort reicht: „N'çarshi.“",
+      "register": "locker",
+      "alt": { "gj": ["Ku po shkon?", "Kah po vete?"], "to": ["Ku po shkon?"] }
+    },
+    {
+      "id": "wege-020",
+      "de": "abbiegen / umkehren",
+      "gj": "me u kthye",
+      "st": "të kthehesh",
+      "to": "të kthehesh",
+      "pos": "verb",
+      "example": {
+        "de": "An der Ampel musst du rechts abbiegen.",
+        "gj": "Te semafori duhet me u kthye djathtas.",
+        "st": "Te semafori duhet të kthehesh djathtas.",
+        "to": "Te semafori duhet të kthehesh djathtas."
+      },
+      "coach": "„Kthehu“ heißt bieg ab oder kehr um, je nach Zusammenhang. „Kthehu majtas“ ist eindeutig: links abbiegen.",
+      "pron": "th wie englisch „think“: „kthe-hu“.",
+      "register": "neutral",
+      "alt": { "gj": ["me u kthy", "me u kthyer"], "st": ["kthehem"], "to": ["kthehem"] }
+    },
+    {
+      "id": "wege-021",
+      "de": "überqueren",
+      "gj": "me kalue",
+      "st": "të kalosh",
+      "to": "të kalosh",
+      "pos": "verb",
+      "example": {
+        "de": "Du musst die Brücke überqueren.",
+        "gj": "Duhet me kalue urën.",
+        "st": "Duhet të kalosh urën.",
+        "to": "Duhet të kalosh urën."
+      },
+      "coach": "„Kalo!“ ist der Befehl: Kalo urën, kalo rrugën. „Me kalue“ heißt auch vorbeigehen oder Zeit verbringen.",
+      "register": "neutral",
+      "alt": { "gj": ["me kalu"], "st": ["kaloj"], "to": ["kaloj"] }
+    },
+    {
+      "id": "wege-022",
+      "de": "zu Fuß",
+      "gj": "n'kambë",
+      "st": "në këmbë",
+      "to": "në këmbë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Wir gehen zu Fuß, es ist nicht weit.",
+        "gj": "Po shkojmë n'kambë, s'osht larg.",
+        "st": "Po shkojmë në këmbë, nuk është larg.",
+        "to": "Po vemi në këmbë, s'është larg."
+      },
+      "coach": "„Kambë“ ist das gegische Wort für Fuß und Bein, im Standard „këmbë“. Gjakovas Altstadt erkundest du am besten genau so.",
+      "register": "neutral",
+      "alt": { "gj": ["në këmbë", "me kambë"] }
+    },
+    {
+      "id": "wege-023",
+      "de": "das Taxi",
+      "gj": "taksi",
+      "st": "taksi",
+      "to": "taksi",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mit dem Taxi dauert es fünf Minuten.",
+        "gj": "Me taksi zgjat pes minuta.",
+        "st": "Me taksi zgjat pesë minuta.",
+        "to": "Me taksi zgjat pesë minuta."
+      },
+      "coach": "Taxis sind im Kosovo günstig. Frag vor der Fahrt nach dem Preis: „Sa kushton deri te ura?“.",
+      "register": "neutral",
+      "alt": { "gj": ["taksia", "taxi"], "st": ["taksia"], "to": ["taksia"] }
+    },
+    {
+      "id": "wege-024",
+      "de": "die Karte / der Stadtplan",
+      "gj": "hartë",
+      "st": "hartë",
+      "to": "hartë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Kannst du es mir auf der Karte zeigen?",
+        "gj": "A mundesh me ma tregue n'hartë?",
+        "st": "A mund të ma tregosh në hartë?",
+        "to": "Mund të ma tregosh në hartë?"
+      },
+      "coach": "Zeigst du jemandem die Karte auf dem Handy, bekommst du trotzdem meist eine Erklärung mit Wegmarken: bei der Moschee links, dann am Café vorbei.",
+      "register": "neutral",
+      "alt": { "gj": ["harta", "hart"], "st": ["harta"], "to": ["harta"] }
+    },
+    {
+      "id": "wege-025",
+      "de": "gehen / laufen",
+      "gj": "me ec",
+      "st": "të ecësh",
+      "to": "të ecësh",
+      "pos": "verb",
+      "example": {
+        "de": "Geh geradeaus bis zum Platz.",
+        "gj": "Ec drejt deri te sheshi.",
+        "st": "Ec drejt deri te sheshi.",
+        "to": "Ec drejt deri te sheshi."
+      },
+      "coach": "„Ec“ ist das Gehen zu Fuß, „shko“ das Hingehen zu einem Ziel. „Ec drejt“ ist die klassische Wegbeschreibung.",
+      "register": "neutral",
+      "alt": { "gj": ["me ecë", "me ecun"], "st": ["eci"], "to": ["eci"] }
+    },
+    {
+      "id": "wege-026",
+      "de": "Ist es weit?",
+      "gj": "A osht larg?",
+      "st": "A është larg?",
+      "to": "Është larg?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ist es weit bis zur Brücke?",
+        "gj": "A osht larg deri te ura?",
+        "st": "A është larg deri te ura?",
+        "to": "Është larg deri te ura?"
+      },
+      "coach": "Die wichtigste Frage, bevor du losläufst. „Pak larg“ heißt ein bisschen weit, „fort larg“ richtig weit.",
+      "register": "neutral",
+      "alt": { "gj": ["A o larg?"], "st": ["Është larg?"], "to": ["A është larg?"] }
+    },
+    {
+      "id": "wege-027",
+      "de": "hinter",
+      "gj": "mbrapa",
+      "st": "prapa",
+      "to": "prapa",
+      "pos": "praeposition",
+      "example": {
+        "de": "Das Café ist hinter der Moschee.",
+        "gj": "Kafeneja osht mbrapa xhamisë.",
+        "st": "Kafeneja është prapa xhamisë.",
+        "to": "Kafeneja është prapa xhamisë."
+      },
+      "coach": "Gegisch hat oft ein m davor: „mbrapa“ statt „prapa“, wie „mbas“ statt „pas“. Danach steht der Ort im Genitiv: mbrapa xhamisë.",
+      "register": "neutral",
+      "alt": { "gj": ["prapa", "mrapa"], "st": ["mbrapa"], "to": ["mbrapa"] }
+    },
+    {
+      "id": "wege-028",
+      "de": "vor (örtlich)",
+      "gj": "përpara",
+      "st": "përpara",
+      "to": "përpara",
+      "pos": "praeposition",
+      "example": {
+        "de": "Ich warte vor dem Café auf dich.",
+        "gj": "T'pres përpara kafenesë.",
+        "st": "Të pres përpara kafenesë.",
+        "to": "Të pres përpara kafenesë."
+      },
+      "coach": "„Përpara“ heißt vor und auch vorwärts. Kurz geht auch „para“, das du schon von der Uhrzeit kennst.",
+      "register": "neutral",
+      "alt": { "gj": ["para"], "st": ["para"], "to": ["para"] }
+    },
+    {
+      "id": "wege-029",
+      "de": "die Ecke",
+      "gj": "qoshe",
+      "st": "kënd",
+      "to": "qoshe",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Bäckerei ist an der Ecke.",
+        "gj": "Furra osht n'qoshe.",
+        "st": "Furra është në kënd.",
+        "to": "Furra është në qoshe."
+      },
+      "coach": "„Qoshe“ kommt aus dem Türkischen und ist im Kosovo wie in Albanien im Alltag üblich. „Kënd“ klingt eher nach Schulbuch oder Geometrie.",
+      "register": "neutral",
+      "alt": { "gj": ["qoshja", "kënd"], "st": ["qoshe", "cep"], "to": ["kënd"] }
+    },
+    {
+      "id": "wege-030",
+      "de": "die Ampel",
+      "gj": "semafor",
+      "st": "semafor",
+      "to": "semafor",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "An der zweiten Ampel links.",
+        "gj": "Te semafori i dytë majtas.",
+        "st": "Te semafori i dytë majtas.",
+        "to": "Te semafori i dytë majtas."
+      },
+      "coach": "Gleich in allen drei Formen. Ampeln sind gute Wegmarken, Straßennamen dagegen kennt kaum jemand.",
+      "register": "neutral",
+      "alt": { "gj": ["semafori"], "st": ["semafori"], "to": ["semafori"] }
+    }
+  ],
+  "sentences": [
+    { "id": "wege-s01", "de": "Wo ist die Apotheke, bitte?", "gj": "Ku o barnatorja, ju lutem?", "st": "Ku është farmacia, ju lutem?", "to": "Ku është farmacia, ju lutem?", "note": "barnatore (Kosovo) = farmaci (Albanien)." },
+    { "id": "wege-s02", "de": "Geh geradeaus und dann rechts.", "gj": "Shko drejt e mandej djathtas.", "st": "Shko drejt dhe pastaj djathtas.", "to": "Shko drejt dhe pastaj djathtas.", "note": "mandej (Kosovo) = pastaj (Standard) = dann." },
+    { "id": "wege-s03", "de": "Das Krankenhaus ist nicht weit von hier.", "gj": "Spitali s'osht larg prej qitu.", "st": "Spitali nuk është larg nga këtu.", "to": "Spitali s'është larg nga këtu.", "note": "prej qitu (Gjakova) = nga këtu (Standard) = von hier." },
+    { "id": "wege-s04", "de": "Die Moschee ist nahe beim Basar.", "gj": "Xhamia osht ngat çarshisë.", "st": "Xhamia është pranë pazarit.", "to": "Xhamia është pranë pazarit.", "note": "Nach ngat / pranë steht der Ort im Genitiv: çarshisë, pazarit." },
+    { "id": "wege-s05", "de": "Wir gehen zu Fuß zum Platz.", "gj": "Po shkojmë n'kambë te sheshi.", "st": "Po shkojmë në këmbë te sheshi.", "to": "Po vemi në këmbë te sheshi.", "note": "„te“ (zu, bei) steht mit der Grundform: te sheshi." },
+    { "id": "wege-s06", "de": "Bieg an der Ampel links ab.", "gj": "Te semafori kthehu majtas.", "st": "Te semafori kthehu majtas.", "to": "Te semafori kthehu majtas.", "note": "kthehu = bieg ab (Befehlsform von kthehem)." },
+    { "id": "wege-s07", "de": "Hinter der Schule ist eine Kirche.", "gj": "Mbrapa shkollës osht ni kishë.", "st": "Prapa shkollës është një kishë.", "to": "Prapa shkollës është një kishë.", "note": "mbrapa (Gjakova) = prapa (Standard) = hinter." },
+    { "id": "wege-s08", "de": "Wohin gehst du? In den Basar.", "gj": "Kah po shkon? N'çarshi.", "st": "Ku po shkon? Në pazar.", "to": "Ku po vete? Në pazar.", "note": "kah (Kosovo) = ku (Standard) = wohin." },
+    { "id": "wege-s09", "de": "Überquer die Brücke und geh geradeaus.", "gj": "Kalo urën e ec drejt.", "st": "Kalo urën dhe ec drejt.", "to": "Kalo urën dhe ec drejt.", "note": "„urën“ ist Akkusativ, weil man die Brücke überquert." },
+    { "id": "wege-s10", "de": "Ist der Busbahnhof weit von hier?", "gj": "A osht larg stacioni prej qitu?", "st": "A është larg stacioni nga këtu?", "to": "Është larg stacioni nga këtu?", "note": "Ja-Nein-Fragen beginnen oft mit „a“, im Süden lässt man es gern weg." }
+  ],
+  "cloze": [
+    {
+      "id": "wege-c01",
+      "de": "Bieg links ab.",
+      "gj": { "text": "Kthehu ___.", "answer": "majtas", "distractors": ["djathtas", "drejt"] },
+      "st": { "text": "Kthehu ___.", "answer": "majtas", "distractors": ["djathtas", "drejt"] },
+      "to": { "text": "Kthehu ___.", "answer": "majtas", "distractors": ["djathtas", "drejt"] },
+      "explanation": "Links heißt „majtas“, rechts „djathtas“, geradeaus „drejt“. Diese drei Wörter sind in allen Formen gleich."
+    },
+    {
+      "id": "wege-c02",
+      "de": "Die Apotheke ist hier.",
+      "gj": { "text": "Barnatorja osht ___.", "answer": "qitu", "distractors": ["këtu", "atje"] },
+      "st": { "text": "Farmacia është ___.", "answer": "këtu", "distractors": ["qitu", "atje"] },
+      "to": { "text": "Farmacia është ___.", "answer": "këtu", "distractors": ["qitu", "atje"] },
+      "explanation": "„Hier“ heißt im Kosovo „qitu“, im Standard „këtu“. „Atje“ heißt dort."
+    },
+    {
+      "id": "wege-c03",
+      "de": "Wohin gehst du?",
+      "gj": { "text": "___ po shkon?", "answer": "Kah", "distractors": ["Kur", "Qysh"] },
+      "st": { "text": "___ po shkon?", "answer": "Ku", "distractors": ["Kur", "Si"] },
+      "to": { "text": "___ po vete?", "answer": "Ku", "distractors": ["Kur", "Si"] },
+      "explanation": "„Wohin“ heißt im Kosovo „kah“, im Standard „ku“. „Kur“ fragt nach der Zeit, „qysh / si“ nach dem Wie."
+    },
+    {
+      "id": "wege-c04",
+      "de": "Ich gehe zu Fuß.",
+      "gj": { "text": "Shkoj n'___.", "answer": "kambë", "distractors": ["këmbë", "dorë"] },
+      "st": { "text": "Shkoj në ___.", "answer": "këmbë", "distractors": ["kambë", "dorë"] },
+      "to": { "text": "Vete në ___.", "answer": "këmbë", "distractors": ["kambë", "dorë"] },
+      "explanation": "Der Fuß heißt gegisch „kambë“, im Standard „këmbë“. „Dorë“ ist die Hand."
+    },
+    {
+      "id": "wege-c05",
+      "de": "Geh geradeaus!",
+      "gj": { "text": "___ drejt!", "answer": "Shko", "distractors": ["Shkoj", "Shkon"] },
+      "st": { "text": "___ drejt!", "answer": "Shko", "distractors": ["Shkoj", "Shkon"] },
+      "to": { "text": "___ drejt!", "answer": "Shko", "distractors": ["Shkoj", "Shkon"] },
+      "explanation": "Die Befehlsform von shkoj ist „shko“. „Shkoj“ heißt ich gehe, „shkon“ du gehst."
+    },
+    {
+      "id": "wege-c06",
+      "de": "Bieg rechts ab!",
+      "gj": { "text": "___ djathtas!", "answer": "Kthehu", "distractors": ["Kthehem", "Kthehet"] },
+      "st": { "text": "___ djathtas!", "answer": "Kthehu", "distractors": ["Kthehem", "Kthehet"] },
+      "to": { "text": "___ djathtas!", "answer": "Kthehu", "distractors": ["Kthehem", "Kthehet"] },
+      "explanation": "Rückbezügliche Verben bilden den Befehl mit -u: kthehu (bieg ab), wie ulu (setz dich). „Kthehem“ heißt ich biege ab."
+    },
+    {
+      "id": "wege-c07",
+      "de": "Wir treffen uns bei der Brücke.",
+      "gj": { "text": "Takohemi ___ ura.", "answer": "te", "distractors": ["prej", "me"] },
+      "st": { "text": "Takohemi ___ ura.", "answer": "te", "distractors": ["nga", "me"] },
+      "to": { "text": "Takohemi ___ ura.", "answer": "te", "distractors": ["nga", "me"] },
+      "explanation": "„Te“ heißt bei oder zu und steht mit der Grundform: te ura, te sheshi. „Prej / nga“ heißt von."
+    },
+    {
+      "id": "wege-c08",
+      "de": "Ich komme vom Basar.",
+      "gj": { "text": "Vij ___ çarshisë.", "answer": "prej", "distractors": ["te", "n'"] },
+      "st": { "text": "Vij ___ pazari.", "answer": "nga", "distractors": ["te", "në"] },
+      "to": { "text": "Vij ___ pazari.", "answer": "nga", "distractors": ["te", "në"] },
+      "explanation": "„Von“ heißt in Gjakova meist „prej“ (mit Ablativ: prej çarshisë), im Standard „nga“ (mit Grundform: nga pazari)."
+    },
+    {
+      "id": "wege-c09",
+      "de": "Ist es weit?",
+      "gj": { "text": "A osht ___?", "answer": "larg", "distractors": ["ngat", "majtas"] },
+      "st": { "text": "A është ___?", "answer": "larg", "distractors": ["afër", "majtas"] },
+      "to": { "text": "Është ___?", "answer": "larg", "distractors": ["afër", "majtas"] },
+      "explanation": "„Weit“ heißt „larg“. „Ngat / afër“ ist das Gegenteil: nah."
+    },
+    {
+      "id": "wege-c10",
+      "de": "Wo ist die Brücke?",
+      "gj": { "text": "Ku ___ ura?", "answer": "o", "distractors": ["je", "jam"] },
+      "st": { "text": "Ku ___ ura?", "answer": "është", "distractors": ["je", "jam"] },
+      "to": { "text": "Ku ___ ura?", "answer": "është", "distractors": ["je", "jam"] },
+      "explanation": "In kurzen Fragen wird „osht“ in Gjakova zu „o“: Ku o ura? Im Standard steht „është“."
+    }
+  ],
+  "dialog": {
+    "title": "Der Weg zur Ura e Terzive",
+    "setting": "Du stehst im Zentrum von Gjakova. Eine Touristin aus Albanien spricht dich an und fragt nach dem Weg zur alten Brücke Ura e Terzive.",
+    "lines": [
+      { "speaker": "Turistja", "de": "Entschuldigung, wo ist die Ura e Terzive?", "gj": "Më falni, ku o Ura e Terzive?", "st": "Më falni, ku është Ura e Terzive?", "to": "Më falni, ku është Ura e Terzive?" },
+      { "speaker": "Ti", "you": true, "de": "Die Ura e Terzive? Die ist ein bisschen weit von hier.", "gj": "Ura e Terzive? Osht pak larg prej qitu.", "st": "Ura e Terzive? Është pak larg nga këtu.", "to": "Ura e Terzive? Është pak larg nga këtu." },
+      { "speaker": "Turistja", "de": "Kann ich zu Fuß gehen?", "gj": "A mundem me shku n'kambë?", "st": "A mund të shkoj në këmbë?", "to": "Mund të vete në këmbë?" },
+      { "speaker": "Ti", "you": true, "de": "Das kannst du, aber es dauert etwa eine halbe Stunde. Mit dem Taxi geht es schneller.", "gj": "Mundesh, por zgjat rreth gjysë sahati. Me taksi osht ma shpejt.", "st": "Mundesh, por zgjat rreth gjysmë ore. Me taksi është më shpejt.", "to": "Mundesh, por zgjat rreth gjysmë ore. Me taksi është më shpejt." },
+      { "speaker": "Turistja", "de": "Ich gehe gern zu Fuß. Wie komme ich dahin?", "gj": "Më pëlqen me ec. Qysh me shku deri atje?", "st": "Më pëlqen të eci. Si të shkoj deri atje?", "to": "Më pëlqen të eci. Si të vete deri atje?" },
+      { "speaker": "Ti", "you": true, "de": "Geh hier geradeaus bis zum Uhrturm.", "gj": "Shko drejt qitu deri te Sahat-kulla.", "st": "Shko drejt këtu deri te Sahat-kulla.", "to": "Shko drejt këtu deri te Sahat-kulla." },
+      { "speaker": "Turistja", "de": "Und dann?", "gj": "E mandej?", "st": "Po pastaj?", "to": "Po pastaj?" },
+      { "speaker": "Ti", "you": true, "de": "Dann biegst du links ab und gehst die große Straße entlang.", "gj": "Mandej kthehu majtas e ec gjatë rrugës s'madhe.", "st": "Pastaj kthehu majtas dhe ec përgjatë rrugës së madhe.", "to": "Pastaj kthehu majtas dhe ec përgjatë rrugës së madhe." },
+      { "speaker": "Turistja", "de": "Muss ich eine Straße überqueren?", "gj": "A duhet me kalue ndonji rrugë?", "st": "A duhet të kaloj ndonjë rrugë?", "to": "Duhet të kaloj ndonjë rrugë?" },
+      { "speaker": "Ti", "you": true, "de": "Ja, an der Ampel. Am Ende der Straße siehst du schon die Brücke.", "gj": "Po, te semafori. N'fund t'rrugës e sheh urën.", "st": "Po, te semafori. Në fund të rrugës e sheh urën.", "to": "Po, te semafori. Në fund të rrugës e sheh urën." },
+      { "speaker": "Turistja", "de": "Vielen Dank! Du sprichst gut Albanisch.", "gj": "Shum falemnderit! Po flet mir shqip.", "st": "Shumë faleminderit! Flet mirë shqip.", "to": "Shumë faleminderit! Flet mirë shqip." },
+      { "speaker": "Ti", "you": true, "de": "Danke! Gute Reise!", "gj": "Falemnderit! Rrugë t'mbarë!", "st": "Faleminderit! Rrugë të mbarë!", "to": "Faleminderit! Rrugë të mbarë!" }
+    ]
+  },
+  "grammar": {
+    "title": "Ortsangaben und Befehle für den Weg",
+    "intro": "Für eine Wegbeschreibung brauchst du zwei Dinge: kleine Wörter für den Ort (in, bei, von, hinter) und kurze Befehle (geh, bieg ab, überquer).",
+    "sections": [
+      {
+        "heading": "Wo? Wohin? Woher?",
+        "text": "**n' / në** heißt in oder nach, **te** bei oder zu, **prej / nga** von. In Gjakova fragt man mit **kah** nach dem Wohin. Nach **te** und **nga** bleibt das Nomen in der Grundform (te ura, nga pazari). Nach **prej**, **ngat / afër**, **mbrapa / prapa** und **përpara** steht es im Genitiv oder Ablativ (prej çarshisë, mbrapa xhamisë).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["in den Basar", "n'çarshi", "në pazar", "në pazar"],
+            ["zur Brücke", "te ura", "te ura", "te ura"],
+            ["vom Basar", "prej çarshisë", "nga pazari", "nga pazari"],
+            ["von hier", "prej qitu", "nga këtu", "nga këtu"],
+            ["nahe der Moschee", "ngat xhamisë", "afër xhamisë", "afër xhamisë"],
+            ["hinter der Schule", "mbrapa shkollës", "prapa shkollës", "prapa shkollës"],
+            ["vor dem Café", "përpara kafenesë", "përpara kafenesë", "përpara kafenesë"],
+            ["Wohin?", "Kah?", "Ku?", "Ku?"]
+          ]
+        },
+        "examples": [
+          { "de": "Ich gehe zur Brücke.", "gj": "Po shkoj te ura.", "st": "Po shkoj te ura.", "to": "Po vete te ura." },
+          { "de": "Die Schule ist hinter der Moschee.", "gj": "Shkolla osht mbrapa xhamisë.", "st": "Shkolla është prapa xhamisë.", "to": "Shkolla është prapa xhamisë." }
+        ],
+        "tip": "Gegisch liebt das m vorne: mbrapa (prapa), mbas (pas)."
+      },
+      {
+        "heading": "Befehle für den Weg",
+        "text": "Wegbeschreibungen bestehen fast nur aus Befehlen. An eine Person nimmst du die kurze Form (**shko**, **ec**, **kalo**), rückbezügliche Verben enden auf **-u** (**kthehu**). Höflich oder zu mehreren hängst du **-ni** an: shkoni, ecni, kaloni, kthehuni.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Geh geradeaus!", "Shko drejt!", "Shko drejt!", "Shko drejt!"],
+            ["Lauf weiter!", "Ec përpara!", "Ec përpara!", "Ec përpara!"],
+            ["Bieg links ab!", "Kthehu majtas!", "Kthehu majtas!", "Kthehu majtas!"],
+            ["Überquer die Straße!", "Kalo rrugën!", "Kalo rrugën!", "Kalo rrugën!"],
+            ["Bleib stehen!", "Ndalu!", "Ndalu!", "Ndalu!"],
+            ["Gehen Sie geradeaus!", "Shkoni drejt!", "Shkoni drejt!", "Shkoni drejt!"]
+          ]
+        },
+        "examples": [
+          { "de": "Überquer die Brücke und bieg rechts ab.", "gj": "Kalo urën e kthehu djathtas.", "st": "Kalo urën dhe kthehu djathtas.", "to": "Kalo urën dhe kthehu djathtas." }
+        ],
+        "tip": "Die Befehle sind in allen drei Formen gleich. Den Unterschied machen die kleinen Wörter: qitu, kah, prej, mandej."
+      },
+      {
+        "heading": "Nach dem Weg fragen",
+        "text": "Höflich beginnst du mit **Më falni** (Entschuldigen Sie). Dann fragst du mit **Ku o …?** (Gjakova) oder **Ku është …?** (Standard). Willst du wissen, wie du hinkommst, fragst du in Gjakova **Qysh me shku …?**, im Standard **Si të shkoj …?**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Wo ist die Brücke?", "Ku o ura?", "Ku është ura?", "Ku është ura?"],
+            ["Wie komme ich zum Basar?", "Qysh me shku n'çarshi?", "Si të shkoj në pazar?", "Si të vete në pazar?"],
+            ["Ist es weit?", "A osht larg?", "A është larg?", "Është larg?"],
+            ["Ist es in der Nähe?", "A osht ngat?", "A është afër?", "Është afër?"]
+          ]
+        },
+        "examples": [
+          { "de": "Entschuldigen Sie, wie komme ich zum Uhrturm?", "gj": "Më falni, qysh me shku te Sahat-kulla?", "st": "Më falni, si të shkoj te Sahat-kulla?", "to": "Më falni, si të vete te Sahat-kulla?" }
+        ]
+      }
+    ]
+  },
+  "culture": {
+    "title": "Orientierung in Gjakova",
+    "intro": "Gjakova hat eine der schönsten Altstädte im Kosovo. Wer sich hier orientiert, folgt Minaretten, dem Uhrturm und alten Brücken, nicht Straßenschildern.",
+    "sections": [
+      {
+        "heading": "Wahrzeichen der Stadt",
+        "text": "Herz der Altstadt ist die **Çarshia e Madhe**, der Große Basar, einer der größten alten Basare im Balkan. Er liegt rund um die **Hadum-Moschee** aus dem 16. Jahrhundert. 1999 brannte der Basar ab und wurde im alten Stil wieder aufgebaut. Ganz in der Nähe steht der Uhrturm, die **Sahat-kulla**.",
+        "tip": "Vom Basar aus erreichst du die meisten Sehenswürdigkeiten zu Fuß."
+      },
+      {
+        "heading": "Alte Brücken",
+        "text": "Gjakova ist bekannt für ihre alten Steinbrücken. Die berühmteste ist die **Ura e Terzive** etwas außerhalb des Zentrums, ihr Name erinnert an die Schneider (terzi). Kleiner ist die **Ura e Tabakëve**, benannt nach den Gerbern (tabak). Beide erinnern an die Handwerkerzünfte, für die die Stadt einst berühmt war.",
+        "examples": [
+          { "de": "Wie komme ich zur Ura e Tabakëve?", "gj": "Qysh me shku te Ura e Tabakëve?", "st": "Si të shkoj te Ura e Tabakëve?", "to": "Si të vete te Ura e Tabakëve?" }
+        ]
+      },
+      {
+        "heading": "Wegbeschreibung mit Wegmarken",
+        "text": "Straßennamen spielen im Alltag kaum eine Rolle. Man erklärt den Weg mit Wegmarken: bei der Moschee links, am Café vorbei, an der Ampel rechts, hinter der Schule. Fragst du nach einer Adresse, bekommst du fast immer eine solche Beschreibung, manchmal sogar eine Begleitung bis zur Tür.",
+        "examples": [
+          { "de": "Bei der Moschee links, dann geradeaus bis zur Brücke.", "gj": "Te xhamia majtas, mandej drejt deri te ura.", "st": "Te xhamia majtas, pastaj drejt deri te ura.", "to": "Te xhamia majtas, pastaj drejt deri te ura." }
+        ],
+        "tip": "Merk dir beim Spazieren ein paar Wegmarken. Dann verstehst du jede Wegbeschreibung."
+      }
+    ]
+  }
+}

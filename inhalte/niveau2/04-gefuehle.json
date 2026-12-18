@@ -1,0 +1,1014 @@
+{
+  "id": "gefuehle",
+  "level": 2,
+  "order": 4,
+  "title": "Gefühle",
+  "titleSq": "Ndjenjat",
+  "description": "Du lernst, Freude, Trauer, Ärger und Sehnsucht auszudrücken, mit „më pëlqen“, „më vjen keq“ und Verben mit „u“.",
+  "icon": "heart",
+  "words": [
+    {
+      "id": "gefuehle-001",
+      "de": "das Gefühl",
+      "gj": "ndjenjë",
+      "st": "ndjenjë",
+      "to": "ndjenjë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Das ist ein schönes Gefühl.",
+        "gj": "Kjo osht ni ndjenjë e bukur.",
+        "st": "Kjo është një ndjenjë e bukur.",
+        "to": "Kjo është një ndjenjë e bukur."
+      },
+      "coach": "„Ndjenjë“ gehört zu „ndiej“ (ich fühle). Die Mehrzahl „ndjenjat“ ist auch der Name dieses Themas.",
+      "pron": "nj wie gn in „Champagner“: ndje-NJË.",
+      "register": "neutral",
+      "alt": { "gj": ["ndjenj"] }
+    },
+    {
+      "id": "gefuehle-002",
+      "de": "glücklich, froh",
+      "gj": "i lumtun",
+      "st": "i lumtur",
+      "to": "i lumtur",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Heute bin ich sehr glücklich.",
+        "gj": "Sot jam shum i lumtun.",
+        "st": "Sot jam shumë i lumtur.",
+        "to": "Sot jam shumë i lumtur."
+      },
+      "coach": "Im Gegischen wird aus dem -ur am Ende oft -un: lumtur wird lumtun, lodhur wird lodhun. Eine Frau sagt „jam e lumtun“.",
+      "register": "neutral",
+      "alt": { "gj": ["i lumtur"] }
+    },
+    {
+      "id": "gefuehle-003",
+      "de": "traurig",
+      "gj": "i mërzitun",
+      "st": "i trishtuar",
+      "to": "i trishtuar",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Warum bist du heute so traurig?",
+        "gj": "Pse je kaq i mërzitun sot?",
+        "st": "Pse je kaq i trishtuar sot?",
+        "to": "Pse je kaq i trishtuar sot, mor?"
+      },
+      "coach": "Im Kosovo heißt „i mërzitun“ vor allem traurig oder bedrückt. In Albanien kann „i mërzitur“ auch gelangweilt heißen, deshalb sagt man dort für traurig gern „i trishtuar“.",
+      "register": "neutral",
+      "alt": { "gj": ["i mërzitur", "i trishtuem"], "st": ["i mërzitur"], "to": ["i mërzitur"] }
+    },
+    {
+      "id": "gefuehle-004",
+      "de": "wütend",
+      "gj": "i idhnuem",
+      "st": "i zemëruar",
+      "to": "i nevrikosur",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Mein Vater ist wütend auf mich.",
+        "gj": "Baba osht i idhnuem me mue.",
+        "st": "Babai është i zemëruar me mua.",
+        "to": "Babi është i nevrikosur me mua."
+      },
+      "coach": "„I idhnuem“ hörst du im Kosovo, es steckt „idhët“ (bitter) drin. Im Standard sagt man „i zemëruar“, im Süden oft „i nevrikosur“, aus dem Griechischen.",
+      "register": "neutral",
+      "alt": { "gj": ["i idhnum", "i zemëruar"], "to": ["i zemëruar"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gefuehle-005",
+      "de": "müde",
+      "gj": "i lodhun",
+      "st": "i lodhur",
+      "to": "i lodhur",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Nach der Arbeit bin ich immer müde.",
+        "gj": "Pas punës jam gjithmonë i lodhun.",
+        "st": "Pas punës jam gjithmonë i lodhur.",
+        "to": "Pas punës jam gjithmonë i lodhur."
+      },
+      "coach": "„I lodhun“ heißt müde und erschöpft. Willst du einfach nur schlafen, sagst du in Gjakova „m'flihet“, im Standard „më flihet“.",
+      "pron": "dh wie das weiche englische th in „this“.",
+      "register": "neutral",
+      "alt": { "gj": ["i lodhur"] }
+    },
+    {
+      "id": "gefuehle-006",
+      "de": "langweilig",
+      "gj": "i mërzitshëm",
+      "st": "i mërzitshëm",
+      "to": "i mërzitshëm",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Der Film war echt langweilig.",
+        "gj": "Filmi ishte bash i mërzitshëm.",
+        "st": "Filmi ishte vërtet i mërzitshëm.",
+        "to": "Filmi ishte shumë i mërzitshëm."
+      },
+      "coach": "Achtung Verwechslung: „i mërzitun“ heißt traurig, „i mërzitshëm“ heißt langweilig. Die Endung -shëm macht daraus etwas, das dieses Gefühl auslöst.",
+      "register": "neutral"
+    },
+    {
+      "id": "gefuehle-007",
+      "de": "nervös",
+      "gj": "nervoz",
+      "st": "nervoz",
+      "to": "nervoz",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Vor der Prüfung bin ich sehr nervös.",
+        "gj": "Para provimit jam shum nervoz.",
+        "st": "Para provimit jam shumë nervoz.",
+        "to": "Para provimit jam shumë nervoz."
+      },
+      "coach": "Im Kosovo heißt „nervoz“ oft auch gereizt oder sauer. „Mos u bo nervoz!“ bedeutet dann: Reg dich nicht auf!",
+      "register": "neutral"
+    },
+    {
+      "id": "gefuehle-008",
+      "de": "stolz",
+      "gj": "krenar",
+      "st": "krenar",
+      "to": "krenar",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Ich bin sehr stolz auf dich.",
+        "gj": "Jam shum krenar për ty.",
+        "st": "Jam shumë krenar për ty.",
+        "to": "Jam shumë krenar për ty."
+      },
+      "coach": "Diesen Satz hören Kinder in Kosovo-Familien nach jeder bestandenen Prüfung. Das Nomen dazu ist „krenari“, der Stolz.",
+      "register": "neutral"
+    },
+    {
+      "id": "gefuehle-009",
+      "de": "die Sehnsucht",
+      "gj": "mall",
+      "st": "mall",
+      "to": "mall",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Die Sehnsucht nach zu Hause ist groß.",
+        "gj": "Malli për shpi osht i madh.",
+        "st": "Malli për shtëpinë është i madh.",
+        "to": "Malli për shtëpinë është i madh."
+      },
+      "coach": "„Mall“ ist eines der wichtigsten Wörter der Diaspora: Sehnsucht nach Menschen, Orten und Essen. Mit der Mehrzahl „mallra“ heißt es übrigens Ware.",
+      "pron": "ll dunkel wie im englischen „mall“.",
+      "register": "neutral"
+    },
+    {
+      "id": "gefuehle-010",
+      "de": "Ich vermisse dich.",
+      "gj": "T'kam mall.",
+      "st": "Më ka marrë malli për ty.",
+      "to": "Më ka marrë malli për ty.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich vermisse dich sehr, komm bald!",
+        "gj": "T'kam shum mall, hajde shpejt!",
+        "st": "Më ka marrë shumë malli për ty, eja shpejt!",
+        "to": "Më ka marrë shumë malli, eja shpejt!"
+      },
+      "coach": "„T'kam mall“ ist kurz und herzlich, typisch Kosovo, oft im Chat an die Familie im Ausland. „Më ka marrë malli“ heißt wörtlich: Die Sehnsucht hat mich gepackt.",
+      "register": "locker",
+      "alt": { "gj": ["Të kam mall.", "M'ka marrë malli për ty."], "st": ["Të kam mall."], "to": ["Të kam mall."] }
+    },
+    {
+      "id": "gefuehle-011",
+      "de": "sich freuen",
+      "gj": "me u gëzue",
+      "st": "të gëzohesh",
+      "to": "të gëzohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe mich sehr über dein Geschenk gefreut.",
+        "gj": "U gëzova shum për dhuratën tande.",
+        "st": "U gëzova shumë për dhuratën tënde.",
+        "to": "U gëzova shumë për dhuratën tënde."
+      },
+      "coach": "Ein Verb mit „u“: Präsens „gëzohem“, Vergangenheit „u gëzova“. Der Klassiker für Glückwünsche: „Gëzohem për ty!“",
+      "register": "neutral",
+      "alt": { "gj": ["me u gëzu"] }
+    },
+    {
+      "id": "gefuehle-012",
+      "de": "Das freut mich.",
+      "gj": "M'vjen mir.",
+      "st": "Më vjen mirë.",
+      "to": "Më vjen mirë.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Das freut mich sehr für dich!",
+        "gj": "M'vjen shum mir për ty!",
+        "st": "Më vjen shumë mirë për ty!",
+        "to": "Më vjen shumë mirë për ty!"
+      },
+      "coach": "Das Gegenstück zu „M'vjen keq“. Mit „M'vjen mir që u njohëm“ sagst du höflich: Schön, dich kennenzulernen.",
+      "register": "neutral",
+      "alt": { "gj": ["Më vjen mirë.", "M'vjen mirë."] }
+    },
+    {
+      "id": "gefuehle-013",
+      "de": "Es tut mir leid.",
+      "gj": "M'vjen keq.",
+      "st": "Më vjen keq.",
+      "to": "Më vjen keq.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Es tut mir leid, ich habe es vergessen.",
+        "gj": "M'vjen keq, e kam harrue.",
+        "st": "Më vjen keq, e kam harruar.",
+        "to": "Më vjen keq, e kam harruar."
+      },
+      "coach": "Wörtlich: Es kommt mir schlecht. Du sagst es als Entschuldigung und auch als Mitgefühl, wenn jemand etwas Trauriges erzählt.",
+      "register": "neutral",
+      "alt": { "gj": ["Më vjen keq."] }
+    },
+    {
+      "id": "gefuehle-014",
+      "de": "Es gefällt mir.",
+      "gj": "M'pëlqen.",
+      "st": "Më pëlqen.",
+      "to": "Më pëlqen.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Mir gefällt Gjakova im Sommer sehr.",
+        "gj": "Gjakova m'pëlqen shum n'verë.",
+        "st": "Gjakova më pëlqen shumë në verë.",
+        "to": "Gjakova më pëlqen shumë në verë."
+      },
+      "coach": "Wie im Deutschen „mir gefällt“: Die Sache ist das Subjekt, du stehst im Dativ. Gefallen mehrere Dinge, heißt es „m'pëlqejnë“.",
+      "register": "neutral",
+      "alt": { "gj": ["Më pëlqen."] }
+    },
+    {
+      "id": "gefuehle-015",
+      "de": "Angst haben",
+      "gj": "me pas frikë",
+      "st": "të kesh frikë",
+      "to": "të kesh frikë",
+      "pos": "verb",
+      "example": {
+        "de": "Hast du Angst vor Hunden?",
+        "gj": "A ki frikë prej qenve?",
+        "st": "A ke frikë nga qentë?",
+        "to": "Ke frikë nga qentë?"
+      },
+      "coach": "„Me pas“ ist der gegische Infinitiv von „haben“, und „du hast“ klingt in Gjakova wie „ki“. Mut machst du mit „Mos ki frikë!“",
+      "register": "neutral",
+      "alt": { "gj": ["me pasë frikë", "me pas frik"] }
+    },
+    {
+      "id": "gefuehle-016",
+      "de": "Mach dir keine Sorgen!",
+      "gj": "Mos ki merak!",
+      "st": "Mos u shqetëso!",
+      "to": "Mos u shqetëso!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Mach dir keine Sorgen, ich komme pünktlich.",
+        "gj": "Mos ki merak, vij n'kohë.",
+        "st": "Mos u shqetëso, vij në kohë.",
+        "to": "Mos u shqetëso, vij në kohë."
+      },
+      "coach": "„Merak“ kommt aus dem Türkischen und ist im Kosovo überall zu hören, am meisten von Müttern. Im Standard sagt man „Mos u shqetëso“.",
+      "register": "locker",
+      "alt": { "gj": ["Mos u mërzit!"], "to": ["Mos ki merak!", "Mos u mërzit!"] }
+    },
+    {
+      "id": "gefuehle-017",
+      "de": "die Liebe",
+      "gj": "dashuni",
+      "st": "dashuri",
+      "to": "dashuri",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Liebe auf den ersten Blick gibt es wirklich.",
+        "gj": "Dashunia me shikim t'parë ekziston vërtet.",
+        "st": "Dashuria me shikim të parë ekziston vërtet.",
+        "to": "Dashuria me shikim të parë ekziston vërtet."
+      },
+      "coach": "Typisch gegisch: -ni statt -ri, wie bei Shqipni. In alten Liedern aus dem Kosovo hörst du „dashunia“, in den Nachrichten „dashuria“.",
+      "register": "neutral",
+      "alt": { "gj": ["dashuri"] }
+    },
+    {
+      "id": "gefuehle-018",
+      "de": "lieben",
+      "gj": "me dashtë",
+      "st": "të duash",
+      "to": "të duash",
+      "pos": "verb",
+      "example": {
+        "de": "Ich liebe dich mehr als alles.",
+        "gj": "T'du ma shum se krejt.",
+        "st": "Të dua më shumë se gjithçka.",
+        "to": "Të dua më shumë se gjithçka."
+      },
+      "coach": "„T'du“ heißt „ich will dich“ und „ich liebe dich“, der Ton macht den Unterschied. Der gegische Infinitiv „me dashtë“ sieht anders aus, ist aber dasselbe Verb.",
+      "register": "neutral",
+      "alt": { "gj": ["me dasht"] }
+    },
+    {
+      "id": "gefuehle-019",
+      "de": "verliebt",
+      "gj": "i dashunuem",
+      "st": "i dashuruar",
+      "to": "i dashuruar",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Mein Bruder ist schon wieder verliebt.",
+        "gj": "Vllau osht prap i dashunuem.",
+        "st": "Vëllai është përsëri i dashuruar.",
+        "to": "Vëllai është prapë i dashuruar."
+      },
+      "coach": "Verliebt in jemanden heißt „i dashuruar pas dikujt“. Gegisch klingt es mit -ni- und -uem: i dashunuem. Sich verlieben: „me u dashunue“.",
+      "register": "neutral",
+      "alt": { "gj": ["i dashuruar", "i dashunum"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gefuehle-020",
+      "de": "das Herz",
+      "gj": "zemër",
+      "st": "zemër",
+      "to": "zemër",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Sie hat ein großes Herz.",
+        "gj": "Ajo ka zemër t'madhe.",
+        "st": "Ajo ka zemër të madhe.",
+        "to": "Ajo ka zemër të madhe."
+      },
+      "coach": "„Zemër“ ist auch ein Kosename: „Zemër, a po vjen?“ (Schatz, kommst du?). Großmütter sagen das zu allen Enkeln.",
+      "register": "neutral"
+    },
+    {
+      "id": "gefuehle-021",
+      "de": "die Seele",
+      "gj": "shpirt",
+      "st": "shpirt",
+      "to": "shpirt",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Musik ist Nahrung für die Seele.",
+        "gj": "Muzika osht ushqim për shpirt.",
+        "st": "Muzika është ushqim për shpirtin.",
+        "to": "Muzika është ushqim për shpirtin."
+      },
+      "coach": "Wie „zemër“ ist „shpirt“ ein liebevoller Kosename. „Me gjithë shpirt“ heißt von ganzem Herzen.",
+      "register": "neutral"
+    },
+    {
+      "id": "gefuehle-022",
+      "de": "die Hoffnung",
+      "gj": "shpresë",
+      "st": "shpresë",
+      "to": "shpresë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Gib die Hoffnung nie auf.",
+        "gj": "Mos e humb kurrë shpresën.",
+        "st": "Mos e humb kurrë shpresën.",
+        "to": "Mos e humb kurrë shpresën."
+      },
+      "coach": "„Shpresa“ ist auch ein beliebter Mädchenname, genau wie Drita (Licht) und Besa.",
+      "register": "neutral",
+      "alt": { "gj": ["shpres"] }
+    },
+    {
+      "id": "gefuehle-023",
+      "de": "hoffen",
+      "gj": "me shpresue",
+      "st": "të shpresosh",
+      "to": "të shpresosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich hoffe, dass alles gut geht.",
+        "gj": "Shpresoj që krejt ka me shku mir.",
+        "st": "Shpresoj që gjithçka të shkojë mirë.",
+        "to": "Shpresoj që gjithçka të shkojë mirë."
+      },
+      "coach": "Nach „shpresoj që“ steht im Standard der Konjunktiv, in Gjakova hörst du oft einfach die Zukunft mit „ka me“. Kurz und häufig: „Shpresoj që po!“ (Hoffentlich!)",
+      "register": "neutral",
+      "alt": { "gj": ["me shpresu"] }
+    },
+    {
+      "id": "gefuehle-024",
+      "de": "weinen",
+      "gj": "me qa",
+      "st": "të qash",
+      "to": "të qash",
+      "pos": "verb",
+      "example": {
+        "de": "Das Kind weint, weil es müde ist.",
+        "gj": "Fmija po qan, se osht i lodhun.",
+        "st": "Fëmija po qan, sepse është i lodhur.",
+        "to": "Fëmija po qan, se është i lodhur."
+      },
+      "coach": "Vor Freude weinen heißt „me qa prej gëzimit“. Bei Hochzeiten weinen oft die Mütter, wenn die Braut das Elternhaus verlässt.",
+      "pron": "q wie ein weiches tj, im Kosovo fast wie tsch.",
+      "register": "neutral",
+      "alt": { "gj": ["me kja"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gefuehle-025",
+      "de": "lachen",
+      "gj": "me qeshë",
+      "st": "të qeshësh",
+      "to": "të qeshësh",
+      "pos": "verb",
+      "example": {
+        "de": "Wir haben den ganzen Abend gelacht.",
+        "gj": "Kemi qeshë krejt mramjen.",
+        "st": "Kemi qeshur gjithë mbrëmjen.",
+        "to": "Kemi qeshur gjithë mbrëmjen."
+      },
+      "coach": "Das gegische Partizip ist kurz: „qeshë“ statt „qeshur“. Merk dir „qesh“ und „qaj“ (ich lache, ich weine) als Paar.",
+      "register": "neutral",
+      "alt": { "gj": ["me qesh"] }
+    },
+    {
+      "id": "gefuehle-026",
+      "de": "einsam",
+      "gj": "i vetmuem",
+      "st": "i vetmuar",
+      "to": "i vetmuar",
+      "pos": "adjektiv",
+      "example": {
+        "de": "In der fremden Stadt fühlte ich mich einsam.",
+        "gj": "N'qytetin e huej u ndjeva i vetmuem.",
+        "st": "Në qytetin e huaj u ndjeva i vetmuar.",
+        "to": "Në qytetin e huaj u ndjeva i vetmuar."
+      },
+      "coach": "Ein wichtiges Wort der Diaspora, es kommt von „vetëm“ (allein). Die beste Antwort darauf ist im Kosovo eine Einladung zum Kaffee.",
+      "register": "neutral",
+      "alt": { "gj": ["i vetmuar", "i vetmum"] }
+    },
+    {
+      "id": "gefuehle-027",
+      "de": "ruhig",
+      "gj": "i qetë",
+      "st": "i qetë",
+      "to": "i qetë",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Bleib ruhig, alles wird gut.",
+        "gj": "Rri i qetë, krejt ka me u rregullue.",
+        "st": "Rri i qetë, gjithçka do të rregullohet.",
+        "to": "Rri i qetë, gjithçka do rregullohet."
+      },
+      "coach": "Zu einem Mann sagst du „Rri i qetë!“, zu einer Frau „Rri e qetë!“. Die Ruhe selbst heißt „qetësi“.",
+      "register": "neutral",
+      "alt": { "gj": ["i qet"] }
+    },
+    {
+      "id": "gefuehle-028",
+      "de": "Was ist los mit dir?",
+      "gj": "Çka ke?",
+      "st": "Çfarë ke?",
+      "to": "Ç'ke?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Was ist los mit dir, bist du krank?",
+        "gj": "Çka ke, a je i sëmurë?",
+        "st": "Çfarë ke, a je i sëmurë?",
+        "to": "Ç'ke, mor, je i sëmurë?"
+      },
+      "coach": "Wörtlich: Was hast du? So fragst du, wenn jemand bedrückt aussieht. Besorgter klingt „Çka t'ka gjet?“ (Was ist dir passiert?).",
+      "register": "locker",
+      "alt": { "gj": ["Qka ke?"], "to": ["Ç'ke, mor?", "Ç'ke, moj?"] }
+    },
+    {
+      "id": "gefuehle-029",
+      "de": "Lust haben",
+      "gj": "me pas qejf",
+      "st": "të kesh qejf",
+      "to": "të kesh qejf",
+      "pos": "verb",
+      "example": {
+        "de": "Heute habe ich keine Lust auszugehen.",
+        "gj": "Sot s'kam qejf me dalë.",
+        "st": "Sot nuk kam qejf të dal.",
+        "to": "Sot s'kam qejf të dal."
+      },
+      "coach": "„Qejf“ kommt aus dem Türkischen und ist überall beliebt. „Me qejf!“ heißt „Gern!“, und „me bo qejf“ heißt feiern, sich amüsieren.",
+      "register": "locker",
+      "alt": { "gj": ["me pasë qejf"], "st": ["të kesh dëshirë"] }
+    },
+    {
+      "id": "gefuehle-030",
+      "de": "Sei nicht traurig! Kopf hoch!",
+      "gj": "Mos u mërzit!",
+      "st": "Mos u mërzit!",
+      "to": "Mos u mërzit!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Sei nicht traurig, er kommt bald zurück.",
+        "gj": "Mos u mërzit, ai kthehet shpejt.",
+        "st": "Mos u mërzit, ai kthehet shpejt.",
+        "to": "Mos u mërzit, ai kthehet shpejt."
+      },
+      "coach": "Der Trostsatz Nummer eins im Kosovo. Je nach Lage heißt er: Sei nicht traurig, ärgere dich nicht oder mach dir keine Sorgen.",
+      "register": "locker"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "gefuehle-s01",
+      "de": "Ich vermisse Gjakova sehr.",
+      "gj": "M'ka marrë shum malli për Gjakovën.",
+      "st": "Më ka marrë shumë malli për Gjakovën.",
+      "to": "Më ka marrë shumë malli për Gjakovën.",
+      "note": "Wörtlich: Die Sehnsucht hat mich sehr gepackt für Gjakova. „Malli“ ist das Subjekt, du stehst als „më“ im Akkusativ."
+    },
+    {
+      "id": "gefuehle-s02",
+      "de": "Es tut mir leid, dass ich mich verspätet habe.",
+      "gj": "M'vjen keq që u vonova.",
+      "st": "Më vjen keq që u vonova.",
+      "to": "Më vjen keq që u vonova.",
+      "note": "„U vonova“ (ich habe mich verspätet) ist ein Verb mit „u“ in der Vergangenheit."
+    },
+    {
+      "id": "gefuehle-s03",
+      "de": "Dieses Lied gefällt mir sehr.",
+      "gj": "Kjo këngë m'pëlqen shum.",
+      "st": "Kjo këngë më pëlqen shumë.",
+      "to": "Kjo këngë më pëlqen shumë.",
+      "note": "Das Lied ist das Subjekt, „m'“ bzw. „më“ ist der Dativ: mir."
+    },
+    {
+      "id": "gefuehle-s04",
+      "de": "Wir haben uns sehr über deinen Besuch gefreut.",
+      "gj": "U gëzuem shum për vizitën tande.",
+      "st": "U gëzuam shumë për vizitën tënde.",
+      "to": "U gëzuam shumë për vizitën tënde.",
+      "note": "Gegisch „u gëzuem“, Standard „u gëzuam“: wieder ue statt ua."
+    },
+    {
+      "id": "gefuehle-s05",
+      "de": "Hab keine Angst, ich bin bei dir.",
+      "gj": "Mos ki frikë, jam me ty.",
+      "st": "Mos ki frikë, jam me ty.",
+      "to": "Mos ki frikë, jam me ty.",
+      "note": "Beim verneinten Befehl steht „mos“, nicht „nuk“."
+    },
+    {
+      "id": "gefuehle-s06",
+      "de": "Meine Mutter weint jedes Mal, wenn sie mich sieht.",
+      "gj": "Nana qan sa herë që m'sheh.",
+      "st": "Nëna qan sa herë që më sheh.",
+      "to": "Mamaja qan sa herë që më sheh.",
+      "note": "„Sa herë që“ heißt „jedes Mal, wenn“."
+    },
+    {
+      "id": "gefuehle-s07",
+      "de": "Heute habe ich keine Lust auszugehen.",
+      "gj": "Sot s'kam qejf me dalë.",
+      "st": "Sot nuk kam qejf të dal.",
+      "to": "Sot s'kam qejf të dal.",
+      "note": "Gegisch mit Infinitiv „me dalë“, Standard mit Konjunktiv „të dal“."
+    },
+    {
+      "id": "gefuehle-s08",
+      "de": "Warum hast du dich so geärgert?",
+      "gj": "Pse u idhnove kaq shum?",
+      "st": "Pse u zemërove kaq shumë?",
+      "to": "Pse u nevrikose kaq shumë?",
+      "note": "Drei Wörter für dasselbe Gefühl: idhnohem (Kosovo), zemërohem (Standard), nevrikosem (Süden)."
+    },
+    {
+      "id": "gefuehle-s09",
+      "de": "Ich hoffe, dass wir uns bald sehen.",
+      "gj": "Shpresoj që shpejt kemi me u pa.",
+      "st": "Shpresoj që të shihemi së shpejti.",
+      "to": "Shpresoj të shihemi shpejt.",
+      "note": "„Me u pa“ ist der gegische Infinitiv von „sich sehen“, im Standard „të shihemi“."
+    },
+    {
+      "id": "gefuehle-s10",
+      "de": "Er ist in ein Mädchen aus Prizren verliebt.",
+      "gj": "Osht i dashunuem pas ni çike prej Prizreni.",
+      "st": "Është i dashuruar pas një vajze nga Prizreni.",
+      "to": "Është i dashuruar pas një çupe nga Prizreni.",
+      "note": "Verliebt „pas“ jemandem, mit Ablativ: pas një vajze. Gegisch „çikë“, im Süden „çupë“."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "gefuehle-c01",
+      "de": "Gefällt dir die Musik?",
+      "gj": { "text": "A ___ pëlqen muzika?", "answer": "t'", "distractors": ["m'", "i"] },
+      "st": { "text": "A ___ pëlqen muzika?", "answer": "të", "distractors": ["më", "i"] },
+      "to": { "text": "___ pëlqen muzika?", "answer": "Të", "distractors": ["Më", "I"] },
+      "explanation": "Bei „pëlqen“ steht die Person im Dativ als Kurzform: „të“ (in Gjakova „t'“) heißt dir, „më“ heißt mir, „i“ heißt ihm oder ihr."
+    },
+    {
+      "id": "gefuehle-c02",
+      "de": "Der Oma gefallen die Blumen.",
+      "gj": { "text": "Gjyshes ___ pëlqejnë lulet.", "answer": "i", "distractors": ["e", "u"] },
+      "st": { "text": "Gjyshes ___ pëlqejnë lulet.", "answer": "i", "distractors": ["e", "u"] },
+      "to": { "text": "Gjyshes ___ pëlqejnë lulet.", "answer": "i", "distractors": ["e", "u"] },
+      "explanation": "Richtig ist „i“, die Dativ-Kurzform für ihr oder ihm. „U“ wäre ihnen (Plural), „e“ ist Akkusativ."
+    },
+    {
+      "id": "gefuehle-c03",
+      "de": "Ich vermisse meine Mutter.",
+      "gj": { "text": "M'ka marrë ___ për nanën.", "answer": "malli", "distractors": ["gjumi", "frika"] },
+      "st": { "text": "Më ka marrë ___ për nënën.", "answer": "malli", "distractors": ["gjumi", "frika"] },
+      "to": { "text": "Më ka marrë ___ për mamanë.", "answer": "malli", "distractors": ["gjumi", "frika"] },
+      "explanation": "„Më ka marrë malli për …“ heißt: Ich vermisse … Die Sehnsucht (malli) ist das Subjekt, deshalb steht es mit Artikel."
+    },
+    {
+      "id": "gefuehle-c04",
+      "de": "Gestern habe ich mich sehr gefreut.",
+      "gj": { "text": "Dje ___ gëzova shum.", "answer": "u", "distractors": ["më", "jam"] },
+      "st": { "text": "Dje ___ gëzova shumë.", "answer": "u", "distractors": ["më", "jam"] },
+      "to": { "text": "Dje ___ gëzova shumë.", "answer": "u", "distractors": ["më", "jam"] },
+      "explanation": "Verben auf -hem wie „gëzohem“ bekommen in der einfachen Vergangenheit ein „u“ davor: u gëzova, u mërzita."
+    },
+    {
+      "id": "gefuehle-c05",
+      "de": "Ich habe Angst vor der Prüfung.",
+      "gj": { "text": "Kam ___ prej provimit.", "answer": "frikë", "distractors": ["turp", "mall"] },
+      "st": { "text": "Kam ___ nga provimi.", "answer": "frikë", "distractors": ["turp", "mall"] },
+      "to": { "text": "Kam ___ nga provimi.", "answer": "frikë", "distractors": ["turp", "mall"] },
+      "explanation": "Angst haben heißt „kam frikë“. Wovor, sagst du in Gjakova mit „prej“, im Standard mit „nga“."
+    },
+    {
+      "id": "gefuehle-c06",
+      "de": "Ich will mich nicht ärgern.",
+      "gj": { "text": "S'du me ___ idhnue.", "answer": "u", "distractors": ["t'", "më"] },
+      "st": { "text": "Nuk dua të ___.", "answer": "zemërohem", "distractors": ["zemërohesh", "zemërova"] },
+      "to": { "text": "S'dua të ___.", "answer": "nevrikosem", "distractors": ["nevrikosesh", "nevrikosa"] },
+      "explanation": "Gegisch bildet den Infinitiv dieser Verben mit „me u“ + Partizip. Im Standard steht „të“ + Konjunktiv in derselben Person wie „dua“: ich will, dass ich …"
+    },
+    {
+      "id": "gefuehle-c07",
+      "de": "Warum bist du so traurig?",
+      "gj": { "text": "Pse je kaq i ___?", "answer": "mërzitun", "distractors": ["mërzitur", "lumtun"] },
+      "st": { "text": "Pse je kaq i ___?", "answer": "trishtuar", "distractors": ["mërzitun", "lumtur"] },
+      "to": { "text": "Pse je kaq i ___, mor?", "answer": "trishtuar", "distractors": ["mërzitun", "lumtur"] },
+      "explanation": "In Gjakova sagt man „i mërzitun“ (gegisch -un statt -ur), im Standard für traurig meist „i trishtuar“."
+    },
+    {
+      "id": "gefuehle-c08",
+      "de": "Mach dir keine Sorgen!",
+      "gj": { "text": "Mos ki ___!", "answer": "merak", "distractors": ["qejf", "mall"] },
+      "st": { "text": "Mos u ___!", "answer": "shqetëso", "distractors": ["gëzo", "qesh"] },
+      "to": { "text": "Mos u ___!", "answer": "shqetëso", "distractors": ["gëzo", "qesh"] },
+      "explanation": "Im Kosovo tröstet man mit dem türkischen Lehnwort „merak“ (Sorge): Mos ki merak! Im Standard sagt man „Mos u shqetëso!“."
+    },
+    {
+      "id": "gefuehle-c09",
+      "de": "Ich bin sehr stolz auf dich.",
+      "gj": { "text": "Jam shum ___ për ty.", "answer": "krenar", "distractors": ["nervoz", "frikë"] },
+      "st": { "text": "Jam shumë ___ për ty.", "answer": "krenar", "distractors": ["nervoz", "frikë"] },
+      "to": { "text": "Jam shumë ___ për ty.", "answer": "krenar", "distractors": ["nervoz", "frikë"] },
+      "explanation": "Stolz auf jemanden heißt „krenar për dikë“. Das Adjektiv „krenar“ bleibt ohne Artikel."
+    },
+    {
+      "id": "gefuehle-c10",
+      "de": "Ich bin müde, ich gehe schlafen.",
+      "gj": { "text": "Jam i ___, po shkoj me fjet.", "answer": "lodhun", "distractors": ["lodhur", "qetë"] },
+      "st": { "text": "Jam i ___, po shkoj të fle.", "answer": "lodhur", "distractors": ["lodhun", "qetë"] },
+      "to": { "text": "Jam i ___, po vete të fle.", "answer": "lodhur", "distractors": ["lodhun", "lumtur"] },
+      "explanation": "Müde heißt im Standard „i lodhur“. In Gjakova wird das -ur zu -un: „i lodhun“. Achte auf die Falle aus dem anderen Dialekt."
+    }
+  ],
+  "dialog": {
+    "title": "Trost im Park",
+    "setting": "Du triffst deine Freundin Lirie auf einer Bank im Park von Gjakova. Sie sieht bedrückt aus.",
+    "lines": [
+      {
+        "speaker": "Lirie",
+        "de": "Hallo … setz dich, wenn du willst.",
+        "gj": "Tung … ulu, nëse don.",
+        "st": "Përshëndetje … ulu, nëse do.",
+        "to": "Ç'kemi … ulu, po të duash."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Was ist los mit dir? Du siehst traurig aus.",
+        "gj": "Çka ke? M'dukesh e mërzitun.",
+        "st": "Çfarë ke? Më dukesh e trishtuar.",
+        "to": "Ç'ke, moj? Më dukesh e trishtuar."
+      },
+      {
+        "speaker": "Lirie",
+        "de": "Mein Bruder ist wieder nach Deutschland gefahren. Ich vermisse ihn jetzt schon.",
+        "gj": "Vllau u kthye prap n'Gjermani. Tash m'ka marrë malli.",
+        "st": "Vëllai u kthye përsëri në Gjermani. Më ka marrë malli që tani.",
+        "to": "Vëllai vajti prapë në Gjermani. Më ka marrë malli që tani."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Das tut mir leid. Wann kommt er wieder?",
+        "gj": "M'vjen keq. Kur vjen prap?",
+        "st": "Më vjen keq. Kur vjen përsëri?",
+        "to": "Më vjen keq. Kur vjen prapë?"
+      },
+      {
+        "speaker": "Lirie",
+        "de": "Erst im Sommer. Bis dahin ist es so lange.",
+        "gj": "Veç n'verë. Deri atëherë ka shum kohë.",
+        "st": "Vetëm në verë. Deri atëherë ka shumë kohë.",
+        "to": "Vetëm në verë. Deri atëherë ka shumë kohë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Sei nicht traurig, die Zeit vergeht schnell.",
+        "gj": "Mos u mërzit, koha kalon shpejt.",
+        "st": "Mos u mërzit, koha kalon shpejt.",
+        "to": "Mos u mërzit, moj, koha kalon shpejt."
+      },
+      {
+        "speaker": "Lirie",
+        "de": "Du hast recht. Gestern Abend haben wir per Video geredet, und ich habe sogar geweint.",
+        "gj": "Ki t'drejtë. Mramë folëm n'video, e madje qava.",
+        "st": "Ke të drejtë. Mbrëmë folëm me video, dhe madje qava.",
+        "to": "Ke të drejtë. Mbrëmë folëm me video, madje qava."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Das ist normal. Die Sehnsucht zeigt, dass ihr euch liebt.",
+        "gj": "Kjo osht normale. Malli tregon që e doni njeni-tjetrin.",
+        "st": "Kjo është normale. Malli tregon se e doni njëri-tjetrin.",
+        "to": "Kjo është normale. Malli tregon se e doni njëri-tjetrin."
+      },
+      {
+        "speaker": "Lirie",
+        "de": "Ja. Und weißt du was? Im August heiratet er hier in Gjakova!",
+        "gj": "Po. E a e din çka? N'gusht martohet qitu n'Gjakovë!",
+        "st": "Po. Dhe a e di çfarë? Në gusht martohet këtu në Gjakovë!",
+        "to": "Po. Dhe e di çfarë? Në gusht martohet këtu në Gjakovë!"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Wirklich? Das freut mich so für euch!",
+        "gj": "Vërtet? M'vjen shum mir për ju!",
+        "st": "Vërtet? Më vjen shumë mirë për ju!",
+        "to": "Vërtet? Më vjen shumë mirë për ju!"
+      },
+      {
+        "speaker": "Lirie",
+        "de": "Danke! Jetzt bin ich schon wieder froh. Komm, gehen wir Kaffee trinken.",
+        "gj": "Faleminderit! Tash jam prap e lumtun. Hajt, po dalim për kafe.",
+        "st": "Faleminderit! Tani jam përsëri e lumtur. Hajde, po shkojmë për kafe.",
+        "to": "Rrofsh! Tani jam prapë e lumtur. Hajde, po vemi për kafe."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Gern, den Kaffee zahle ich!",
+        "gj": "Me qejf, kafen e paguj un!",
+        "st": "Me kënaqësi, kafenë e paguaj unë!",
+        "to": "Me kënaqësi, kafenë e qeras unë!"
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Gefühle ausdrücken: Dativ-Kurzformen und Verben mit „u“",
+    "intro": "Viele Gefühle sagt man auf Albanisch „von hinten“: Nicht ich mag etwas, sondern es gefällt mir. Andere Gefühlsverben enden auf -hem und bekommen in der Vergangenheit ein „u“.",
+    "sections": [
+      {
+        "heading": "Es gefällt mir: Verben mit Dativ-Kurzform",
+        "text": "Bei **pëlqen** (gefallen), **vjen keq / vjen mirë** (leid tun / freuen) und **duket** (scheinen) steht die fühlende Person als Kurzpronomen im Dativ vor dem Verb. Bei **merr malli** (Sehnsucht haben) steht sie im Akkusativ, die Formen sind bei më, të, na, ju aber gleich. In Gjakova verschmelzen më und të oft mit dem Verb: **m'pëlqen, t'vjen keq**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["mir gefällt", "m'pëlqen", "më pëlqen", "më pëlqen"],
+            ["dir gefällt", "t'pëlqen", "të pëlqen", "të pëlqen"],
+            ["ihm / ihr gefällt", "i pëlqen", "i pëlqen", "i pëlqen"],
+            ["uns gefällt", "na pëlqen", "na pëlqen", "na pëlqen"],
+            ["euch / Ihnen gefällt", "ju pëlqen", "ju pëlqen", "ju pëlqen"],
+            ["ihnen gefällt", "u pëlqen", "u pëlqen", "u pëlqen"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Gefällt dir die Musik? Ja, sie gefällt mir sehr.",
+            "gj": "A t'pëlqen muzika? Po, m'pëlqen shum.",
+            "st": "A të pëlqen muzika? Po, më pëlqen shumë.",
+            "to": "Të pëlqen muzika? Po, më pëlqen shumë."
+          },
+          {
+            "de": "Wir vermissen dich.",
+            "gj": "Na ka marrë malli për ty.",
+            "st": "Na ka marrë malli për ty.",
+            "to": "Na ka marrë malli për ty."
+          }
+        ],
+        "tip": "Gefällt mehr als eine Sache, steht das Verb im Plural: „M'pëlqejnë këngët e vjetra“ (Mir gefallen die alten Lieder)."
+      },
+      {
+        "heading": "Gefühle mit -hem: gëzohem, mërzitem",
+        "text": "Viele Gefühlsverben sind **medial**: Sie enden im Präsens auf **-hem** oder **-em** (gëzohem = ich freue mich). In der einfachen Vergangenheit (Aorist) steht **u** davor: **u gëzova** (ich habe mich gefreut), **u mërzita**, **u idhnova**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich freue mich", "gëzohem", "gëzohem", "gëzohem"],
+            ["ich habe mich gefreut", "u gëzova", "u gëzova", "u gëzova"],
+            ["wir haben uns gefreut", "u gëzuem", "u gëzuam", "u gëzuam"],
+            ["ich ärgere mich", "idhnohem", "zemërohem", "nevrikosem"],
+            ["ich habe mich geärgert", "u idhnova", "u zemërova", "u nevrikosa"],
+            ["ich bin traurig geworden", "u mërzita", "u trishtova", "u mërzita"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Ich habe mich sehr gefreut, dich zu sehen.",
+            "gj": "U gëzova shum që t'pashë.",
+            "st": "U gëzova shumë që të pashë.",
+            "to": "U gëzova shumë që të pashë."
+          }
+        ],
+        "tip": "Hörst du „u“ vor einem Verb in der Vergangenheit, geht es oft um etwas, das mit dir selbst passiert: u gëzova, u lodha, u mërzita."
+      },
+      {
+        "heading": "Der gegische Infinitiv: me u gëzue",
+        "text": "Im Gegischen bekommt der Infinitiv dieser Verben ein **u**: **me u gëzue, me u mërzit, me u idhnue**. Im Standard steht stattdessen **të** + Konjunktiv: të gëzohem, të mërzitem.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["sich freuen", "me u gëzue", "të gëzohesh", "të gëzohesh"],
+            ["traurig werden", "me u mërzit", "të mërzitesh", "të mërzitesh"],
+            ["sich verlieben", "me u dashunue", "të dashurohesh", "të dashurohesh"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Ich will mich nicht ärgern.",
+            "gj": "S'du me u idhnue.",
+            "st": "Nuk dua të zemërohem.",
+            "to": "S'dua të nevrikosem."
+          }
+        ],
+        "tip": "Merke: „me u …“ ist gegisch, „të …-hem“ ist Standard. Beide heißen dasselbe."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Mall: Sehnsucht, Diaspora und Gefühle in der Familie",
+    "intro": "Kaum ein Gefühl ist im Kosovo so wichtig wie „mall“, die Sehnsucht nach Menschen und Orten, die weit weg sind.",
+    "sections": [
+      {
+        "heading": "Mall und die Diaspora",
+        "text": "Viele Familien aus Gjakova haben Angehörige in Deutschland, der Schweiz oder anderen Ländern. Das Leben in der Fremde heißt **mërgim**, im Kosovo oft auch **kurbet**. Im Sommer kommen viele nach Hause, die Straßen sind voll, und überall gibt es Besuche. Wenn sie wieder fahren, bleibt der mall.",
+        "examples": [
+          {
+            "de": "Wann kommt ihr nach Hause? Wir vermissen euch.",
+            "gj": "Kur po vini n'shpi? Na ka marrë malli për ju.",
+            "st": "Kur do të vini në shtëpi? Na ka marrë malli për ju.",
+            "to": "Kur do vini në shtëpi? Na ka marrë malli për ju."
+          }
+        ],
+        "tip": "Wer im Sommer heimkommt, hört „Mirë se erdhe!“ und antwortet „Mirë se ju gjeta!“."
+      },
+      {
+        "heading": "Lieder über die Fremde",
+        "text": "Über das Leben weit weg von zu Hause gibt es eigene Lieder, die **këngë mërgimi** (Lieder der Auswanderung). Sie erzählen von Müttern, die warten, von Briefen und vom Heimweh. Viele Familien kennen solche Lieder noch von den Großeltern."
+      },
+      {
+        "heading": "Gefühle zeigen in der Familie",
+        "text": "In vielen Familien zeigt man Liebe eher durch Taten als durch Worte: Die Mutter kocht dein Lieblingsessen, der Vater fragt, ob du genug Geld hast. Kosenamen wie **zemër** (Herz) und **shpirt** (Seele) sind dagegen ganz alltäglich, auch zwischen Großeltern und Enkeln. Vor Älteren zeigt man starke Gefühle wie Wut eher zurückhaltend.",
+        "examples": [
+          {
+            "de": "Komm, Schatz, das Essen ist fertig.",
+            "gj": "Hajde, zemër, buka osht gadi.",
+            "st": "Eja, zemër, ushqimi është gati.",
+            "to": "Eja, zemër, gjella është gati."
+          }
+        ],
+        "tip": "„Zemër“ und „shpirt“ sagst du zu Kindern, Familie und engen Freunden, aber nicht zum Chef."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Sehnsucht aus Stuttgart",
+    "paragraphs": [
+      {
+        "de": "Arta ist zweiundzwanzig und lebt seit drei Jahren in Stuttgart. Sie arbeitet in einem Krankenhaus und hat dort gute Freundinnen. Trotzdem vermisst sie Gjakova jeden Tag.",
+        "gj": "Arta osht njizet e dy vjeçe dhe jeton n'Shtutgart prej tre vjetësh. Punon n'ni spital dhe ka shoqe t'mira atje. Prap se prap, e merr malli për Gjakovën çdo ditë.",
+        "st": "Arta është njëzet e dy vjeçe dhe jeton në Shtutgart prej tre vjetësh. Punon në një spital dhe ka shoqe të mira atje. Megjithatë, e merr malli për Gjakovën çdo ditë.",
+        "to": "Arta është njëzet e dy vjeçe dhe jeton në Shtutgart prej tre vjetësh. Punon në një spital dhe ka shoqe të mira atje. Megjithatë, e merr malli për Gjakovën çdo ditë."
+      },
+      {
+        "de": "Am meisten vermisst sie ihre Mutter und das Essen von zu Hause. Wenn sie abends allein ist, fühlt sie sich manchmal einsam. Dann hört sie alte Lieder über die Fremde und wird traurig.",
+        "gj": "Ma s'shumti ka mall për nanën dhe për ushqimin e shpisë. Kur osht vetëm n'mramje, nganjiherë ndihet krejt e vetme. Atëherë ndëgjon këngë t'vjetra t'mërgimit dhe mërzitet.",
+        "st": "Më së shumti ka mall për nënën dhe për ushqimin e shtëpisë. Kur është vetëm në mbrëmje, ndonjëherë ndihet krejt e vetme. Atëherë dëgjon këngë të vjetra të mërgimit dhe trishtohet.",
+        "to": "Më së shumti ka mall për mamanë dhe për gjellët e shtëpisë. Kur është vetëm në mbrëmje, ndonjëherë ndihet krejt e vetme. Atëherë dëgjon këngë të vjetra të mërgimit dhe trishtohet."
+      },
+      {
+        "de": "Jeden Sonntag ruft sie ihre Mutter an. Die Mutter fragt immer: „Isst du genug? Bist du müde?“ Arta lacht und sagt: „Mach dir keine Sorgen, Mama, mir geht es gut.“",
+        "gj": "Çdo t'diel e thërret nanën n'telefon. Nana gjithmonë e pyet: „A po han mjaft? A je e lodhun?“ Arta qesh dhe i thotë: „Mos ki merak, nana, jam mir.“",
+        "st": "Çdo të diel e telefonon nënën. Nëna gjithmonë e pyet: „A ha mjaftueshëm? A je e lodhur?“ Arta qesh dhe i thotë: „Mos u shqetëso, mama, jam mirë.“",
+        "to": "Çdo të diel e merr në telefon mamanë. Mamaja gjithmonë e pyet: „Ha mjaft, moj? Je e lodhur?“ Arta qesh dhe i thotë: „Mos u mërzit, mama, jam mirë.“"
+      },
+      {
+        "de": "Im Sommer fährt Arta endlich nach Hause. Als sie ihre Mutter am Busbahnhof sieht, weint sie vor Freude. Auch die Mutter weint und umarmt sie lange.",
+        "gj": "N'verë Arta ma n'fund shkon n'shpi. Kur e sheh nanën n'stacionin e autobusave, qan prej gëzimit. Edhe nana qan dhe e përqafon gjatë.",
+        "st": "Në verë Arta më në fund shkon në shtëpi. Kur e sheh nënën në stacionin e autobusëve, qan nga gëzimi. Edhe nëna qan dhe e përqafon gjatë.",
+        "to": "Në verë Arta më në fund vete në shtëpi. Kur e sheh mamanë në stacionin e autobusëve, qan nga gëzimi. Edhe mamaja qan dhe e përqafon gjatë."
+      },
+      {
+        "de": "„Sehnsucht ist schwer“, sagt Arta, „aber sie zeigt mir, wo mein Herz ist.“ Nach dem Sommer kehrt sie nach Stuttgart zurück, traurig, aber auch voller Hoffnung.",
+        "gj": "„Malli osht i randë“, thotë Arta, „por ma tregon ku e kam zemrën.“ Pas verës kthehet n'Shtutgart, e mërzitun, por edhe plot shpresë.",
+        "st": "„Malli është i rëndë“, thotë Arta, „por më tregon ku e kam zemrën.“ Pas verës kthehet në Shtutgart, e trishtuar, por edhe plot shpresë.",
+        "to": "„Malli është i rëndë“, thotë Arta, „por më tregon ku e kam zemrën.“ Pas verës kthehet në Shtutgart, e trishtuar, por edhe plot shpresë."
+      }
+    ],
+    "questions": [
+      {
+        "de": "Wo arbeitet Arta?",
+        "options": ["In einer Schule", "In einem Krankenhaus", "In einem Café"],
+        "answer": 1
+      },
+      {
+        "de": "Was fragt die Mutter jeden Sonntag am Telefon?",
+        "options": ["Ob Arta genug isst und müde ist", "Wann Arta heiratet", "Ob Arta Geld schickt"],
+        "answer": 0
+      },
+      {
+        "de": "Warum weint Arta am Busbahnhof?",
+        "options": ["Weil der Bus zu spät ist", "Vor Freude", "Weil sie müde ist"],
+        "answer": 1
+      },
+      {
+        "de": "Was zeigt die Sehnsucht laut Arta?",
+        "options": ["Dass sie zurückziehen muss", "Wo ihr Herz ist", "Dass Stuttgart zu groß ist"],
+        "answer": 1
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Was vermisst du, wenn du lange weg von zu Hause bist?",
+      "gj": "Për çka t'merr malli kur je gjatë larg shpisë?",
+      "st": "Për çfarë të merr malli kur je gjatë larg shtëpisë?",
+      "to": "Për çfarë të merr malli kur je gjatë larg shtëpisë?"
+    },
+    {
+      "de": "Zeigt man in deiner Familie Gefühle offen oder eher nicht?",
+      "gj": "A i tregoni ndjenjat hapur n'familjen tande, apo jo?",
+      "st": "A i tregoni ndjenjat hapur në familjen tënde, apo jo?",
+      "to": "I tregoni ndjenjat hapur në familjen tënde, apo jo?"
+    },
+    {
+      "de": "Was machst du, wenn du wütend bist?",
+      "gj": "Çka bon kur je i idhnuem?",
+      "st": "Çfarë bën kur je i zemëruar?",
+      "to": "Ç'bën kur je i nevrikosur?"
+    },
+    {
+      "de": "Welches Lied macht dich froh, und welches macht dich traurig?",
+      "gj": "Cila këngë t'bon t'lumtun, e cila t'mërzit?",
+      "st": "Cila këngë të bën të lumtur, dhe cila të trishton?",
+      "to": "Cila këngë të bën të lumtur, dhe cila të trishton?"
+    },
+    {
+      "de": "Ist Sehnsucht für dich ein schönes oder ein schweres Gefühl?",
+      "gj": "A osht malli për ty ndjenjë e bukur apo e randë?",
+      "st": "A është malli për ty ndjenjë e bukur apo e rëndë?",
+      "to": "Është malli për ty ndjenjë e bukur apo e rëndë?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "gefuehle-p01",
+      "gj": "Mali me mal s'piqet, njeriu me njeri piqet.",
+      "st": "Mali me mal nuk piqet, njeriu me njeri piqet.",
+      "to": "Mali me mal s'piqet, njeriu me njeri piqet.",
+      "literal": "Berg trifft nicht auf Berg, Mensch trifft auf Mensch.",
+      "meaning": "Menschen sehen sich im Leben wieder, auch nach langer Trennung. Ein Trost für alle, die jemanden vermissen.",
+      "german": "Man sieht sich immer zweimal im Leben.",
+      "note": "„Piqem“ heißt hier sich treffen, sonst auch reif werden."
+    },
+    {
+      "id": "gefuehle-p02",
+      "gj": "Larg syve, larg zemrës.",
+      "st": "Larg syve, larg zemrës.",
+      "to": "Larg syve, larg zemrës.",
+      "literal": "Fern von den Augen, fern vom Herzen.",
+      "meaning": "Wer lange weg ist, gerät leicht in Vergessenheit. Darum ruft man in der Diaspora so oft zu Hause an.",
+      "german": "Aus den Augen, aus dem Sinn."
+    }
+  ]
+}

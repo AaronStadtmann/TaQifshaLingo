@@ -1,0 +1,804 @@
+{
+  "id": "humor",
+  "level": 2,
+  "order": 14,
+  "title": "Humor",
+  "titleSq": "Humori",
+  "description": "Du lernst, Witze zu erzählen und zu verstehen, mit Partikeln wie bre, ani und hajt mo locker zu reagieren und Spitznamen richtig einzuordnen.",
+  "icon": "laugh",
+  "words": [
+    {
+      "id": "humor-001",
+      "de": "der Witz",
+      "gj": "vic",
+      "st": "barcaletë",
+      "to": "barcaletë",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Kennst du einen guten Witz?",
+        "gj": "A e din ndonji vic t'mirë?",
+        "st": "A di ndonjë barcaletë të mirë?",
+        "to": "Di ndonjë barcaletë të mirë?"
+      },
+      "coach": "Im Kosovo heißt der Witz „vic“ (männlich, Plural „vica“), in Albanien „barcaletë“ (weiblich). Wer „vic“ sagt, verrät sofort, dass er aus dem Kosovo kommt.",
+      "register": "neutral",
+      "alt": { "gj": ["barcaletë"] }
+    },
+    {
+      "id": "humor-002",
+      "de": "Witze erzählen",
+      "gj": "me tregue vica",
+      "st": "të tregosh barcaleta",
+      "to": "të tregosh barcaleta",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Mein Onkel erzählt auf jeder Hochzeit Witze.",
+        "gj": "Daja im tregon vica n'çdo dasëm.",
+        "st": "Daja im tregon barcaleta në çdo dasmë.",
+        "to": "Daja im tregon barcaleta në çdo dasmë."
+      },
+      "coach": "Auf jeder Hochzeit gibt es diesen einen Onkel. Wenn du selbst einen Witz erzählen willst, beginn mit „A e din vicin për …?“, kennst du den Witz über …?",
+      "register": "neutral",
+      "alt": { "gj": ["me tregu vica", "me tregue vicë"] }
+    },
+    {
+      "id": "humor-003",
+      "de": "der Scherz, der Spaß",
+      "gj": "shaka",
+      "st": "shaka",
+      "to": "shaka",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Das war nur ein Scherz.",
+        "gj": "Kjo ishte veç shaka.",
+        "st": "Kjo ishte vetëm shaka.",
+        "to": "Kjo ishte vetëm shaka."
+      },
+      "coach": "Aus dem Türkischen, überall verstanden. Mit Artikel: shakaja. Der wichtigste Satz nach einem schiefen Scherz: „Ishte shaka!“",
+      "register": "neutral"
+    },
+    {
+      "id": "humor-004",
+      "de": "scherzen, Spaß machen",
+      "gj": "me ba shaka",
+      "st": "të bësh shaka",
+      "to": "të bësh shaka",
+      "pos": "verb",
+      "example": {
+        "de": "Mit ihm kann man gut Spaß machen.",
+        "gj": "Me të mundesh me ba shaka.",
+        "st": "Me të mund të bësh shaka.",
+        "to": "Me të mund të bësh shaka."
+      },
+      "coach": "Wer mit dir „shaka“ macht, mag dich meistens. Mit Älteren erst scherzen, wenn sie selbst anfangen.",
+      "register": "neutral",
+      "alt": { "gj": ["me bo shaka", "me bë shaka"] }
+    },
+    {
+      "id": "humor-005",
+      "de": "Ich mache nur Spaß.",
+      "gj": "Veç po boj shaka.",
+      "st": "Po bëj vetëm shaka.",
+      "to": "Po bëj shaka, mor.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Sei nicht böse, ich mache nur Spaß!",
+        "gj": "Mos u mërzit, veç po boj shaka!",
+        "st": "Mos u mërzit, po bëj vetëm shaka!",
+        "to": "Mos u mërzit, po bëj shaka, mor!"
+      },
+      "coach": "Dein Rettungssatz, wenn jemand deinen Witz zu ernst nimmt. „Boj“ ist die Kosovo-Aussprache von „bëj“, ich mache.",
+      "register": "locker",
+      "alt": { "gj": ["Po boj shaka veç.", "Veç po bëj shaka.", "Po bëj shaka veç."] }
+    },
+    {
+      "id": "humor-006",
+      "de": "Scherz beiseite, im Ernst",
+      "gj": "pa shaka",
+      "st": "pa shaka",
+      "to": "pa shaka",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Scherz beiseite, ich brauche deine Hilfe.",
+        "gj": "Pa shaka, ma duhet ndihma jote.",
+        "st": "Pa shaka, më duhet ndihma jote.",
+        "to": "Pa shaka, më duhet ndihma jote."
+      },
+      "coach": "Wörtlich: ohne Scherz. Damit schaltest du von lustig auf ernst. Im Kosovo hörst du auch „Seriozisht“ oder „Pa llafe“.",
+      "register": "neutral",
+      "alt": { "gj": ["seriozisht"] }
+    },
+    {
+      "id": "humor-007",
+      "de": "lachen",
+      "gj": "me qeshë",
+      "st": "të qeshësh",
+      "to": "të qeshësh",
+      "pos": "verb",
+      "example": {
+        "de": "Warum lachst du?",
+        "gj": "Pse po qesh?",
+        "st": "Pse po qesh?",
+        "to": "Pse po qesh, moj?"
+      },
+      "coach": "„Qesh“ mit q, das im Kosovo fast wie tsch klingt. „Qesh me …“ heißt lachen über, „qesh me veten“ über sich selbst.",
+      "pron": "q fast wie tsch, ë kurz: TSCHESCH.",
+      "register": "neutral",
+      "alt": { "gj": ["me qesh"] }
+    },
+    {
+      "id": "humor-008",
+      "de": "lächeln",
+      "gj": "me buzëqeshë",
+      "st": "të buzëqeshësh",
+      "to": "të buzëqeshësh",
+      "pos": "verb",
+      "example": {
+        "de": "Sie lächelt immer, wenn sie dich sieht.",
+        "gj": "Ajo gjithmonë buzëqesh kur t'sheh.",
+        "st": "Ajo gjithmonë buzëqesh kur të sheh.",
+        "to": "Ajo gjithmonë buzëqesh kur të sheh."
+      },
+      "coach": "Wörtlich: mit der Lippe lachen (buzë = Lippe). Schöne Eselsbrücke: Ein Lächeln ist ein Lachen, das auf den Lippen bleibt.",
+      "register": "neutral",
+      "alt": { "gj": ["me buzëqesh"] }
+    },
+    {
+      "id": "humor-009",
+      "de": "sich totlachen",
+      "gj": "me plasë gazit",
+      "st": "të plasësh gazit",
+      "to": "të plasësh gazit",
+      "pos": "redewendung",
+      "example": {
+        "de": "Bei seinem Witz haben wir uns totgelacht.",
+        "gj": "Me vicin e tij plasëm gazit.",
+        "st": "Me barcaletën e tij plasëm gazit.",
+        "to": "Me barcaletën e tij plasëm gazit."
+      },
+      "coach": "Wörtlich: vor Lachen platzen (gaz = Gelächter). „Po plas gazit!“ ist das albanische „Ich lach mich tot!“, auch im Chat.",
+      "register": "locker",
+      "alt": { "gj": ["me plas gazit"], "st": ["të plasësh së qeshuri"] }
+    },
+    {
+      "id": "humor-010",
+      "de": "lustig, komisch",
+      "gj": "qesharak",
+      "st": "qesharak",
+      "to": "qesharak",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Der Film war sehr lustig.",
+        "gj": "Filmi ishte shum qesharak.",
+        "st": "Filmi ishte shumë qesharak.",
+        "to": "Filmi ishte shumë qesharak."
+      },
+      "coach": "Weiblich: „qesharake“. Vorsicht: Über eine Person kann es auch „lächerlich“ heißen. Für einen witzigen Menschen sagt man lieber „ka humor“.",
+      "register": "neutral"
+    },
+    {
+      "id": "humor-011",
+      "de": "Das ist überhaupt nicht lustig.",
+      "gj": "S'osht hiç qesharake.",
+      "st": "Nuk është aspak qesharake.",
+      "to": "S'është fare qesharake.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Hör auf, das ist überhaupt nicht lustig!",
+        "gj": "Mjaft ma, s'osht hiç qesharake!",
+        "st": "Mjaft, nuk është aspak qesharake!",
+        "to": "Mjaft, mor, s'është fare qesharake!"
+      },
+      "coach": "„Hiç“ (gar nicht) ist im Kosovo sehr beliebt, im Standard „aspak“, im Süden „fare“. Drei Wörter, eine klare Ansage.",
+      "register": "neutral",
+      "alt": { "gj": ["S'osht qesharake hiç."], "to": ["S'është aspak qesharake."] }
+    },
+    {
+      "id": "humor-012",
+      "de": "sich lustig machen über",
+      "gj": "me u tall me",
+      "st": "të tallesh me",
+      "to": "të tallesh me",
+      "pos": "verb",
+      "example": {
+        "de": "Mach dich nicht über mich lustig!",
+        "gj": "Mos u tall me mue!",
+        "st": "Mos u tall me mua!",
+        "to": "Mos u tall me mua!"
+      },
+      "coach": "„Tallem“ ist nicht nett gemeint, es heißt spotten. In Albanien sagt man aber auch „Po tallem!“ für „Ich mach nur Spaß!“. Achte auf den Ton.",
+      "register": "neutral",
+      "alt": { "gj": ["me u tallë me"] }
+    },
+    {
+      "id": "humor-013",
+      "de": "necken, aufziehen",
+      "gj": "me ngacmue",
+      "st": "të ngacmosh",
+      "to": "të ngacmosh",
+      "pos": "verb",
+      "example": {
+        "de": "Meine Brüder necken mich ständig.",
+        "gj": "Vllazënit m'ngacmojnë gjithë kohën.",
+        "st": "Vëllezërit më ngacmojnë gjithë kohën.",
+        "to": "Vëllezërit më ngacmojnë gjithë kohën."
+      },
+      "coach": "Unter Geschwistern harmlos. Bei Fremden kann „ngacmim“ aber auch Belästigung bedeuten, also nur im Familien- und Freundeskreis verwenden.",
+      "register": "neutral",
+      "alt": { "gj": ["me ngacmu"] }
+    },
+    {
+      "id": "humor-014",
+      "de": "der Humor",
+      "gj": "humor",
+      "st": "humor",
+      "to": "humor",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Großvater hat viel Humor.",
+        "gj": "Gjyshi im ka shum humor.",
+        "st": "Gjyshi im ka shumë humor.",
+        "to": "Gjyshi im ka shumë humor."
+      },
+      "coach": "Fast wie im Deutschen, Betonung hinten: hu-MOR. „Ka humor“ (er hat Humor) ist ein großes Kompliment.",
+      "register": "neutral"
+    },
+    {
+      "id": "humor-015",
+      "de": "die Selbstironie",
+      "gj": "autoironi",
+      "st": "autoironi",
+      "to": "autoironi",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Selbstironie ist die beste Art von Humor.",
+        "gj": "Autoironia osht lloji ma i mirë i humorit.",
+        "st": "Autoironia është lloji më i mirë i humorit.",
+        "to": "Autoironia është lloji më i mirë i humorit."
+      },
+      "coach": "Im Kosovo lacht man gern über sich selbst: über Staus im Sommer, laute Hochzeiten, das ewige „A po dalim për kafe?“. Wer mitlacht, gehört dazu.",
+      "register": "formell"
+    },
+    {
+      "id": "humor-016",
+      "de": "ironisch",
+      "gj": "ironik",
+      "st": "ironik",
+      "to": "ironik",
+      "pos": "adjektiv",
+      "example": {
+        "de": "War das ironisch gemeint?",
+        "gj": "A e ke thanë ironikisht?",
+        "st": "A e ke thënë ironikisht?",
+        "to": "E ke thënë ironikisht?"
+      },
+      "coach": "„Ironik“ ist das Adjektiv, „ironikisht“ das Adverb. Ironie erkennt man oft am gedehnten „Po, pooo!“.",
+      "register": "neutral"
+    },
+    {
+      "id": "humor-017",
+      "de": "die Pointe",
+      "gj": "poentë",
+      "st": "poentë",
+      "to": "poentë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Er hat die Pointe nicht verstanden.",
+        "gj": "Ai s'e kapi poentën.",
+        "st": "Ai nuk e kapi poentën.",
+        "to": "Ai s'e kapi poentën."
+      },
+      "coach": "Die Pointe „fängt“ man auf Albanisch: „e kapi poentën“. Wer sie zu früh verrät, „ia prishi poentën“, hat sie kaputt gemacht.",
+      "register": "neutral"
+    },
+    {
+      "id": "humor-018",
+      "de": "Hast du den Witz verstanden?",
+      "gj": "A e kape vicin?",
+      "st": "A e kape barcaletën?",
+      "to": "E kape barcaletën?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Du lachst nicht. Hast du den Witz nicht verstanden?",
+        "gj": "S'po qesh. A s'e kape vicin?",
+        "st": "Nuk po qesh. A nuk e kape barcaletën?",
+        "to": "S'po qesh. S'e kape barcaletën?"
+      },
+      "coach": "Wörtlich: Hast du den Witz gefangen? „E kape?“ allein heißt einfach: Kapiert? Locker unter Freunden.",
+      "register": "locker",
+      "alt": { "gj": ["A e kapët vicin?"] }
+    },
+    {
+      "id": "humor-019",
+      "de": "übertreiben",
+      "gj": "me e teprue",
+      "st": "ta teprosh",
+      "to": "ta teprosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ach komm, du übertreibst!",
+        "gj": "Hajt, mo, po e tepron!",
+        "st": "Hajde, mo, po e tepron!",
+        "to": "Hajde, mo, po e tepron!"
+      },
+      "coach": "Albanischer Humor lebt von Übertreibung: Jede Hochzeit hat „tausend Gäste“, jeder Stau dauert „drei Tage“. Dann kommt garantiert „Po e tepron!“.",
+      "register": "neutral",
+      "alt": { "gj": ["me e tepru", "me ekzagjerue"] }
+    },
+    {
+      "id": "humor-020",
+      "de": "der Spitzname",
+      "gj": "nofkë",
+      "st": "nofkë",
+      "to": "nofkë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "In Gjakova hat jeder einen Spitznamen.",
+        "gj": "N'Gjakovë secili e ka ni nofkë.",
+        "st": "Në Gjakovë secili ka një nofkë.",
+        "to": "Në Gjakovë secili ka një nofkë."
+      },
+      "coach": "Im Kosovo hörst du auch „llagap“, aus dem Türkischen. Spitznamen sind meist liebevoll, aber frag lieber, bevor du einen benutzt.",
+      "register": "neutral",
+      "alt": { "gj": ["llagap", "nofk"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "humor-021",
+      "de": "der Spaßvogel",
+      "gj": "shakaxhi",
+      "st": "shakaxhi",
+      "to": "shakaxhi",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein kleiner Bruder ist ein echter Spaßvogel.",
+        "gj": "Vllai i vogël osht shakaxhi i vërtetë.",
+        "st": "Vëllai i vogël është shakaxhi i vërtetë.",
+        "to": "Vëllai i vogël është shakaxhi i vërtetë."
+      },
+      "coach": "Die Endung -xhi kommt aus dem Türkischen und bezeichnet Leute, die etwas ständig tun: shakaxhi (Scherzbold), kafexhi (Cafébetreiber).",
+      "pron": "xh wie dsch in „Dschungel“: scha-ka-DSCHI.",
+      "register": "locker"
+    },
+    {
+      "id": "humor-022",
+      "de": "frech, schelmisch (liebevoll)",
+      "gj": "çapkën",
+      "st": "çapkën",
+      "to": "çapkën",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Dein Sohn ist ein kleiner Schelm.",
+        "gj": "Djali yt osht ni çapkën i vogël.",
+        "st": "Djali yt është një çapkën i vogël.",
+        "to": "Djali yt është një çapkën i vogël."
+      },
+      "coach": "„Çapkën“ sagt man liebevoll über Kinder, die Unsinn machen, und über junge Männer, die gern flirten. Kein Schimpfwort, eher ein Augenzwinkern.",
+      "pron": "ç wie tsch: TSCHAP-kën.",
+      "register": "locker"
+    },
+    {
+      "id": "humor-023",
+      "de": "die Komödie",
+      "gj": "komedi",
+      "st": "komedi",
+      "to": "komedi",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Heute Abend schauen wir eine Komödie.",
+        "gj": "Sonte kemi me pa ni komedi.",
+        "st": "Sonte do të shohim një komedi.",
+        "to": "Sonte do shohim një komedi."
+      },
+      "coach": "Mit Artikel: komedia. Kosovarische Comedy-Serien und Sketche auf YouTube sind super zum Hören von echtem Gegisch.",
+      "register": "neutral"
+    },
+    {
+      "id": "humor-024",
+      "de": "he, Mann (Ausruf, freundlich oder genervt)",
+      "gj": "bre",
+      "st": "ore",
+      "to": "more",
+      "pos": "partikel",
+      "example": {
+        "de": "Mann, wo warst du denn?",
+        "gj": "Ku je kon, bre?",
+        "st": "Ku ke qenë, ore?",
+        "to": "Ku ke qenë, more?"
+      },
+      "coach": "„Bre“ ist das Kosovo-Wort schlechthin. Mit Lächeln ist es freundlich, mit hochgezogenen Augenbrauen genervt. In Albanien sagt man „ore“ oder „more“.",
+      "register": "locker",
+      "alt": { "st": ["more"], "to": ["mor", "ore"] }
+    },
+    {
+      "id": "humor-025",
+      "de": "Ach komm! Hör doch auf!",
+      "gj": "Hajt, mo!",
+      "st": "Hajde, mo!",
+      "to": "Hajde, mo!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Du hast im Lotto gewonnen? Ach komm!",
+        "gj": "Ke fitue n'lotari? Hajt, mo!",
+        "st": "Ke fituar në lotari? Hajde, mo!",
+        "to": "Ke fituar në lotari? Hajde, mo!"
+      },
+      "coach": "Klassische Reaktion, wenn du etwas nicht glaubst. „Mo“ ist dabei eine Verstärkung, wie „doch“. Locker, unter Freunden.",
+      "register": "locker",
+      "alt": { "gj": ["Hajde, mo!", "Hajt mo!"], "st": ["Hajde mo!"], "to": ["Hajde mo!"] }
+    },
+    {
+      "id": "humor-026",
+      "de": "na gut, okay",
+      "gj": "ani",
+      "st": "mirë",
+      "to": "mirë",
+      "pos": "partikel",
+      "example": {
+        "de": "Na gut, ich komme mit.",
+        "gj": "Ani, po vij edhe unë.",
+        "st": "Mirë, po vij edhe unë.",
+        "to": "Mirë, po vij edhe unë."
+      },
+      "coach": "„Ani“ verrät sofort den Kosovaren. Langgezogen, „aaani“, klingt es nach „na ja, wenn es sein muss“.",
+      "register": "locker",
+      "alt": { "to": ["okej"] }
+    },
+    {
+      "id": "humor-027",
+      "de": "ja, ja, schon klar (ironisch)",
+      "gj": "po, po",
+      "st": "po, po",
+      "to": "po, po",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Du hast die ganze Nacht gelernt? Ja, ja, schon klar.",
+        "gj": "Ke mësue gjithë natën? Po, po.",
+        "st": "Ke mësuar gjithë natën? Po, po.",
+        "to": "Ke mësuar gjithë natën? Po, po."
+      },
+      "coach": "Doppeltes „po“ mit gedehnter Stimme heißt: Ich glaube dir kein Wort. Genau wie das deutsche „Jaja“.",
+      "register": "locker"
+    },
+    {
+      "id": "humor-028",
+      "de": "na? und? (Ausruf)",
+      "gj": "hë",
+      "st": "hë",
+      "to": "hë",
+      "pos": "partikel",
+      "example": {
+        "de": "Na, wie war der Witz?",
+        "gj": "Hë, qysh ishte vici?",
+        "st": "Hë, si ishte barcaleta?",
+        "to": "Hë, si ishte barcaleta?"
+      },
+      "coach": "Ein kurzes „Hë?“ fragt nach: na, und, was jetzt? „Hë de!“ heißt im Süden auch: Los, mach schon!",
+      "pron": "ë wie das kurze e in „Bitte“: HË.",
+      "register": "locker"
+    },
+    {
+      "id": "humor-029",
+      "de": "junger Bursche",
+      "gj": "djalosh",
+      "st": "djalosh",
+      "to": "djalosh",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Du bist ja ein richtiger junger Mann geworden!",
+        "gj": "Qenke ba djalosh i vërtetë!",
+        "st": "Qenke bërë djalosh i vërtetë!",
+        "to": "Qenke bërë djalosh i vërtetë!"
+      },
+      "coach": "Von „djalë“ (Junge) mit der Endung -osh. Das sagen Tanten jeden Sommer zu den Jungs aus der Diaspora, oft mit einem Kniff in die Wange.",
+      "register": "neutral",
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "humor-030",
+      "de": "Kleiner, Knirps (Kosename)",
+      "gj": "vogëlush",
+      "st": "vogëlush",
+      "to": "vogëlush",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Komm her, Kleiner!",
+        "gj": "Hajde qitu, vogëlush!",
+        "st": "Eja këtu, vogëlush!",
+        "to": "Eja këtu, vogëlush!"
+      },
+      "coach": "Von „i vogël“ (klein) mit der Verkleinerungsendung -ush. Für Mädchen: „vogëlushe“. Liebevoll für Kinder, für Erwachsene eher frech.",
+      "register": "locker"
+    }
+  ],
+  "sentences": [
+    { "id": "humor-s01", "de": "Mein Onkel erzählt die besten Witze.", "gj": "Daja im i tregon vicat ma t'mirë.", "st": "Daja im tregon barcaletat më të mira.", "to": "Daja im tregon barcaletat më të mira." },
+    { "id": "humor-s02", "de": "Ich mache nur Spaß, sei nicht böse.", "gj": "Veç po boj shaka, mos u mërzit.", "st": "Po bëj vetëm shaka, mos u mërzit.", "to": "Po bëj shaka, mor, mos u mërzit." },
+    { "id": "humor-s03", "de": "Alle haben sich über den Witz totgelacht.", "gj": "Krejt plasën gazit prej vicit.", "st": "Të gjithë plasën gazit nga barcaleta.", "to": "Të gjithë plasën gazit nga barcaleta." },
+    { "id": "humor-s04", "de": "Er hat die Pointe nicht verstanden.", "gj": "Ai s'e kapi poentën.", "st": "Ai nuk e kapi poentën.", "to": "Ai s'e kapi poentën." },
+    { "id": "humor-s05", "de": "Mach dich nicht über ihn lustig!", "gj": "Mos u tall me të!", "st": "Mos u tall me të!", "to": "Mos u tall me të!" },
+    { "id": "humor-s06", "de": "In Gjakova hat jeder einen Spitznamen.", "gj": "N'Gjakovë secili e ka ni nofkë.", "st": "Në Gjakovë secili ka një nofkë.", "to": "Në Gjakovë secili ka një nofkë." },
+    { "id": "humor-s07", "de": "Ach komm, du übertreibst!", "gj": "Hajt, mo, po e tepron!", "st": "Hajde, mo, po e tepron!", "to": "Hajde, mo, po e tepron!" },
+    { "id": "humor-s08", "de": "Scherz beiseite, ich brauche deine Hilfe.", "gj": "Pa shaka, ma duhet ndihma jote.", "st": "Pa shaka, më duhet ndihma jote.", "to": "Pa shaka, më duhet ndihma jote." },
+    { "id": "humor-s09", "de": "Mein kleiner Bruder ist ein echter Spaßvogel.", "gj": "Vllai i vogël osht shakaxhi i vërtetë.", "st": "Vëllai i vogël është shakaxhi i vërtetë.", "to": "Vëllai i vogël është shakaxhi i vërtetë." },
+    { "id": "humor-s10", "de": "Über sich selbst zu lachen ist eine Kunst.", "gj": "Me qeshë me veten osht art.", "st": "Të qeshësh me veten është art.", "to": "Të qeshësh me veten është art.", "note": "Gegisch kann der Infinitiv „me qeshë“ als Subjekt stehen, im Standard „të qeshësh“." }
+  ],
+  "cloze": [
+    {
+      "id": "humor-c01",
+      "de": "Kennst du einen guten Witz?",
+      "gj": { "text": "A e din ndonji ___ t'mirë?", "answer": "vic", "distractors": ["nofkë", "komedi"] },
+      "st": { "text": "A di ndonjë ___ të mirë?", "answer": "barcaletë", "distractors": ["vic", "nofkë"] },
+      "to": { "text": "Di ndonjë ___ të mirë?", "answer": "barcaletë", "distractors": ["vic", "nofkë"] },
+      "explanation": "Witz heißt im Kosovo „vic“, im Standard und in Albanien „barcaletë“. „Nofkë“ ist der Spitzname."
+    },
+    {
+      "id": "humor-c02",
+      "de": "Morgen werde ich euch einen Witz erzählen.",
+      "gj": { "text": "Nesër kam ___ ju tregue ni vic.", "answer": "me", "distractors": ["do", "të"] },
+      "st": { "text": "Nesër ___ t'ju tregoj një barcaletë.", "answer": "do", "distractors": ["kam", "me"] },
+      "to": { "text": "Nesër do t'ju ___ një barcaletë.", "answer": "tregoj", "distractors": ["tregue", "tregon"] },
+      "explanation": "Zukunft in Gjakova: „kam me“ + Infinitiv (kam me ju tregue). Standard: „do t'ju tregoj“ mit Konjunktiv in der 1. Person."
+    },
+    {
+      "id": "humor-c03",
+      "de": "Er kam lachend herein.",
+      "gj": { "text": "Hyni brenda ___ qeshë.", "answer": "tue", "distractors": ["duke", "me"] },
+      "st": { "text": "Hyri brenda ___ qeshur.", "answer": "duke", "distractors": ["tue", "me"] },
+      "to": { "text": "Hyri brenda ___ qeshur.", "answer": "duke", "distractors": ["tue", "me"] },
+      "explanation": "Das Gerundium (lachend) bildet Gegisch mit „tue“ + kurzem Partizip (tue qeshë), der Standard mit „duke“ + Partizip (duke qeshur)."
+    },
+    {
+      "id": "humor-c04",
+      "de": "Na gut, ich komme mit.",
+      "gj": { "text": "___, po vij edhe unë.", "answer": "Ani", "distractors": ["Bre", "Pra"] },
+      "st": { "text": "___, po vij edhe unë.", "answer": "Mirë", "distractors": ["Ani", "Ore"] },
+      "to": { "text": "___, po vij edhe unë.", "answer": "Mirë", "distractors": ["Ani", "More"] },
+      "explanation": "„Ani“ (na gut, okay) ist typisch Kosovo, im Standard und im Süden sagt man „mirë“. „Bre“ und „ore“ sind Anreden, keine Zustimmung."
+    },
+    {
+      "id": "humor-c05",
+      "de": "Hör auf, mach dich nicht über mich lustig!",
+      "gj": { "text": "Mjaft, mos u ___ me mue!", "answer": "tall", "distractors": ["qesh", "bo"] },
+      "st": { "text": "Mjaft, mos u ___ me mua!", "answer": "tall", "distractors": ["qesh", "bëj"] },
+      "to": { "text": "Mjaft, mos u ___ me mua!", "answer": "tall", "distractors": ["qesh", "bëj"] },
+      "explanation": "„Sich lustig machen“ ist reflexiv: „tallem“, Befehl „mos u tall“. „Qesh“ (lachen) steht nicht mit „u“."
+    },
+    {
+      "id": "humor-c06",
+      "de": "Komm her, Kleiner!",
+      "gj": { "text": "Hajde qitu, ___!", "answer": "vogëlush", "distractors": ["vogël", "vogëlsi"] },
+      "st": { "text": "Eja këtu, ___!", "answer": "vogëlush", "distractors": ["vogël", "vogëlsi"] },
+      "to": { "text": "Eja këtu, ___!", "answer": "vogëlush", "distractors": ["vogël", "vogëlsi"] },
+      "explanation": "Die Endung -ush macht aus „vogël“ (klein) einen Kosenamen: „vogëlush“. „Vogëlsi“ heißt Kleinheit."
+    },
+    {
+      "id": "humor-c07",
+      "de": "Bei seinem Witz haben wir uns totgelacht.",
+      "gj": { "text": "Me vicin e tij plasëm ___.", "answer": "gazit", "distractors": ["gazi", "gazin"] },
+      "st": { "text": "Me barcaletën e tij plasëm ___.", "answer": "gazit", "distractors": ["gazi", "gazin"] },
+      "to": { "text": "Me barcaletën e tij plasëm ___.", "answer": "gazit", "distractors": ["gazi", "gazin"] },
+      "explanation": "Die feste Wendung heißt „plas gazit“, mit der Endung -it (Ablativ/Dativ): vor Lachen platzen."
+    },
+    {
+      "id": "humor-c08",
+      "de": "Hast du den Witz nicht verstanden?",
+      "gj": { "text": "A s'e ___ vicin?", "answer": "kape", "distractors": ["kapa", "kapi"] },
+      "st": { "text": "A nuk e ___ barcaletën?", "answer": "kape", "distractors": ["kapa", "kapi"] },
+      "to": { "text": "S'e ___ barcaletën?", "answer": "kape", "distractors": ["kapa", "kapi"] },
+      "explanation": "Gefragt wird „du“, also die 2. Person Aorist: „kape“. „Kapa“ ist „ich“, „kapi“ ist „er/sie“."
+    },
+    {
+      "id": "humor-c09",
+      "de": "Er übertreibt immer.",
+      "gj": { "text": "Ai gjithmonë e ___.", "answer": "tepron", "distractors": ["teproj", "teprojnë"] },
+      "st": { "text": "Ai gjithmonë e ___.", "answer": "tepron", "distractors": ["teproj", "teprojnë"] },
+      "to": { "text": "Ai gjithmonë e ___.", "answer": "tepron", "distractors": ["teproj", "teprojnë"] },
+      "explanation": "„Ai“ (er) verlangt die 3. Person Singular: „tepron“. Das „e“ davor gehört fest zur Wendung „e teproj“."
+    },
+    {
+      "id": "humor-c10",
+      "de": "He Mann, was machst du da?",
+      "gj": { "text": "Çka po bon aty, ___?", "answer": "bre", "distractors": ["moj", "de"] },
+      "st": { "text": "Çfarë po bën aty, ___?", "answer": "ore", "distractors": ["bre", "moj"] },
+      "to": { "text": "Ç'po bën aty, ___?", "answer": "more", "distractors": ["bre", "moj"] },
+      "explanation": "Zu einem Mann sagt man im Kosovo „bre“, im Standard „ore“, im Süden „more / mor“. „Moj“ ist die Anrede für Frauen."
+    }
+  ],
+  "dialog": {
+    "title": "Ein Witz im Café",
+    "setting": "Du sitzt im August mit deinem Freund Besnik in einem Café in Gjakova. Die Stadt ist voller Besucher aus der Diaspora.",
+    "lines": [
+      { "speaker": "Besnik", "de": "Hör mal, kennst du den neuen Witz?", "gj": "Ndëgjo, a e din vicin e ri?", "st": "Dëgjo, a e di barcaletën e re?", "to": "Dëgjo, mor, e di barcaletën e re?" },
+      { "speaker": "Ti", "you": true, "de": "Nein, erzähl! Aber nicht wieder einen alten.", "gj": "Jo, trego! Po jo prap ni t'vjetër.", "st": "Jo, trego! Por jo përsëri një të vjetër.", "to": "Jo, trego! Po jo prapë një të vjetër." },
+      { "speaker": "Besnik", "de": "Woran merkst du, dass in Gjakova der Sommer angefangen hat?", "gj": "Qysh e kupton që n'Gjakovë ka fillue vera?", "st": "Si e kupton që në Gjakovë ka filluar vera?", "to": "Si e kupton që në Gjakovë ka filluar vera?" },
+      { "speaker": "Ti", "you": true, "de": "Hm, wenn es heiß wird?", "gj": "Hm, kur bohet vapë?", "st": "Hm, kur bëhet vapë?", "to": "Hm, kur bën vapë?" },
+      { "speaker": "Besnik", "de": "Nein! Wenn der Kellner „Bitte schön“ zu dir sagt!", "gj": "Jo, bre! Kur kamarieri t'thotë „Bitte schön“!", "st": "Jo, ore! Kur kamarieri të thotë „Bitte schön“!", "to": "Jo, more! Kur kamarieri të thotë „Bitte schön“!" },
+      { "speaker": "Ti", "you": true, "de": "Haha, ich lach mich tot! Das stimmt wirklich.", "gj": "Haha, po plas gazit! Kjo bash osht e vërtetë.", "st": "Haha, po plas gazit! Kjo është vërtet e saktë.", "to": "Haha, po plas gazit! Kjo është e vërtetë, mor." },
+      { "speaker": "Besnik", "de": "Und mein Cousin aus der Schweiz sagt sogar „Grüezi“ zur Oma.", "gj": "E kushëriri im prej Zvicrës i thotë gjyshes edhe „Grüezi“.", "st": "Dhe kushëriri im nga Zvicra i thotë gjyshes madje „Grüezi“.", "to": "Dhe kushëriri im nga Zvicra i thotë gjyshes madje „Grüezi“." },
+      { "speaker": "Ti", "you": true, "de": "Ach komm, du übertreibst!", "gj": "Hajt, mo, po e tepron!", "st": "Hajde, mo, po e tepron!", "to": "Hajde, mo, po e tepron!" },
+      { "speaker": "Besnik", "de": "Ich mache nur Spaß. Aber sein Spitzname ist jetzt „Grüezi“.", "gj": "Veç po boj shaka. Po nofka e tij tash osht „Grüezi“.", "st": "Po bëj vetëm shaka. Por nofka e tij tani është „Grüezi“.", "to": "Po bëj shaka, mor. Po nofka e tij tani është „Grüezi“." },
+      { "speaker": "Ti", "you": true, "de": "Der Arme! Und wie nennt ihr mich, wenn ich nicht da bin?", "gj": "I shkreti! E mue qysh m'thërrisni kur s'jam aty?", "st": "I shkreti! Po mua si më thërrisni kur nuk jam aty?", "to": "I shkreti! Po mua si më thërrisni kur s'jam aty?" },
+      { "speaker": "Besnik", "de": "Dich? „Der Deutsche, der besser Gegisch spricht als wir.“", "gj": "Ty? „Gjermani që flet gegnisht ma mirë se na.“", "st": "Ty? „Gjermani që flet gegërisht më mirë se ne.“", "to": "Ty? „Gjermani që flet gegërisht më mirë se ne.“" },
+      { "speaker": "Ti", "you": true, "de": "Ha! Das ist der beste Spitzname. Die Kaffees zahle ich!", "gj": "Ha! Kjo osht nofka ma e mirë. Kafet i paguj unë!", "st": "Ha! Kjo është nofka më e mirë. Kafetë i paguaj unë!", "to": "Ha! Kjo është nofka më e mirë. Kafetë i paguaj unë, mor!" }
+    ]
+  },
+  "grammar": {
+    "title": "Partikeln, Ausrufe und Verkleinerungen",
+    "intro": "Humor lebt vom Ton. Im Albanischen machen kleine Wörter wie bre, ani, hajt oder po po aus einem neutralen Satz einen lustigen, genervten oder herzlichen. Dazu kommen Endungen, die etwas klein und niedlich machen.",
+    "sections": [
+      {
+        "heading": "Anreden und Ausrufe",
+        "text": "Anrede-Partikeln stehen meist am Satzende. Im Kosovo dominiert **bre**, in Albanien **ore / more / mor** (zu Männern) und **moj** (zu Frauen). Zum Antreiben oder Abwinken nimmt man **hajt / hajde**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["He, Mann! (zu einem Mann)", "bre", "ore", "more / mor"],
+            ["He! (zu einer Frau)", "moj", "moj", "moj"],
+            ["Ach komm! Hör auf!", "Hajt, mo!", "Hajde, mo!", "Hajde, mo!"],
+            ["na gut, okay", "ani", "mirë", "mirë / okej"],
+            ["Los, komm!", "Hajt!", "Eja! / Hajde!", "Hajde!"]
+          ]
+        },
+        "examples": [
+          { "de": "Mann, du bist zu spät!", "gj": "Ke vonue, bre!", "st": "Je vonuar, ore!", "to": "U vonove, mor!" }
+        ],
+        "tip": "„Bre“ ist wie Salz: Ein bisschen macht den Satz herzlicher, zu viel wirkt genervt."
+      },
+      {
+        "heading": "Kleine Wörter mit großer Wirkung",
+        "text": "**pra** (also, nun) treibt an, **ja** zeigt auf etwas, **hë** fragt nach, und ein gedehntes **po, po** ist pure Ironie. Im Süden verstärkt **de** einen Befehl: „Hajde de!“.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Komm doch!", "Hajde pra!", "Eja pra!", "Hajde de!"],
+            ["Da ist er ja!", "Ja ku osht!", "Ja ku është!", "Ja ku është!"],
+            ["Na? Und?", "Hë?", "Hë?", "Hë?"],
+            ["Jaja, schon klar.", "Po, po.", "Po, po.", "Po, po."]
+          ]
+        },
+        "examples": [
+          { "de": "Na, wie war der Witz?", "gj": "Hë, qysh ishte vici?", "st": "Hë, si ishte barcaleta?", "to": "Hë, si ishte barcaleta?" }
+        ],
+        "tip": "Hör beim Zuhören auf diese kleinen Wörter. Sie verraten mehr über die Stimmung als der ganze Satz."
+      },
+      {
+        "heading": "Verkleinerungsformen",
+        "text": "Mit Endungen wie **-ush** und **-osh** wird ein Wort klein, liebevoll oder ein bisschen spöttisch: **vogëlush** (Kleiner), **djalosh** (junger Bursche). Im Standard gibt es auch **-zë**: **shtëpizë** (Häuschen). Im Kosovo sagt man im Alltag oft einfach „i vogël / e vogël“.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Kleiner (Kosename)", "vogëlush", "vogëlush", "vogëlush"],
+            ["Kleine (Kosename)", "vogëlushe", "vogëlushe", "vogëlushe"],
+            ["junger Bursche", "djalosh", "djalosh", "djalosh"],
+            ["Häuschen", "shpi e vogël", "shtëpizë", "shtëpizë"]
+          ]
+        },
+        "examples": [
+          { "de": "Schlaf gut, Kleine!", "gj": "Natën e mirë, vogëlushe!", "st": "Natën e mirë, vogëlushe!", "to": "Natën e mirë, vogëlushe!" }
+        ],
+        "tip": "Verkleinerungen an Erwachsene sind entweder sehr liebevoll oder frech. Bei Älteren lieber nicht."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Humor im Kosovo",
+    "intro": "Im Kosovo wird viel gelacht, im Café, bei Hochzeiten, in der Familie. Der beliebteste Humor ist Selbstironie: Man lacht über sich selbst und den eigenen Alltag.",
+    "sections": [
+      {
+        "heading": "Diaspora, Hochzeiten und Staus",
+        "text": "Jeden Sommer kommen viele Familien aus Deutschland und der Schweiz zurück. Daraus entstehen unzählige Witze: über Kellner, die plötzlich Deutsch sprechen, über Staus an der Grenze und über Hochzeiten, bei denen die Musik lauter ist als jedes Gespräch. Gelacht wird mit den Leuten, nicht über sie.",
+        "examples": [
+          { "de": "Im August ist Gjakova halb Kosovo, halb Deutschland.", "gj": "N'gusht Gjakova osht gjysa Kosovë, gjysa Gjermani.", "st": "Në gusht Gjakova është gjysma Kosovë, gjysma Gjermani.", "to": "Në gusht Gjakova është gjysma Kosovë, gjysma Gjermani." }
+        ],
+        "tip": "Wenn du selbst aus Deutschland kommst, lach über die Diaspora-Witze einfach mit. Das bringt dir mehr Sympathie als jede Grammatik."
+      },
+      {
+        "heading": "Spitznamen",
+        "text": "Viele Menschen in Gjakova haben einen Spitznamen, oft nach Beruf, Gewohnheit oder einer lustigen Geschichte. Manchmal kennt man jemanden jahrelang nur unter seiner „nofkë“. Die meisten Spitznamen sind liebevoll gemeint.",
+        "tip": "Einen Spitznamen bekommst du, du suchst ihn dir nicht aus. Wenn du einen hast, bist du angekommen."
+      },
+      {
+        "heading": "Wo der Spaß aufhört",
+        "text": "Über Religion, Krankheit und die Familie anderer macht man keine Witze, besonders nicht vor Älteren. Auch Scherze über ganze Gruppen kommen schlecht an. Unter Freunden wird viel geneckt, aber wer merkt, dass der andere nicht mitlacht, sagt schnell „Veç po boj shaka“.",
+        "examples": [
+          { "de": "Entschuldige, das war nur ein Scherz.", "gj": "Më fal, ishte veç shaka.", "st": "Më fal, ishte vetëm shaka.", "to": "Më fal, ishte vetëm shaka." }
+        ]
+      }
+    ]
+  },
+  "reading": {
+    "title": "Spitznamen in unserer Straße",
+    "paragraphs": [
+      {
+        "de": "In Dritas Straße in Gjakova hat fast jeder einen Spitznamen. Die echten Namen kennen manchmal nur die Briefträger.",
+        "gj": "N'rrugën e Dritës n'Gjakovë, gati secili e ka ni nofkë. Emnat e vërtetë ndonjiherë i dinë veç postierët.",
+        "st": "Në rrugën e Dritës në Gjakovë, pothuajse secili ka një nofkë. Emrat e vërtetë ndonjëherë i dinë vetëm postierët.",
+        "to": "Në rrugën e Dritës në Gjakovë, pothuajse secili ka një nofkë. Emrat e vërtetë ndonjëherë i dinë vetëm postierët."
+      },
+      {
+        "de": "Der Bäcker heißt „Profesori“, weil er jedem Kunden die Welt erklärt. Der Nachbar gegenüber heißt „Mercedesi“, weil er jeden Sommer mit einem großen Auto aus Deutschland kommt.",
+        "gj": "Furrtari quhet „Profesori“, se çdo mushterisë ia shpjegon dynjanë. Fqinji përballë quhet „Mercedesi“, se çdo verë vjen me ni veturë t'madhe prej Gjermanisë.",
+        "st": "Furrtari quhet „Profesori“, sepse çdo klienti i shpjegon botën. Fqinji përballë quhet „Mercedesi“, sepse çdo verë vjen me një makinë të madhe nga Gjermania.",
+        "to": "Furrtari quhet „Profesori“, sepse çdo klienti i shpjegon botën. Fqinji përballë quhet „Mercedesi“, sepse çdo verë vjen me një makinë të madhe nga Gjermania."
+      },
+      {
+        "de": "Dritas Großvater heißt „Sahati“, die Uhr. Man sagt, er sei in sechzig Jahren nie zu spät gekommen. Er selbst lacht und sagt: „Besser ‚die Uhr‘ als ‚die Verspätung‘.“",
+        "gj": "Gjyshi i Dritës quhet „Sahati“. Thonë që n'gjashtëdhjetë vjet kurrë s'ka vonue. Ai vetë qesh e thotë: „Ma mirë Sahati se Vonesa.“",
+        "st": "Gjyshi i Dritës quhet „Sahati“. Thonë se në gjashtëdhjetë vjet nuk është vonuar kurrë. Ai vetë qesh dhe thotë: „Më mirë Sahati se Vonesa.“",
+        "to": "Gjyshi i Dritës quhet „Sahati“. Thonë se në gjashtëdhjetë vjet s'është vonuar kurrë. Ai vetë qesh dhe thotë: „Më mirë Sahati se Vonesa.“"
+      },
+      {
+        "de": "Drita fragt ihn, ob Spitznamen nicht manchmal verletzen. Der Großvater wird ernst: „Ein guter Spitzname ist wie ein Witz unter Freunden. Wenn der andere nicht mitlacht, ist es kein Spaß mehr.“",
+        "gj": "Drita e pyet a s'i lëndojnë nofkat njerëzit ndonjiherë. Gjyshi bohet serioz: „Ni nofkë e mirë osht si ni vic mes shokëve. Kur tjetri s'qesh me ty, ma s'osht shaka.“",
+        "st": "Drita e pyet nëse nofkat ndonjëherë nuk i lëndojnë njerëzit. Gjyshi bëhet serioz: „Një nofkë e mirë është si një barcaletë mes shokëve. Kur tjetri nuk qesh me ty, nuk është më shaka.“",
+        "to": "Drita e pyet nëse nofkat ndonjëherë s'i lëndojnë njerëzit. Gjyshi bëhet serioz: „Një nofkë e mirë është si një barcaletë mes shokëve. Kur tjetri s'qesh me ty, s'është më shaka.“"
+      },
+      {
+        "de": "Dann zwinkert er ihr zu: „Und weißt du, wie die Nachbarn dich nennen? ‚Pyetja‘, die Frage, weil du immer fragst.“ Drita lacht am lautesten.",
+        "gj": "Mandej i bon me sy: „E a e din qysh t'thërrasin fqinjët? ‚Pyetja‘, se gjithmonë po pyet.“ Drita qesh ma s'forti.",
+        "st": "Pastaj i bën me sy: „Dhe a e di si të thërrasin fqinjët? ‚Pyetja‘, sepse gjithmonë pyet.“ Drita qesh më fort se të gjithë.",
+        "to": "Pastaj i bën me sy: „Dhe e di si të thërrasin fqinjët? ‚Pyetja‘, sepse gjithmonë pyet.“ Drita qesh më fort se të gjithë."
+      }
+    ],
+    "questions": [
+      { "de": "Warum heißt der Bäcker „Profesori“?", "options": ["Weil er an der Uni lehrt", "Weil er jedem Kunden die Welt erklärt", "Weil er eine Brille trägt"], "answer": 1 },
+      { "de": "Woher kommt der Spitzname „Mercedesi“?", "options": ["Er kommt jeden Sommer mit einem großen Auto aus Deutschland", "Er repariert Autos", "Er heißt wirklich so"], "answer": 0 },
+      { "de": "Was sagt der Großvater über Spitznamen?", "options": ["Sie sind immer verletzend", "Wenn der andere nicht mitlacht, ist es kein Spaß mehr", "Man sollte sie verbieten"], "answer": 1 },
+      { "de": "Wie nennen die Nachbarn Drita?", "options": ["Sahati", "Pyetja", "Profesorja"], "answer": 1 }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Hast du einen Spitznamen? Woher kommt er?",
+      "gj": "A ke nofkë? Prej kah vjen?",
+      "st": "A ke nofkë? Nga vjen?",
+      "to": "Ke nofkë? Nga vjen?"
+    },
+    {
+      "de": "Worüber lacht man in Deutschland, worüber im Kosovo?",
+      "gj": "Me çka qeshin njerëzit n'Gjermani, e me çka n'Kosovë?",
+      "st": "Me çfarë qeshin njerëzit në Gjermani, dhe me çfarë në Kosovë?",
+      "to": "Me çfarë qeshin njerëzit në Gjermani, dhe me çfarë në Kosovë?"
+    },
+    {
+      "de": "Wann ist ein Witz nicht mehr lustig?",
+      "gj": "Kur s'osht ma qesharak ni vic?",
+      "st": "Kur nuk është më qesharake një barcaletë?",
+      "to": "Kur s'është më qesharake një barcaletë?"
+    },
+    {
+      "de": "Kannst du gut über dich selbst lachen?",
+      "gj": "A din me qeshë me veten?",
+      "st": "A di të qeshësh me veten?",
+      "to": "Di të qeshësh me veten?"
+    },
+    {
+      "de": "Kann man Humor in einer Fremdsprache wirklich verstehen?",
+      "gj": "A mundet me e kuptue vërtet humorin n'ni gjuhë t'huej?",
+      "st": "A mund ta kuptosh vërtet humorin në një gjuhë të huaj?",
+      "to": "Mund ta kuptosh vërtet humorin në një gjuhë të huaj?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "humor-p01",
+      "gj": "Kush qesh i fundit, qesh ma mirë.",
+      "st": "Kush qesh i fundit, qesh më mirë.",
+      "to": "Kush qesh i fundit, qesh më mirë.",
+      "literal": "Wer zuletzt lacht, lacht besser.",
+      "meaning": "Freu dich nicht zu früh, am Ende kann alles anders aussehen.",
+      "german": "Wer zuletzt lacht, lacht am besten."
+    }
+  ]
+}

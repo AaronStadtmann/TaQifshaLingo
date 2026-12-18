@@ -1,0 +1,1015 @@
+{
+  "id": "zwischenmenschliches",
+  "level": 2,
+  "order": 6,
+  "title": "Zwischenmenschliches",
+  "titleSq": "Marrëdhëniet",
+  "description": "Du lernst, über Freunde, Nachbarn und Streit zu reden, dich zu entschuldigen und zu gratulieren, und benutzt dabei Kurzformen wie „ma“, „ta“ und „ia“.",
+  "icon": "handshake",
+  "words": [
+    {
+      "id": "zwischenmenschliches-001",
+      "de": "die Freundschaft",
+      "gj": "shoqni",
+      "st": "miqësi",
+      "to": "shoqëri",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Unsere Freundschaft ist mir sehr wichtig.",
+        "gj": "Shoqnia jonë osht shum e randësishme për mue.",
+        "st": "Miqësia jonë është shumë e rëndësishme për mua.",
+        "to": "Shoqëria jonë është shumë e rëndësishme për mua."
+      },
+      "coach": "Im Kosovo sagt man „shoqni“ (gegisch -ni statt -ëri), im Standard „miqësi“. Achtung: „shoqëri“ heißt im Standard vor allem Gesellschaft.",
+      "register": "neutral",
+      "alt": { "gj": ["shoqëri", "miqësi"], "st": ["shoqëri"], "to": ["miqësi"] }
+    },
+    {
+      "id": "zwischenmenschliches-002",
+      "de": "der Freund, Kumpel",
+      "gj": "shok",
+      "st": "shok",
+      "to": "shok",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Er ist mein bester Freund.",
+        "gj": "Ai osht shoku im ma i mirë.",
+        "st": "Ai është shoku im më i mirë.",
+        "to": "Ai është shoku im më i mirë."
+      },
+      "coach": "„Shok“ ist der Kumpel aus Schule, Viertel oder Fußball. Unter Jungs im Kosovo hörst du auch einfach „vlla“ (Bruder) als Anrede.",
+      "register": "neutral"
+    },
+    {
+      "id": "zwischenmenschliches-003",
+      "de": "die Freundin (nicht romantisch)",
+      "gj": "shoqe",
+      "st": "shoqe",
+      "to": "shoqe",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich gehe mit meiner Freundin ins Kino.",
+        "gj": "Po shkoj n'kino me shoqen.",
+        "st": "Po shkoj në kino me shoqen.",
+        "to": "Po vete në kino me shoqen."
+      },
+      "coach": "„Shoqe“ ist die gute Freundin. Die feste Freundin heißt „e dashura“, der feste Freund „i dashuri“.",
+      "register": "neutral"
+    },
+    {
+      "id": "zwischenmenschliches-004",
+      "de": "der (enge) Freund, auch Gast",
+      "gj": "mik",
+      "st": "mik",
+      "to": "mik",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ein guter Freund hilft am schweren Tag.",
+        "gj": "Miku i mirë t'ndihmon n'ditë t'vështirë.",
+        "st": "Miku i mirë të ndihmon në ditë të vështirë.",
+        "to": "Miku i mirë të ndihmon në ditë të vështirë."
+      },
+      "coach": "„Mik“ ist tiefer als „shok“ und heißt auch Gast. Die Mehrzahl ist unregelmäßig: „miq“. In der Oda war der mik heilig.",
+      "register": "neutral"
+    },
+    {
+      "id": "zwischenmenschliches-005",
+      "de": "der Nachbar",
+      "gj": "komshi",
+      "st": "fqinj",
+      "to": "komshi",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Unser Nachbar hat uns Kaffee gebracht.",
+        "gj": "Komshiu na ka pru kafe.",
+        "st": "Fqinji na ka sjellë kafe.",
+        "to": "Komshiu na ka sjellë kafe."
+      },
+      "coach": "„Komshi“ kommt aus dem Türkischen und ist im Alltag überall üblich, im Kosovo wie in Albanien. In Zeitung und Amt steht „fqinj“.",
+      "register": "neutral",
+      "alt": { "gj": ["fqinj"], "st": ["komshi"], "to": ["fqinj"] }
+    },
+    {
+      "id": "zwischenmenschliches-006",
+      "de": "der Streit",
+      "gj": "sherr",
+      "st": "grindje",
+      "to": "grindje",
+      "pos": "nomen",
+      "example": {
+        "de": "Der Streit hat nur fünf Minuten gedauert.",
+        "gj": "Sherri zgjati veç pes minuta.",
+        "st": "Grindja zgjati vetëm pesë minuta.",
+        "to": "Grindja zgjati vetëm pesë minuta."
+      },
+      "coach": "„Sherr“ (männlich, aus dem Türkischen) ist im Kosovo das Alltagswort, „grindje“ (weiblich) das Standardwort. „Mos bo sherr!“ heißt: Fang keinen Streit an!",
+      "register": "neutral",
+      "alt": { "gj": ["grindje"], "to": ["sherr"] }
+    },
+    {
+      "id": "zwischenmenschliches-007",
+      "de": "sich streiten",
+      "gj": "me u zanë",
+      "st": "të grindesh",
+      "to": "të zihesh",
+      "pos": "verb",
+      "example": {
+        "de": "Gestern haben wir uns wegen Kleinigkeiten gestritten.",
+        "gj": "Dje u zumë për gjana t'vogla.",
+        "st": "Dje u grindëm për gjëra të vogla.",
+        "to": "Dje u zumë për gjëra të vogla."
+      },
+      "coach": "„U zumë“ (wir haben uns gestritten) hörst du im Kosovo und in Albanien. „Gjana“ ist die gegische Form von „gjëra“ (Dinge).",
+      "register": "neutral",
+      "alt": { "gj": ["me u zënë", "me u zan"], "st": ["të zihesh"], "to": ["të grindesh"] }
+    },
+    {
+      "id": "zwischenmenschliches-008",
+      "de": "sich versöhnen",
+      "gj": "me u pajtue",
+      "st": "të pajtohesh",
+      "to": "të pajtohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Nach dem Streit haben sie sich versöhnt.",
+        "gj": "Pas sherrit u pajtuen.",
+        "st": "Pas grindjes u pajtuan.",
+        "to": "Pas sherrit u pajtuan."
+      },
+      "coach": "„Pajtohem“ heißt sich versöhnen und auch zustimmen. Früher schlichteten Ältere in der Oda Streit, das hieß „pajtim“.",
+      "register": "neutral",
+      "alt": { "gj": ["me u pajtu"] }
+    },
+    {
+      "id": "zwischenmenschliches-009",
+      "de": "sich entschuldigen",
+      "gj": "me kërkue falje",
+      "st": "të kërkosh falje",
+      "to": "të kërkosh ndjesë",
+      "pos": "verb",
+      "example": {
+        "de": "Ich möchte mich bei dir entschuldigen.",
+        "gj": "Du me t'kërkue falje.",
+        "st": "Dua të të kërkoj falje.",
+        "to": "Dua të të kërkoj ndjesë."
+      },
+      "coach": "Im Kosovo sagt man fast immer „falje“, in Tirana und im Süden oft „ndjesë“. Verstanden wird beides überall.",
+      "register": "neutral",
+      "alt": { "gj": ["me kërku falje"], "to": ["të kërkosh falje"] }
+    },
+    {
+      "id": "zwischenmenschliches-010",
+      "de": "Verzeih mir!",
+      "gj": "M'fal!",
+      "st": "Më fal!",
+      "to": "Më fal!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Verzeih mir, ich wollte das nicht.",
+        "gj": "M'fal, s'e kam pas qëllim.",
+        "st": "Më fal, nuk e kisha qëllim.",
+        "to": "Më fal, s'e kisha qëllim."
+      },
+      "coach": "„M'fal“ ist auch die kleine Entschuldigung im Alltag, etwa wenn du jemanden anrempelst. Zu Älteren sagst du „M'falni“.",
+      "register": "neutral",
+      "alt": { "gj": ["Më fal!"] }
+    },
+    {
+      "id": "zwischenmenschliches-011",
+      "de": "vertrauen, glauben",
+      "gj": "me besue",
+      "st": "të besosh",
+      "to": "të besosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich vertraue dir, du bist wie ein Bruder für mich.",
+        "gj": "T'besoj, ti je si vlla për mue.",
+        "st": "Të besoj, ti je si vëlla për mua.",
+        "to": "Të besoj, ti je si vëlla për mua."
+      },
+      "coach": "„Besoj“ heißt glauben und vertrauen. Die Person steht im Dativ: „t'besoj“ (ich vertraue dir), „i besoj“ (ich vertraue ihm).",
+      "register": "neutral",
+      "alt": { "gj": ["me besu"] }
+    },
+    {
+      "id": "zwischenmenschliches-012",
+      "de": "das Vertrauen",
+      "gj": "besim",
+      "st": "besim",
+      "to": "besim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Vertrauen braucht Zeit, um zu wachsen.",
+        "gj": "Besimi don kohë me u ndërtue.",
+        "st": "Besimit i duhet kohë që të ndërtohet.",
+        "to": "Besimi do kohë të ndërtohet."
+      },
+      "coach": "„Besim“ ist auch ein häufiger Männername. Wer Vertrauen bricht, „e then besimin“.",
+      "register": "neutral"
+    },
+    {
+      "id": "zwischenmenschliches-013",
+      "de": "helfen",
+      "gj": "me ndihmue",
+      "st": "të ndihmosh",
+      "to": "të ndihmosh",
+      "pos": "verb",
+      "example": {
+        "de": "Hilfst du mir morgen beim Umzug?",
+        "gj": "A po m'ndihmon nesër me u shpërngul?",
+        "st": "A më ndihmon nesër të shpërngulem?",
+        "to": "Më ndihmon nesër të shpërngulem?"
+      },
+      "coach": "Hilfe unter Nachbarn und Verwandten ist im Kosovo selbstverständlich. Fragt dich jemand, sagst du einfach „Me qejf!“ (Gern!).",
+      "register": "neutral",
+      "alt": { "gj": ["me ndihmu"] }
+    },
+    {
+      "id": "zwischenmenschliches-014",
+      "de": "der Rat, Ratschlag",
+      "gj": "këshillë",
+      "st": "këshillë",
+      "to": "këshillë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Kannst du mir einen Rat geben?",
+        "gj": "A po m'jep ni këshillë?",
+        "st": "A mund të më japësh një këshillë?",
+        "to": "Mund të më japësh një këshillë?"
+      },
+      "coach": "Für Ratschläge fragt man im Kosovo gern die Ältesten. Beraten heißt „me këshillue“, im Standard „të këshillosh“.",
+      "register": "neutral",
+      "alt": { "gj": ["këshill"] }
+    },
+    {
+      "id": "zwischenmenschliches-015",
+      "de": "der Respekt",
+      "gj": "respekt",
+      "st": "respekt",
+      "to": "respekt",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Wir haben großen Respekt vor ihm.",
+        "gj": "Kemi respekt t'madh për të.",
+        "st": "Kemi respekt të madh për të.",
+        "to": "Kemi respekt të madh për të."
+      },
+      "coach": "„Respekt“ verstehen alle. Älter und feierlicher klingt „nderim“, das Verb dazu ist „me nderue“ (ehren).",
+      "register": "neutral",
+      "alt": { "gj": ["nderim"], "st": ["nderim"], "to": ["nderim"] }
+    },
+    {
+      "id": "zwischenmenschliches-016",
+      "de": "die Beziehung",
+      "gj": "marrëdhënie",
+      "st": "marrëdhënie",
+      "to": "marrëdhënie",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich habe eine gute Beziehung zu meinen Kollegen.",
+        "gj": "Kam marrëdhënie t'mira me kolegët.",
+        "st": "Kam marrëdhënie të mira me kolegët.",
+        "to": "Kam marrëdhënie të mira me kolegët."
+      },
+      "coach": "Im Alltag sagt man im Kosovo oft „raport“: „Kemi raport t'mirë“. Eine Liebesbeziehung heißt „lidhje“: „Jemi n'lidhje.“",
+      "register": "neutral",
+      "alt": { "gj": ["raport", "marrëdhanie"] }
+    },
+    {
+      "id": "zwischenmenschliches-017",
+      "de": "die Verlobung",
+      "gj": "fejesë",
+      "st": "fejesë",
+      "to": "fejesë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Verlobung meiner Cousine ist im Juli.",
+        "gj": "Fejesa e kushërirës osht n'korrik.",
+        "st": "Fejesa e kushërirës sime është në korrik.",
+        "to": "Fejesa e kushërirës sime është në korrik."
+      },
+      "coach": "Zur Verlobung gratuliert man mit „Urime fejesa!“ oder „Për t'mirë!“. Sich verloben heißt „me u fejue“.",
+      "register": "neutral",
+      "alt": { "gj": ["fejes"] }
+    },
+    {
+      "id": "zwischenmenschliches-018",
+      "de": "sich treffen",
+      "gj": "me u takue",
+      "st": "të takohesh",
+      "to": "të takohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Wo treffen wir uns heute Abend?",
+        "gj": "Ku po takohemi sonte?",
+        "st": "Ku do të takohemi sonte?",
+        "to": "Ku do takohemi sonte?"
+      },
+      "coach": "Verabredet wird im Kosovo meist spontan per Nachricht: „Ku po takohemi?“ Die Antwort ist fast immer ein Café.",
+      "register": "neutral",
+      "alt": { "gj": ["me u taku"] }
+    },
+    {
+      "id": "zwischenmenschliches-019",
+      "de": "das Gerede, die Gerüchte",
+      "gj": "thashetheme",
+      "st": "thashetheme",
+      "to": "llafe",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Glaub den Gerüchten nicht.",
+        "gj": "Mos u beso thashethemeve.",
+        "st": "Mos u beso thashethemeve.",
+        "to": "Mos u beso llafeve."
+      },
+      "coach": "„Thashetheme“ klingt wie „sagte-und-sagte“, eine schöne Eselsbrücke. Im Süden sagt man „llafe“, das kennen auch Kosovaren.",
+      "register": "neutral",
+      "alt": { "gj": ["llafe"], "to": ["thashetheme"] }
+    },
+    {
+      "id": "zwischenmenschliches-020",
+      "de": "besuchen",
+      "gj": "me vizitue",
+      "st": "të vizitosh",
+      "to": "të vizitosh",
+      "pos": "verb",
+      "example": {
+        "de": "Am Wochenende besuchen wir meine Tante.",
+        "gj": "N'fundjavë e vizitojmë hallën.",
+        "st": "Në fundjavë e vizitojmë hallën.",
+        "to": "Në fundjavë e vizitojmë hallën."
+      },
+      "coach": "Im Alltag sagt man auch „me shku te halla“ (zur Tante gehen). Besuche ohne Ankündigung sind im Kosovo ganz normal, Kaffee gibt es immer.",
+      "register": "neutral",
+      "alt": { "gj": ["me vizitu"] }
+    },
+    {
+      "id": "zwischenmenschliches-021",
+      "de": "Mein Beileid!",
+      "gj": "Ngushëllime!",
+      "st": "Ngushëllimet e mia!",
+      "to": "Ngushëllime!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Mein Beileid, ich habe es gerade gehört.",
+        "gj": "Ngushëllime, sapo e ndëgjova.",
+        "st": "Ngushëllimet e mia, sapo e dëgjova.",
+        "to": "Ngushëllime, sapo e dëgjova."
+      },
+      "coach": "Beim Trauerbesuch sagst du leise „Ngushëllime“ und setzt dich still dazu. Viele Worte sind dort nicht nötig.",
+      "register": "formell",
+      "alt": { "st": ["Ngushëllime!"] }
+    },
+    {
+      "id": "zwischenmenschliches-022",
+      "de": "Herzlichen Glückwunsch!",
+      "gj": "Urime!",
+      "st": "Urime!",
+      "to": "Urime!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Herzlichen Glückwunsch zur neuen Wohnung!",
+        "gj": "Urime për banesën e re!",
+        "st": "Urime për banesën e re!",
+        "to": "Urime për shtëpinë e re!"
+      },
+      "coach": "„Urime“ passt zu fast allem: Geburt, Hochzeit, Prüfung, Auto. Die Antwort ist „Faleminderit“ oder herzlicher „Qofsh mir!“.",
+      "register": "neutral"
+    },
+    {
+      "id": "zwischenmenschliches-023",
+      "de": "gratulieren",
+      "gj": "me urue",
+      "st": "të urosh",
+      "to": "të urosh",
+      "pos": "verb",
+      "example": {
+        "de": "Wir sind gekommen, um dir zu gratulieren.",
+        "gj": "Kemi ardh me t'urue.",
+        "st": "Kemi ardhur të të urojmë.",
+        "to": "Erdhëm të të urojmë."
+      },
+      "coach": "„Uroj“ heißt gratulieren und wünschen. Zur Geburt eines Kindes kommen Verwandte und Nachbarn persönlich vorbei, um zu gratulieren.",
+      "register": "neutral",
+      "alt": { "gj": ["me uru"] }
+    },
+    {
+      "id": "zwischenmenschliches-024",
+      "de": "der Bekannte",
+      "gj": "i njoftun",
+      "st": "i njohur",
+      "to": "i njohur",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Er ist kein Freund, nur ein Bekannter.",
+        "gj": "S'osht shok, veç ni i njoftun.",
+        "st": "Nuk është shok, vetëm një i njohur.",
+        "to": "S'është shok, vetëm një i njohur."
+      },
+      "coach": "Gegisch „i njoftun“, Standard „i njohur“, beides von „njoh“ (kennen). Eine Bekannte ist „e njoftun“ bzw. „e njohur“.",
+      "register": "neutral",
+      "alt": { "gj": ["i njohur"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "zwischenmenschliches-025",
+      "de": "sich kennenlernen",
+      "gj": "me u njoftë",
+      "st": "të njihesh",
+      "to": "të njihesh",
+      "pos": "verb",
+      "example": {
+        "de": "Wo habt ihr zwei euch kennengelernt?",
+        "gj": "Ku u njoftët ju t'dy?",
+        "st": "Ku u njohët ju të dy?",
+        "to": "Ku u njohët ju të dy?"
+      },
+      "coach": "Nach dem ersten Treffen sagt man im Kosovo „M'vjen mir që u njoftëm“, im Standard „Më vjen mirë që u njohëm“.",
+      "register": "neutral",
+      "alt": { "gj": ["me u njoft", "me u njohtë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "zwischenmenschliches-026",
+      "de": "sich kümmern um",
+      "gj": "me u kujdesë për",
+      "st": "të kujdesesh për",
+      "to": "të kujdesesh për",
+      "pos": "verb",
+      "example": {
+        "de": "Sie kümmert sich um ihre kranke Großmutter.",
+        "gj": "Ajo kujdeset për gjyshen e sëmurë.",
+        "st": "Ajo kujdeset për gjyshen e sëmurë.",
+        "to": "Ajo kujdeset për gjyshen e sëmurë."
+      },
+      "coach": "In vielen Familien kümmern sich die Jüngeren um die Alten, oft wohnen drei Generationen unter einem Dach.",
+      "register": "neutral",
+      "alt": { "gj": ["me u kujdes për", "me u kujdesë"] }
+    },
+    {
+      "id": "zwischenmenschliches-027",
+      "de": "eifersüchtig",
+      "gj": "xheloz",
+      "st": "xheloz",
+      "to": "xheloz",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Warum bist du so eifersüchtig?",
+        "gj": "Pse je kaq xheloz?",
+        "st": "Pse je kaq xheloz?",
+        "to": "Pse je kaq xheloz, mor?"
+      },
+      "coach": "„Xheloz“ für einen Mann, „xheloze“ für eine Frau. Das xh klingt wie dsch in „Dschungel“.",
+      "pron": "xh wie dsch in „Dschungel“: xhe-LOZ.",
+      "register": "neutral"
+    },
+    {
+      "id": "zwischenmenschliches-028",
+      "de": "Schwamm drüber! Vergessen wir es!",
+      "gj": "Ta harrojmë!",
+      "st": "Ta harrojmë!",
+      "to": "Ta harrojmë!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Komm, vergessen wir es und trinken einen Kaffee.",
+        "gj": "Hajt, ta harrojmë e me pi ni kafe.",
+        "st": "Hajde, ta harrojmë dhe të pimë një kafe.",
+        "to": "Hajde, ta harrojmë dhe të pimë një kafe."
+      },
+      "coach": "„Ta“ ist hier „të“ + „e“: dass wir es vergessen. Nach einem Streit ist das der schönste Satz, am besten mit Kaffee.",
+      "register": "locker"
+    },
+    {
+      "id": "zwischenmenschliches-029",
+      "de": "die gute Nachbarschaft",
+      "gj": "komshillëk",
+      "st": "fqinjësi",
+      "to": "komshillëk",
+      "pos": "nomen",
+      "example": {
+        "de": "Bei uns ist gute Nachbarschaft sehr wichtig.",
+        "gj": "Te na komshillëku osht shum i randësishëm.",
+        "st": "Te ne fqinjësia është shumë e rëndësishme.",
+        "to": "Te ne komshillëku është shumë i rëndësishëm."
+      },
+      "coach": "„Komshillëk“ (männlich) ist mehr als nebeneinander wohnen: Man hilft sich, leiht sich Dinge und kommt zu Freud und Leid. Im Standard heißt es „fqinjësi“ (weiblich).",
+      "register": "neutral",
+      "alt": { "st": ["komshillëk"], "to": ["fqinjësi"] }
+    },
+    {
+      "id": "zwischenmenschliches-030",
+      "de": "einander",
+      "gj": "njeni-tjetrin",
+      "st": "njëri-tjetrin",
+      "to": "njëri-tjetrin",
+      "pos": "pronomen",
+      "example": {
+        "de": "Wir helfen einander immer.",
+        "gj": "Gjithmonë e ndihmojmë njeni-tjetrin.",
+        "st": "Gjithmonë e ndihmojmë njëri-tjetrin.",
+        "to": "Gjithmonë e ndihmojmë njëri-tjetrin."
+      },
+      "coach": "Wörtlich: der eine den anderen. Gegisch „njeni“ statt „njëri“. Das „e“ davor ist die Akkusativ-Kurzform, die gehört dazu.",
+      "register": "neutral",
+      "alt": { "gj": ["njëri-tjetrin", "njani-tjetrin"] }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "zwischenmenschliches-s01",
+      "de": "Ich habe Arben das Buch zurückgegeben.",
+      "gj": "Ia ktheva librin Arbenit.",
+      "st": "Ia ktheva librin Arbenit.",
+      "to": "Ia ktheva librin Arbenit.",
+      "note": "„Ia“ = „i“ (ihm) + „e“ (es). Beide Objekte werden mit Kurzform wiederholt."
+    },
+    {
+      "id": "zwischenmenschliches-s02",
+      "de": "Ich habe Arben gestern im Café gesehen.",
+      "gj": "E pashë Arbenin dje n'kafe.",
+      "st": "E pashë Arbenin dje në kafene.",
+      "to": "E pashë Arbenin dje në kafe.",
+      "note": "Doppeltes Objekt: Das bekannte Objekt „Arbenin“ wird mit „e“ vorweggenommen."
+    },
+    {
+      "id": "zwischenmenschliches-s03",
+      "de": "Wir haben uns wegen einer Kleinigkeit gestritten.",
+      "gj": "U zumë për ni gja t'vogël.",
+      "st": "U grindëm për një gjë të vogël.",
+      "to": "U zumë për një gjë të vogël.",
+      "note": "„Gja“ ist die gegische Form von „gjë“ (Sache)."
+    },
+    {
+      "id": "zwischenmenschliches-s04",
+      "de": "Ich möchte mich bei dir entschuldigen.",
+      "gj": "Du me t'kërkue falje.",
+      "st": "Dua të të kërkoj falje.",
+      "to": "Dua të të kërkoj ndjesë.",
+      "note": "Im Standard steht zweimal „të“: einmal für den Konjunktiv, einmal als „dir“. Gegisch verschmilzt das zu „me t'kërkue“."
+    },
+    {
+      "id": "zwischenmenschliches-s05",
+      "de": "Sag mir bitte die Wahrheit.",
+      "gj": "T'lutem, ma thuaj t'vërtetën.",
+      "st": "Të lutem, ma thuaj të vërtetën.",
+      "to": "Të lutem, ma thuaj të vërtetën.",
+      "note": "„Ma“ = „më“ (mir) + „e“ (sie, die Wahrheit)."
+    },
+    {
+      "id": "zwischenmenschliches-s06",
+      "de": "Die Nachbarn helfen einander immer.",
+      "gj": "Komshinjtë e ndihmojnë gjithmonë njeni-tjetrin.",
+      "st": "Fqinjët e ndihmojnë gjithmonë njëri-tjetrin.",
+      "to": "Komshinjtë e ndihmojnë gjithmonë njëri-tjetrin.",
+      "note": "Die Mehrzahl von „komshi“ ist „komshinj“, mit Artikel „komshinjtë“."
+    },
+    {
+      "id": "zwischenmenschliches-s07",
+      "de": "Wir sind gekommen, um euch zur Verlobung zu gratulieren.",
+      "gj": "Kemi ardh me ju urue për fejesën.",
+      "st": "Kemi ardhur për t'ju uruar për fejesën.",
+      "to": "Erdhëm t'ju urojmë për fejesën.",
+      "note": "Gegisch drückt den Zweck einfach mit dem Infinitiv aus: „me ju urue“ (um euch zu gratulieren)."
+    },
+    {
+      "id": "zwischenmenschliches-s08",
+      "de": "Ich vertraue ihr, sie hält ihr Wort.",
+      "gj": "I besoj asaj, e mban fjalën.",
+      "st": "I besoj asaj, e mban fjalën.",
+      "to": "I besoj asaj, e mban fjalën.",
+      "note": "„Besoj“ verlangt den Dativ: „i besoj asaj“ (ich vertraue ihr)."
+    },
+    {
+      "id": "zwischenmenschliches-s09",
+      "de": "Die beiden kennen sich seit der Grundschule.",
+      "gj": "Ata t'dy njihen që prej fillores.",
+      "st": "Ata të dy njihen që nga shkolla fillore.",
+      "to": "Ata të dy njihen që nga shkolla fillore.",
+      "note": "„Njihen“ heißt sie kennen sich (gegenseitig), eine mediale Form von „njoh“."
+    },
+    {
+      "id": "zwischenmenschliches-s10",
+      "de": "Wir haben unsere Nachbarn zum Kaffee eingeladen.",
+      "gj": "I kemi thirrë komshinjtë për kafe.",
+      "st": "I kemi ftuar fqinjët për kafe.",
+      "to": "I kemi ftuar komshinjtë për kafe.",
+      "note": "Im Kosovo heißt einladen im Alltag oft „me thirrë“ (rufen), im Standard „të ftosh“."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "zwischenmenschliches-c01",
+      "de": "Ich habe ihn gestern gesehen.",
+      "gj": { "text": "Dje ___ pashë.", "answer": "e", "distractors": ["i", "ia"] },
+      "st": { "text": "Dje ___ pashë.", "answer": "e", "distractors": ["i", "ia"] },
+      "to": { "text": "Dje ___ pashë.", "answer": "e", "distractors": ["i", "ia"] },
+      "explanation": "„E“ ist die Akkusativ-Kurzform für ihn, sie oder es. „I“ wäre Dativ (ihm) oder Akkusativ Plural (sie)."
+    },
+    {
+      "id": "zwischenmenschliches-c02",
+      "de": "Ich habe es ihm gestern gegeben.",
+      "gj": { "text": "___ dhashë dje.", "answer": "Ia", "distractors": ["Ma", "E"] },
+      "st": { "text": "___ dhashë dje.", "answer": "Ia", "distractors": ["Ma", "E"] },
+      "to": { "text": "___ dhashë dje.", "answer": "Ia", "distractors": ["Ma", "E"] },
+      "explanation": "„Ia“ verbindet „i“ (ihm) und „e“ (es). „Ma“ hieße es mir, „e“ allein fehlt der Empfänger."
+    },
+    {
+      "id": "zwischenmenschliches-c03",
+      "de": "Gib es mir!",
+      "gj": { "text": "___ jep!", "answer": "Ma", "distractors": ["Ta", "Ia"] },
+      "st": { "text": "___ jep!", "answer": "Ma", "distractors": ["Ta", "Ia"] },
+      "to": { "text": "___ jep!", "answer": "Ma", "distractors": ["Ta", "Ia"] },
+      "explanation": "„Ma“ = „më“ (mir) + „e“ (es). „Ta“ hieße es dir, „ia“ es ihm."
+    },
+    {
+      "id": "zwischenmenschliches-c04",
+      "de": "Nach dem Streit haben wir uns versöhnt.",
+      "gj": { "text": "Pas sherrit u ___.", "answer": "pajtuem", "distractors": ["pajtuam", "zumë"] },
+      "st": { "text": "Pas grindjes u ___.", "answer": "pajtuam", "distractors": ["pajtuem", "grindëm"] },
+      "to": { "text": "Pas sherrit u ___.", "answer": "pajtuam", "distractors": ["pajtuem", "zumë"] },
+      "explanation": "In Gjakova heißt die Wir-Form der Vergangenheit „u pajtuem“ (ue statt ua), im Standard „u pajtuam“."
+    },
+    {
+      "id": "zwischenmenschliches-c05",
+      "de": "Herzlichen Glückwunsch zur Verlobung!",
+      "gj": { "text": "___ për fejesën!", "answer": "Urime", "distractors": ["Ngushëllime", "Faleminderit"] },
+      "st": { "text": "___ për fejesën!", "answer": "Urime", "distractors": ["Ngushëllime", "Faleminderit"] },
+      "to": { "text": "___ për fejesën!", "answer": "Urime", "distractors": ["Ngushëllime", "Faleminderit"] },
+      "explanation": "Zu freudigen Anlässen sagt man „Urime“. „Ngushëllime“ ist das Beileid bei einem Trauerfall, also genau das Gegenteil."
+    },
+    {
+      "id": "zwischenmenschliches-c06",
+      "de": "Ich möchte mich entschuldigen.",
+      "gj": { "text": "Du me kërkue ___.", "answer": "falje", "distractors": ["ndihmë", "respekt"] },
+      "st": { "text": "Dua të kërkoj ___.", "answer": "falje", "distractors": ["ndihmë", "respekt"] },
+      "to": { "text": "Dua të kërkoj ___.", "answer": "ndjesë", "distractors": ["ndihmë", "respekt"] },
+      "explanation": "Sich entschuldigen heißt „kërkoj falje“, wörtlich Verzeihung suchen. Im Süden sagt man oft „kërkoj ndjesë“."
+    },
+    {
+      "id": "zwischenmenschliches-c07",
+      "de": "Der Nachbar hat uns Brot gebracht.",
+      "gj": { "text": "___ na ka pru bukë.", "answer": "Komshiu", "distractors": ["Miku", "Shoku"] },
+      "st": { "text": "___ na ka sjellë bukë.", "answer": "Fqinji", "distractors": ["Miku", "Shoku"] },
+      "to": { "text": "___ na ka sjellë bukë.", "answer": "Komshiu", "distractors": ["Miku", "Shoku"] },
+      "explanation": "Nachbar heißt im Alltag „komshi“ (mit Artikel „komshiu“), im Standard „fqinj“ (mit Artikel „fqinji“)."
+    },
+    {
+      "id": "zwischenmenschliches-c08",
+      "de": "Er hat mir die Wahrheit gesagt.",
+      "gj": { "text": "___ tha t'vërtetën.", "answer": "Ma", "distractors": ["Ia", "Ta"] },
+      "st": { "text": "___ tha të vërtetën.", "answer": "Ma", "distractors": ["Ia", "Ta"] },
+      "to": { "text": "___ tha të vërtetën.", "answer": "Ma", "distractors": ["Ia", "Ta"] },
+      "explanation": "Die Wahrheit ist ein bekanntes Objekt und wird mit „e“ wiederholt. Zusammen mit „më“ (mir) wird daraus „ma“."
+    },
+    {
+      "id": "zwischenmenschliches-c09",
+      "de": "Ich will dich morgen besuchen.",
+      "gj": { "text": "Du me t'___ nesër.", "answer": "vizitue", "distractors": ["vizitoj", "vizituar"] },
+      "st": { "text": "Dua të të ___ nesër.", "answer": "vizitoj", "distractors": ["vizitue", "vizitosh"] },
+      "to": { "text": "Dua të të ___ nesër.", "answer": "vizitoj", "distractors": ["vizitue", "vizitosh"] },
+      "explanation": "Gegisch: „me“ + Partizip auf -ue. Standard: „të“ + Konjunktiv in der Ich-Form, weil ich es will: dua të vizitoj."
+    },
+    {
+      "id": "zwischenmenschliches-c10",
+      "de": "Glaub den Gerüchten nicht!",
+      "gj": { "text": "Mos u beso ___!", "answer": "thashethemeve", "distractors": ["thashethemet", "komshinjve"] },
+      "st": { "text": "Mos u beso ___!", "answer": "thashethemeve", "distractors": ["thashethemet", "fqinjëve"] },
+      "to": { "text": "Mos u beso ___!", "answer": "llafeve", "distractors": ["llafet", "komshinjve"] },
+      "explanation": "„Besoj“ verlangt den Dativ. Im Plural endet er auf -ve: thashethemeve, llafeve. Die Form auf -t ist Nominativ oder Akkusativ."
+    }
+  ],
+  "dialog": {
+    "title": "Versöhnung vor dem Café",
+    "setting": "Du hast letzte Woche den Geburtstag deines Freundes Driton vergessen, und ihr habt euch gestritten. Jetzt triffst du ihn vor seinem Lieblingscafé.",
+    "lines": [
+      {
+        "speaker": "Driton",
+        "de": "Ah, du bist es. Was willst du?",
+        "gj": "A, ti je. Çka don?",
+        "st": "A, ti je. Çfarë do?",
+        "to": "A, ti je. Ç'do?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Driton, warte. Ich möchte mich bei dir entschuldigen.",
+        "gj": "Driton, prit. Du me t'kërkue falje.",
+        "st": "Driton, prit. Dua të të kërkoj falje.",
+        "to": "Driton, prit. Dua të të kërkoj ndjesë."
+      },
+      {
+        "speaker": "Driton",
+        "de": "Du hast meinen Geburtstag vergessen. Das hat mich sehr gekränkt.",
+        "gj": "E harrove ditëlindjen time. Kjo m'ka mërzit shum.",
+        "st": "E harrove ditëlindjen time. Kjo më ka mërzitur shumë.",
+        "to": "E harrove ditëlindjen time. Kjo më ka mërzitur shumë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ich weiß, du hast recht. Verzeih mir, ich hatte so viel Arbeit.",
+        "gj": "E di, ki t'drejtë. M'fal, kam pas shum punë.",
+        "st": "E di, ke të drejtë. Më fal, kisha shumë punë.",
+        "to": "E di, ke të drejtë. Më fal, kisha shumë punë."
+      },
+      {
+        "speaker": "Driton",
+        "de": "Du hättest mich wenigstens anrufen können.",
+        "gj": "Kishe mujt s'paku me m'thirrë n'telefon.",
+        "st": "Të paktën mund të më kishe telefonuar.",
+        "to": "Të paktën mund të më kishe marrë në telefon."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ja, das war mein Fehler. Es tut mir wirklich leid.",
+        "gj": "Po, ky ishte gabimi im. M'vjen vërtet keq.",
+        "st": "Po, ky ishte gabimi im. Më vjen vërtet keq.",
+        "to": "Po, ky ishte gabimi im. Më vjen vërtet keq."
+      },
+      {
+        "speaker": "Driton",
+        "de": "Na gut … Wir sind seit der Schule Freunde. Wegen so etwas verlieren wir unsere Freundschaft nicht.",
+        "gj": "Ani … jemi shokë që prej shkollës. S'e humbim shoqninë për kët gja.",
+        "st": "Mirë … jemi shokë që nga shkolla. Nuk e humbim miqësinë për këtë gjë.",
+        "to": "Mirë, mor … jemi shokë që nga shkolla. S'e humbim shoqërinë për këtë gjë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Danke. Schwamm drüber? Ich habe ein kleines Geschenk für dich.",
+        "gj": "Faleminderit. Ta harrojmë? Kam ni dhuratë t'vogël për ty.",
+        "st": "Faleminderit. Ta harrojmë? Kam një dhuratë të vogël për ty.",
+        "to": "Rrofsh. Ta harrojmë? Kam një dhuratë të vogël për ty."
+      },
+      {
+        "speaker": "Driton",
+        "de": "Du hättest nichts kaufen müssen! Komm, gib es mir, ich will es sehen.",
+        "gj": "S'kishe nevojë me ble kurgja! Hajt, ma jep ta shoh.",
+        "st": "Nuk kishe nevojë të blije asgjë! Hajde, ma jep ta shoh.",
+        "to": "S'kishe nevojë të blije gjë! Hajde, ma jep ta shoh."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Es ist das Buch, das du haben wolltest.",
+        "gj": "Osht libri që e doje.",
+        "st": "Është libri që e doje.",
+        "to": "Është libri që e doje."
+      },
+      {
+        "speaker": "Driton",
+        "de": "Wirklich? Danke, Bruder! Komm, den Kaffee zahle ich.",
+        "gj": "Vërtet? Faleminderit, vlla! Hajt, kafen e paguj un.",
+        "st": "Vërtet? Faleminderit, vëlla! Hajde, kafenë e paguaj unë.",
+        "to": "Vërtet? Rrofsh, vëlla! Hajde, kafenë e qeras unë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Gut, aber nächstes Mal zahle ich!",
+        "gj": "Ani, po herën tjetër paguj un!",
+        "st": "Mirë, por herën tjetër paguaj unë!",
+        "to": "Mirë, mor, por herën tjetër qeras unë!"
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Kurzformen der Pronomen und das doppelte Objekt",
+    "intro": "Albanisch liebt kleine Pronomen vor dem Verb: më, të, e, i, na, ju, u. Sie stehen auch dann, wenn das Objekt im Satz schon genannt ist, und verschmelzen gern miteinander: ma, ta, ia, ua.",
+    "sections": [
+      {
+        "heading": "Die Kurzformen",
+        "text": "Für **Dativ** (wem?) und **Akkusativ** (wen?) gibt es kurze Formen, die direkt vor dem Verb stehen. In Gjakova werden **më** und **të** oft zu **m'** und **t'** verkürzt.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["mir / mich", "m' / më", "më", "më"],
+            ["dir / dich", "t' / të", "të", "të"],
+            ["ihm, ihr (Dativ)", "i", "i", "i"],
+            ["ihn, sie, es (Akkusativ)", "e", "e", "e"],
+            ["uns", "na", "na", "na"],
+            ["euch, Ihnen", "ju", "ju", "ju"],
+            ["ihnen (Dativ)", "u", "u", "u"],
+            ["sie (Akkusativ Plural)", "i", "i", "i"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Hilfst du mir?",
+            "gj": "A po m'ndihmon?",
+            "st": "A më ndihmon?",
+            "to": "Më ndihmon?"
+          },
+          {
+            "de": "Ich habe sie (die Nachbarn) eingeladen.",
+            "gj": "I kam thirrë.",
+            "st": "I kam ftuar.",
+            "to": "I kam ftuar."
+          }
+        ],
+        "tip": "„I“ ist doppeldeutig: ihm/ihr (Dativ) oder sie (Akkusativ Plural). Der Zusammenhang hilft."
+      },
+      {
+        "heading": "Das doppelte Objekt",
+        "text": "Ist das Objekt **bekannt** (mit Artikel oder ein Name), wird es zusätzlich mit einer Kurzform angekündigt. Im Deutschen klingt das doppelt, im Albanischen ist es Pflicht: **E pashë Arbenin** (wörtlich: ihn sah ich Arben). Beim Dativ genauso: **I besoj Dritës** (ich vertraue Drita).",
+        "examples": [
+          {
+            "de": "Ich habe Arben gestern gesehen.",
+            "gj": "E pashë Arbenin dje.",
+            "st": "E pashë Arbenin dje.",
+            "to": "E pashë Arbenin dje."
+          },
+          {
+            "de": "Ich habe dem Nachbarn geholfen.",
+            "gj": "E ndihmova komshiun.",
+            "st": "E ndihmova fqinjin.",
+            "to": "E ndihmova komshiun."
+          }
+        ],
+        "tip": "Unbestimmte Objekte bekommen keine Kurzform: „Pashë ni shok“ (Ich sah einen Freund), aber „E pashë shokun“ (Ich sah den Freund)."
+      },
+      {
+        "heading": "Kombinierte Formen: ma, ta, ia, ua",
+        "text": "Treffen Dativ und Akkusativ „es“ aufeinander, verschmelzen sie: **më + e = ma**, **të + e = ta**, **i + e = ia**, **ju + e = jua**, **u + e = ua**. Bei einem Objekt im Plural heißt es **m'i, t'i, ia, ua**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["es mir", "ma", "ma", "ma"],
+            ["es dir", "ta", "ta", "ta"],
+            ["es ihm / ihr", "ia", "ia", "ia"],
+            ["es uns", "na e", "na e", "na e"],
+            ["es euch", "jua", "jua", "jua"],
+            ["es ihnen", "ua", "ua", "ua"],
+            ["sie (Plural) mir", "m'i", "m'i", "m'i"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Ich habe es ihm gestern gegeben.",
+            "gj": "Ia dhashë dje.",
+            "st": "Ia dhashë dje.",
+            "to": "Ia dhashë dje."
+          },
+          {
+            "de": "Sag mir die Wahrheit!",
+            "gj": "Ma thuaj t'vërtetën!",
+            "st": "Ma thuaj të vërtetën!",
+            "to": "Ma thuaj të vërtetën!"
+          }
+        ],
+        "tip": "Im Chat schreiben viele „ja“ statt „ia“: „ja dhash“. Gesprochen klingt es genauso."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Komshillëk: Nachbarn, Freud und Leid",
+    "intro": "Im Kosovo lebt man nicht allein. Nachbarn, Freunde und Verwandte gehören zum Alltag, besonders an frohen und an traurigen Tagen.",
+    "sections": [
+      {
+        "heading": "Gute Nachbarschaft",
+        "text": "**Komshillëk** heißt: Man grüßt sich, hilft beim Umzug, leiht sich Zucker und bringt etwas vom Essen vorbei. Wer neu ins Viertel zieht, bekommt oft Besuch mit Kaffee oder etwas Gebackenem. Ein Teller, den man bekommt, geht nie leer zurück.",
+        "examples": [
+          {
+            "de": "Willkommen im Viertel! Wenn du etwas brauchst, klopf einfach.",
+            "gj": "Mirë se erdhe n'lagje! Nëse t'duhet diçka, veç trokit.",
+            "st": "Mirë se erdhe në lagje! Nëse të duhet diçka, vetëm trokit.",
+            "to": "Mirë se erdhe në lagje! Po të të duhet gjë, vetëm trokit."
+          }
+        ],
+        "tip": "Bekommst du einen Teller mit Essen, bring ihn mit etwas Eigenem gefüllt zurück."
+      },
+      {
+        "heading": "Besuche zu Freud: Urime",
+        "text": "Bei einer Geburt, Verlobung, Hochzeit oder einem neuen Haus besucht man die Familie persönlich und sagt **Urime!**. Man bringt meist eine Kleinigkeit mit, etwa Süßigkeiten oder ein Geschenk für das Baby. Eine Nachricht allein reicht bei engen Bekannten oft nicht."
+      },
+      {
+        "heading": "Besuche zu Leid: Ngushëllime",
+        "text": "Stirbt jemand, kommen Verwandte, Nachbarn und Bekannte in den Tagen danach zum Trauerhaus. Man sagt leise **Ngushëllime**, setzt sich eine Weile still dazu und trinkt, was angeboten wird. Wichtig ist nicht, was man sagt, sondern dass man kommt.",
+        "tip": "Beim Trauerbesuch: dunkle, schlichte Kleidung, ruhig sprechen, nicht lange bleiben."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Die neuen Nachbarn",
+    "paragraphs": [
+      {
+        "de": "Im Frühling zieht Familie Hoxha in das leere Haus neben uns. Sie sind nach zwanzig Jahren in der Fremde aus der Schweiz zurückgekehrt.",
+        "gj": "N'pranverë familja Hoxha vjen me jetue n'shpinë e zbrazët afër nesh. Jan kthye prej Zvicrës, pas njizet vjetësh n'mërgim.",
+        "st": "Në pranverë familja Hoxha vjen të jetojë në shtëpinë e zbrazët pranë nesh. Janë kthyer nga Zvicra, pas njëzet vjetësh në mërgim.",
+        "to": "Në pranverë familja Hoxha vjen të jetojë në shtëpinë e zbrazët pranë nesh. Janë kthyer nga Zvicra, pas njëzet vjetësh në mërgim."
+      },
+      {
+        "de": "Meine Mutter backt sofort eine Pite und bringt sie ihnen. „So macht man das unter Nachbarn“, sagt sie. Frau Hoxha freut sich sehr und lädt uns zum Kaffee ein.",
+        "gj": "Nana menjëherë bon ni pite dhe ua çon. „Kështu bohet mes komshinjve“, thotë ajo. Zonja Hoxha gëzohet shum dhe na thërret për kafe.",
+        "st": "Nëna menjëherë bën një pite dhe ua çon. „Kështu bëhet mes fqinjëve“, thotë ajo. Zonja Hoxha gëzohet shumë dhe na fton për kafe.",
+        "to": "Mamaja menjëherë bën një pite dhe ua çon. „Kështu bëhet mes komshinjve“, thotë ajo. Zonja Hoxha gëzohet shumë dhe na fton për kafe."
+      },
+      {
+        "de": "Bald erzählen manche im Viertel, dass die Hoxhas sehr reich sind und mit niemandem reden. Das sind nur Gerüchte, aber manche glauben sie, auch meine Tante.",
+        "gj": "Shpejt disa n'lagje tregojnë që Hoxhajt jan shum t'pasun dhe s'flasin me njeri. Këto jan veç thashetheme, por disa i besojnë, edhe halla.",
+        "st": "Shpejt disa në lagje tregojnë se Hoxhajt janë shumë të pasur dhe nuk flasin me njeri. Këto janë vetëm thashetheme, por disa i besojnë, edhe halla.",
+        "to": "Shpejt disa në lagje tregojnë se Hoxhajt janë shumë të pasur dhe s'flasin me njeri. Këto janë vetëm llafe, por disa i besojnë, edhe halla."
+      },
+      {
+        "de": "Eines Abends springt unser Auto nicht an. Herr Hoxha sieht es, kommt sofort und hilft meinem Vater eine ganze Stunde lang. Danach trinken sie zusammen Tee und lachen viel.",
+        "gj": "Ni mramje, vetura jonë s'po ndizet. Zotni Hoxha e sheh, vjen menjëherë dhe e ndihmon babën ni orë t'tanë. Mandej pinë çaj bashkë dhe qeshin shum.",
+        "st": "Një mbrëmje, makina jonë nuk ndizet. Zoti Hoxha e sheh, vjen menjëherë dhe e ndihmon babanë një orë të tërë. Pastaj pinë çaj bashkë dhe qeshin shumë.",
+        "to": "Një mbrëmje, makina jonë s'ndizet. Zoti Hoxha e sheh, vjen menjëherë dhe e ndihmon babin një orë të tërë. Pastaj pinë çaj bashkë dhe qeshin shumë."
+      },
+      {
+        "de": "Seitdem sind unsere Familien gute Freunde. Meine Tante hat sich sogar bei Frau Hoxha entschuldigt. Mein Vater sagt: „Den guten Freund erkennt man am schweren Tag.“",
+        "gj": "Prej atëherë familjet tona jan miq t'mirë. Halla madje i ka kërkue falje zonjës Hoxha. Baba thotë: „Miku i mirë njihet n'ditë t'vështirë.“",
+        "st": "Që atëherë familjet tona janë miq të mirë. Halla madje i ka kërkuar falje zonjës Hoxha. Babai thotë: „Miku i mirë njihet në ditë të vështirë.“",
+        "to": "Që atëherë familjet tona janë miq të mirë. Halla madje i ka kërkuar ndjesë zonjës Hoxha. Babi thotë: „Miku i mirë njihet në ditë të vështirë.“"
+      }
+    ],
+    "questions": [
+      {
+        "de": "Woher kommt Familie Hoxha zurück?",
+        "options": ["Aus Deutschland", "Aus der Schweiz", "Aus Tirana"],
+        "answer": 1
+      },
+      {
+        "de": "Was bringt die Mutter den neuen Nachbarn?",
+        "options": ["Eine Pite", "Blumen", "Eine Flasche Wein"],
+        "answer": 0
+      },
+      {
+        "de": "Was erzählen die Gerüchte?",
+        "options": ["Dass die Hoxhas bald wieder wegziehen", "Dass die Hoxhas reich sind und mit niemandem reden", "Dass Herr Hoxha Mechaniker ist"],
+        "answer": 1
+      },
+      {
+        "de": "Wie hilft Herr Hoxha der Familie?",
+        "options": ["Er leiht ihnen Geld", "Er hilft beim Auto, das nicht anspringt", "Er kocht für sie"],
+        "answer": 1
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Kennst du deine Nachbarn gut? Wie oft seht ihr euch?",
+      "gj": "A i njeh mir komshinjtë? Sa shpesh shiheni?",
+      "st": "A i njeh mirë fqinjët? Sa shpesh shiheni?",
+      "to": "I njeh mirë komshinjtë? Sa shpesh shiheni?"
+    },
+    {
+      "de": "Wie versöhnst du dich nach einem Streit?",
+      "gj": "Qysh pajtohesh me dikë pas ni sherri?",
+      "st": "Si pajtohesh me dikë pas një grindjeje?",
+      "to": "Si pajtohesh me dikë pas një sherri?"
+    },
+    {
+      "de": "Was ist für dich ein echter Freund?",
+      "gj": "Kush osht për ty ni mik i vërtetë?",
+      "st": "Kush është për ty një mik i vërtetë?",
+      "to": "Kush është për ty një mik i vërtetë?"
+    },
+    {
+      "de": "Warum verbreiten sich Gerüchte so schnell?",
+      "gj": "Pse përhapen thashethemet kaq shpejt?",
+      "st": "Pse përhapen thashethemet kaq shpejt?",
+      "to": "Pse përhapen llafet kaq shpejt?"
+    },
+    {
+      "de": "Fällt es dir leicht oder schwer, dich zu entschuldigen?",
+      "gj": "A t'vjen lehtë apo randë me kërkue falje?",
+      "st": "A të vjen lehtë apo rëndë të kërkosh falje?",
+      "to": "Të vjen lehtë apo rëndë të kërkosh ndjesë?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "zwischenmenschliches-p01",
+      "gj": "Miku i mirë njihet n'ditë t'vështirë.",
+      "st": "Miku i mirë njihet në ditë të vështirë.",
+      "to": "Miku i mirë njihet në ditë të vështirë.",
+      "literal": "Den guten Freund erkennt man am schweren Tag.",
+      "meaning": "Echte Freunde zeigen sich, wenn es dir schlecht geht.",
+      "german": "Den wahren Freund erkennt man in der Not."
+    },
+    {
+      "id": "zwischenmenschliches-p02",
+      "gj": "Shko me t'mirët, që t'bohesh si ata.",
+      "st": "Shko me të mirët, që të bëhesh si ata.",
+      "to": "Shko me të mirët, që të bëhesh si ata.",
+      "literal": "Geh mit den Guten, damit du wie sie wirst.",
+      "meaning": "Gute Gesellschaft färbt ab. Such dir Freunde, von denen du lernen kannst.",
+      "german": "Sag mir, mit wem du umgehst, und ich sage dir, wer du bist.",
+      "note": "„Bohesh“ ist die gegische Form von „bëhesh“ (du wirst)."
+    }
+  ]
+}

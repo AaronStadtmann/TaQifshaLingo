@@ -1,0 +1,957 @@
+{
+  "id": "anekdoten",
+  "level": 2,
+  "order": 2,
+  "title": "Anekdoten",
+  "titleSq": "Anekdotat",
+  "description": "Du erzählst kleine lustige und peinliche Erlebnisse, reagierst mit echten Ausrufen wie „Hajt mo!“ und „Kallxo!“ und lernst den Admirativ für Überraschung: „paske ardhur!“.",
+  "icon": "message-circle",
+  "words": [
+    {
+      "id": "anekdoten-001",
+      "de": "die Anekdote",
+      "gj": "anekdotë",
+      "st": "anekdotë",
+      "to": "anekdotë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Mein Onkel kennt tausend Anekdoten.",
+        "gj": "Daja i din ni mijë anekdota.",
+        "st": "Daja di një mijë anekdota.",
+        "to": "Daja di një mijë anekdota."
+      },
+      "coach": "„Anekdotë“ klingt etwas gebildet. Im Café sagst du eher: „Ni herë m'ka ndodh …“, einmal ist mir passiert …",
+      "register": "neutral",
+      "alt": { "gj": ["anekdot"] }
+    },
+    {
+      "id": "anekdoten-002",
+      "de": "Das ist mir passiert.",
+      "gj": "M'ka ndodh mue.",
+      "st": "Më ndodhi mua.",
+      "to": "Më ndodhi mua.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Glaub mir, das ist mir wirklich passiert.",
+        "gj": "Më beso, kjo m'ka ndodh vërtet mue.",
+        "st": "Më beso, kjo më ndodhi vërtet mua.",
+        "to": "Më beso, kjo më ndodhi vërtet mua."
+      },
+      "coach": "„Mue“ ist das gegische „mua“, mich oder mir. Mit diesem Satz beweist du, dass deine Geschichte keine Erfindung ist.",
+      "register": "locker",
+      "alt": { "gj": ["M'ka ndodhë mue.", "Më ka ndodh mue."], "st": ["Më ka ndodhur mua."], "to": ["Më ka ndodhur mua."] }
+    },
+    {
+      "id": "anekdoten-003",
+      "de": "Wie peinlich!",
+      "gj": "Sa turp!",
+      "st": "Sa turp!",
+      "to": "Ç'turp!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Du hast den falschen Namen gesagt? Wie peinlich!",
+        "gj": "Ia ke thanë emnin gabim? Sa turp!",
+        "st": "I the emrin gabim? Sa turp!",
+        "to": "I the emrin gabim? Ç'turp!"
+      },
+      "coach": "Mitfühlend gesagt, mit einem Lachen. Achte im Beispiel auf „emni“: so sagt man in Gjakova für „emri“, der Name.",
+      "register": "locker",
+      "alt": { "gj": ["Çfarë turpi!"], "st": ["Çfarë turpi!"], "to": ["Sa turp!"] }
+    },
+    {
+      "id": "anekdoten-004",
+      "de": "ich habe mich geschämt",
+      "gj": "m'ka ardh turp",
+      "st": "më erdhi turp",
+      "to": "më erdhi turp",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich habe mich so geschämt, ich wurde rot.",
+        "gj": "M'ka ardh aq turp, sa jam skuq.",
+        "st": "Më erdhi aq turp, sa u skuqa.",
+        "to": "Më erdhi aq turp, sa u skuqa."
+      },
+      "coach": "Wörtlich „Scham ist mir gekommen“. Im Kosovo hörst du es meist im Perfekt: „m'ka ardh turp“.",
+      "register": "neutral",
+      "alt": { "gj": ["më erdh turp", "m'ka ardhë turp"], "st": ["më ka ardhur turp"], "to": ["më ka ardhur turp"] }
+    },
+    {
+      "id": "anekdoten-005",
+      "de": "Unglaublich!",
+      "gj": "S'besohet!",
+      "st": "E pabesueshme!",
+      "to": "S'besohet!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Er hat den Flug verpasst? Unglaublich!",
+        "gj": "E ka humb aeroplanin? S'besohet!",
+        "st": "E humbi avionin? E pabesueshme!",
+        "to": "E humbi avionin? S'besohet!"
+      },
+      "coach": "„S'besohet“ heißt wörtlich „man glaubt es nicht“ und klingt viel lebendiger als das lange „e pabesueshme“.",
+      "register": "locker",
+      "alt": { "gj": ["E pabesueshme!"], "st": ["S'besohet!"], "to": ["E pabesueshme!"] }
+    },
+    {
+      "id": "anekdoten-006",
+      "de": "Stell dir vor!",
+      "gj": "Imagjino!",
+      "st": "Imagjino!",
+      "to": "Imagjino!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Stell dir vor, der Bus fuhr ohne mich ab!",
+        "gj": "Imagjino, autobusi iku pa mue!",
+        "st": "Imagjino, autobusi iku pa mua!",
+        "to": "Imagjino, autobusi iku pa mua!"
+      },
+      "coach": "Damit baust du Spannung auf. Etwas altmodischer und sehr albanisch ist „Merre me mend!“, nimm es in den Sinn.",
+      "register": "neutral",
+      "alt": { "gj": ["Merre me mend!"], "st": ["Merre me mend!"], "to": ["Merre me mend!"] }
+    },
+    {
+      "id": "anekdoten-007",
+      "de": "Du wirst es nicht glauben!",
+      "gj": "S'ki me besue!",
+      "st": "Nuk do ta besosh!",
+      "to": "S'do ta besosh!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Du wirst es nicht glauben, wen ich getroffen habe!",
+        "gj": "S'ki me besue kë e kam takue!",
+        "st": "Nuk do ta besosh kë takova!",
+        "to": "S'do ta besosh kë takova!"
+      },
+      "coach": "Der perfekte erste Satz für eine Anekdote. Hier siehst du die gegische Zukunft „ki me“ in Aktion.",
+      "register": "locker",
+      "alt": { "gj": ["S'ki me besu!", "S'ke me besue!"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "anekdoten-008",
+      "de": "Wirklich?",
+      "gj": "Vërtet?",
+      "st": "Vërtet?",
+      "to": "Vërtet?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Wirklich? Das hast du gemacht?",
+        "gj": "Vërtet? Ti e ke ba këtë?",
+        "st": "Vërtet? Ti e ke bërë këtë?",
+        "to": "Vërtet? Ti e ke bërë këtë?"
+      },
+      "coach": "Überall gleich und immer passend. Wer jünger ist, sagt auch „Seriozisht?“, ganz wie „Im Ernst?“.",
+      "register": "neutral",
+      "alt": { "gj": ["Seriozisht?", "A po?"], "st": ["Me të vërtetë?", "Seriozisht?"], "to": ["Me të vërtetë?", "Seriozisht?"] }
+    },
+    {
+      "id": "anekdoten-009",
+      "de": "Erzähl schon!",
+      "gj": "Kallxo!",
+      "st": "Trego!",
+      "to": "Trego, mor!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Los, erzähl schon, was ist passiert?",
+        "gj": "Hajt, kallxo, çka ka ndodh?",
+        "st": "Hajde, trego, çfarë ndodhi?",
+        "to": "Hajde, trego, ç'ndodhi?"
+      },
+      "coach": "„Me kallxue“ ist das Kosovo-Wort für erzählen und sagen. In Albanien klingt es ungewohnt, in Gjakova hörst du es ständig.",
+      "register": "locker",
+      "alt": { "gj": ["Kallxom!", "Trego!"], "st": ["Më trego!"], "to": ["Trego!"] }
+    },
+    {
+      "id": "anekdoten-010",
+      "de": "Ach so!",
+      "gj": "Ahaa, ashtu!",
+      "st": "Ah, ashtu!",
+      "to": "Ah, ashtu qenka!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ach so! Jetzt verstehe ich.",
+        "gj": "Ahaa, ashtu! Tash e kuptova.",
+        "st": "Ah, ashtu! Tani e kuptova.",
+        "to": "Ah, ashtu qenka! Tani e kuptova."
+      },
+      "coach": "„Ashtu qenka“ heißt „so ist das also“, ein kleiner Admirativ. Du sagst es, wenn dir plötzlich ein Licht aufgeht.",
+      "register": "locker",
+      "alt": { "gj": ["Aha, ashtu!", "Ashtu qenka!"], "st": ["Ashtu qenka!"], "to": ["Ah, ashtu!"] }
+    },
+    {
+      "id": "anekdoten-011",
+      "de": "Ach komm! (Nie im Leben!)",
+      "gj": "Hajt mo!",
+      "st": "Hajde mo!",
+      "to": "Ik, mor!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Du hast im Lotto gewonnen? Ach komm!",
+        "gj": "Ke fitue n'lotari? Hajt mo!",
+        "st": "Ke fituar në lotari? Hajde mo!",
+        "to": "Ke fituar në lotari? Ik, mor!"
+      },
+      "coach": "Ungläubig und mit einem Grinsen gesagt. Nur unter Freunden, bei Älteren klingt es frech.",
+      "register": "locker",
+      "alt": { "gj": ["Hajde mo!", "Hajt, bre!"], "st": ["Ik, more!"], "to": ["Hajde mo!"] }
+    },
+    {
+      "id": "anekdoten-012",
+      "de": "Oh Gott!",
+      "gj": "O Zot!",
+      "st": "O Zot!",
+      "to": "O Zot!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Oh Gott, ich habe meinen Pass vergessen!",
+        "gj": "O Zot, e kam harrue pasaportën!",
+        "st": "O Zot, e harrova pasaportën!",
+        "to": "O Zot, e harrova pasaportën!"
+      },
+      "coach": "Ein Ausruf des Schreckens, so alltäglich wie „Oh Gott“ im Deutschen. Du hörst auch „O Zoti im!“.",
+      "register": "neutral",
+      "alt": { "gj": ["O Zoti im!"], "st": ["O Zoti im!"], "to": ["O Zoti im!"] }
+    },
+    {
+      "id": "anekdoten-013",
+      "de": "Mann! He! (Ausruf)",
+      "gj": "Bre!",
+      "st": "More!",
+      "to": "Ore!",
+      "pos": "partikel",
+      "example": {
+        "de": "Mann, das war vielleicht ein Tag!",
+        "gj": "Bre, çfarë dite ishte!",
+        "st": "More, çfarë dite ishte!",
+        "to": "Ore, ç'ditë qe!"
+      },
+      "coach": "„Bre“ würzt jeden zweiten Satz im Kosovo: erstaunt, genervt oder herzlich. Im Süden hörst du dafür „ore“ oder „more“.",
+      "register": "locker",
+      "alt": { "gj": ["Ore!"], "st": ["Ore!"], "to": ["More!", "Mor!"] }
+    },
+    {
+      "id": "anekdoten-014",
+      "de": "Sag bloß!",
+      "gj": "Mos m'thuj!",
+      "st": "Mos më thuaj!",
+      "to": "Mos më thuaj!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Sag bloß, du hast ihn wiedergesehen!",
+        "gj": "Mos m'thuj që e ke pa prap!",
+        "st": "Mos më thuaj që e pe përsëri!",
+        "to": "Mos më thuaj që e pe prapë!"
+      },
+      "coach": "Wörtlich „Sag mir nicht!“. Du sagst es, wenn du gespannt bist, wie es weitergeht, ganz wie „Nein, echt?“.",
+      "register": "locker",
+      "alt": { "gj": ["Mos më thuaj!", "Mos m'thuaj!"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "anekdoten-015",
+      "de": "zufällig",
+      "gj": "rastësisht",
+      "st": "rastësisht",
+      "to": "rastësisht",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich habe sie zufällig in München getroffen.",
+        "gj": "E kam takue rastësisht n'Mynih.",
+        "st": "E takova rastësisht në Mynih.",
+        "to": "E takova rastësisht në Mynih."
+      },
+      "coach": "Diaspora-Klassiker: Man trifft in einer deutschen Stadt zufällig jemanden aus dem eigenen Viertel in Gjakova. Dann heißt es sofort: Kaffee!",
+      "register": "neutral"
+    },
+    {
+      "id": "anekdoten-016",
+      "de": "Was für ein Zufall!",
+      "gj": "Çfarë rasti!",
+      "st": "Çfarë rastësie!",
+      "to": "Ç'rastësi!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Du auch hier? Was für ein Zufall!",
+        "gj": "Edhe ti qitu? Çfarë rasti!",
+        "st": "Edhe ti këtu? Çfarë rastësie!",
+        "to": "Edhe ti këtu? Ç'rastësi!"
+      },
+      "coach": "Der Satz für jedes unerwartete Wiedersehen. Im Chat wird daraus oft „Qfarë rasti!“.",
+      "register": "locker",
+      "alt": { "gj": ["Qfarë rasti!", "Çfarë rastësie!"], "st": ["Çfarë rasti!"], "to": ["Çfarë rastësie!"] }
+    },
+    {
+      "id": "anekdoten-017",
+      "de": "aus Versehen",
+      "gj": "pa dashje",
+      "st": "pa dashje",
+      "to": "pa dashje",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich habe aus Versehen seinen Kaffee getrunken.",
+        "gj": "Pa dashje e kam pi kafen e tij.",
+        "st": "Pa dashje piva kafenë e tij.",
+        "to": "Pa dashje piva kafenë e tij."
+      },
+      "coach": "Wörtlich „ohne Wollen“. Die beste Entschuldigung für kleine Pannen, am besten mit „M'fal!“ dazu.",
+      "register": "neutral"
+    },
+    {
+      "id": "anekdoten-018",
+      "de": "verwechseln",
+      "gj": "me ngatërrue",
+      "st": "të ngatërrosh",
+      "to": "të ngatërrosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe die beiden Brüder verwechselt.",
+        "gj": "I kam ngatërrue dy vllaznit.",
+        "st": "I ngatërrova dy vëllezërit.",
+        "to": "I ngatërrova dy vëllezërit."
+      },
+      "coach": "Passiert dir oft mit Wörtern: „katër“ (vier) und der deutsche „Kater“ klingen fast gleich. Auch Namen in großen Familien verwechselt man leicht.",
+      "register": "neutral",
+      "alt": { "gj": ["me ngatërru", "me i ngatërrue"] }
+    },
+    {
+      "id": "anekdoten-019",
+      "de": "das Missverständnis",
+      "gj": "keqkuptim",
+      "st": "keqkuptim",
+      "to": "keqkuptim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Das war nur ein Missverständnis.",
+        "gj": "Ky ka kon veç ni keqkuptim.",
+        "st": "Ky ishte vetëm një keqkuptim.",
+        "to": "Ky ishte vetëm një keqkuptim."
+      },
+      "coach": "Aus „keq“ (schlecht) und „kuptim“ (Verständnis). Ein Missverständnis zwischen Deutsch und Albanisch ist die Grundlage jeder guten Diaspora-Anekdote.",
+      "register": "neutral"
+    },
+    {
+      "id": "anekdoten-020",
+      "de": "sich verlaufen, sich verfahren",
+      "gj": "me humb rrugën",
+      "st": "të humbasësh rrugën",
+      "to": "të humbasësh rrugën",
+      "pos": "verb",
+      "example": {
+        "de": "Wir haben uns in Tirana verfahren.",
+        "gj": "E kemi humb rrugën n'Tiranë.",
+        "st": "E humbëm rrugën në Tiranë.",
+        "to": "E humbëm rrugën në Tiranë."
+      },
+      "coach": "Wörtlich „den Weg verlieren“. Im Kosovo fragt man dann einfach den nächsten Menschen auf der Straße, das ist ganz normal.",
+      "register": "neutral",
+      "alt": { "gj": ["me humbë rrugën", "me e humb rrugën"] }
+    },
+    {
+      "id": "anekdoten-021",
+      "de": "sich verspäten",
+      "gj": "me u vonue",
+      "st": "të vonohesh",
+      "to": "të vonohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe mich eine Stunde verspätet.",
+        "gj": "Jam vonue ni sahat.",
+        "st": "U vonova një orë.",
+        "to": "U vonova një orë."
+      },
+      "coach": "In Gjakova misst man die Verspätung gern in „sahat“, Stunden. Achte auf das Perfekt mit „jam“: jam vonue.",
+      "register": "neutral",
+      "alt": { "gj": ["me u vonu"] }
+    },
+    {
+      "id": "anekdoten-022",
+      "de": "sauer werden, sich ärgern",
+      "gj": "me u idhnue",
+      "st": "të zemërohesh",
+      "to": "të nxehesh",
+      "pos": "verb",
+      "example": {
+        "de": "Mein Vater ist richtig sauer geworden.",
+        "gj": "Babi u idhnue keq.",
+        "st": "Babai u zemërua shumë.",
+        "to": "Babai u nxeh shumë."
+      },
+      "coach": "„Me u idhnue“ ist typisch Kosovo, „zemërohem“ ist Standard, und im Süden wird man „heiß“: nxehem. Drei Wege, sich aufzuregen.",
+      "register": "locker",
+      "alt": { "gj": ["me u idhnu", "me u hidhnue", "me u nxeh"], "st": ["të nxehesh"], "to": ["të zemërohesh"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "anekdoten-023",
+      "de": "Glück haben",
+      "gj": "me pas fat",
+      "st": "të kesh fat",
+      "to": "të kesh fat",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Da hast du aber Glück gehabt!",
+        "gj": "Paske pas fat!",
+        "st": "Paske pasur fat!",
+        "to": "Paske pasur fat!"
+      },
+      "coach": "„Fat“ heißt Glück und Schicksal. Im Beispiel siehst du gleich den Admirativ: „paske pas“, du hast ja gehabt!",
+      "register": "neutral",
+      "alt": { "gj": ["me pasë fat"] }
+    },
+    {
+      "id": "anekdoten-024",
+      "de": "Ich hatte Pech.",
+      "gj": "S'kam pas fat.",
+      "st": "Nuk pata fat.",
+      "to": "S'pata fat.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich hatte Pech, der Laden war zu.",
+        "gj": "S'kam pas fat, dyqani ishte mshel.",
+        "st": "Nuk pata fat, dyqani ishte mbyllur.",
+        "to": "S'pata fat, dyqani ishte mbyllur."
+      },
+      "coach": "Wörtlich „Ich hatte kein Glück“. Achte auf „mshel“: so sagt man in Gjakova für „mbyllur“, geschlossen.",
+      "register": "neutral",
+      "alt": { "gj": ["S'pata fat.", "S'kam pasë fat."], "st": ["S'pata fat."], "to": ["Nuk pata fat."] }
+    },
+    {
+      "id": "anekdoten-025",
+      "de": "übertreiben",
+      "gj": "me e teprue",
+      "st": "ta teprosh",
+      "to": "ta teprosh",
+      "pos": "verb",
+      "example": {
+        "de": "Jetzt übertreibst du aber!",
+        "gj": "Tash po e tepron!",
+        "st": "Tani po e tepron!",
+        "to": "Tani po e tepron!"
+      },
+      "coach": "Gute Erzähler übertreiben ein bisschen, das gehört dazu. Wenn es zu viel wird, sagt jemand lachend: „E teprove, bre!“",
+      "register": "neutral",
+      "alt": { "gj": ["me e tepru"] }
+    },
+    {
+      "id": "anekdoten-026",
+      "de": "lügen, schwindeln",
+      "gj": "me rrejt",
+      "st": "të gënjesh",
+      "to": "të gënjesh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich schwöre, ich lüge nicht!",
+        "gj": "Për besë, s'po t'rrej!",
+        "st": "Për besë, nuk po të gënjej!",
+        "to": "Për besë, s'po të gënjej!"
+      },
+      "coach": "„Me rrejt“ ist das gegische Wort, die Lüge heißt „rrena“. „Për besë“ bedeutet „bei meinem Ehrenwort“ und wiegt im Kosovo schwer.",
+      "register": "locker",
+      "alt": { "gj": ["me rrejtë", "me gënjye"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "anekdoten-027",
+      "de": "Ich habe es nicht verstanden.",
+      "gj": "S'e kam kuptue.",
+      "st": "Nuk e kuptova.",
+      "to": "S'e kuptova.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Entschuldigung, ich habe es nicht verstanden.",
+        "gj": "M'fal, s'e kam kuptue.",
+        "st": "Më fal, nuk e kuptova.",
+        "to": "Më fal, s'e kuptova."
+      },
+      "coach": "Rettet dich in jedem Gespräch. Danach einfach: „A mundesh me e përsërit?“, kannst du es wiederholen?",
+      "register": "neutral",
+      "alt": { "gj": ["S'e kuptova.", "S'e kam kuptu."], "st": ["S'e kuptova."], "to": ["Nuk e kuptova."] }
+    },
+    {
+      "id": "anekdoten-028",
+      "de": "du bist ja gekommen! (Überraschung)",
+      "gj": "paske ardh!",
+      "st": "paske ardhur!",
+      "to": "paske ardhur!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ach, du bist ja schon gekommen!",
+        "gj": "Oh, paske ardh veç!",
+        "st": "Oh, paske ardhur tashmë!",
+        "to": "Oh, paske ardhur!"
+      },
+      "coach": "Der Admirativ zeigt Überraschung: Du hast nicht damit gerechnet. Den Unterschied hörst du am „pa-“: paske statt ke.",
+      "register": "neutral",
+      "alt": { "gj": ["paske ardhë"] }
+    },
+    {
+      "id": "anekdoten-029",
+      "de": "es war ja … (überrascht)",
+      "gj": "paska kon",
+      "st": "paska qenë",
+      "to": "paska qenë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Der Film war ja richtig gut!",
+        "gj": "Filmi paska kon shum i mirë!",
+        "st": "Filmi paska qenë shumë i mirë!",
+        "to": "Filmi paska qenë shumë i mirë!"
+      },
+      "coach": "Du hast etwas anderes erwartet und bist positiv überrascht. Auch ironisch geht es: „Paska kon i zgjuet!“, der ist ja schlau.",
+      "register": "neutral",
+      "alt": { "gj": ["paska qenë", "paska kanë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "anekdoten-030",
+      "de": "der Flughafen",
+      "gj": "aeroport",
+      "st": "aeroport",
+      "to": "aeroport",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Am Flughafen in Prishtina war es sehr voll.",
+        "gj": "N'aeroportin e Prishtinës ka pas shum njerëz.",
+        "st": "Në aeroportin e Prishtinës kishte shumë njerëz.",
+        "to": "Në aeroportin e Prishtinës kishte shumë njerëz."
+      },
+      "coach": "Im Sommer ist der Flughafen in Prishtina der Ort der großen Wiedersehen. Dort entstehen die besten Diaspora-Anekdoten.",
+      "register": "neutral"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "anekdoten-s01",
+      "de": "Du wirst nicht glauben, was mir passiert ist!",
+      "gj": "S'ki me besue çka m'ka ndodh!",
+      "st": "Nuk do ta besosh çfarë më ndodhi!",
+      "to": "S'do ta besosh ç'më ndodhi!"
+    },
+    {
+      "id": "anekdoten-s02",
+      "de": "Ich habe am Flughafen den falschen Koffer genommen.",
+      "gj": "N'aeroport e kam marrë valixhen gabim.",
+      "st": "Në aeroport mora valixhen e gabuar.",
+      "to": "Në aeroport mora valixhen e gabuar."
+    },
+    {
+      "id": "anekdoten-s03",
+      "de": "Du sprichst ja sehr gut Albanisch!",
+      "gj": "Ti folke shum mir shqip!",
+      "st": "Ti folke shumë mirë shqip!",
+      "to": "Ti folke shumë mirë shqip!",
+      "note": "Admirativ: folke (statt flet) zeigt die Überraschung des Sprechers."
+    },
+    {
+      "id": "anekdoten-s04",
+      "de": "Wir haben uns in der Altstadt verlaufen.",
+      "gj": "E kemi humb rrugën n'qytetin e vjetër.",
+      "st": "E humbëm rrugën në qytetin e vjetër.",
+      "to": "E humbëm rrugën në qytetin e vjetër."
+    },
+    {
+      "id": "anekdoten-s05",
+      "de": "Ich habe die beiden Schwestern verwechselt.",
+      "gj": "I kam ngatërrue dy motrat.",
+      "st": "I ngatërrova dy motrat.",
+      "to": "I ngatërrova dy motrat."
+    },
+    {
+      "id": "anekdoten-s06",
+      "de": "Oh Gott, wie peinlich war das!",
+      "gj": "O Zot, sa turp ka kon!",
+      "st": "O Zot, sa turp ishte!",
+      "to": "O Zot, ç'turp qe!"
+    },
+    {
+      "id": "anekdoten-s07",
+      "de": "Du bist ja schon in Gjakova!",
+      "gj": "Ti qenke veç n'Gjakovë!",
+      "st": "Ti qenke tashmë në Gjakovë!",
+      "to": "Ti qenke në Gjakovë!",
+      "note": "qenke = Admirativ von „sein“: Ich habe nicht gewusst, dass du schon da bist."
+    },
+    {
+      "id": "anekdoten-s08",
+      "de": "Ich habe aus Versehen Oma angerufen.",
+      "gj": "Pa dashje e kam thirr gjyshen.",
+      "st": "Pa dashje e mora në telefon gjyshen.",
+      "to": "Pa dashje e mora gjyshen në telefon."
+    },
+    {
+      "id": "anekdoten-s09",
+      "de": "Jetzt übertreibst du aber, Mann!",
+      "gj": "Tash po e tepron, bre!",
+      "st": "Tani po e tepron, more!",
+      "to": "Tani po e tepron, ore!"
+    },
+    {
+      "id": "anekdoten-s10",
+      "de": "Am Ende haben wir alle gelacht.",
+      "gj": "N'fund krejt kemi qeshë.",
+      "st": "Në fund qeshëm të gjithë.",
+      "to": "Në fund qeshëm të gjithë."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "anekdoten-c01",
+      "de": "Du bist ja gekommen!",
+      "gj": { "text": "Ti ___ ardh!", "answer": "paske", "distractors": ["ke", "paska"] },
+      "st": { "text": "Ti ___ ardhur!", "answer": "paske", "distractors": ["ke", "paska"] },
+      "to": { "text": "Ti ___ ardhur!", "answer": "paske", "distractors": ["ke", "paska"] },
+      "explanation": "Der Admirativ des Perfekts ist „paskam, paske, paska“ + Partizip. Für „du“ heißt es paske. „Ke ardh“ wäre ein neutrales Perfekt ohne Überraschung."
+    },
+    {
+      "id": "anekdoten-c02",
+      "de": "Das Essen war ja sehr gut!",
+      "gj": { "text": "Ushqimi ___ kon shum i mirë!", "answer": "paska", "distractors": ["paske", "ka"] },
+      "st": { "text": "Ushqimi ___ qenë shumë i mirë!", "answer": "paska", "distractors": ["paske", "ka"] },
+      "to": { "text": "Ushqimi ___ qenë shumë i mirë!", "answer": "paska", "distractors": ["paske", "ka"] },
+      "explanation": "Für „er, sie, es“ heißt der Admirativ paska. Das Partizip dahinter ist kon (Gjakova) oder qenë (Standard)."
+    },
+    {
+      "id": "anekdoten-c03",
+      "de": "Du sprichst ja Albanisch!",
+      "gj": { "text": "Ti ___ shqip!", "answer": "folke", "distractors": ["flet", "fol"] },
+      "st": { "text": "Ti ___ shqip!", "answer": "folke", "distractors": ["flet", "fol"] },
+      "to": { "text": "Ti ___ shqip!", "answer": "folke", "distractors": ["flet", "fol"] },
+      "explanation": "Der Admirativ im Präsens hängt -kam, -ke, -ka an das kurze Partizip: fol + ke = folke. „Flet“ ist die neutrale Form ohne Staunen."
+    },
+    {
+      "id": "anekdoten-c04",
+      "de": "Erzähl schon, was ist passiert?",
+      "gj": { "text": "___, çka ka ndodh?", "answer": "Kallxo", "distractors": ["Kqyr", "Ndal"] },
+      "st": { "text": "___, çfarë ndodhi?", "answer": "Trego", "distractors": ["Shiko", "Ndal"] },
+      "to": { "text": "___, ç'ndodhi?", "answer": "Trego", "distractors": ["Shiko", "Ndal"] },
+      "explanation": "„Erzähl!“ heißt im Kosovo „Kallxo!“, im Standard „Trego!“. „Kqyr“ / „shiko“ heißt „schau“, „ndal“ heißt „halt“."
+    },
+    {
+      "id": "anekdoten-c05",
+      "de": "Ich habe die beiden Brüder verwechselt.",
+      "gj": { "text": "I kam ___ dy vllaznit.", "answer": "ngatërrue", "distractors": ["ngatërruar", "ngatërrova"] },
+      "st": { "text": "I kam ___ dy vëllezërit.", "answer": "ngatërruar", "distractors": ["ngatërrue", "ngatërrova"] },
+      "to": { "text": "I kam ___ dy vëllezërit.", "answer": "ngatërruar", "distractors": ["ngatërrue", "ngatërrova"] },
+      "explanation": "Perfekt mit „kam“ + Partizip: ngatërrue in Gjakova, ngatërruar im Standard. „Ngatërrova“ ist Aorist und passt nicht nach „kam“."
+    },
+    {
+      "id": "anekdoten-c06",
+      "de": "Ich habe mich eine Stunde verspätet.",
+      "gj": { "text": "Jam ___ ni sahat.", "answer": "vonue", "distractors": ["vonuar", "vonova"] },
+      "st": { "text": "U ___ një orë.", "answer": "vonova", "distractors": ["vonua", "vonue"] },
+      "to": { "text": "U ___ një orë.", "answer": "vonova", "distractors": ["vonua", "vonue"] },
+      "explanation": "Reflexive Verben bilden das Perfekt mit „jam“: jam vonue (Gjakova). Im Standard steht hier oft der Aorist mit „u“: u vonova."
+    },
+    {
+      "id": "anekdoten-c07",
+      "de": "Wie peinlich!",
+      "gj": { "text": "Sa ___!", "answer": "turp", "distractors": ["fat", "mir"] },
+      "st": { "text": "Sa ___!", "answer": "turp", "distractors": ["fat", "mirë"] },
+      "to": { "text": "Ç'___!", "answer": "turp", "distractors": ["fat", "mirë"] },
+      "explanation": "„Turp“ heißt Scham. Mit „Sa …!“ oder „Ç' …!“ wird daraus ein Ausruf: Sa turp! = Wie peinlich!"
+    },
+    {
+      "id": "anekdoten-c08",
+      "de": "Mein Vater ist sauer geworden.",
+      "gj": { "text": "Babi u ___ keq.", "answer": "idhnue", "distractors": ["zemërua", "qeshë"] },
+      "st": { "text": "Babai u ___ shumë.", "answer": "zemërua", "distractors": ["idhnue", "qesh"] },
+      "to": { "text": "Babai u ___ shumë.", "answer": "nxeh", "distractors": ["idhnue", "qesh"] },
+      "explanation": "Sauer werden: me u idhnue im Kosovo, zemërohem im Standard, nxehem im Süden. Alle drei stehen nach dem reflexiven „u“."
+    },
+    {
+      "id": "anekdoten-c09",
+      "de": "Stell dir vor, der Bus fuhr ohne mich ab!",
+      "gj": { "text": "Imagjino, autobusi iku pa ___!", "answer": "mue", "distractors": ["mua", "unë"] },
+      "st": { "text": "Imagjino, autobusi iku pa ___!", "answer": "mua", "distractors": ["mue", "unë"] },
+      "to": { "text": "Imagjino, autobusi iku pa ___!", "answer": "mua", "distractors": ["mue", "unë"] },
+      "explanation": "Nach „pa“ (ohne) steht der Akkusativ: mue in Gjakova, mua im Standard. „Unë“ ist der Nominativ (ich)."
+    },
+    {
+      "id": "anekdoten-c10",
+      "de": "Du wirst es nicht glauben!",
+      "gj": { "text": "S'ki ___ besue!", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Nuk ___ ta besosh!", "answer": "do", "distractors": ["ki", "me"] },
+      "to": { "text": "S'___ ta besosh!", "answer": "do", "distractors": ["ki", "me"] },
+      "explanation": "Zukunft: „ki me“ + Infinitiv in Gjakova, „do“ + Konjunktiv im Standard und im Süden. „Ta“ ist hier të + e (es)."
+    }
+  ],
+  "dialog": {
+    "title": "Der falsche Koffer",
+    "setting": "Im Café in Gjakova. Dein Freund Valon ist gerade aus Deutschland zurück und will dir unbedingt etwas vom Flughafen erzählen.",
+    "lines": [
+      {
+        "speaker": "Valoni",
+        "de": "Du glaubst nicht, was mir am Flughafen passiert ist!",
+        "gj": "S'ki me besue çka m'ka ndodh n'aeroport!",
+        "st": "Nuk do ta besosh çfarë më ndodhi në aeroport!",
+        "to": "S'do ta besosh ç'më ndodhi në aeroport!"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Los, erzähl schon! Was ist passiert?",
+        "gj": "Hajt, kallxo! Çka ka ndodh?",
+        "st": "Hajde, trego! Çfarë ndodhi?",
+        "to": "Hajde, trego! Ç'ndodhi?"
+      },
+      {
+        "speaker": "Valoni",
+        "de": "Als wir in Deutschland ankamen, nahm ich einen schwarzen Koffer vom Band. Ich dachte, er wäre meiner.",
+        "gj": "Kur arritëm n'Gjermani, e mora ni valixhe t'zezë prej shiritit. Mendova që osht e jemja.",
+        "st": "Kur arritëm në Gjermani, mora një valixhe të zezë nga shiriti. Mendova se ishte e imja.",
+        "to": "Kur arritëm në Gjermani, mora një valixhe të zezë nga shiriti. Mendova se ishte e imja."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Sag bloß! Es war nicht deiner?",
+        "gj": "Mos m'thuj! S'ishte e jotja?",
+        "st": "Mos më thuaj! Nuk ishte e jotja?",
+        "to": "Mos më thuaj! S'ishte e jotja?"
+      },
+      {
+        "speaker": "Valoni",
+        "de": "Nein! Zu Hause machte ich ihn auf, und drin waren nur Frauenkleider und ein Kilo türkischer Kaffee.",
+        "gj": "Jo! N'shpi e çela, e brenda kishte veç rroba t'grave e ni kilogram kafe turke.",
+        "st": "Jo! Në shtëpi e hapa, dhe brenda kishte vetëm rroba grash dhe një kilogram kafe turke.",
+        "to": "Jo! Në shtëpi e hapa, e brenda kishte vetëm rroba grash dhe një kile kafe turke."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Oh Gott! Wie peinlich! Und dann?",
+        "gj": "O Zot! Sa turp! E mandej?",
+        "st": "O Zot! Sa turp! Dhe pastaj?",
+        "to": "O Zot! Ç'turp! E pastaj?"
+      },
+      {
+        "speaker": "Valoni",
+        "de": "Ich fuhr zurück zum Flughafen. Dort stand eine ältere Dame und suchte ihren Koffer.",
+        "gj": "U ktheva n'aeroport. Aty ishte ni zonjë e moshuar, tue e kërkue valixhen e vet.",
+        "st": "U ktheva në aeroport. Atje ishte një zonjë e moshuar, duke kërkuar valixhen e saj.",
+        "to": "U ktheva në aeroport. Atje ishte një zonjë e moshuar, duke kërkuar valixhen e saj."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ach komm! Und was hat sie gesagt?",
+        "gj": "Hajt mo! E çka tha ajo?",
+        "st": "Hajde mo! Dhe çfarë tha ajo?",
+        "to": "Ik, mor! E ç'tha ajo?"
+      },
+      {
+        "speaker": "Valoni",
+        "de": "Als sie mich sah, lachte sie und sagte: „Du bist also der, der meinen Kaffee mitgenommen hat!“",
+        "gj": "Kur m'pa, qeshi e tha: „Ti qenke ai që ma mori kafen!“",
+        "st": "Kur më pa, qeshi dhe tha: „Ti qenke ai që ma mori kafenë!“",
+        "to": "Kur më pa, qeshi dhe tha: „Ti qenke ai që ma mori kafenë!“"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Haha! Da hattest du ja Glück, dass sie nicht sauer wurde!",
+        "gj": "Haha! Paske pas fat që s'u idhnue!",
+        "st": "Haha! Paske pasur fat që nuk u zemërua!",
+        "to": "Haha! Paske pasur fat që s'u nxeh!"
+      },
+      {
+        "speaker": "Valoni",
+        "de": "Ja. Am Ende gab ich ihr den Koffer zurück, und sie schenkte mir einen Kaffee.",
+        "gj": "Po. N'fund ia ktheva valixhen, e ajo ma fali ni kafe.",
+        "st": "Po. Në fund ia ktheva valixhen, dhe ajo më fali një kafe.",
+        "to": "Po. Në fund ia ktheva valixhen, e ajo më fali një kafe."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Was für eine Geschichte! Nächstes Mal schau dir den Koffer genau an, Mann!",
+        "gj": "Çfarë historie! Herën tjetër kqyre mirë valixhen, bre!",
+        "st": "Çfarë historie! Herën tjetër shikoje mirë valixhen, more!",
+        "to": "Ç'histori! Herën tjetër shikoje mirë valixhen, ore!"
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Der Admirativ: paske ardhur, du bist ja gekommen!",
+    "intro": "Albanisch hat eine eigene Verbform für Überraschung, den Admirativ (mënyra habitore). Du benutzt ihn, wenn du etwas Unerwartetes entdeckst, und beim Erzählen, um Staunen, Bewunderung oder Ironie zu zeigen.",
+    "sections": [
+      {
+        "heading": "Admirativ von „sein“ und „haben“",
+        "text": "Die wichtigsten Formen kommen von **jam** und **kam**: **qenkam, qenke, qenka** (ich bin ja, du bist ja, er ist ja) und **paskam, paske, paska** (ich habe ja …). In Gjakova klingen sie fast genauso wie im Standard.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["du bist ja (hier)!", "qenke", "qenke", "qenke"],
+            ["er/sie ist ja …!", "qenka", "qenka", "qenka"],
+            ["ich bin ja …!", "qenkam", "qenkam", "qenkam"],
+            ["du hast ja …!", "paske", "paske", "paske"],
+            ["er/sie hat ja …!", "paska", "paska", "paska"],
+            ["sie haben ja …!", "paskan", "paskan", "paskan"]
+          ]
+        },
+        "examples": [
+          { "de": "Du bist ja schon groß geworden!", "gj": "Ti qenke rrit!", "st": "Ti qenke rritur!", "to": "Ti qenke rritur!" },
+          { "de": "Er hat ja ein neues Auto!", "gj": "Ky paska veturë t're!", "st": "Ky paska makinë të re!", "to": "Ky paska makinë të re!" }
+        ],
+        "tip": "„Ti qenke rrit!“ hörst du jeden Sommer, wenn die Diaspora-Kinder die Verwandten besuchen."
+      },
+      {
+        "heading": "Admirativ im Präsens und Perfekt",
+        "text": "Im **Präsens** hängst du -kam, -ke, -ka an das kurze Partizip: fol → **folke** (du sprichst ja), dit → **ditke** (du weißt ja). Im **Perfekt** nimmst du paskam, paske, paska + Partizip: **paske ardh** (Gjakova) oder **paske ardhur** (Standard).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["du sprichst ja (Albanisch)!", "folke", "folke", "folke"],
+            ["du weißt es ja!", "e ditke", "e ditke", "e ditke"],
+            ["du bist ja gekommen!", "paske ardh", "paske ardhur", "paske ardhur"],
+            ["er hat ja vergessen!", "paska harrue", "paska harruar", "paska harruar"],
+            ["es war ja …!", "paska kon", "paska qenë", "paska qenë"]
+          ]
+        },
+        "examples": [
+          { "de": "Du sprichst ja sehr gut Albanisch!", "gj": "Ti folke shum mir shqip!", "st": "Ti folke shumë mirë shqip!", "to": "Ti folke shumë mirë shqip!" },
+          { "de": "Er hat ja meinen Geburtstag vergessen!", "gj": "Ky e paska harrue ditëlindjen teme!", "st": "Ky e paska harruar ditëlindjen time!", "to": "Ky e paska harruar ditëlindjen time!" }
+        ],
+        "tip": "Beim Perfekt sieht der Unterschied zwischen Gjakova und Standard wie immer aus: kurzes Partizip (ardh, kon, harrue) gegen langes (ardhur, qenë, harruar)."
+      },
+      {
+        "heading": "Ausrufe, die jede Anekdote würzen",
+        "text": "Wer zuhört, reagiert. Mit **Sa …!** und **Çfarë …!** bildest du Ausrufe, dazu kommen kleine Wörter wie **bre**, **mo** und **mor**. Gjakova hat hier viele eigene Formen.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Erzähl schon!", "Kallxo!", "Trego!", "Trego, mor!"],
+            ["Ach komm!", "Hajt mo!", "Hajde mo!", "Ik, mor!"],
+            ["Wie peinlich!", "Sa turp!", "Sa turp!", "Ç'turp!"],
+            ["Unglaublich!", "S'besohet!", "E pabesueshme!", "S'besohet!"],
+            ["Mann!", "Bre!", "More!", "Ore!"]
+          ]
+        },
+        "examples": [
+          { "de": "Was für ein Tag, Mann!", "gj": "Çfarë dite, bre!", "st": "Çfarë dite, more!", "to": "Ç'ditë, ore!" }
+        ],
+        "tip": "„Bre“ und „mo“ nur unter Freunden und Gleichaltrigen. Bei Älteren reicht ein erstauntes „Vërtet?“."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Übertreiben gehört dazu",
+    "intro": "Im Kosovo ist eine gute Geschichte wichtiger als eine genaue. Wer erzählt, spielt mit Stimme, Händen und Pausen, und die Zuhörer machen mit.",
+    "sections": [
+      {
+        "heading": "Die Kunst der Übertreibung",
+        "text": "Beim Kaffee oder am Familientisch wird aus einer kleinen Panne schnell ein Abenteuer. Aus zehn Minuten Wartezeit werden „ni sahat“, aus drei Gästen „gjysma e Gjakovës“. Niemand nimmt das übel, alle wissen, dass es zum Erzählen gehört. Wird es zu viel, ruft jemand lachend: **E teprove, bre!**",
+        "tip": "Erzähl selbst mit Ausrufen und Pausen. Ein „Imagjino!“ an der richtigen Stelle macht aus jeder Geschichte eine Anekdote."
+      },
+      {
+        "heading": "Diaspora-Anekdoten: zwischen zwei Sprachen",
+        "text": "In Familien, die in Deutschland oder der Schweiz leben, mischen sich die Sprachen. Daraus entstehen die beliebtesten Geschichten: deutsche Wörter in albanischen Sätzen, Verwechslungen und falsche Freunde. Das albanische **katër** (vier) klingt wie der deutsche „Kater“, **mal** heißt Berg, und **kur** bedeutet „wann“.",
+        "examples": [
+          { "de": "Wann gehen wir in die Berge?", "gj": "Kur po shkojmë n'mal?", "st": "Kur do të shkojmë në mal?", "to": "Kur do vemi në mal?" }
+        ]
+      },
+      {
+        "heading": "Über sich selbst lachen",
+        "text": "Wer über die eigenen Fehler mitlacht, gewinnt Sympathien. Wenn du dich beim Albanisch verhaspelst, lachen die Leute nicht über dich, sondern freuen sich, dass du es versuchst. Ein ehrliches **M'ka ardh turp, po ja vlejti!** (Es war peinlich, aber es hat sich gelohnt) öffnet viele Türen.",
+        "tip": "Sammle deine eigenen Sprachpannen. Im nächsten Sommer sind sie die Anekdoten, die alle hören wollen."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Kater oder katër?",
+    "paragraphs": [
+      {
+        "de": "Leonora ist in Stuttgart aufgewachsen. Zu Hause spricht die Familie Albanisch, in der Schule spricht sie Deutsch. Jeden Sommer fährt die Familie nach Gjakova.",
+        "gj": "Leonora osht rrit n'Shtutgart. N'shpi familja flet shqip, n'shkollë ajo flet gjermanisht. Çdo verë familja shkon n'Gjakovë.",
+        "st": "Leonora është rritur në Shtutgart. Në shtëpi familja flet shqip, në shkollë ajo flet gjermanisht. Çdo verë familja shkon në Gjakovë.",
+        "to": "Leonora është rritur në Shtutgart. Në shtëpi familja flet shqip, në shkollë ajo flet gjermanisht. Çdo verë familja vete në Gjakovë."
+      },
+      {
+        "de": "Letzten Sommer schickte die Tante sie zur Bäckerei. Sie sollte vier Brote kaufen. Leonora war nervös und übte die Wörter auf dem ganzen Weg.",
+        "gj": "Verën e kaluar, halla e çoi n'furrë. Duhej me ble katër buka. Leonora ishte nervoze e i ushtroi fjalët gjatë gjithë rrugës.",
+        "st": "Verën e kaluar, halla e dërgoi në furrë. Duhej të blinte katër bukë. Leonora ishte nervoze dhe i ushtroi fjalët gjatë gjithë rrugës.",
+        "to": "Verën e shkuar, halla e dërgoi në furrë. Duhej të blinte katër bukë. Leonora ishte nervoze dhe i ushtroi fjalët gjatë gjithë rrugës."
+      },
+      {
+        "de": "In der Bäckerei sagte sie stolz: „Ich will Kater Brote!“ Sie sprach das Wort ganz deutsch aus. Der Bäcker hatte zehn Jahre in Deutschland gearbeitet und lachte laut: „Kater? Willst du eine Katze oder Brot?“",
+        "gj": "N'furrë tha me krenari: „Du kater buka!“ E shqiptoi fjalën krejt gjermanisht. Furrtari kishte punue dhjet vjet n'Gjermani e qeshi me za: „Kater? A don mace apo buk?“",
+        "st": "Në furrë tha me krenari: „Dua kater bukë!“ E shqiptoi fjalën krejt gjermanisht. Furrtari kishte punuar dhjetë vjet në Gjermani dhe qeshi me zë: „Kater? Do mace apo bukë?“",
+        "to": "Në furrë tha me krenari: „Dua kater bukë!“ E shqiptoi fjalën krejt gjermanisht. Furrtari kishte punuar dhjetë vjet në Gjermani dhe qeshi me zë: „Kater? Do mace apo bukë?“"
+      },
+      {
+        "de": "Seitdem erzählt die Tante die Geschichte bei jedem Familienessen. Und jedes Mal übertreibt sie ein bisschen mehr. Inzwischen wollte Leonora angeblich vierzig Brote und eine ganze Katzenfamilie kaufen.",
+        "gj": "Prej asaj dite, halla e tregon historinë n'çdo drekë familjare. E çdo herë e tepron pak ma shum. Tash, gjoja Leonora paska dashtë me ble dyzet buka e ni familje t'tanë macesh.",
+        "st": "Që atë ditë, halla e tregon historinë në çdo drekë familjare. Dhe çdo herë e tepron pak më shumë. Tani, gjoja Leonora paska dashur të blinte dyzet bukë dhe një familje të tërë macesh.",
+        "to": "Që atë ditë, halla e tregon historinë në çdo drekë familjare. E çdo herë e tepron pak më shumë. Tani, gjoja Leonora paska dashur të blinte dyzet bukë dhe një familje të tërë macesh."
+      },
+      {
+        "de": "Leonora stört das nicht. Sie lacht mit und sagt: „Wer Sprachen lernt, macht Fehler. Hauptsache, wir lachen zusammen.“",
+        "gj": "Leonorën s'e mërzit kjo. Qesh edhe ajo e thotë: „Kush mëson gjuhë, bon gabime. Kryesorja osht që qeshim bashkë.“",
+        "st": "Leonorën nuk e mërzit kjo. Qesh edhe ajo dhe thotë: „Kush mëson gjuhë, bën gabime. Kryesorja është që qeshim bashkë.“",
+        "to": "Leonorën s'e mërzit kjo. Qesh edhe ajo dhe thotë: „Kush mëson gjuhë, bën gabime. Kryesorja është që qeshim bashkë.“"
+      }
+    ],
+    "questions": [
+      { "de": "Wo ist Leonora aufgewachsen?", "options": ["In Gjakova", "In Stuttgart", "In Prishtina"], "answer": 1 },
+      { "de": "Was sollte sie in der Bäckerei kaufen?", "options": ["Vier Brote", "Eine Katze", "Türkischen Kaffee"], "answer": 0 },
+      { "de": "Warum verstand der Bäcker ihren Fehler sofort?", "options": ["Er hatte in Deutschland gearbeitet", "Er war ihr Onkel", "Er hatte eine Katze"], "answer": 0 },
+      { "de": "Was macht die Tante mit der Geschichte?", "options": ["Sie erzählt sie nie", "Sie übertreibt jedes Mal ein bisschen mehr", "Sie schreibt sie in ein Buch"], "answer": 1 }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Was war deine peinlichste Situation auf einer Reise?",
+      "gj": "Cila ka kon situata jote ma e turpshme n'ni udhëtim?",
+      "st": "Cila ishte situata jote më e turpshme në një udhëtim?",
+      "to": "Cila qe situata jote më e turpshme në një udhëtim?"
+    },
+    {
+      "de": "Übertreiben gute Erzähler immer ein bisschen? Ist das in Ordnung?",
+      "gj": "A e teprojnë gjithmonë pak tregimtarët e mirë? A osht n'rregull kjo?",
+      "st": "A e teprojnë gjithmonë pak tregimtarët e mirë? A është në rregull kjo?",
+      "to": "E teprojnë gjithmonë pak tregimtarët e mirë? Është në rregull kjo?"
+    },
+    {
+      "de": "Welche Wörter verwechselst du zwischen Deutsch und Albanisch?",
+      "gj": "Cilat fjalë i ngatërron mes gjermanishtes e shqipes?",
+      "st": "Cilat fjalë i ngatërron midis gjermanishtes dhe shqipes?",
+      "to": "Cilat fjalë i ngatërron midis gjermanishtes dhe shqipes?"
+    },
+    {
+      "de": "Worüber lacht man in deiner Familie am meisten?",
+      "gj": "Për çka qeshni ma s'shumti n'familjen tande?",
+      "st": "Për çfarë qeshni më shumë në familjen tënde?",
+      "to": "Për ç'qeshni më shumë në familjen tënde?"
+    },
+    {
+      "de": "Kannst du über deine eigenen Fehler lachen? Warum hilft das?",
+      "gj": "A mundesh me qeshë me gabimet e tua? Pse ndihmon kjo?",
+      "st": "A mund të qeshësh me gabimet e tua? Pse ndihmon kjo?",
+      "to": "Mund të qeshësh me gabimet e tua? Pse ndihmon kjo?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "anekdoten-p01",
+      "gj": "Kush qesh i fundit, qesh ma mir.",
+      "st": "Kush qesh i fundit, qesh më mirë.",
+      "to": "Kush qesh i fundit, qesh më mirë.",
+      "literal": "Wer als Letzter lacht, lacht besser.",
+      "meaning": "Abwarten, wie eine Geschichte ausgeht, bevor man sich über andere lustig macht.",
+      "german": "Wer zuletzt lacht, lacht am besten."
+    },
+    {
+      "id": "anekdoten-p02",
+      "gj": "Fjala e ambël e nxjerr gjarprin prej vrime.",
+      "st": "Fjala e ëmbël e nxjerr gjarprin nga vrima.",
+      "to": "Fjala e ëmbël e nxjerr gjarprin nga vrima.",
+      "literal": "Das süße Wort lockt die Schlange aus dem Loch.",
+      "meaning": "Mit Freundlichkeit erreichst du mehr als mit Ärger, auch nach einer peinlichen Panne.",
+      "german": "Mit Speck fängt man Mäuse.",
+      "note": "„Ambël“ ist die gegische Form von „ëmbël“ (süß)."
+    }
+  ]
+}

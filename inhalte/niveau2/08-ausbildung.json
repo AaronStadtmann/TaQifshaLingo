@@ -1,0 +1,1013 @@
+{
+  "id": "ausbildung",
+  "level": 2,
+  "order": 8,
+  "title": "Ausbildung",
+  "titleSq": "Shkollimi",
+  "description": "Du lernst, über Schule, Studium und Prüfungen zu sprechen, und übst Verben mit „u“ (u regjistrova, mësohet) und Nomen auf -im wie mësim und provim.",
+  "icon": "graduation-cap",
+  "words": [
+    {
+      "id": "ausbildung-001",
+      "de": "die Schule",
+      "gj": "shkollë",
+      "st": "shkollë",
+      "to": "shkollë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Schule beginnt im September.",
+        "gj": "Shkolla fillon n'shtator.",
+        "st": "Shkolla fillon në shtator.",
+        "to": "Shkolla fillon në shtator."
+      },
+      "coach": "„N'shkollë“ heißt in die oder in der Schule. Kinder sagen im Kosovo morgens einfach „Po shkoj n'shkollë!“.",
+      "register": "neutral",
+      "alt": { "gj": ["shkoll"] }
+    },
+    {
+      "id": "ausbildung-002",
+      "de": "die Grundschule",
+      "gj": "shkollë fillore",
+      "st": "shkollë fillore",
+      "to": "shkollë fillore",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Mein kleiner Bruder geht in die Grundschule.",
+        "gj": "Vllau i vogël shkon n'fillore.",
+        "st": "Vëllai i vogël shkon në shkollën fillore.",
+        "to": "Vëllai i vogël vete në fillore."
+      },
+      "coach": "Im Alltag reicht „fillore“, wörtlich die Anfangs-Schule. Kommt von „me fillue“ (anfangen).",
+      "register": "neutral",
+      "alt": { "gj": ["fillore"], "st": ["fillore"], "to": ["fillore"] }
+    },
+    {
+      "id": "ausbildung-003",
+      "de": "das Gymnasium",
+      "gj": "gjimnaz",
+      "st": "gjimnaz",
+      "to": "gjimnaz",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Nach dem Gymnasium will sie studieren.",
+        "gj": "Pas gjimnazit don me studiue.",
+        "st": "Pas gjimnazit do të studiojë.",
+        "to": "Pas gjimnazit do të studiojë."
+      },
+      "coach": "Das Gymnasium ist die allgemeine Oberschule vor der Uni. Die Lehrer dort sprechen Schüler mit „profesor“ an.",
+      "pron": "gj wie ein weiches dj, im Kosovo fast wie dsch.",
+      "register": "neutral"
+    },
+    {
+      "id": "ausbildung-004",
+      "de": "die Universität",
+      "gj": "universitet",
+      "st": "universitet",
+      "to": "universitet",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Er studiert an der Universität Prishtina.",
+        "gj": "Studion n'Universitetin e Prishtinës.",
+        "st": "Studion në Universitetin e Prishtinës.",
+        "to": "Studion në Universitetin e Prishtinës."
+      },
+      "coach": "„Universitet“ ist männlich. Im Gespräch sagen viele im Kosovo statt Uni einfach „fakultet“.",
+      "register": "neutral"
+    },
+    {
+      "id": "ausbildung-005",
+      "de": "die Fakultät, das Studium",
+      "gj": "fakultet",
+      "st": "fakultet",
+      "to": "fakultet",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ich bin im zweiten Jahr an der Fakultät.",
+        "gj": "Jam n'vitin e dytë n'fakultet.",
+        "st": "Jam në vitin e dytë në fakultet.",
+        "to": "Jam në vitin e dytë në fakultet."
+      },
+      "coach": "„A e ke kry fakultetin?“ heißt im Kosovo: Hast du dein Studium abgeschlossen? „Fakultet“ steht dort oft für das ganze Studium.",
+      "register": "neutral"
+    },
+    {
+      "id": "ausbildung-006",
+      "de": "der Student",
+      "gj": "student",
+      "st": "student",
+      "to": "student",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Viele Studenten wohnen im Studentenheim.",
+        "gj": "Shum studentë jetojnë n'konvikt.",
+        "st": "Shumë studentë jetojnë në konvikt.",
+        "to": "Shumë studentë jetojnë në konvikt."
+      },
+      "coach": "Die Studentin heißt „studente“. Das Studentenheim heißt „konvikt“ oder „konvikti i studentëve“.",
+      "register": "neutral"
+    },
+    {
+      "id": "ausbildung-007",
+      "de": "der Professor, Gymnasiallehrer",
+      "gj": "profesor",
+      "st": "profesor",
+      "to": "profesor",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Professor erklärt sehr klar.",
+        "gj": "Profesori shpjegon shum qartë.",
+        "st": "Profesori shpjegon shumë qartë.",
+        "to": "Profesori shpjegon shumë qartë."
+      },
+      "coach": "Im Kosovo und in Albanien heißen auch die Lehrer am Gymnasium „profesor“ und „profesoreshë“. Als Anrede: „Profesor, a muj me pyet diçka?“",
+      "register": "neutral"
+    },
+    {
+      "id": "ausbildung-008",
+      "de": "das Schulfach",
+      "gj": "lëndë",
+      "st": "lëndë",
+      "to": "lëndë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Das Fach, das mir am besten gefällt, ist Geschichte.",
+        "gj": "Lënda që ma s'shumti m'pëlqen osht historia.",
+        "st": "Lënda që më pëlqen më shumë është historia.",
+        "to": "Lënda që më pëlqen më shumë është historia."
+      },
+      "coach": "„Lëndë“ heißt auch Material oder Stoff. In der Schule fragt man: „Cila lëndë t'pëlqen?“",
+      "register": "neutral",
+      "alt": { "gj": ["lënd"] }
+    },
+    {
+      "id": "ausbildung-009",
+      "de": "die Prüfung",
+      "gj": "provim",
+      "st": "provim",
+      "to": "provim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Morgen habe ich eine schwere Prüfung.",
+        "gj": "Nesër kam ni provim t'vështirë.",
+        "st": "Nesër kam një provim të vështirë.",
+        "to": "Nesër kam një provim të vështirë."
+      },
+      "coach": "„Provim“ kommt von „provoj“ (versuchen, prüfen). Vor Prüfungen wünscht man dir „Suksese!“.",
+      "register": "neutral"
+    },
+    {
+      "id": "ausbildung-010",
+      "de": "bestehen (eine Prüfung)",
+      "gj": "me kalue",
+      "st": "të kalosh",
+      "to": "të kalosh",
+      "pos": "verb",
+      "example": {
+        "de": "Endlich habe ich die Prüfung bestanden!",
+        "gj": "Ma n'fund e kalova provimin!",
+        "st": "Më në fund e kalova provimin!",
+        "to": "Më në fund e kalova provimin!"
+      },
+      "coach": "Wörtlich: die Prüfung passieren. Danach rufen alle „Urime!“ und oft gibt es Kuchen oder Baklava.",
+      "register": "neutral",
+      "alt": { "gj": ["me kalu"] }
+    },
+    {
+      "id": "ausbildung-011",
+      "de": "durchfallen",
+      "gj": "me mbetë",
+      "st": "të mbetesh",
+      "to": "të ngelesh",
+      "pos": "verb",
+      "example": {
+        "de": "Er ist in der Matheprüfung durchgefallen.",
+        "gj": "Ai mbeti n'provimin e matematikës.",
+        "st": "Ai mbeti në provimin e matematikës.",
+        "to": "Ai ngeli në provimin e matematikës."
+      },
+      "coach": "Wörtlich: hängen bleiben. In Albanien sagt man umgangssprachlich „ngela“ (ich bin durchgefallen). Trost: „S'ka gajle, herën tjetër!“",
+      "register": "neutral",
+      "alt": { "gj": ["me mbet", "me ra"], "to": ["të mbetesh"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "ausbildung-012",
+      "de": "die Note",
+      "gj": "notë",
+      "st": "notë",
+      "to": "notë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich habe eine gute Note bekommen.",
+        "gj": "Kam marrë notë t'mirë.",
+        "st": "Kam marrë notë të mirë.",
+        "to": "Kam marrë notë të mirë."
+      },
+      "coach": "Achtung, anders als in Deutschland: Im Kosovo und in Albanien ist eine hohe Zahl die gute Note.",
+      "register": "neutral",
+      "alt": { "gj": ["not"] }
+    },
+    {
+      "id": "ausbildung-013",
+      "de": "das Diplom, das Zeugnis",
+      "gj": "diplomë",
+      "st": "diplomë",
+      "to": "diplomë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Familie feiert sein Diplom.",
+        "gj": "Familja e feston diplomën e tij.",
+        "st": "Familja e feston diplomën e tij.",
+        "to": "Familja e feston diplomën e tij."
+      },
+      "coach": "Das gerahmte Diplom hängt in vielen Familien gut sichtbar im Wohnzimmer. Gratulation: „Urime diploma!“",
+      "register": "neutral",
+      "alt": { "gj": ["diplom"] }
+    },
+    {
+      "id": "ausbildung-014",
+      "de": "studieren",
+      "gj": "me studiue",
+      "st": "të studiosh",
+      "to": "të studiosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich möchte in Wien Medizin studieren.",
+        "gj": "Du me studiue mjekësi n'Vjenë.",
+        "st": "Dua të studioj mjekësi në Vjenë.",
+        "to": "Dua të studioj mjekësi në Vjenë."
+      },
+      "coach": "Gegisches Partizip: „kam studiue“, Standard „kam studiuar“. Das Studium heißt „studime“ (Mehrzahl).",
+      "register": "neutral",
+      "alt": { "gj": ["me studiu", "me studju"] }
+    },
+    {
+      "id": "ausbildung-015",
+      "de": "die Hausaufgaben",
+      "gj": "detyrat e shtëpisë",
+      "st": "detyrat e shtëpisë",
+      "to": "detyrat e shtëpisë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Hast du deine Hausaufgaben gemacht?",
+        "gj": "A i ke ba detyrat e shtëpisë?",
+        "st": "A i ke bërë detyrat e shtëpisë?",
+        "to": "I ke bërë detyrat e shtëpisë?"
+      },
+      "coach": "Die Frage, die jedes Kind abends hört. „Detyrë“ allein heißt Aufgabe oder Pflicht. Im Gespräch sagen viele einfach „detyrat“.",
+      "register": "neutral",
+      "alt": { "gj": ["detyrat", "detyrat e shpisë"], "st": ["detyrat"], "to": ["detyrat"] }
+    },
+    {
+      "id": "ausbildung-016",
+      "de": "die Klasse",
+      "gj": "klasë",
+      "st": "klasë",
+      "to": "klasë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "In welche Klasse gehst du?",
+        "gj": "N'cilën klasë je?",
+        "st": "Në cilën klasë je?",
+        "to": "Në ç'klasë je?"
+      },
+      "coach": "„Klasë“ ist Schulstufe und Klassenzimmer. Der Klassenkamerad heißt „shok klase“, die Klassenkameradin „shoqe klase“.",
+      "register": "neutral",
+      "alt": { "gj": ["klas"] }
+    },
+    {
+      "id": "ausbildung-017",
+      "de": "das Stipendium",
+      "gj": "bursë",
+      "st": "bursë",
+      "to": "bursë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Sie hat ein Stipendium für Deutschland bekommen.",
+        "gj": "Ajo ka marrë bursë për Gjermani.",
+        "st": "Ajo ka marrë bursë për në Gjermani.",
+        "to": "Ajo ka marrë bursë për në Gjermani."
+      },
+      "coach": "Nicht verwechseln mit der Börse. Ein Stipendium im Ausland ist für viele Familien im Kosovo ein großer Stolz.",
+      "register": "neutral",
+      "alt": { "gj": ["burs"] }
+    },
+    {
+      "id": "ausbildung-018",
+      "de": "den Abschluss machen",
+      "gj": "me u diplomue",
+      "st": "të diplomohesh",
+      "to": "të diplomohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe letztes Jahr in Prishtina meinen Abschluss gemacht.",
+        "gj": "U diplomova vjet n'Prishtinë.",
+        "st": "U diplomova vjet në Prishtinë.",
+        "to": "U diplomova vjet në Prishtinë."
+      },
+      "coach": "Ein Verb mit „u“: diplomohem, u diplomova. „Vjet“ heißt letztes Jahr, „sivjet“ dieses Jahr.",
+      "register": "neutral",
+      "alt": { "gj": ["me u diplomu"] }
+    },
+    {
+      "id": "ausbildung-019",
+      "de": "die Berufsschule",
+      "gj": "shkollë profesionale",
+      "st": "shkollë profesionale",
+      "to": "shkollë profesionale",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Nach der Berufsschule wurde er Elektriker.",
+        "gj": "Pas shkollës profesionale u bo elektricist.",
+        "st": "Pas shkollës profesionale u bë elektricist.",
+        "to": "Pas shkollës profesionale u bë elektricist."
+      },
+      "coach": "Hier lernt man ein Handwerk oder einen technischen Beruf. „U bo“ ist gegisch für „u bë“ (er wurde).",
+      "register": "neutral"
+    },
+    {
+      "id": "ausbildung-020",
+      "de": "das Wissen",
+      "gj": "dije",
+      "st": "dije",
+      "to": "dije",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Wissen ist der größte Reichtum.",
+        "gj": "Dija osht pasunia ma e madhe.",
+        "st": "Dija është pasuria më e madhe.",
+        "to": "Dija është pasuria më e madhe."
+      },
+      "coach": "Kommt von „di“ (ich weiß). Ähnlich: „dituri“ (Wissen, Gelehrsamkeit). „Pasunia“ ist gegisch für „pasuria“ (Reichtum).",
+      "register": "neutral"
+    },
+    {
+      "id": "ausbildung-021",
+      "de": "lernen",
+      "gj": "me mësue",
+      "st": "të mësosh",
+      "to": "të mësosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich lerne jeden Abend zwei Stunden.",
+        "gj": "Mësoj çdo mramje dy orë.",
+        "st": "Mësoj çdo mbrëmje dy orë.",
+        "to": "Mësoj çdo mbrëmje dy orë."
+      },
+      "coach": "„Mësoj“ heißt lernen und auch lehren: „Ma mësoi nana“ (Mama hat es mir beigebracht). Im Kosovo hört man auch „me msue“.",
+      "register": "neutral",
+      "alt": { "gj": ["me mësu", "me msue"] }
+    },
+    {
+      "id": "ausbildung-022",
+      "de": "unterrichten",
+      "gj": "me dhanë mësim",
+      "st": "të japësh mësim",
+      "to": "të japësh mësim",
+      "pos": "verb",
+      "example": {
+        "de": "Meine Tante unterrichtet Deutsch am Gymnasium.",
+        "gj": "Halla jep mësim gjermanisht n'gjimnaz.",
+        "st": "Halla jep mësim gjermanisht në gjimnaz.",
+        "to": "Halla jep mësim gjermanisht në gjimnaz."
+      },
+      "coach": "Wörtlich: Unterricht geben. „Me dhanë“ ist der gegische Infinitiv von „jap“ (geben), im Standard „të japësh“.",
+      "register": "neutral",
+      "alt": { "gj": ["me dhënë mësim"] }
+    },
+    {
+      "id": "ausbildung-023",
+      "de": "der Schüler",
+      "gj": "nxanës",
+      "st": "nxënës",
+      "to": "nxënës",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Heute haben die Schüler keinen Unterricht.",
+        "gj": "Sot nxanësit s'kanë mësim.",
+        "st": "Sot nxënësit nuk kanë mësim.",
+        "to": "Sot nxënësit s'kanë mësim."
+      },
+      "coach": "Gegisch wird das ë hier zu a: „nxanës“. Die Schülerin heißt „nxanëse“ bzw. „nxënëse“.",
+      "pron": "nx wie „ndsch“, ganz kurz: NDSCHA-nës.",
+      "register": "neutral",
+      "alt": { "gj": ["nxënës"] }
+    },
+    {
+      "id": "ausbildung-024",
+      "de": "der Unterricht",
+      "gj": "mësim",
+      "st": "mësim",
+      "to": "mësim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Unterricht beginnt um acht.",
+        "gj": "Mësimi fillon n'tetë.",
+        "st": "Mësimi fillon në orën tetë.",
+        "to": "Mësimi fillon në orën tetë."
+      },
+      "coach": "Ein Nomen auf -im, gebildet aus „mësoj“ (lernen). „Ora e mësimit“ ist die Schulstunde.",
+      "register": "neutral"
+    },
+    {
+      "id": "ausbildung-025",
+      "de": "sich einschreiben",
+      "gj": "me u regjistrue",
+      "st": "të regjistrohesh",
+      "to": "të regjistrohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe mich an der Uni eingeschrieben.",
+        "gj": "U regjistrova n'fakultet.",
+        "st": "U regjistrova në universitet.",
+        "to": "U regjistrova në universitet."
+      },
+      "coach": "Im Sommer stehen vor den Fakultäten lange Schlangen zur „regjistrim“ (Einschreibung). Die Vergangenheit hat ein „u“: u regjistrova.",
+      "register": "neutral",
+      "alt": { "gj": ["me u regjistru"] }
+    },
+    {
+      "id": "ausbildung-026",
+      "de": "die Bildung",
+      "gj": "arsim",
+      "st": "arsim",
+      "to": "arsim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Bildung ist für unsere Familie sehr wichtig.",
+        "gj": "Arsimi osht shum i randësishëm për familjen tonë.",
+        "st": "Arsimi është shumë i rëndësishëm për familjen tonë.",
+        "to": "Arsimi është shumë i rëndësishëm për familjen tonë."
+      },
+      "coach": "„Arsim“ ist das Bildungswesen, etwa im „Ministria e Arsimit“. „Shkollim“ ist die eigene Schulbildung: „Çfarë shkollimi ke?“",
+      "register": "neutral",
+      "alt": { "gj": ["shkollim"], "st": ["shkollim"], "to": ["shkollim"] }
+    },
+    {
+      "id": "ausbildung-027",
+      "de": "das Alphabet",
+      "gj": "alfabet",
+      "st": "alfabet",
+      "to": "alfabet",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Das albanische Alphabet hat 36 Buchstaben.",
+        "gj": "Alfabeti shqip ka 36 shkronja.",
+        "st": "Alfabeti shqip ka 36 shkronja.",
+        "to": "Alfabeti shqip ka 36 shkronja."
+      },
+      "coach": "36 Buchstaben, darunter ë, ç und neun Doppelbuchstaben wie dh, gj, sh und xh. Der einzelne Buchstabe heißt „shkronjë“.",
+      "register": "neutral"
+    },
+    {
+      "id": "ausbildung-028",
+      "de": "die Bibliothek",
+      "gj": "bibliotekë",
+      "st": "bibliotekë",
+      "to": "bibliotekë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich lerne lieber in der Bibliothek.",
+        "gj": "Ma mir mësoj n'bibliotekë.",
+        "st": "Më mirë mësoj në bibliotekë.",
+        "to": "Më mirë mësoj në bibliotekë."
+      },
+      "coach": "In der Prüfungszeit ist die Bibliothek morgens schnell voll. „Ma mir“ ist gegisch für „më mirë“ (lieber, besser).",
+      "register": "neutral",
+      "alt": { "gj": ["bibliotek"] }
+    },
+    {
+      "id": "ausbildung-029",
+      "de": "das Praktikum",
+      "gj": "praktikë",
+      "st": "praktikë",
+      "to": "praktikë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Im Sommer mache ich ein Praktikum in einer Bank.",
+        "gj": "N'verë boj praktikë n'ni bankë.",
+        "st": "Në verë bëj praktikë në një bankë.",
+        "to": "Në verë bëj praktikë në një bankë."
+      },
+      "coach": "„Boj“ ist gegisch für „bëj“ (ich mache). Viele Studierende machen im Sommer ein Praktikum, oft unbezahlt.",
+      "register": "neutral",
+      "alt": { "gj": ["praktik"] }
+    },
+    {
+      "id": "ausbildung-030",
+      "de": "Viel Erfolg bei der Prüfung!",
+      "gj": "Suksese n'provim!",
+      "st": "Suksese në provim!",
+      "to": "Suksese në provim!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Morgen ist deine Prüfung? Viel Erfolg!",
+        "gj": "Nesër e ke provimin? Suksese!",
+        "st": "Nesër e ke provimin? Suksese!",
+        "to": "Nesër e ke provimin? Paç fat!"
+      },
+      "coach": "„Suksese!“ sagen alle, im Kosovo wie in Albanien. In Albanien hörst du auch „Paç fat!“ (Mögest du Glück haben).",
+      "register": "neutral",
+      "alt": { "gj": ["Suksese në provim!", "Suksese!"], "to": ["Paç fat!"] }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ausbildung-s01",
+      "de": "Letztes Jahr habe ich mich an der Universität eingeschrieben.",
+      "gj": "Vjet u regjistrova n'universitet.",
+      "st": "Vitin e kaluar u regjistrova në universitet.",
+      "to": "Vjet u regjistrova në universitet.",
+      "note": "„Vjet“ heißt letztes Jahr. „U regjistrova“ ist die Vergangenheit eines Verbs mit „u“."
+    },
+    {
+      "id": "ausbildung-s02",
+      "de": "Wann machst du deinen Abschluss an der Fakultät?",
+      "gj": "Kur ke me u diplomue n'fakultet?",
+      "st": "Kur do të diplomohesh në fakultet?",
+      "to": "Kur do diplomohesh në fakultet?",
+      "note": "Gegische Zukunft mit „ke me“ + „u diplomue“, im Standard „do të diplomohesh“."
+    },
+    {
+      "id": "ausbildung-s03",
+      "de": "Hier werden Albanisch und Deutsch unterrichtet.",
+      "gj": "Qitu mësohet shqip dhe gjermanisht.",
+      "st": "Këtu mësohet shqip dhe gjermanisht.",
+      "to": "Këtu mësohet shqip dhe gjermanisht.",
+      "note": "„Mësohet“ (wird gelernt) ist eine Passivform auf -het, wie das deutsche „man lernt“."
+    },
+    {
+      "id": "ausbildung-s04",
+      "de": "Ich muss für die Prüfung lernen.",
+      "gj": "Duhet me mësue për provim.",
+      "st": "Duhet të mësoj për provimin.",
+      "to": "Duhet të mësoj për provimin.",
+      "note": "Nach „duhet“ gegisch der Infinitiv, im Standard der Konjunktiv."
+    },
+    {
+      "id": "ausbildung-s05",
+      "de": "Sie hat alle Prüfungen bestanden.",
+      "gj": "Ajo i ka kalue krejt provimet.",
+      "st": "Ajo i ka kaluar të gjitha provimet.",
+      "to": "Ajo i ka kaluar të gjitha provimet.",
+      "note": "„I“ kündigt das bekannte Objekt im Plural an: i ka kaluar provimet."
+    },
+    {
+      "id": "ausbildung-s06",
+      "de": "Mein Bruder ist in Mathe durchgefallen.",
+      "gj": "Vllau ka mbetë n'matematikë.",
+      "st": "Vëllai ka mbetur në matematikë.",
+      "to": "Vëllai ka ngelur në matematikë.",
+      "note": "Gegisches Partizip „mbetë“, Standard „mbetur“. Im Süden umgangssprachlich „ngelur“."
+    },
+    {
+      "id": "ausbildung-s07",
+      "de": "Ohne Stipendium kann ich nicht im Ausland studieren.",
+      "gj": "Pa bursë s'muj me studiue jashtë.",
+      "st": "Pa bursë nuk mund të studioj jashtë.",
+      "to": "Pa bursë s'mund të studioj jashtë.",
+      "note": "„Jashtë“ heißt draußen und auch im Ausland."
+    },
+    {
+      "id": "ausbildung-s08",
+      "de": "Die Familie ist sehr stolz auf ihr Diplom.",
+      "gj": "Familja osht shum krenare për diplomën e saj.",
+      "st": "Familja është shumë krenare për diplomën e saj.",
+      "to": "Familja është shumë krenare për diplomën e saj.",
+      "note": "„Familja“ ist weiblich, deshalb „krenare“ mit -e."
+    },
+    {
+      "id": "ausbildung-s09",
+      "de": "Wir lernen jeden Tag in der Bibliothek.",
+      "gj": "Mësojmë çdo ditë n'bibliotekë.",
+      "st": "Mësojmë çdo ditë në bibliotekë.",
+      "to": "Mësojmë çdo ditë në bibliotekë.",
+      "note": "„Çdo“ (jeder) verändert sich nie."
+    },
+    {
+      "id": "ausbildung-s10",
+      "de": "Das Gymnasium hat zwei Schichten, vormittags und nachmittags.",
+      "gj": "Gjimnazi ka dy ndërrime, paradite dhe pasdite.",
+      "st": "Gjimnazi ka dy turne, paradite dhe pasdite.",
+      "to": "Gjimnazi ka dy turne, paradite dhe pasdite.",
+      "note": "Im Kosovo heißen die Schichten „ndërrime“, in Albanien „turne“."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "ausbildung-c01",
+      "de": "Gestern habe ich mich eingeschrieben.",
+      "gj": { "text": "Dje ___ regjistrova.", "answer": "u", "distractors": ["jam", "më"] },
+      "st": { "text": "Dje ___ regjistrova.", "answer": "u", "distractors": ["jam", "më"] },
+      "to": { "text": "Dje ___ regjistrova.", "answer": "u", "distractors": ["jam", "më"] },
+      "explanation": "Verben auf -hem (regjistrohem) bilden die einfache Vergangenheit mit „u“ davor: u regjistrova, u diplomova."
+    },
+    {
+      "id": "ausbildung-c02",
+      "de": "Er hat seinen Abschluss gemacht.",
+      "gj": { "text": "Ai osht ___.", "answer": "diplomue", "distractors": ["diplomuar", "diplomoj"] },
+      "st": { "text": "Ai është ___.", "answer": "diplomuar", "distractors": ["diplomue", "diplomoj"] },
+      "to": { "text": "Ai është ___.", "answer": "diplomuar", "distractors": ["diplomue", "diplomoj"] },
+      "explanation": "Das Perfekt der Verben mit „u“ bildet man mit „jam“ + Partizip: gegisch „osht diplomue“, im Standard „është diplomuar“."
+    },
+    {
+      "id": "ausbildung-c03",
+      "de": "Die Prüfung war sehr schwer.",
+      "gj": { "text": "___ ishte shum i vështirë.", "answer": "Provimi", "distractors": ["Mësimi", "Diploma"] },
+      "st": { "text": "___ ishte shumë i vështirë.", "answer": "Provimi", "distractors": ["Mësimi", "Diploma"] },
+      "to": { "text": "___ ishte shumë i vështirë.", "answer": "Provimi", "distractors": ["Mësimi", "Diploma"] },
+      "explanation": "Prüfung heißt „provim“, mit Artikel „provimi“. Es ist männlich, darum „i vështirë“."
+    },
+    {
+      "id": "ausbildung-c04",
+      "de": "Ich lerne Deutsch an der Fakultät.",
+      "gj": { "text": "___ gjermanisht n'fakultet.", "answer": "Mësoj", "distractors": ["Mëson", "Mësohet"] },
+      "st": { "text": "___ gjermanisht në fakultet.", "answer": "Mësoj", "distractors": ["Mëson", "Mësohet"] },
+      "to": { "text": "___ gjermanisht në fakultet.", "answer": "Mësoj", "distractors": ["Mëson", "Mësohet"] },
+      "explanation": "„Ich lerne“ heißt „mësoj“. „Mëson“ ist du oder er lernt, „mësohet“ heißt es wird gelernt."
+    },
+    {
+      "id": "ausbildung-c05",
+      "de": "Hier wird nur Albanisch gesprochen.",
+      "gj": { "text": "Qitu ___ veç shqip.", "answer": "flitet", "distractors": ["flet", "flas"] },
+      "st": { "text": "Këtu ___ vetëm shqip.", "answer": "flitet", "distractors": ["flet", "flas"] },
+      "to": { "text": "Këtu ___ vetëm shqip.", "answer": "flitet", "distractors": ["flet", "flas"] },
+      "explanation": "„Flitet“ ist die Passivform von „flas“ (sprechen): es wird gesprochen, man spricht."
+    },
+    {
+      "id": "ausbildung-c06",
+      "de": "Sie hat ein Stipendium bekommen.",
+      "gj": { "text": "Ka marrë ___.", "answer": "bursë", "distractors": ["notë", "klasë"] },
+      "st": { "text": "Ka marrë ___.", "answer": "bursë", "distractors": ["notë", "klasë"] },
+      "to": { "text": "Ka marrë ___.", "answer": "bursë", "distractors": ["notë", "klasë"] },
+      "explanation": "Das Stipendium heißt „bursë“. „Notë“ ist die Note, „klasë“ die Klasse."
+    },
+    {
+      "id": "ausbildung-c07",
+      "de": "Ich will Medizin studieren.",
+      "gj": { "text": "Du me ___ mjekësi.", "answer": "studiue", "distractors": ["studioj", "studiuar"] },
+      "st": { "text": "Dua të ___ mjekësi.", "answer": "studioj", "distractors": ["studiue", "studion"] },
+      "to": { "text": "Dua të ___ mjekësi.", "answer": "studioj", "distractors": ["studiue", "studion"] },
+      "explanation": "Gegisch: „me“ + Partizip auf -ue. Standard: „të“ + Konjunktiv in der Ich-Form."
+    },
+    {
+      "id": "ausbildung-c08",
+      "de": "Mein Bruder geht in die Grundschule.",
+      "gj": { "text": "Vllau shkon n'shkollën ___.", "answer": "fillore", "distractors": ["profesionale", "universitare"] },
+      "st": { "text": "Vëllai shkon në shkollën ___.", "answer": "fillore", "distractors": ["profesionale", "universitare"] },
+      "to": { "text": "Vëllai vete në shkollën ___.", "answer": "fillore", "distractors": ["profesionale", "universitare"] },
+      "explanation": "Die Grundschule ist die „shkolla fillore“, von „fillim“ (Anfang). „Profesionale“ wäre die Berufsschule."
+    },
+    {
+      "id": "ausbildung-c09",
+      "de": "Der Unterricht beginnt um acht.",
+      "gj": { "text": "___ fillon n'tetë.", "answer": "Mësimi", "distractors": ["Mësuesi", "Mësoj"] },
+      "st": { "text": "___ fillon në orën tetë.", "answer": "Mësimi", "distractors": ["Mësuesi", "Mësoj"] },
+      "to": { "text": "___ fillon në orën tetë.", "answer": "Mësimi", "distractors": ["Mësuesi", "Mësoj"] },
+      "explanation": "Aus dem Verb „mësoj“ wird mit -im das Nomen „mësim“ (Unterricht). „Mësuesi“ ist der Lehrer."
+    },
+    {
+      "id": "ausbildung-c10",
+      "de": "Ich werde die Prüfung bestehen!",
+      "gj": { "text": "Kam me e ___ provimin!", "answer": "kalue", "distractors": ["kaloj", "kaluar"] },
+      "st": { "text": "Do ta ___ provimin!", "answer": "kaloj", "distractors": ["kalue", "kalosh"] },
+      "to": { "text": "Do ta ___ provimin!", "answer": "kaloj", "distractors": ["kalue", "kalosh"] },
+      "explanation": "Gegisch: „kam me e kalue“ (Infinitiv auf -ue). Standard: „do ta kaloj“, wobei „ta“ aus „të“ + „e“ besteht."
+    }
+  ],
+  "dialog": {
+    "title": "Prüfungsstress in der Mensa",
+    "setting": "Du sitzt mit Blerta, einer Studentin aus Gjakova, in der Mensa der Universität Prishtina. Sie hat morgen eine wichtige Prüfung.",
+    "lines": [
+      {
+        "speaker": "Blerta",
+        "de": "Ich bin so nervös, morgen habe ich die Geschichtsprüfung.",
+        "gj": "Jam shum nervoze, nesër e kam provimin e historisë.",
+        "st": "Jam shumë nervoze, nesër e kam provimin e historisë.",
+        "to": "Jam shumë nervoze, nesër e kam provimin e historisë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Hast du viel gelernt?",
+        "gj": "A ke mësue shum?",
+        "st": "A ke mësuar shumë?",
+        "to": "Ke mësuar shumë?"
+      },
+      {
+        "speaker": "Blerta",
+        "de": "Jeden Tag sechs Stunden in der Bibliothek. Aber der Professor ist sehr streng.",
+        "gj": "Çdo ditë gjasht orë n'bibliotekë. Po profesori osht shum i rreptë.",
+        "st": "Çdo ditë gjashtë orë në bibliotekë. Por profesori është shumë i rreptë.",
+        "to": "Çdo ditë gjashtë orë në bibliotekë. Po profesori është shumë i rreptë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Mach dir keine Sorgen, du bestehst sie bestimmt.",
+        "gj": "Mos ki merak, ke me e kalue sigurisht.",
+        "st": "Mos u shqetëso, me siguri do ta kalosh.",
+        "to": "Mos u mërzit, me siguri do ta kalosh."
+      },
+      {
+        "speaker": "Blerta",
+        "de": "Hoffentlich. Und du, was studierst du in Deutschland?",
+        "gj": "Shpresoj. Po ti, çka studion n'Gjermani?",
+        "st": "Shpresoj. Po ti, çfarë studion në Gjermani?",
+        "to": "Shpresoj. Po ti, ç'studion në Gjermani?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ich studiere Wirtschaft, ich bin im dritten Jahr.",
+        "gj": "Studioj ekonomi, jam n'vitin e tretë.",
+        "st": "Studioj ekonomi, jam në vitin e tretë.",
+        "to": "Studioj ekonomi, jam në vitin e tretë."
+      },
+      {
+        "speaker": "Blerta",
+        "de": "Toll! Wann machst du deinen Abschluss?",
+        "gj": "Bukur! Kur ke me u diplomue?",
+        "st": "Bukur! Kur do të diplomohesh?",
+        "to": "Bukur! Kur do diplomohesh?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Nächstes Jahr, wenn ich alle Prüfungen bestehe.",
+        "gj": "Vitin e ardhshëm, nëse i kaloj krejt provimet.",
+        "st": "Vitin e ardhshëm, nëse i kaloj të gjitha provimet.",
+        "to": "Vitin që vjen, po t'i kaloj të gjitha provimet."
+      },
+      {
+        "speaker": "Blerta",
+        "de": "Und danach? Kommst du in den Kosovo zurück?",
+        "gj": "E mandej? A kthehesh n'Kosovë?",
+        "st": "Po pastaj? A kthehesh në Kosovë?",
+        "to": "Po pastaj? Kthehesh në Kosovë?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Vielleicht. Ich möchte ein Praktikum in Prishtina machen.",
+        "gj": "Ndoshta. Du me ba praktikë n'Prishtinë.",
+        "st": "Ndoshta. Dua të bëj praktikë në Prishtinë.",
+        "to": "Ndoshta. Dua të bëj praktikë në Prishtinë."
+      },
+      {
+        "speaker": "Blerta",
+        "de": "Gute Idee! Mein Onkel hat eine Firma, ich kann ihn fragen.",
+        "gj": "Ide e mirë! Daja ka ni firmë, muj me e pyet.",
+        "st": "Ide e mirë! Daja ka një firmë, mund ta pyes.",
+        "to": "Ide e mirë! Daja ka një firmë, mund ta pyes."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Wirklich? Danke! Und jetzt: viel Erfolg morgen!",
+        "gj": "Vërtet? Faleminderit! E tash: suksese nesër!",
+        "st": "Vërtet? Faleminderit! Dhe tani: suksese nesër!",
+        "to": "Vërtet? Rrofsh! Dhe tani: suksese nesër!"
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Verben mit „u“ (Passiv und Medium) und Nomen auf -im",
+    "intro": "In Schule und Uni brauchst du ständig Formen wie „u regjistrova“ (ich habe mich eingeschrieben) oder „mësohet“ (es wird gelernt). Dazu kommen viele Nomen auf -im, die direkt aus Verben gebildet werden.",
+    "sections": [
+      {
+        "heading": "Vergangenheit mit „u“",
+        "text": "Verben auf **-hem** (regjistrohem, diplomohem) sind reflexiv oder passiv. In der einfachen Vergangenheit steht **u** vor dem Verb. Gegisch heißt die Wir-Form auf **-uem**, im Standard auf **-uam**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich habe mich eingeschrieben", "u regjistrova", "u regjistrova", "u regjistrova"],
+            ["ich habe meinen Abschluss gemacht", "u diplomova", "u diplomova", "u diplomova"],
+            ["wir haben den Abschluss gemacht", "u diplomuem", "u diplomuam", "u diplomuam"],
+            ["er wurde geboren", "u lind", "u lind", "u lind"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Ich wurde in Gjakova geboren und habe in Prishtina studiert.",
+            "gj": "U linda n'Gjakovë dhe kam studiue n'Prishtinë.",
+            "st": "U linda në Gjakovë dhe kam studiuar në Prishtinë.",
+            "to": "U linda në Gjakovë dhe kam studiuar në Prishtinë."
+          }
+        ],
+        "tip": "Im Perfekt nehmen diese Verben „jam“: gegisch „jam diplomue“, im Standard „jam diplomuar“."
+      },
+      {
+        "heading": "Präsens auf -het: es wird gelernt, man spricht",
+        "text": "Mit **-het** (Singular) und **-hen** (Plural) drückst du aus, was allgemein gemacht wird. Im Deutschen sagst du dafür „man“ oder „es wird“. Bei manchen Verben ändert sich der Stamm: flas → **flitet**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["es wird gelernt, man lernt", "mësohet", "mësohet", "mësohet"],
+            ["es wird gesprochen, man spricht", "flitet", "flitet", "flitet"],
+            ["es wird geschrieben, man schreibt", "shkruhet", "shkruhet", "shkruhet"],
+            ["die Prüfungen werden abgelegt", "provimet jepen", "provimet jepen", "provimet jepen"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Wie schreibt man das?",
+            "gj": "Qysh shkruhet kjo?",
+            "st": "Si shkruhet kjo?",
+            "to": "Si shkruhet kjo?"
+          }
+        ],
+        "tip": "„Qysh shkruhet?“ (Wie schreibt man das?) ist eine der nützlichsten Fragen beim Lernen."
+      },
+      {
+        "heading": "Nomen auf -im und -je",
+        "text": "Aus Verben auf **-oj** werden oft männliche Nomen auf **-im**: mësoj → mësim, provoj → provim. Aus Verben, die auf Konsonant enden, werden oft weibliche Nomen auf **-je**: zgjedh → zgjedhje.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["lernen → Unterricht", "me mësue → mësim", "mësoj → mësim", "mësoj → mësim"],
+            ["prüfen → Prüfung", "me provue → provim", "provoj → provim", "provoj → provim"],
+            ["sich einschreiben → Einschreibung", "me u regjistrue → regjistrim", "regjistrohem → regjistrim", "regjistrohem → regjistrim"],
+            ["wählen → Wahl", "me zgjedh → zgjedhje", "zgjedh → zgjedhje", "zgjedh → zgjedhje"],
+            ["versammeln → Versammlung", "me mbledh → mbledhje", "mbledh → mbledhje", "mbledh → mbledhje"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Die Einschreibung beginnt im Juli.",
+            "gj": "Regjistrimi fillon n'korrik.",
+            "st": "Regjistrimi fillon në korrik.",
+            "to": "Regjistrimi fillon në korrik."
+          }
+        ],
+        "tip": "Kennst du ein Verb auf -oj, rate das Nomen auf -im. Meistens liegst du richtig."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Bildung: Alphabet, Universität und Familienstolz",
+    "intro": "Bildung hat für viele albanische Familien einen besonderen Wert. Das hat auch mit der Geschichte der eigenen Sprache und Schrift zu tun.",
+    "sections": [
+      {
+        "heading": "Das Alphabet von 1908",
+        "text": "Lange wurde Albanisch mit verschiedenen Schriften geschrieben. Im November 1908 beschloss der **Kongress von Manastir** (heute Bitola in Nordmazedonien) das lateinische Alphabet mit 36 Buchstaben, das bis heute gilt. Am **22. November** feiert man den Tag des Alphabets.",
+        "examples": [
+          {
+            "de": "Das Alphabet wurde 1908 in Manastir beschlossen.",
+            "gj": "Alfabeti u miratue n'vitin 1908 n'Manastir.",
+            "st": "Alfabeti u miratua në vitin 1908 në Manastir.",
+            "to": "Alfabeti u miratua në vitin 1908 në Manastir."
+          }
+        ]
+      },
+      {
+        "heading": "Studieren im Kosovo",
+        "text": "Die **Universität Prishtina** ist die bekannteste Hochschule des Kosovo, viele Studierende aus Gjakova gehen dorthin. Gjakova hat inzwischen auch eine eigene Universität, die Universität „Fehmi Agani“. Viele junge Leute studieren außerdem in Albanien, Deutschland, Österreich oder der Schweiz.",
+        "tip": "Fragt dich jemand „Çka studion?“, antwortest du mit dem Fach: „Studioj juridik“ oder „Studioj ekonomi“."
+      },
+      {
+        "heading": "Ein Diplom für die ganze Familie",
+        "text": "Ein Abschluss ist oft ein Fest für die ganze Familie: Verwandte rufen an, gratulieren mit **Urime diploma!**, und das Diplom bekommt einen Ehrenplatz. Viele Eltern und Großeltern, die selbst nicht studieren konnten, sind besonders stolz.",
+        "examples": [
+          {
+            "de": "Glückwunsch zum Diplom! Wir sind stolz auf dich.",
+            "gj": "Urime diploma! Jemi krenarë për ty.",
+            "st": "Urime diploma! Jemi krenarë për ty.",
+            "to": "Urime diploma! Jemi krenarë për ty."
+          }
+        ]
+      }
+    ]
+  },
+  "reading": {
+    "title": "Blerta geht nach Prishtina",
+    "paragraphs": [
+      {
+        "de": "Blerta kommt aus Gjakova. Nach dem Gymnasium hat sie sich an der Universität Prishtina eingeschrieben, an der Juristischen Fakultät.",
+        "gj": "Blerta osht prej Gjakove. Pas gjimnazit osht regjistrue n'Universitetin e Prishtinës, n'Fakultetin Juridik.",
+        "st": "Blerta është nga Gjakova. Pas gjimnazit është regjistruar në Universitetin e Prishtinës, në Fakultetin Juridik.",
+        "to": "Blerta është nga Gjakova. Pas gjimnazit është regjistruar në Universitetin e Prishtinës, në Fakultetin Juridik."
+      },
+      {
+        "de": "Sie wohnt mit zwei anderen Mädchen im Studentenheim. Am Anfang vermisst sie ihre Familie sehr, aber bald findet sie neue Freundinnen.",
+        "gj": "Jeton n'konvikt me dy çika tjera. N'fillim e merr shum malli për familjen, por shpejt gjen shoqe t'reja.",
+        "st": "Jeton në konvikt me dy vajza të tjera. Në fillim e merr shumë malli për familjen, por shpejt gjen shoqe të reja.",
+        "to": "Jeton në konvikt me dy çupa të tjera. Në fillim e merr shumë malli për familjen, por shpejt gjen shoqe të reja."
+      },
+      {
+        "de": "Im Januar hat sie ihre ersten Prüfungen. Zwei besteht sie mit guten Noten, aber in einer fällt sie durch. Sie weint am Telefon, und ihr Vater sagt: „Das ist keine Schande, daraus lernst du.“",
+        "gj": "N'janar i ka provimet e para. Dy i kalon me nota t'mira, por n'njenin mbetet. Qan n'telefon, e baba i thotë: „S'osht turp, prej kësaj mëson.“",
+        "st": "Në janar i ka provimet e para. Dy i kalon me nota të mira, por në njërin mbetet. Qan në telefon, dhe babai i thotë: „Nuk është turp, nga kjo mëson.“",
+        "to": "Në janar i ka provimet e para. Dy i kalon me nota të mira, por në njërin ngel. Qan në telefon, dhe babi i thotë: „S'është turp, nga kjo mëson.“"
+      },
+      {
+        "de": "Im Frühling versucht sie es noch einmal und besteht. Vier Jahre später macht sie ihren Abschluss mit sehr guten Noten.",
+        "gj": "N'pranverë provon edhe ni herë dhe e kalon. Katër vjet ma vonë diplomohet me nota shum t'mira.",
+        "st": "Në pranverë provon edhe një herë dhe e kalon. Katër vjet më vonë diplomohet me nota shumë të mira.",
+        "to": "Në pranverë provon edhe një herë dhe e kalon. Katër vjet më vonë diplomohet me nota shumë të mira."
+      },
+      {
+        "de": "Zur Feier kommt die ganze Familie nach Prishtina. Die Großmutter, die nie studieren konnte, hält das Diplom in der Hand und sagt: „Das ist das schönste Geschenk.“",
+        "gj": "Për festë vjen krejt familja n'Prishtinë. Gjyshja, që kurrë s'ka mujt me studiue, e mban diplomën n'dorë dhe thotë: „Kjo osht dhurata ma e bukur.“",
+        "st": "Për festë vjen gjithë familja në Prishtinë. Gjyshja, që kurrë nuk ka mundur të studiojë, e mban diplomën në dorë dhe thotë: „Kjo është dhurata më e bukur.“",
+        "to": "Për festë vjen gjithë familja në Prishtinë. Gjyshja, që kurrë s'ka mundur të studiojë, e mban diplomën në dorë dhe thotë: „Kjo është dhurata më e bukur.“"
+      }
+    ],
+    "questions": [
+      {
+        "de": "Was studiert Blerta?",
+        "options": ["Medizin", "Jura", "Informatik"],
+        "answer": 1
+      },
+      {
+        "de": "Wo wohnt Blerta in Prishtina?",
+        "options": ["Bei ihrer Tante", "Im Studentenheim", "In einem Hotel"],
+        "answer": 1
+      },
+      {
+        "de": "Was sagt der Vater, als sie durchfällt?",
+        "options": ["Dass sie nach Hause kommen soll", "Dass es keine Schande ist", "Dass sie das Fach wechseln soll"],
+        "answer": 1
+      },
+      {
+        "de": "Was sagt die Großmutter über das Diplom?",
+        "options": ["Es ist das schönste Geschenk", "Es ist nicht so wichtig", "Sie sagt nichts"],
+        "answer": 0
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Welches Fach hat dir in der Schule am meisten gefallen?",
+      "gj": "Cila lëndë t'ka pëlqye ma s'shumti n'shkollë?",
+      "st": "Cila lëndë të ka pëlqyer më shumë në shkollë?",
+      "to": "Cila lëndë të ka pëlqyer më shumë në shkollë?"
+    },
+    {
+      "de": "Ist ein Diplom wichtiger als Erfahrung?",
+      "gj": "A osht diploma ma e randësishme se përvoja?",
+      "st": "A është diploma më e rëndësishme se përvoja?",
+      "to": "Është diploma më e rëndësishme se përvoja?"
+    },
+    {
+      "de": "Wie lernst du am besten für eine Prüfung?",
+      "gj": "Qysh mëson ma s'miri për ni provim?",
+      "st": "Si mëson më së miri për një provim?",
+      "to": "Si mëson më së miri për një provim?"
+    },
+    {
+      "de": "Sollte das Studium für alle kostenlos sein?",
+      "gj": "A duhet me kon studimi falas për krejt?",
+      "st": "A duhet të jenë studimet falas për të gjithë?",
+      "to": "A duhet të jenë studimet falas për të gjithë?"
+    },
+    {
+      "de": "Würdest du gern im Ausland studieren? Wo?",
+      "gj": "A kishe dashtë me studiue jashtë? Ku?",
+      "st": "A do të doje të studioje jashtë? Ku?",
+      "to": "Do doje të studioje jashtë? Ku?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "ausbildung-p01",
+      "gj": "Mësimi n'të ri osht si gdhendja n'gur.",
+      "st": "Mësimi në të ri është si gdhendja në gur.",
+      "to": "Mësimi në të ri është si gdhendja në gur.",
+      "literal": "Das Lernen in der Jugend ist wie das Meißeln in Stein.",
+      "meaning": "Was man jung lernt, bleibt ein Leben lang.",
+      "german": "Was Hänschen nicht lernt, lernt Hans nimmermehr."
+    },
+    {
+      "id": "ausbildung-p02",
+      "gj": "Mos e lë për nesër atë që mundesh me e ba sot.",
+      "st": "Mos e lër për nesër atë që mund ta bësh sot.",
+      "to": "Mos e lër për nesër atë që mund ta bësh sot.",
+      "literal": "Lass nicht für morgen, was du heute tun kannst.",
+      "meaning": "Schieb Aufgaben nicht auf, besonders nicht das Lernen vor der Prüfung.",
+      "german": "Was du heute kannst besorgen, das verschiebe nicht auf morgen."
+    }
+  ]
+}

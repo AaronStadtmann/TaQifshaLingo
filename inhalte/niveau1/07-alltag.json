@@ -1,0 +1,739 @@
+{
+  "id": "alltag",
+  "level": 1,
+  "order": 7,
+  "title": "Alltag",
+  "titleSq": "Dita ime",
+  "description": "Du lernst, deinen Tagesablauf zu beschreiben, vom Aufstehen bis zum Schlafengehen, und sagst, was du gerade machst und wie oft.",
+  "icon": "sun",
+  "words": [
+    {
+      "id": "alltag-001",
+      "de": "aufwachen / aufstehen",
+      "gj": "me u çu",
+      "st": "të zgjohesh",
+      "to": "të zgjohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich stehe jeden Tag um sieben auf.",
+        "gj": "Çohem çdo ditë n'shtat.",
+        "st": "Zgjohem çdo ditë në shtatë.",
+        "to": "Zgjohem çdo ditë në shtatë."
+      },
+      "coach": "„Me u çu“ ist echtes Kosovo-Albanisch für aufwachen und aufstehen zugleich. „Çohu!“ ruft die Mama morgens ins Zimmer, wenn du verschlafen hast.",
+      "pron": "ç wie tsch: „me u tschu“.",
+      "register": "neutral",
+      "alt": { "gj": ["me u çue", "me u zgju"], "st": ["të ngrihesh"], "to": ["të ngrihesh"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "alltag-002",
+      "de": "sich waschen",
+      "gj": "me u la",
+      "st": "të lahesh",
+      "to": "të lahesh",
+      "pos": "verb",
+      "example": {
+        "de": "Zuerst wasche ich mich, dann frühstücke ich.",
+        "gj": "Së pari lahem, mandej ha mëngjes.",
+        "st": "Së pari lahem, pastaj ha mëngjes.",
+        "to": "Së pari lahem, pastaj ha mëngjes."
+      },
+      "coach": "Das „u“ macht das Verb rückbezüglich: „me la“ heißt waschen, „me u la“ sich waschen. „Mandej“ ist das Kosovo-Wort für „dann“.",
+      "register": "neutral",
+      "alt": { "gj": ["me u lâ"], "st": ["lahem"], "to": ["lahem"] }
+    },
+    {
+      "id": "alltag-003",
+      "de": "frühstücken",
+      "gj": "me hangër mëngjes",
+      "st": "të hash mëngjes",
+      "to": "të hash mëngjes",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Wir frühstücken zusammen um acht.",
+        "gj": "Hamë mëngjes bashkë n'tet.",
+        "st": "Hamë mëngjes bashkë në tetë.",
+        "to": "Hamë mëngjes bashkë në tetë."
+      },
+      "coach": "„Mëngjes“ heißt Morgen und Frühstück. Im Kosovo gehören Brot, Käse, Tomaten und oft ein Byrek dazu.",
+      "register": "neutral",
+      "alt": { "gj": ["me ngranë mëngjes"], "st": ["ha mëngjes"], "to": ["ha mëngjes"] }
+    },
+    {
+      "id": "alltag-004",
+      "de": "zur Arbeit gehen",
+      "gj": "me shku n'punë",
+      "st": "të shkosh në punë",
+      "to": "të vesh në punë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Um halb acht gehe ich zur Arbeit.",
+        "gj": "N'shtat e gjysë shkoj n'punë.",
+        "st": "Në shtatë e gjysmë shkoj në punë.",
+        "to": "Në shtatë e gjysmë vete në punë."
+      },
+      "coach": "Im Süden Albaniens sagt man statt „shkoj“ gern „vete“: „Vete në punë“. In Gjakova klingt alles kürzer: „n'punë“.",
+      "register": "neutral",
+      "alt": { "gj": ["me shku në punë"], "st": ["shkoj në punë"], "to": ["të shkosh në punë", "vete në punë"] }
+    },
+    {
+      "id": "alltag-005",
+      "de": "arbeiten",
+      "gj": "me punue",
+      "st": "të punosh",
+      "to": "të punosh",
+      "pos": "verb",
+      "example": {
+        "de": "Mein Bruder arbeitet in einem Restaurant.",
+        "gj": "Vllai punon n'ni restorant.",
+        "st": "Vëllai punon në një restorant.",
+        "to": "Vëllai punon në një restorant."
+      },
+      "coach": "Das Muster-Verb für Gjakova: „me punue“ mit -ue, im Standard „punuar“. Wer -ue hört, hört Gegisch.",
+      "register": "neutral",
+      "alt": { "gj": ["me punu"], "st": ["punoj"], "to": ["punoj"] }
+    },
+    {
+      "id": "alltag-006",
+      "de": "lernen",
+      "gj": "me mësue",
+      "st": "të mësosh",
+      "to": "të mësosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich lerne jeden Tag eine halbe Stunde Albanisch.",
+        "gj": "Mësoj shqip gjysë sahati çdo ditë.",
+        "st": "Mësoj shqip gjysmë ore çdo ditë.",
+        "to": "Mësoj shqip gjysmë ore çdo ditë."
+      },
+      "coach": "„Mësoj“ heißt lernen und lehren. „Mësuesi“ ist der Lehrer, der dir etwas beibringt.",
+      "pron": "ë kurz und dumpf: „mə-SU-e“.",
+      "register": "neutral",
+      "alt": { "gj": ["me mësu"], "st": ["mësoj"], "to": ["mësoj"] }
+    },
+    {
+      "id": "alltag-007",
+      "de": "kochen",
+      "gj": "me gatue",
+      "st": "të gatuash",
+      "to": "të gatuash",
+      "pos": "verb",
+      "example": {
+        "de": "Heute kocht Mama für die ganze Familie.",
+        "gj": "Sot nana gatuan për krejt familjen.",
+        "st": "Sot nëna gatuan për gjithë familjen.",
+        "to": "Sot mamaja gatuan për gjithë familjen."
+      },
+      "coach": "Im Kosovo sagt man fürs Kochen auch einfach „me bo gjellë“, Essen machen. Wer kocht, bestimmt meistens auch, wann gegessen wird.",
+      "register": "neutral",
+      "alt": { "gj": ["me gatu", "me bo gjellë"], "st": ["gatuaj"], "to": ["gatuaj"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "alltag-008",
+      "de": "putzen / sauber machen",
+      "gj": "me pastrue",
+      "st": "të pastrosh",
+      "to": "të pastrosh",
+      "pos": "verb",
+      "example": {
+        "de": "Am Samstag putzen wir das Haus.",
+        "gj": "T'shtunën e pastrojmë shpinë.",
+        "st": "Të shtunën e pastrojmë shtëpinë.",
+        "to": "Të shtunën e pastrojmë shtëpinë."
+      },
+      "coach": "Vor dem Besuch wird im Kosovo gründlich geputzt, denn Gäste kommen oft spontan. „Shpinë“ ist das Haus als Objekt.",
+      "register": "neutral",
+      "alt": { "gj": ["me pastru"], "st": ["pastroj"], "to": ["pastroj"] }
+    },
+    {
+      "id": "alltag-009",
+      "de": "sich ausruhen / Pause machen",
+      "gj": "me pushue",
+      "st": "të pushosh",
+      "to": "të pushosh",
+      "pos": "verb",
+      "example": {
+        "de": "Nach dem Mittagessen ruhe ich mich ein bisschen aus.",
+        "gj": "Mbas dreke pushoj pak.",
+        "st": "Pas drekës pushoj pak.",
+        "to": "Pas drekës pushoj pak."
+      },
+      "coach": "„Pushim“ ist die Pause und auch der Urlaub. Im Sommer fragt man: „Kur po del n'pushim?“, wann gehst du in den Urlaub?",
+      "register": "neutral",
+      "alt": { "gj": ["me pushu"], "st": ["pushoj"], "to": ["pushoj"] }
+    },
+    {
+      "id": "alltag-010",
+      "de": "fernsehen",
+      "gj": "me kqyr televizor",
+      "st": "të shikosh televizor",
+      "to": "të shohësh televizor",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Abends sieht Opa die Nachrichten.",
+        "gj": "N'mramje gjyshi kqyr lajmet.",
+        "st": "Në mbrëmje gjyshi shikon lajmet.",
+        "to": "Në mbrëmje gjyshi shikon lajmet."
+      },
+      "coach": "„Kqyr“ ist das Kosovo-Wort für schauen, im Standard „shiko“. „Kqyr!“ heißt auch einfach „Schau mal!“.",
+      "pron": "kq klingt wie „ktj“, im Kosovo fast „ktsch“: „ktschür“.",
+      "register": "neutral",
+      "alt": { "gj": ["me shiku televizor", "me kqyrë televizor"], "st": ["të shohësh televizor"], "to": ["të shikosh televizor"] }
+    },
+    {
+      "id": "alltag-011",
+      "de": "spazieren gehen",
+      "gj": "me dalë shetitje",
+      "st": "të dalësh shëtitje",
+      "to": "të dalësh xhiro",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Am Abend gehen wir im Zentrum spazieren.",
+        "gj": "N'mramje dalim shetitje n'qendër.",
+        "st": "Në mbrëmje dalim shëtitje në qendër.",
+        "to": "Në mbrëmje bëjmë xhiro në qendër."
+      },
+      "coach": "Der Abendspaziergang durchs Zentrum gehört im Sommer einfach dazu. In Albanien heißt das „xhiro“, aus dem Italienischen.",
+      "register": "locker",
+      "alt": { "gj": ["me dalë xhiro", "me bo xhiro", "me dal shetitje"], "st": ["të bësh shëtitje"], "to": ["të bësh xhiro", "të dalësh shëtitje"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "alltag-012",
+      "de": "schlafen",
+      "gj": "me fjet",
+      "st": "të flesh",
+      "to": "të flesh",
+      "pos": "verb",
+      "example": {
+        "de": "Die Kinder schlafen schon.",
+        "gj": "Fmija jan tue fjet.",
+        "st": "Fëmijët po flenë.",
+        "to": "Kalamajtë po flenë."
+      },
+      "coach": "„Me fjet“ ist der Gjakova-Infinitiv, „fle“ heißt ich schlafe. „Natën e mir“ und ab ins Bett.",
+      "register": "neutral",
+      "alt": { "gj": ["me fjetë", "me fjetun"], "st": ["fle"], "to": ["fle"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "alltag-013",
+      "de": "das Handy",
+      "gj": "telefon",
+      "st": "celular",
+      "to": "celular",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Handy ist fast leer.",
+        "gj": "Telefoni im osht gati i zbrazët.",
+        "st": "Celulari im është pothuajse bosh.",
+        "to": "Celulari im është gati bosh."
+      },
+      "coach": "Im Kosovo sagt man meistens einfach „telefoni“, in Albanien oft „celulari“. Beides versteht jeder.",
+      "pron": "c wie z in „Zeit“: „tse-lu-LAR“.",
+      "register": "neutral",
+      "alt": { "gj": ["telefoni", "celular", "mobil"], "st": ["telefon"], "to": ["telefon"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "alltag-014",
+      "de": "der Bus",
+      "gj": "autobus",
+      "st": "autobus",
+      "to": "autobus",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Bus nach Prishtina fährt um neun.",
+        "gj": "Autobusi për Prishtinë niset n'nand.",
+        "st": "Autobusi për Prishtinë niset në nëntë.",
+        "to": "Autobusi për Prishtinë niset në nëntë."
+      },
+      "coach": "Zwischen Gjakova und Prishtina fahren regelmäßig Busse. Den Fahrplan erfragst du am besten direkt am Busbahnhof.",
+      "register": "neutral",
+      "alt": { "gj": ["autobusi"], "st": ["autobusi"], "to": ["autobusi"] }
+    },
+    {
+      "id": "alltag-015",
+      "de": "das Auto",
+      "gj": "veturë",
+      "st": "makinë",
+      "to": "makinë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Mein Onkel fährt mit dem Auto zur Arbeit.",
+        "gj": "Axha shkon me veturë n'punë.",
+        "st": "Xhaxhai shkon me makinë në punë.",
+        "to": "Xhaxhai vete me makinë në punë."
+      },
+      "coach": "Ein klarer Unterschied: Im Kosovo heißt das Auto „veturë“, in Albanien „makinë“. Sagst du in Gjakova „makinë“, denkt mancher erst an eine Maschine.",
+      "register": "neutral",
+      "alt": { "gj": ["vetura", "makinë"], "st": ["veturë", "makina"], "to": ["makina"] }
+    },
+    {
+      "id": "alltag-016",
+      "de": "immer",
+      "gj": "gjithmon",
+      "st": "gjithmonë",
+      "to": "gjithmonë",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich trinke morgens immer Kaffee.",
+        "gj": "N'mëngjes pi gjithmon kafe.",
+        "st": "Në mëngjes pi gjithmonë kafe.",
+        "to": "Në mëngjes pi gjithmonë kafe."
+      },
+      "coach": "Ältere sagen auch „përherë“. In Gjakova verschluckt man das End-ë: „gjithmon“.",
+      "register": "neutral",
+      "alt": { "gj": ["gjithmonë", "përherë"], "st": ["përherë"], "to": ["përherë"] }
+    },
+    {
+      "id": "alltag-017",
+      "de": "oft",
+      "gj": "shpesh",
+      "st": "shpesh",
+      "to": "shpesh",
+      "pos": "adverb",
+      "example": {
+        "de": "Wir gehen oft zu Oma.",
+        "gj": "Shkojmë shpesh te gjyshja.",
+        "st": "Shkojmë shpesh te gjyshja.",
+        "to": "Vemi shpesh te gjyshja."
+      },
+      "coach": "Gleich in allen Formen, schön einfach. Bei Oma heißt „oft“ im Kosovo am besten jeden Sonntag.",
+      "register": "neutral"
+    },
+    {
+      "id": "alltag-018",
+      "de": "manchmal",
+      "gj": "ndonjiherë",
+      "st": "ndonjëherë",
+      "to": "ndonjëherë",
+      "pos": "adverb",
+      "example": {
+        "de": "Manchmal esse ich im Restaurant.",
+        "gj": "Ndonjiherë ha n'restorant.",
+        "st": "Ndonjëherë ha në restorant.",
+        "to": "Ndonjëherë ha në restorant."
+      },
+      "coach": "Hier steckt „ni herë“, einmal, drin: ndonji-herë. In Gjakova wird aus „një“ wie immer „ni“ oder „nji“.",
+      "register": "neutral",
+      "alt": { "gj": ["ndonjëherë", "nganjiherë"], "st": ["nganjëherë"], "to": ["nganjëherë"] }
+    },
+    {
+      "id": "alltag-019",
+      "de": "nie",
+      "gj": "kurr",
+      "st": "kurrë",
+      "to": "kurrë",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich esse nie Fleisch.",
+        "gj": "S'ha kurr mish.",
+        "st": "Nuk ha kurrë mish.",
+        "to": "S'ha kurrë mish."
+      },
+      "coach": "Achtung, doppelte Verneinung: „kurr“ braucht immer noch „s'“ oder „nuk“ vor dem Verb. Auf Albanisch sagt man also „ich esse nicht nie Fleisch“.",
+      "pron": "rr stark gerollt: „kurr“.",
+      "register": "neutral",
+      "alt": { "gj": ["kurrë"] }
+    },
+    {
+      "id": "alltag-020",
+      "de": "morgens / am Morgen",
+      "gj": "n'mëngjes",
+      "st": "në mëngjes",
+      "to": "në mëngjes",
+      "pos": "adverb",
+      "example": {
+        "de": "Am Morgen ist es im Basar ruhig.",
+        "gj": "N'mëngjes n'çarshi osht qetë.",
+        "st": "Në mëngjes në pazar është qetë.",
+        "to": "Në mëngjes në pazar është qetë."
+      },
+      "coach": "In Gjakova wird „në“ zu „n'“, dann klingt es wie „nmëngjes“. Morgens sind die Straßen leer, abends voll.",
+      "register": "neutral",
+      "alt": { "gj": ["në mëngjes"] }
+    },
+    {
+      "id": "alltag-021",
+      "de": "abends / am Abend",
+      "gj": "n'mramje",
+      "st": "në mbrëmje",
+      "to": "në mbrëmje",
+      "pos": "adverb",
+      "example": {
+        "de": "Abends essen wir alle zusammen.",
+        "gj": "N'mramje hamë krejt bashkë.",
+        "st": "Në mbrëmje hamë të gjithë bashkë.",
+        "to": "Në mbrëmje hamë të gjithë bashkë."
+      },
+      "coach": "„Mramje“ ist typisch Kosovo, im Standard „mbrëmje“. Den Unterschied hörst du sofort.",
+      "register": "neutral",
+      "alt": { "gj": ["në mbrëmje", "n'mbrëmje"] }
+    },
+    {
+      "id": "alltag-022",
+      "de": "nach der Arbeit",
+      "gj": "mbas pune",
+      "st": "pas punës",
+      "to": "pas punës",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Nach der Arbeit treffe ich Freunde.",
+        "gj": "Mbas pune takohem me shokë.",
+        "st": "Pas punës takohem me shokë.",
+        "to": "Pas punës takohem me shokë."
+      },
+      "coach": "„Mbas“ ist das gegische „pas“, nach. Nach der Arbeit geht es im Kosovo meistens direkt ins Café.",
+      "register": "neutral",
+      "alt": { "gj": ["mbas punës", "pas punës"] }
+    },
+    {
+      "id": "alltag-023",
+      "de": "sich anziehen",
+      "gj": "me u veshë",
+      "st": "të vishesh",
+      "to": "të vishesh",
+      "pos": "verb",
+      "example": {
+        "de": "Zieh dich schnell an, wir gehen!",
+        "gj": "Vishu shpejt, po dalim!",
+        "st": "Vishu shpejt, po dalim!",
+        "to": "Vishu shpejt, po dalim!"
+      },
+      "coach": "„Vishu!“ ist der Befehl, wie „ulu“ beim Hinsetzen. Für den Abendspaziergang zieht man sich im Kosovo gern schick an.",
+      "register": "neutral",
+      "alt": { "gj": ["me u vesh"], "st": ["vishem"], "to": ["vishem"] }
+    },
+    {
+      "id": "alltag-024",
+      "de": "nach Hause kommen",
+      "gj": "me ardh n'shpi",
+      "st": "të vish në shtëpi",
+      "to": "të vish në shtëpi",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Papa kommt um fünf nach Hause.",
+        "gj": "Baba vjen n'shpi n'pes.",
+        "st": "Babai vjen në shtëpi në pesë.",
+        "to": "Babai vjen në shtëpi në pesë."
+      },
+      "coach": "„N'shpi“ heißt nach Hause und zu Hause, je nach Verb. Kommt der Vater heim, steht im Kosovo oft schon der Tee bereit.",
+      "register": "neutral",
+      "alt": { "gj": ["me ardhë n'shpi"], "st": ["vij në shtëpi"], "to": ["vij në shtëpi"] }
+    },
+    {
+      "id": "alltag-025",
+      "de": "müde",
+      "gj": "i lodhun",
+      "st": "i lodhur",
+      "to": "i lodhur",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Heute bin ich sehr müde.",
+        "gj": "Sot jam shum i lodhun.",
+        "st": "Sot jam shumë i lodhur.",
+        "to": "Sot jam shumë i lodhur."
+      },
+      "coach": "Gegische Adjektive enden oft auf -un statt -ur: i lodhun, i uritun. Für Frauen: „e lodhun“. Kurz geht auch „jam lodh“.",
+      "pron": "dh wie das englische th in „this“: „lo-dhun“.",
+      "register": "neutral",
+      "alt": { "gj": ["i lodhur", "e lodhun", "lodh"], "st": ["e lodhur"], "to": ["e lodhur"] }
+    },
+    {
+      "id": "alltag-026",
+      "de": "Was machst du den ganzen Tag?",
+      "gj": "Çka bon gjithë ditën?",
+      "st": "Çfarë bën gjithë ditën?",
+      "to": "Ç'bën gjithë ditën?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Was machst du den ganzen Tag in Gjakova?",
+        "gj": "Çka bon gjithë ditën n'Gjakovë?",
+        "st": "Çfarë bën gjithë ditën në Gjakovë?",
+        "to": "Ç'bën gjithë ditën në Gjakovë?"
+      },
+      "coach": "Neugierige Frage, die du im Sommer oft hörst. „Bon“ ist das Kosovo-„bën“, du machst.",
+      "register": "locker",
+      "alt": { "gj": ["Qka bon gjithë ditën?", "Çka bon krejt ditën?"], "to": ["Çfarë bën gjithë ditën?"] }
+    },
+    {
+      "id": "alltag-027",
+      "de": "sich beeilen",
+      "gj": "me u ngut",
+      "st": "të nxitosh",
+      "to": "të nxitosh",
+      "pos": "verb",
+      "example": {
+        "de": "Beeil dich, der Bus kommt!",
+        "gj": "Ngutu, po vjen autobusi!",
+        "st": "Nxito, po vjen autobusi!",
+        "to": "Nxito, po vjen autobusi!"
+      },
+      "coach": "„Ngutu!“ heißt beeil dich, „Mos u ngut!“ nur keine Eile. Das zweite hörst du im Kosovo deutlich öfter.",
+      "register": "locker",
+      "alt": { "gj": ["me u ngutë"], "st": ["nxitoj", "të nxitohesh"], "to": ["nxitoj"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "alltag-028",
+      "de": "Musik hören",
+      "gj": "me ndëgjue muzikë",
+      "st": "të dëgjosh muzikë",
+      "to": "të dëgjosh muzikë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Im Bus höre ich Musik.",
+        "gj": "N'autobus ndëgjoj muzikë.",
+        "st": "Në autobus dëgjoj muzikë.",
+        "to": "Në autobus dëgjoj muzikë."
+      },
+      "coach": "Im Kosovo sagt man „ndëgjoj“ mit n vorne, im Standard „dëgjoj“. Albanische Popmusik läuft hier wirklich überall.",
+      "pron": "gj wie weiches dj: „ndë-DJO-j“.",
+      "register": "neutral",
+      "alt": { "gj": ["me ndigjue muzikë", "me dëgjue muzikë", "me ndëgju muzikë"], "st": ["dëgjoj muzikë"], "to": ["dëgjoj muzikë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "alltag-029",
+      "de": "lesen",
+      "gj": "me lexue",
+      "st": "të lexosh",
+      "to": "të lexosh",
+      "pos": "verb",
+      "example": {
+        "de": "Vor dem Schlafen lese ich ein Buch.",
+        "gj": "Para gjumit lexoj ni libër.",
+        "st": "Para gjumit lexoj një libër.",
+        "to": "Para gjumit lexoj një libër."
+      },
+      "coach": "Wieder das -ue-Muster: me lexue, me punue, me mësue. Ein Buch vor dem Schlafen ist auch gutes Albanisch-Training.",
+      "pron": "x wie ds in „Rindsuppe“: „me le-DSU-e“.",
+      "register": "neutral",
+      "alt": { "gj": ["me lexu"], "st": ["lexoj"], "to": ["lexoj"] }
+    },
+    {
+      "id": "alltag-030",
+      "de": "jetzt",
+      "gj": "tash",
+      "st": "tani",
+      "to": "tani",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich kann jetzt nicht, ich arbeite.",
+        "gj": "S'mundem tash, po punoj.",
+        "st": "Nuk mundem tani, po punoj.",
+        "to": "S'mundem tani, po punoj."
+      },
+      "coach": "„Tash“ oder „qitash“ ist typisch Kosovo, „tani“ der Standard. „Tash, tash!“ heißt so viel wie „gleich, gleich!“, und das kann dauern.",
+      "register": "neutral",
+      "alt": { "gj": ["qitash", "tani"], "to": ["tani tani"] }
+    }
+  ],
+  "sentences": [
+    { "id": "alltag-s01", "de": "Ich stehe jeden Morgen um sieben auf.", "gj": "Çohem çdo mëngjes n'shtat.", "st": "Zgjohem çdo mëngjes në shtatë.", "to": "Zgjohem çdo mëngjes në shtatë.", "note": "çohem (Gjakova) = zgjohem (Standard) = ich stehe auf, ich wache auf." },
+    { "id": "alltag-s02", "de": "Mein Vater arbeitet von acht bis vier.", "gj": "Baba punon prej tet deri n'katër.", "st": "Babai punon nga tetë deri në katër.", "to": "Babai punon nga tetë deri në katër.", "note": "prej … deri (Gjakova) = nga … deri (Standard) = von … bis." },
+    { "id": "alltag-s03", "de": "Ich lerne gerade Albanisch.", "gj": "Po mësoj shqip tash.", "st": "Po mësoj shqip tani.", "to": "Po mësoj shqip tani.", "note": "po + Präsens = gerade jetzt." },
+    { "id": "alltag-s04", "de": "Am Abend kocht Mama für alle.", "gj": "N'mramje nana gatuan për krejt.", "st": "Në mbrëmje nëna gatuan për të gjithë.", "to": "Në mbrëmje mamaja gatuan për të gjithë.", "note": "krejt (Kosovo) = të gjithë (Standard) = alle." },
+    { "id": "alltag-s05", "de": "Ich fahre immer mit dem Bus zur Arbeit.", "gj": "Gjithmon shkoj me autobus n'punë.", "st": "Gjithmonë shkoj me autobus në punë.", "to": "Gjithmonë vete me autobus në punë.", "note": "Im Süden: vete statt shkoj." },
+    { "id": "alltag-s06", "de": "Am Sonntag ruhen wir uns den ganzen Tag aus.", "gj": "T'dielën pushojmë gjithë ditën.", "st": "Të dielën pushojmë gjithë ditën.", "to": "Të dielën pushojmë gjithë ditën.", "note": "Wochentage stehen mit „të“: të dielën = am Sonntag." },
+    { "id": "alltag-s07", "de": "Manchmal sehe ich abends fern.", "gj": "Ndonjiherë kqyr televizor n'mramje.", "st": "Ndonjëherë shikoj televizor në mbrëmje.", "to": "Ndonjëherë shoh televizor në mbrëmje.", "note": "kqyr (Kosovo) = shikoj (Standard) = ich schaue." },
+    { "id": "alltag-s08", "de": "Was machst du gerade? Ich esse.", "gj": "Çka po bon? Po ha bukë.", "st": "Çfarë po bën? Po ha bukë.", "to": "Ç'po bën? Po ha bukë.", "note": "„Po ha bukë“, wörtlich „ich esse Brot“, heißt einfach „ich esse gerade“." },
+    { "id": "alltag-s09", "de": "Nach der Arbeit bin ich sehr müde.", "gj": "Mbas pune jam shum i lodhun.", "st": "Pas punës jam shumë i lodhur.", "to": "Pas punës jam shumë i lodhur.", "note": "i lodhun (Gjakova) = i lodhur (Standard)." },
+    { "id": "alltag-s10", "de": "Ich schlafe nie vor Mitternacht.", "gj": "Kurr s'fle para mesnatës.", "st": "Nuk fle kurrë para mesnatës.", "to": "S'fle kurrë para mesnatës.", "note": "Doppelte Verneinung: kurr / kurrë + s' / nuk." }
+  ],
+  "cloze": [
+    {
+      "id": "alltag-c01",
+      "de": "Ich arbeite in einem Laden.",
+      "gj": { "text": "Un ___ n'ni dyqan.", "answer": "punoj", "distractors": ["punon", "punojnë"] },
+      "st": { "text": "Unë ___ në një dyqan.", "answer": "punoj", "distractors": ["punon", "punojnë"] },
+      "to": { "text": "Unë ___ në një dyqan.", "answer": "punoj", "distractors": ["punon", "punojnë"] },
+      "explanation": "Zu „un / unë“ (ich) gehört die Endung -oj: punoj. „Punon“ ist du arbeitest oder er arbeitet, „punojnë“ sie arbeiten."
+    },
+    {
+      "id": "alltag-c02",
+      "de": "Er arbeitet in Deutschland.",
+      "gj": { "text": "Ai ___ n'Gjermani.", "answer": "punon", "distractors": ["punoj", "punojmë"] },
+      "st": { "text": "Ai ___ në Gjermani.", "answer": "punon", "distractors": ["punoj", "punojmë"] },
+      "to": { "text": "Ai ___ në Gjermani.", "answer": "punon", "distractors": ["punoj", "punojmë"] },
+      "explanation": "Bei „ai“ (er) wird aus -oj die Endung -on: punon. Das gilt für alle Verben auf -oj."
+    },
+    {
+      "id": "alltag-c03",
+      "de": "Wir lernen jeden Tag.",
+      "gj": { "text": "Na ___ çdo ditë.", "answer": "mësojmë", "distractors": ["mësoni", "mëson"] },
+      "st": { "text": "Ne ___ çdo ditë.", "answer": "mësojmë", "distractors": ["mësoni", "mëson"] },
+      "to": { "text": "Ne ___ çdo ditë.", "answer": "mësojmë", "distractors": ["mësoni", "mëson"] },
+      "explanation": "„Wir“ bekommt die Endung -jmë: mësojmë. „Mësoni“ heißt ihr lernt, „mëson“ er lernt."
+    },
+    {
+      "id": "alltag-c04",
+      "de": "Ich lerne gerade.",
+      "gj": { "text": "Tash ___ mësoj.", "answer": "po", "distractors": ["do", "me"] },
+      "st": { "text": "Tani ___ mësoj.", "answer": "po", "distractors": ["do", "të"] },
+      "to": { "text": "Tani ___ mësoj.", "answer": "po", "distractors": ["do", "të"] },
+      "explanation": "„Po“ vor dem Präsens zeigt, dass etwas gerade passiert: po mësoj = ich lerne gerade. „Do“ würde Zukunft anzeigen."
+    },
+    {
+      "id": "alltag-c05",
+      "de": "Ich will früh aufstehen.",
+      "gj": { "text": "Du me u ___ herët.", "answer": "çu", "distractors": ["çohem", "çohesh"] },
+      "st": { "text": "Dua të ___ herët.", "answer": "zgjohem", "distractors": ["zgjohesh", "zgjohet"] },
+      "to": { "text": "Dua të ___ herët.", "answer": "zgjohem", "distractors": ["zgjohesh", "zgjohet"] },
+      "explanation": "In Gjakova folgt nach „du“ der Infinitiv „me u çu“, der sich nie ändert. Im Standard passt der Konjunktiv zur Person: dua të zgjohem (ich)."
+    },
+    {
+      "id": "alltag-c06",
+      "de": "Ich gehe zur Arbeit.",
+      "gj": { "text": "___ n'punë.", "answer": "Shkoj", "distractors": ["Shkon", "Shkojnë"] },
+      "st": { "text": "___ në punë.", "answer": "Shkoj", "distractors": ["Shkon", "Shkojnë"] },
+      "to": { "text": "___ në punë.", "answer": "Vete", "distractors": ["Vemi", "Venë"] },
+      "explanation": "„Ich gehe“ heißt „shkoj“, im Süden gern „vete“. „Vemi“ heißt wir gehen, „venë“ sie gehen."
+    },
+    {
+      "id": "alltag-c07",
+      "de": "Ich fahre mit dem Auto.",
+      "gj": { "text": "Shkoj me ___.", "answer": "veturë", "distractors": ["makinë", "biçikletë"] },
+      "st": { "text": "Shkoj me ___.", "answer": "makinë", "distractors": ["autobus", "biçikletë"] },
+      "to": { "text": "Vete me ___.", "answer": "makinë", "distractors": ["autobus", "biçikletë"] },
+      "explanation": "Das Auto heißt im Kosovo „veturë“, in Albanien „makinë“. „Biçikletë“ ist das Fahrrad, „autobus“ der Bus."
+    },
+    {
+      "id": "alltag-c08",
+      "de": "Ich trinke abends nie Kaffee.",
+      "gj": { "text": "S'pi ___ kafe n'mramje.", "answer": "kurr", "distractors": ["gjithmon", "shpesh"] },
+      "st": { "text": "Nuk pi ___ kafe në mbrëmje.", "answer": "kurrë", "distractors": ["gjithmonë", "shpesh"] },
+      "to": { "text": "S'pi ___ kafe në mbrëmje.", "answer": "kurrë", "distractors": ["gjithmonë", "shpesh"] },
+      "explanation": "„Nie“ heißt „kurr / kurrë“ und steht zusammen mit der Verneinung s' oder nuk vor dem Verb."
+    },
+    {
+      "id": "alltag-c09",
+      "de": "Am Abend gehen wir spazieren.",
+      "gj": { "text": "N'___ dalim shetitje.", "answer": "mramje", "distractors": ["mbrëmje", "mëngjes"] },
+      "st": { "text": "Në ___ dalim shëtitje.", "answer": "mbrëmje", "distractors": ["mramje", "mëngjes"] },
+      "to": { "text": "Në ___ bëjmë xhiro.", "answer": "mbrëmje", "distractors": ["mramje", "mëngjes"] },
+      "explanation": "Der Abend heißt im Kosovo „mramje“, im Standard „mbrëmje“. „Mëngjes“ ist der Morgen."
+    },
+    {
+      "id": "alltag-c10",
+      "de": "Ich bin sehr müde.",
+      "gj": { "text": "Jam shum i ___.", "answer": "lodhun", "distractors": ["lodhur", "lodhet"] },
+      "st": { "text": "Jam shumë i ___.", "answer": "lodhur", "distractors": ["lodhun", "lodhem"] },
+      "to": { "text": "Jam shumë i ___.", "answer": "lodhur", "distractors": ["lodhun", "lodhem"] },
+      "explanation": "Gegische Adjektive aus Partizipien enden auf -un (i lodhun), im Standard auf -ur (i lodhur)."
+    }
+  ],
+  "dialog": {
+    "title": "Wie sieht dein Tag aus?",
+    "setting": "Am Abend triffst du deinen Freund Dren auf dem Platz im Zentrum. Ihr erzählt euch, wie euer Tag so aussieht.",
+    "lines": [
+      { "speaker": "Dren", "de": "Hey! Was machst du den ganzen Tag hier in Gjakova?", "gj": "Ç'kemi! Çka bon gjithë ditën qitu n'Gjakovë?", "st": "Ç'kemi! Çfarë bën gjithë ditën këtu në Gjakovë?", "to": "Ç'kemi, mor! Ç'bën gjithë ditën këtu në Gjakovë?" },
+      { "speaker": "Ti", "you": true, "de": "Morgens stehe ich um sieben auf und frühstücke.", "gj": "N'mëngjes çohem n'shtat e ha mëngjes.", "st": "Në mëngjes zgjohem në shtatë dhe ha mëngjes.", "to": "Në mëngjes zgjohem në shtatë dhe ha mëngjes." },
+      { "speaker": "Dren", "de": "So früh? Und dann?", "gj": "Kaq herët? E mandej?", "st": "Kaq herët? Po pastaj?", "to": "Kaq herët? Po pastaj?" },
+      { "speaker": "Ti", "you": true, "de": "Dann lerne ich zwei Stunden Albanisch.", "gj": "Mandej mësoj shqip dy sahat.", "st": "Pastaj mësoj shqip dy orë.", "to": "Pastaj mësoj shqip dy orë." },
+      { "speaker": "Dren", "de": "Bravo! Ich arbeite den ganzen Tag im Laden. Ich bin immer müde.", "gj": "Bravo! Un punoj gjithë ditën n'dyqan. Jam gjithmon i lodhun.", "st": "Bravo! Unë punoj gjithë ditën në dyqan. Jam gjithmonë i lodhur.", "to": "Bravo! Unë punoj gjithë ditën në dyqan. Jam gjithmonë i lodhur." },
+      { "speaker": "Ti", "you": true, "de": "Und was machst du nach der Arbeit?", "gj": "E çka bon mbas pune?", "st": "Dhe çfarë bën pas punës?", "to": "Po ç'bën pas punës?" },
+      { "speaker": "Dren", "de": "Ich ruhe mich ein bisschen aus, und abends gehe ich spazieren.", "gj": "Pushoj pak, e n'mramje dal shetitje.", "st": "Pushoj pak, dhe në mbrëmje dal shëtitje.", "to": "Pushoj pak, e në mbrëmje bëj xhiro." },
+      { "speaker": "Ti", "you": true, "de": "Ich auch! Und abends esse ich mit der Familie.", "gj": "Edhe un! E n'mramje ha darkë me familjen.", "st": "Edhe unë! Dhe në mbrëmje ha darkë me familjen.", "to": "Edhe unë! Dhe në mbrëmje ha darkë me familjen." },
+      { "speaker": "Dren", "de": "Und was machst du jetzt gerade? Komm mit in die Stadt!", "gj": "E çka po bon tash? Hajt me mu n'qytet!", "st": "Dhe çfarë po bën tani? Eja me mua në qytet!", "to": "Po ç'po bën tani? Hajde me mua në qytet!" },
+      { "speaker": "Ti", "you": true, "de": "Gerade lese ich ein Buch, aber ich komme gleich.", "gj": "Tash po lexoj ni libër, por vij menjiherë.", "st": "Tani po lexoj një libër, por vij menjëherë.", "to": "Tani po lexoj një libër, por vij menjëherë." },
+      { "speaker": "Dren", "de": "Super, ich warte auf dem Platz auf dich!", "gj": "Super, t'pres n'shesh!", "st": "Super, të pres në shesh!", "to": "Super, të pres në shesh!" },
+      { "speaker": "Ti", "you": true, "de": "Okay, ich beeile mich!", "gj": "Ani, po ngutem!", "st": "Mirë, po nxitoj!", "to": "Mirë, po nxitoj!" }
+    ]
+  },
+  "grammar": {
+    "title": "Präsens und „po“ für gerade jetzt",
+    "intro": "Für deinen Alltag brauchst du das Präsens. Die meisten Verben enden auf -oj und gehen alle nach demselben Muster. Mit „po“ davor sagst du, was du gerade machst.",
+    "sections": [
+      {
+        "heading": "Verben auf -oj: punoj (ich arbeite)",
+        "text": "Die Endungen sind in allen drei Formen gleich: **-oj, -on, -on, -ojmë, -oni, -ojnë**. In Gjakova verschluckt man das End-ë beim Sprechen oft (punojm, punojn), geschrieben wird es meist trotzdem.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich arbeite", "un punoj", "unë punoj", "unë punoj"],
+            ["du arbeitest", "ti punon", "ti punon", "ti punon"],
+            ["er / sie arbeitet", "ai / ajo punon", "ai / ajo punon", "ai / ajo punon"],
+            ["wir arbeiten", "na punojmë", "ne punojmë", "ne punojmë"],
+            ["ihr arbeitet / Sie arbeiten", "ju punoni", "ju punoni", "ju punoni"],
+            ["sie arbeiten", "ata punojnë", "ata punojnë", "ata punojnë"],
+            ["(Infinitiv) arbeiten", "me punue", "të punosh", "të punosh"]
+          ]
+        },
+        "examples": [
+          { "de": "Wir lernen jeden Tag Albanisch.", "gj": "Na mësojmë shqip çdo ditë.", "st": "Ne mësojmë shqip çdo ditë.", "to": "Ne mësojmë shqip çdo ditë." },
+          { "de": "Liest du gern?", "gj": "A lexon me qejf?", "st": "A lexon me qejf?", "to": "Lexon me qejf?" }
+        ],
+        "tip": "Genauso gehen mësoj (lernen), pushoj (ausruhen), pastroj (putzen), lexoj (lesen) und shkoj (gehen)."
+      },
+      {
+        "heading": "gehen: shkoj und im Süden vete",
+        "text": "„Gehen“ heißt in Gjakova und im Standard **shkoj** und geht regelmäßig. Im Süden Albaniens hörst du stattdessen oft **vete**, das anders gebeugt wird.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich gehe", "shkoj", "shkoj", "vete"],
+            ["du gehst", "shkon", "shkon", "vete"],
+            ["er / sie geht", "shkon", "shkon", "vete"],
+            ["wir gehen", "shkojmë", "shkojmë", "vemi"],
+            ["ihr geht", "shkoni", "shkoni", "veni"],
+            ["sie gehen", "shkojnë", "shkojnë", "venë"]
+          ]
+        },
+        "examples": [
+          { "de": "Wohin gehst du?", "gj": "Kah po shkon?", "st": "Ku po shkon?", "to": "Ku po vete?" }
+        ],
+        "tip": "Hörst du „Ku vete?“, kommt dein Gegenüber wahrscheinlich aus dem Süden."
+      },
+      {
+        "heading": "„po“: was gerade passiert",
+        "text": "Stellst du **po** vor das Präsens, heißt es „gerade jetzt“: **po punoj** (ich arbeite gerade). Das ist in allen drei Formen gleich. Ohne po klingt es nach Gewohnheit: punoj çdo ditë (ich arbeite jeden Tag).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Ich lerne (jeden Tag).", "Mësoj çdo ditë.", "Mësoj çdo ditë.", "Mësoj çdo ditë."],
+            ["Ich lerne gerade.", "Po mësoj.", "Po mësoj.", "Po mësoj."],
+            ["Was machst du gerade?", "Çka po bon?", "Çfarë po bën?", "Ç'po bën?"],
+            ["Ich esse gerade.", "Po ha bukë.", "Po ha bukë.", "Po ha bukë."]
+          ]
+        },
+        "examples": [
+          { "de": "Ich kann jetzt nicht, ich arbeite gerade.", "gj": "S'mundem tash, po punoj.", "st": "Nuk mundem tani, po punoj.", "to": "S'mundem tani, po punoj." }
+        ],
+        "tip": "Für „gerade dabei“ gibt es in Gjakova auch „jam tue punue“ (ich bin am Arbeiten), im Standard „jam duke punuar“."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Ein Tag im Kosovo",
+    "intro": "Der Alltag im Kosovo ist geprägt von Arbeit, Familie und viel Zeit draußen. Gerade im Sommer verlagert sich das Leben am Abend auf die Straße.",
+    "sections": [
+      {
+        "heading": "Der Tagesablauf",
+        "text": "Viele Läden im Basar öffnen früh am Morgen, und die ersten Cafés sind schon voll, bevor die Arbeit beginnt. Mittags ist es im Sommer heiß, da ruht man sich gern ein wenig aus. Abends kommt die Familie zusammen, und danach geht man noch einmal hinaus.",
+        "tip": "Verabredungen am Abend beginnen oft erst nach dem Abendessen."
+      },
+      {
+        "heading": "Der Abendspaziergang",
+        "text": "Wenn es abends kühler wird, gehen Jung und Alt im Zentrum spazieren: Man sieht und wird gesehen, trifft Bekannte, bleibt kurz stehen und geht weiter. Im Kosovo sagt man „me dalë shetitje“ oder auch „korzo“, in Albanien heißt der Spaziergang „xhiro“.",
+        "examples": [
+          { "de": "Gehen wir heute Abend spazieren?", "gj": "A po dalim shetitje sonte?", "st": "A po dalim shëtitje sonte?", "to": "Do bëjmë xhiro sonte?" }
+        ]
+      },
+      {
+        "heading": "Essen mit der Familie",
+        "text": "Die Familie isst, so oft es geht, zusammen. Wer zu Besuch ist, wird selbstverständlich mit an den Tisch gesetzt. Danach gibt es Tee oder Kaffee, und erst dann zerstreut man sich wieder in den Abend.",
+        "examples": [
+          { "de": "Abends essen wir alle zusammen.", "gj": "N'mramje hamë krejt bashkë.", "st": "Në mbrëmje hamë të gjithë bashkë.", "to": "Në mbrëmje hamë të gjithë bashkë." }
+        ],
+        "tip": "Sag kurz Bescheid, wenn du nicht zum Abendessen kommst. Sonst wartet man auf dich."
+      }
+    ]
+  }
+}

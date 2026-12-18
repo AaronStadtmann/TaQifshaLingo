@@ -1,0 +1,808 @@
+{
+  "id": "meinungsbildung",
+  "level": 2,
+  "order": 15,
+  "title": "Meinungsbildung",
+  "titleSq": "Mendimi im",
+  "description": "Du lernst, deine Meinung zu sagen und abzuwägen, Zweifel auszudrücken, Quellen zu prüfen und die Meinung anderer, besonders Älterer, respektvoll aufzunehmen.",
+  "icon": "lightbulb",
+  "words": [
+    {
+      "id": "meinungsbildung-001",
+      "de": "die Meinung",
+      "gj": "mendim",
+      "st": "mendim",
+      "to": "mendim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Jeder hat das Recht auf seine Meinung.",
+        "gj": "Secili e ka t'drejtën për mendimin e vet.",
+        "st": "Secili ka të drejtën për mendimin e vet.",
+        "to": "Secili ka të drejtën për mendimin e vet."
+      },
+      "coach": "„Mendim“ kommt von „mendoj“ (denken). „Mendimi im“ heißt meine Meinung. Im Kosovo-Café hat jeder eine, und alle sagen sie gleichzeitig.",
+      "register": "neutral"
+    },
+    {
+      "id": "meinungsbildung-002",
+      "de": "ich denke, dass",
+      "gj": "mendoj që",
+      "st": "mendoj se",
+      "to": "mendoj se",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich denke, dass du recht hast.",
+        "gj": "Mendoj që ke t'drejtë.",
+        "st": "Mendoj se ke të drejtë.",
+        "to": "Mendoj se ke të drejtë."
+      },
+      "coach": "Im Kosovo verbindet man fast immer mit „që“, im Standard eher mit „se“. Beides ist richtig, „që“ klingt nur gleich nach Gjakova.",
+      "register": "neutral",
+      "alt": { "gj": ["mendoj se"], "st": ["mendoj që"], "to": ["mendoj që"] }
+    },
+    {
+      "id": "meinungsbildung-003",
+      "de": "meiner Meinung nach",
+      "gj": "sipas meje",
+      "st": "sipas meje",
+      "to": "sipas meje",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Meiner Meinung nach ist das eine gute Idee.",
+        "gj": "Sipas meje, kjo osht ide e mirë.",
+        "st": "Sipas meje, kjo është ide e mirë.",
+        "to": "Sipas meje, kjo është ide e mirë."
+      },
+      "coach": "„Sipas“ (laut, gemäß) verlangt den Ablativ: sipas meje, sipas teje, sipas tij. Gleichwertig ist „për mendimin tim“.",
+      "register": "neutral",
+      "alt": { "gj": ["për mendimin tim"], "st": ["për mendimin tim"], "to": ["për mendimin tim"] }
+    },
+    {
+      "id": "meinungsbildung-004",
+      "de": "es scheint mir, ich finde",
+      "gj": "m'duket",
+      "st": "më duket",
+      "to": "më duket",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Mir scheint, dass du müde bist.",
+        "gj": "M'duket që je i lodhun.",
+        "st": "Më duket se je i lodhur.",
+        "to": "Më duket se je i lodhur."
+      },
+      "coach": "Die weichste Art, eine Meinung zu sagen. „M'duket …“ klingt bescheiden und passt besonders gut, wenn du mit Älteren sprichst.",
+      "register": "neutral",
+      "alt": { "gj": ["më duket"] }
+    },
+    {
+      "id": "meinungsbildung-005",
+      "de": "glauben",
+      "gj": "me besue",
+      "st": "të besosh",
+      "to": "të besosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich glaube nicht, dass er heute kommt.",
+        "gj": "S'besoj që vjen sot.",
+        "st": "Nuk besoj se të vijë sot.",
+        "to": "S'besoj se do vijë sot."
+      },
+      "coach": "Nach „s'besoj“ steht im gehobenen Standard der Konjunktiv (të vijë), im Kosovo-Alltag meist einfach die normale Form (vjen).",
+      "register": "neutral",
+      "alt": { "gj": ["me besu"] }
+    },
+    {
+      "id": "meinungsbildung-006",
+      "de": "sicher",
+      "gj": "i sigurt",
+      "st": "i sigurt",
+      "to": "i sigurt",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Ich bin mir nicht ganz sicher.",
+        "gj": "S'jam krejt i sigurt.",
+        "st": "Nuk jam plotësisht i sigurt.",
+        "to": "S'jam plotësisht i sigurt."
+      },
+      "coach": "Frauen sagen „e sigurt“. „A je i sigurt?“ (Bist du sicher?) hörst du immer dann, wenn jemand deiner Behauptung nicht traut.",
+      "register": "neutral"
+    },
+    {
+      "id": "meinungsbildung-007",
+      "de": "vielleicht",
+      "gj": "ndoshta",
+      "st": "ndoshta",
+      "to": "mbase",
+      "pos": "adverb",
+      "example": {
+        "de": "Vielleicht hast du recht.",
+        "gj": "Ndoshta ke t'drejtë.",
+        "st": "Ndoshta ke të drejtë.",
+        "to": "Mbase ke të drejtë."
+      },
+      "coach": "Im Kosovo hörst du fast nur „ndoshta“, in Tirana und im Süden oft „mbase“. Beides heißt dasselbe.",
+      "register": "neutral",
+      "alt": { "st": ["mbase"], "to": ["ndoshta"] }
+    },
+    {
+      "id": "meinungsbildung-008",
+      "de": "dafür sein",
+      "gj": "me kon pro",
+      "st": "të jesh pro",
+      "to": "të jesh pro",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich bin für mehr Fahrradwege in der Stadt.",
+        "gj": "Jam pro ma shum shtigjeve për biçikleta n'qytet.",
+        "st": "Jam pro më shumë shtigjeve për biçikleta në qytet.",
+        "to": "Jam pro më shumë shtigjeve për biçikleta në qytet."
+      },
+      "coach": "„Pro“ kommt aus dem Lateinischen und ist überall verständlich. Auch üblich: „jam për“ (ich bin für).",
+      "register": "neutral",
+      "alt": { "gj": ["me qenë pro", "me kanë pro"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "meinungsbildung-009",
+      "de": "dagegen sein",
+      "gj": "me kon kundër",
+      "st": "të jesh kundër",
+      "to": "të jesh kundër",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich bin dagegen, aber ich respektiere deine Meinung.",
+        "gj": "Jam kundër, po e respektoj mendimin tand.",
+        "st": "Jam kundër, por e respektoj mendimin tënd.",
+        "to": "Jam kundër, po e respektoj mendimin tënd."
+      },
+      "coach": "„Kundër“ heißt gegen. Mit „po e respektoj mendimin tand“ dahinter bleibt jede Diskussion freundlich. „Tand“ ist gegisch für „tënd“ (dein).",
+      "register": "neutral",
+      "alt": { "gj": ["me qenë kundër", "me kanë kundër"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "meinungsbildung-010",
+      "de": "einerseits",
+      "gj": "nga njëra anë",
+      "st": "nga njëra anë",
+      "to": "nga njëra anë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Einerseits ist die Wohnung teuer.",
+        "gj": "Nga njëra anë, banesa osht e shtrejtë.",
+        "st": "Nga njëra anë, banesa është e shtrenjtë.",
+        "to": "Nga njëra anë, apartamenti është i shtrenjtë."
+      },
+      "coach": "Wörtlich: von der einen Seite. Kommt immer im Paar mit „nga ana tjetër“. Damit klingst du ausgewogen und nachdenklich.",
+      "register": "neutral",
+      "alt": { "gj": ["prej njërës anë"] }
+    },
+    {
+      "id": "meinungsbildung-011",
+      "de": "andererseits",
+      "gj": "nga ana tjetër",
+      "st": "nga ana tjetër",
+      "to": "nga ana tjetër",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Andererseits liegt sie sehr zentral.",
+        "gj": "Nga ana tjetër, osht shum n'qendër.",
+        "st": "Nga ana tjetër, është shumë në qendër.",
+        "to": "Nga ana tjetër, është shumë në qendër."
+      },
+      "coach": "Wörtlich: von der anderen Seite. Im Kosovo hörst du auch „prej anës tjetër“. Beides kennt jeder.",
+      "register": "neutral",
+      "alt": { "gj": ["prej anës tjetër"] }
+    },
+    {
+      "id": "meinungsbildung-012",
+      "de": "der Vorteil",
+      "gj": "përparësi",
+      "st": "përparësi",
+      "to": "përparësi",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Das Leben im Dorf hat viele Vorteile.",
+        "gj": "Jeta n'katund ka shum përparësi.",
+        "st": "Jeta në fshat ka shumë përparësi.",
+        "to": "Jeta në fshat ka shumë përparësi."
+      },
+      "coach": "Wörtlich: das Vorne-Sein (përpara = vorne). Im Alltag sagt man auch „avantazh“. Plural bleibt gleich: përparësi.",
+      "register": "neutral",
+      "alt": { "gj": ["avantazh"], "st": ["avantazh"], "to": ["avantazh"] }
+    },
+    {
+      "id": "meinungsbildung-013",
+      "de": "der Nachteil",
+      "gj": "disavantazh",
+      "st": "disavantazh",
+      "to": "disavantazh",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der größte Nachteil ist die Entfernung.",
+        "gj": "Disavantazhi ma i madh osht largësia.",
+        "st": "Disavantazhi më i madh është largësia.",
+        "to": "Disavantazhi më i madh është largësia."
+      },
+      "coach": "Klingt fast französisch. Einfacher und sehr üblich ist auch „e metë“ (Mangel, Schwachstelle): „Ka edhe t'meta.“",
+      "register": "neutral",
+      "alt": { "gj": ["e metë"], "st": ["e metë"], "to": ["e metë"] }
+    },
+    {
+      "id": "meinungsbildung-014",
+      "de": "der Grund",
+      "gj": "arsye",
+      "st": "arsye",
+      "to": "arsye",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Aus welchem Grund denkst du so?",
+        "gj": "Për çfarë arsye mendon kështu?",
+        "st": "Për çfarë arsye mendon kështu?",
+        "to": "Për ç'arsye mendon kështu?"
+      },
+      "coach": "Mit Artikel: arsyeja. „Pa arsye“ heißt ohne Grund. Wer eine Meinung hat, sollte auf „Pse?“ eine „arsye“ parat haben.",
+      "register": "neutral"
+    },
+    {
+      "id": "meinungsbildung-015",
+      "de": "das Beispiel",
+      "gj": "shembull",
+      "st": "shembull",
+      "to": "shembull",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Kannst du mir ein Beispiel geben?",
+        "gj": "A mundesh me m'dhanë ni shembull?",
+        "st": "A mund të më japësh një shembull?",
+        "to": "Mund të më japësh një shembull?"
+      },
+      "coach": "„Për shembull“ heißt zum Beispiel. Plural: shembuj. Ein gutes Beispiel überzeugt im Café mehr als zehn Argumente.",
+      "register": "neutral"
+    },
+    {
+      "id": "meinungsbildung-016",
+      "de": "wichtig",
+      "gj": "i rëndësishëm",
+      "st": "i rëndësishëm",
+      "to": "i rëndësishëm",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Für mich ist die Familie am wichtigsten.",
+        "gj": "Për mu familja osht ma e rëndësishmja.",
+        "st": "Për mua familja është më e rëndësishmja.",
+        "to": "Për mua familja është më e rëndësishmja."
+      },
+      "coach": "Langes Wort, aber oft gebraucht. Weiblich: „e rëndësishme“. Die kurze Formel: „S'ka rëndësi“, das ist egal.",
+      "pron": "ë zweimal kurz und weich: rën-dë-SI-shëm.",
+      "register": "neutral"
+    },
+    {
+      "id": "meinungsbildung-017",
+      "de": "der Standpunkt, die Haltung",
+      "gj": "qëndrim",
+      "st": "qëndrim",
+      "to": "qëndrim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ich verstehe deinen Standpunkt.",
+        "gj": "E kuptoj qëndrimin tand.",
+        "st": "E kuptoj qëndrimin tënd.",
+        "to": "E kuptoj qëndrimin tënd."
+      },
+      "coach": "Von „qëndroj“ (stehen, bleiben). Den Satz „E kuptoj qëndrimin tand“ solltest du auswendig können, er beruhigt jede hitzige Diskussion.",
+      "pron": "q im Kosovo fast wie tsch: tschën-DRIM.",
+      "register": "neutral"
+    },
+    {
+      "id": "meinungsbildung-018",
+      "de": "der Zweifel",
+      "gj": "dyshim",
+      "st": "dyshim",
+      "to": "dyshim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ich habe Zweifel an dieser Nachricht.",
+        "gj": "Kam dyshime për kët lajm.",
+        "st": "Kam dyshime për këtë lajm.",
+        "to": "Kam dyshime për këtë lajm."
+      },
+      "coach": "„Pa dyshim“ heißt ohne Zweifel, also ganz sicher. Das Gegenteil von „ndoshta“.",
+      "pron": "y wie ü: dü-SCHIM.",
+      "register": "neutral"
+    },
+    {
+      "id": "meinungsbildung-019",
+      "de": "zweifeln",
+      "gj": "me dyshue",
+      "st": "të dyshosh",
+      "to": "të dyshosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich zweifle, dass das stimmt.",
+        "gj": "Dyshoj që kjo osht e vërtetë.",
+        "st": "Dyshoj se kjo është e vërtetë.",
+        "to": "Dyshoj se kjo është e vërtetë."
+      },
+      "coach": "„Dyshoj“ kann auch verdächtigen heißen: „Dyshoj për dikë“, ich verdächtige jemanden. Im Gespräch über Nachrichten heißt es einfach zweifeln.",
+      "register": "neutral",
+      "alt": { "gj": ["me dyshu"] }
+    },
+    {
+      "id": "meinungsbildung-020",
+      "de": "das Vorurteil",
+      "gj": "paragjykim",
+      "st": "paragjykim",
+      "to": "paragjykim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Das ist nur ein Vorurteil.",
+        "gj": "Ky osht veç ni paragjykim.",
+        "st": "Ky është vetëm një paragjykim.",
+        "to": "Ky është vetëm një paragjykim."
+      },
+      "coach": "Wörtlich wie im Deutschen: para (vor) + gjykim (Urteil). Gut zu kennen, wenn über die Diaspora oder über „die Deutschen“ geredet wird.",
+      "register": "neutral"
+    },
+    {
+      "id": "meinungsbildung-021",
+      "de": "objektiv",
+      "gj": "objektiv",
+      "st": "objektiv",
+      "to": "objektiv",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Versuch, objektiv zu bleiben.",
+        "gj": "Provo me mbetë objektiv.",
+        "st": "Përpiqu të mbetesh objektiv.",
+        "to": "Përpiqu të mbetesh objektiv."
+      },
+      "coach": "Wie im Deutschen. Weiblich: „objektive“. Klingt etwas gebildet, passt in Diskussionen und in der Schule.",
+      "register": "formell"
+    },
+    {
+      "id": "meinungsbildung-022",
+      "de": "subjektiv",
+      "gj": "subjektiv",
+      "st": "subjektiv",
+      "to": "subjektiv",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Das ist meine subjektive Meinung.",
+        "gj": "Ky osht mendimi im subjektiv.",
+        "st": "Ky është mendimi im subjektiv.",
+        "to": "Ky është mendimi im subjektiv."
+      },
+      "coach": "Wer sagt „ky osht mendimi im subjektiv“, gibt zu, dass er nicht die ganze Wahrheit kennt. Das kommt bei Älteren gut an.",
+      "register": "formell"
+    },
+    {
+      "id": "meinungsbildung-023",
+      "de": "die Information",
+      "gj": "informacion",
+      "st": "informacion",
+      "to": "informacion",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Woher hast du diese Information?",
+        "gj": "Prej kah e ke kët informacion?",
+        "st": "Nga e ke këtë informacion?",
+        "to": "Nga e ke këtë informacion?"
+      },
+      "coach": "Männlich im Albanischen: informacioni. Plural: informacione. „Prej kah e ke?“ (Woher hast du das?) ist die wichtigste Frage bei Gerüchten.",
+      "register": "neutral"
+    },
+    {
+      "id": "meinungsbildung-024",
+      "de": "die Quelle",
+      "gj": "burim",
+      "st": "burim",
+      "to": "burim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Prüf zuerst die Quelle der Information.",
+        "gj": "Kontrollo së pari burimin e informacionit.",
+        "st": "Kontrollo së pari burimin e informacionit.",
+        "to": "Kontrollo së pari burimin e informacionit."
+      },
+      "coach": "„Burim“ ist auch die Wasserquelle, und Burim ist ein beliebter Jungenname im Kosovo. Eselsbrücke: Aus der Quelle kommt das Wasser, aus der Quelle die Nachricht.",
+      "register": "neutral"
+    },
+    {
+      "id": "meinungsbildung-025",
+      "de": "die Falschmeldung, Fake News",
+      "gj": "lajm i rrejshëm",
+      "st": "lajm i rremë",
+      "to": "lajm i rremë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "In der Familiengruppe gibt es viele Falschmeldungen.",
+        "gj": "N'grupin e familjes ka shum lajme t'rrejshme.",
+        "st": "Në grupin e familjes ka shumë lajme të rreme.",
+        "to": "Në grupin e familjes ka shumë lajme të rreme."
+      },
+      "coach": "Im Kosovo kommt „i rrejshëm“ von „me rrejt“ (lügen), im Standard heißt es „i rremë“. Jüngere sagen auch einfach „fake news“.",
+      "register": "neutral",
+      "alt": { "gj": ["lajm i rremë", "fake news"], "st": ["lajm i rrejshëm"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "meinungsbildung-026",
+      "de": "sich eine Meinung bilden",
+      "gj": "me krijue mendim",
+      "st": "të krijosh mendim",
+      "to": "të krijosh mendim",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich will mir zuerst eine eigene Meinung bilden.",
+        "gj": "Du me krijue së pari mendimin tim.",
+        "st": "Dua të krijoj së pari mendimin tim.",
+        "to": "Dua të krijoj së pari mendimin tim."
+      },
+      "coach": "Wörtlich: eine Meinung erschaffen. Gut als höfliche Ausrede, wenn dich jemand sofort zu einer Seite drängen will.",
+      "register": "neutral",
+      "alt": { "gj": ["me kriju mendim", "me e krijue mendimin"] }
+    },
+    {
+      "id": "meinungsbildung-027",
+      "de": "seine Meinung ändern",
+      "gj": "me e ndërrue mendjen",
+      "st": "ta ndryshosh mendjen",
+      "to": "ta ndërrosh mendjen",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Nach dem Gespräch habe ich meine Meinung geändert.",
+        "gj": "Pas bisedës e ndërrova mendjen.",
+        "st": "Pas bisedës e ndryshova mendjen.",
+        "to": "Pas bisedës e ndërrova mendjen."
+      },
+      "coach": "Im Kosovo und im Süden sagt man „ndërroj mendjen“, im Standard eher „ndryshoj mendjen“. Seine Meinung zu ändern gilt als klug, nicht als schwach.",
+      "register": "neutral",
+      "alt": { "gj": ["me e ndërru mendjen", "me ndërrue mendje"], "st": ["ta ndërrosh mendjen"], "to": ["ta ndryshosh mendjen"] }
+    },
+    {
+      "id": "meinungsbildung-028",
+      "de": "überzeugt",
+      "gj": "i bindun",
+      "st": "i bindur",
+      "to": "i bindur",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Ich bin überzeugt, dass wir es schaffen.",
+        "gj": "Jam i bindun që kemi me ia dalë.",
+        "st": "Jam i bindur se do t'ia dalim.",
+        "to": "Jam i bindur se do t'ia dalim."
+      },
+      "coach": "Gegische Partizipien enden auf -un: i bindun, i lodhun. Im Standard -ur: i bindur. Frauen sagen „e bindun / e bindur“.",
+      "register": "neutral",
+      "alt": { "gj": ["i bindur"] }
+    },
+    {
+      "id": "meinungsbildung-029",
+      "de": "Was denkst du?",
+      "gj": "Çka mendon ti?",
+      "st": "Çfarë mendon ti?",
+      "to": "Ç'mendon ti?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Was denkst du über diese Nachricht?",
+        "gj": "Çka mendon për kët lajm?",
+        "st": "Çfarë mendon për këtë lajm?",
+        "to": "Ç'mendon për këtë lajm?"
+      },
+      "coach": "Die beste Frage, um ein Gespräch zu öffnen. Wer zuerst fragt und zuhört, gewinnt mehr Respekt als der, der zuerst redet.",
+      "register": "neutral",
+      "alt": { "gj": ["Qka mendon ti?", "Çka mendon?"], "st": ["Çfarë mendon?"], "to": ["Ç'mendon?"] }
+    },
+    {
+      "id": "meinungsbildung-030",
+      "de": "Das kommt darauf an.",
+      "gj": "Varet prej rastit.",
+      "st": "Varet nga rasti.",
+      "to": "Varet nga rasti.",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ist es besser, in der Stadt zu wohnen? Das kommt darauf an.",
+        "gj": "A osht ma mirë me jetue n'qytet? Varet prej rastit.",
+        "st": "A është më mirë të jetosh në qytet? Varet nga rasti.",
+        "to": "Është më mirë të jetosh në qytet? Varet nga rasti."
+      },
+      "coach": "Wörtlich: Es hängt vom Fall ab. Kurz geht auch einfach „Varet“. Typisch Kosovo: „prej“ statt „nga“.",
+      "register": "neutral",
+      "alt": { "gj": ["Varet.", "Varet nga rasti."], "st": ["Varet."], "to": ["Varet."] }
+    }
+  ],
+  "sentences": [
+    { "id": "meinungsbildung-s01", "de": "Meiner Meinung nach ist das eine gute Idee.", "gj": "Sipas meje, kjo osht ide e mirë.", "st": "Sipas meje, kjo është ide e mirë.", "to": "Sipas meje, kjo është ide e mirë." },
+    { "id": "meinungsbildung-s02", "de": "Mir scheint, dass du müde bist.", "gj": "M'duket që je i lodhun.", "st": "Më duket se je i lodhur.", "to": "Më duket se je i lodhur." },
+    { "id": "meinungsbildung-s03", "de": "Ich bin mir nicht ganz sicher.", "gj": "S'jam krejt i sigurt.", "st": "Nuk jam plotësisht i sigurt.", "to": "S'jam plotësisht i sigurt." },
+    { "id": "meinungsbildung-s04", "de": "Was denkst du über diese Nachricht?", "gj": "Çka mendon për kët lajm?", "st": "Çfarë mendon për këtë lajm?", "to": "Ç'mendon për këtë lajm?" },
+    { "id": "meinungsbildung-s05", "de": "Jede Sache hat Vorteile und Nachteile.", "gj": "Çdo gja ka përparësi dhe disavantazhe.", "st": "Çdo gjë ka përparësi dhe disavantazhe.", "to": "Çdo gjë ka përparësi dhe disavantazhe." },
+    { "id": "meinungsbildung-s06", "de": "Prüf zuerst die Quelle der Information.", "gj": "Kontrollo së pari burimin e informacionit.", "st": "Kontrollo së pari burimin e informacionit.", "to": "Kontrollo së pari burimin e informacionit." },
+    { "id": "meinungsbildung-s07", "de": "Das ist nur ein Vorurteil.", "gj": "Ky osht veç ni paragjykim.", "st": "Ky është vetëm një paragjykim.", "to": "Ky është vetëm një paragjykim." },
+    { "id": "meinungsbildung-s08", "de": "Nach dem Gespräch habe ich meine Meinung geändert.", "gj": "Pas bisedës e ndërrova mendjen.", "st": "Pas bisedës e ndryshova mendjen.", "to": "Pas bisedës e ndërrova mendjen." },
+    { "id": "meinungsbildung-s09", "de": "Es kommt darauf an, wen du fragst.", "gj": "Varet kë e pyet.", "st": "Varet se kë pyet.", "to": "Varet se kë pyet." },
+    { "id": "meinungsbildung-s10", "de": "Ich bin dagegen, aber ich respektiere deine Meinung.", "gj": "Jam kundër, po e respektoj mendimin tand.", "st": "Jam kundër, por e respektoj mendimin tënd.", "to": "Jam kundër, po e respektoj mendimin tënd.", "note": "„Tand“ ist die gegische Form von „tënd“ (dein)." }
+  ],
+  "cloze": [
+    {
+      "id": "meinungsbildung-c01",
+      "de": "Wie findest du das? (Wie scheint es dir?)",
+      "gj": { "text": "Qysh ___ duket kjo?", "answer": "të", "distractors": ["më", "i"] },
+      "st": { "text": "Si ___ duket kjo?", "answer": "të", "distractors": ["më", "i"] },
+      "to": { "text": "Si ___ duket kjo?", "answer": "të", "distractors": ["më", "i"] },
+      "explanation": "„Duket“ braucht ein Kurzpronomen für die Person: më (mir), të (dir), i (ihm/ihr). Gefragt wird „du“, also „të“, gegisch oft verkürzt zu „t'“."
+    },
+    {
+      "id": "meinungsbildung-c02",
+      "de": "Ich glaube nicht, dass er kommt.",
+      "gj": { "text": "S'besoj që ___.", "answer": "vjen", "distractors": ["vij", "vijnë"] },
+      "st": { "text": "Nuk besoj se të ___.", "answer": "vijë", "distractors": ["vjen", "vij"] },
+      "to": { "text": "S'besoj se do ___.", "answer": "vijë", "distractors": ["vjen", "vij"] },
+      "explanation": "Nach verneintem „besoj“ steht im Standard der Konjunktiv „të vijë“, im Süden „do vijë“. In Gjakova sagt man meist einfach den Indikativ „vjen“."
+    },
+    {
+      "id": "meinungsbildung-c03",
+      "de": "Meiner Meinung nach ist das falsch.",
+      "gj": { "text": "Sipas ___, kjo osht gabim.", "answer": "meje", "distractors": ["mua", "unë"] },
+      "st": { "text": "Sipas ___, kjo është gabim.", "answer": "meje", "distractors": ["mua", "unë"] },
+      "to": { "text": "Sipas ___, kjo është gabim.", "answer": "meje", "distractors": ["mua", "unë"] },
+      "explanation": "„Sipas“ verlangt den Ablativ: sipas meje, sipas teje, sipas tij. „Mua“ ist Dativ/Akkusativ, „unë“ Nominativ."
+    },
+    {
+      "id": "meinungsbildung-c04",
+      "de": "Ich denke, dass es morgen regnen wird.",
+      "gj": { "text": "Mendoj që nesër ka ___ ra shi.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Mendoj se nesër ___ të bjerë shi.", "answer": "do", "distractors": ["ka", "me"] },
+      "to": { "text": "Mendoj se nesër do ___ shi.", "answer": "bjerë", "distractors": ["ra", "bie"] },
+      "explanation": "Nach „mendoj se / që“ steht der Indikativ, hier die Zukunft: gegisch „ka me ra“, Standard „do të bjerë“, Süden „do bjerë“."
+    },
+    {
+      "id": "meinungsbildung-c05",
+      "de": "Prüf immer die Quelle!",
+      "gj": { "text": "Kontrollo gjithmonë ___!", "answer": "burimin", "distractors": ["dyshimin", "paragjykimin"] },
+      "st": { "text": "Kontrollo gjithmonë ___!", "answer": "burimin", "distractors": ["dyshimin", "paragjykimin"] },
+      "to": { "text": "Kontrollo gjithmonë ___!", "answer": "burimin", "distractors": ["dyshimin", "paragjykimin"] },
+      "explanation": "Die Quelle heißt „burim“, als bestimmtes Objekt „burimin“. Zweifel (dyshim) und Vorurteil (paragjykim) prüft man nicht."
+    },
+    {
+      "id": "meinungsbildung-c06",
+      "de": "Das ist nur ein Vorurteil.",
+      "gj": { "text": "Ky osht veç ni ___.", "answer": "paragjykim", "distractors": ["shembull", "burim"] },
+      "st": { "text": "Ky është vetëm një ___.", "answer": "paragjykim", "distractors": ["shembull", "burim"] },
+      "to": { "text": "Ky është vetëm një ___.", "answer": "paragjykim", "distractors": ["shembull", "burim"] },
+      "explanation": "Vorurteil = para (vor) + gjykim (Urteil): „paragjykim“, genau wie im Deutschen gebaut."
+    },
+    {
+      "id": "meinungsbildung-c07",
+      "de": "Einerseits ist es teuer, andererseits ist es gut.",
+      "gj": { "text": "Nga njëra anë osht shtrejt, nga ___ tjetër osht mir.", "answer": "ana", "distractors": ["anë", "anët"] },
+      "st": { "text": "Nga njëra anë është shtrenjtë, nga ___ tjetër është mirë.", "answer": "ana", "distractors": ["anë", "anët"] },
+      "to": { "text": "Nga njëra anë është shtrenjtë, nga ___ tjetër është mirë.", "answer": "ana", "distractors": ["anë", "anët"] },
+      "explanation": "„Nga njëra anë“ (unbestimmt) und „nga ana tjetër“ (bestimmt, mit -a) sind ein festes Paar."
+    },
+    {
+      "id": "meinungsbildung-c08",
+      "de": "Ich bin überzeugt.",
+      "gj": { "text": "Jam i ___.", "answer": "bindun", "distractors": ["bindur", "bind"] },
+      "st": { "text": "Jam i ___.", "answer": "bindur", "distractors": ["bindun", "bind"] },
+      "to": { "text": "Jam i ___.", "answer": "bindur", "distractors": ["bindun", "bind"] },
+      "explanation": "Partizipien als Adjektiv enden gegisch auf -un (i bindun), im Standard und Süden auf -ur (i bindur)."
+    },
+    {
+      "id": "meinungsbildung-c09",
+      "de": "Ich habe meine Meinung geändert.",
+      "gj": { "text": "E ___ mendjen.", "answer": "ndërrova", "distractors": ["ndërroj", "ndërron"] },
+      "st": { "text": "E ___ mendjen.", "answer": "ndryshova", "distractors": ["ndryshoj", "ndryshon"] },
+      "to": { "text": "E ___ mendjen.", "answer": "ndërrova", "distractors": ["ndërroj", "ndërron"] },
+      "explanation": "Vergangenheit (Aorist), 1. Person: -ova. Im Kosovo und im Süden „ndërrova“, im Standard eher „ndryshova“."
+    },
+    {
+      "id": "meinungsbildung-c10",
+      "de": "Was denkst du?",
+      "gj": { "text": "___ mendon ti?", "answer": "Çka", "distractors": ["Çfarë", "Kush"] },
+      "st": { "text": "___ mendon ti?", "answer": "Çfarë", "distractors": ["Çka", "Kush"] },
+      "to": { "text": "___ mendon ti?", "answer": "Çfarë", "distractors": ["Çka", "Kush"] },
+      "explanation": "„Was“ heißt im Kosovo „çka“ (im Chat „qka“), im Standard „çfarë“, im Süden oft kurz „ç'“."
+    }
+  ],
+  "dialog": {
+    "title": "Gjakova oder Deutschland?",
+    "setting": "Du sitzt mit deiner Freundin Arta auf der Terrasse eines Cafés in Gjakova. Sie lebt hier, du lebst in Deutschland.",
+    "lines": [
+      { "speaker": "Arta", "de": "Sag mal ehrlich: Wo lebt man besser, in Gjakova oder in Deutschland?", "gj": "Thuj sinqerisht: ku jetohet ma mirë, n'Gjakovë apo n'Gjermani?", "st": "Thuaj sinqerisht: ku jetohet më mirë, në Gjakovë apo në Gjermani?", "to": "Thuaj sinqerisht: ku jetohet më mirë, në Gjakovë apo në Gjermani?" },
+      { "speaker": "Ti", "you": true, "de": "Schwierige Frage. Meiner Meinung nach hat beides Vorteile.", "gj": "Pyetje e vështirë. Sipas meje, të dyja kanë përparësi.", "st": "Pyetje e vështirë. Sipas meje, të dyja kanë përparësi.", "to": "Pyetje e vështirë. Sipas meje, të dyja kanë përparësi." },
+      { "speaker": "Arta", "de": "Zum Beispiel? Ich denke, dass man in Deutschland mehr verdient.", "gj": "Për shembull? Unë mendoj që n'Gjermani fitohet ma shum.", "st": "Për shembull? Unë mendoj se në Gjermani fitohet më shumë.", "to": "Për shembull? Unë mendoj se në Gjermani fitohet më shumë." },
+      { "speaker": "Ti", "you": true, "de": "Das stimmt. Einerseits gibt es dort mehr Arbeit und Ordnung.", "gj": "Ashtu osht. Nga njëra anë, atje ka ma shum punë e rregull.", "st": "Kështu është. Nga njëra anë, atje ka më shumë punë dhe rregull.", "to": "Kështu është. Nga njëra anë, atje ka më shumë punë dhe rregull." },
+      { "speaker": "Arta", "de": "Und andererseits?", "gj": "E nga ana tjetër?", "st": "Dhe nga ana tjetër?", "to": "Po nga ana tjetër?" },
+      { "speaker": "Ti", "you": true, "de": "Andererseits vermisse ich dort die Familie und den Kaffee mit Freunden.", "gj": "Nga ana tjetër, atje ma merr malli për familjen e për kafen me shokë.", "st": "Nga ana tjetër, atje më merr malli për familjen dhe për kafenë me shokët.", "to": "Nga ana tjetër, atje më merr malli për familjen dhe për kafenë me shokët." },
+      { "speaker": "Arta", "de": "Mir scheint, du siehst Gjakova zu romantisch. Hier gibt es auch Probleme.", "gj": "M'duket që e sheh Gjakovën shum romantike. Qitu ka edhe probleme.", "st": "Më duket se e sheh Gjakovën shumë romantike. Këtu ka edhe probleme.", "to": "Më duket se e sheh Gjakovën shumë romantike. Këtu ka edhe probleme." },
+      { "speaker": "Ti", "you": true, "de": "Da hast du recht. Ich bin nicht objektiv, ich komme nur im Sommer.", "gj": "Ki t'drejtë. S'jam objektiv, vij veç n'verë.", "st": "Ke të drejtë. Nuk jam objektiv, vij vetëm në verë.", "to": "Ke të drejtë. S'jam objektiv, vij vetëm në verë." },
+      { "speaker": "Arta", "de": "Ich bin nicht sicher, aber vielleicht kommt es auf den Menschen an.", "gj": "S'jam e sigurt, po ndoshta varet prej njeriut.", "st": "Nuk jam e sigurt, por ndoshta varet nga njeriu.", "to": "S'jam e sigurt, po mbase varet nga njeriu." },
+      { "speaker": "Ti", "you": true, "de": "Genau. Für jemanden, der die Familie nah haben will, ist Gjakova vielleicht besser.", "gj": "Bash. Për dikë që e don familjen afër, Gjakova ndoshta osht ma e mirë.", "st": "Pikërisht. Për dikë që e do familjen afër, Gjakova ndoshta është më e mirë.", "to": "Pikërisht. Për dikë që e do familjen afër, Gjakova mbase është më e mirë." },
+      { "speaker": "Arta", "de": "Und für jemanden, der Karriere machen will, eher Deutschland. Hast du deine Meinung geändert?", "gj": "E për dikë që don karrierë, ma shum Gjermania. A e ndërrove mendjen?", "st": "Dhe për dikë që do karrierë, më shumë Gjermania. A e ndryshove mendjen?", "to": "Dhe për dikë që do karrierë, më shumë Gjermania. E ndërrove mendjen?" },
+      { "speaker": "Ti", "you": true, "de": "Ein bisschen. Aber in einem Punkt sind wir uns einig: Der Kaffee in Gjakova ist besser!", "gj": "Pak. Po për ni gja pajtohemi: kafja n'Gjakovë osht ma e mirë!", "st": "Pak. Por për një gjë pajtohemi: kafeja në Gjakovë është më e mirë!", "to": "Pak. Po për një gjë jemi dakord: kafeja në Gjakovë është më e mirë!" }
+    ]
+  },
+  "grammar": {
+    "title": "Meinungen ausdrücken",
+    "intro": "Für Meinungen brauchst du drei Werkzeuge: „mendoj se / që“ mit dem richtigen Modus, das unpersönliche „më duket“ mit Kurzpronomen und „sipas“ mit dem Ablativ.",
+    "sections": [
+      {
+        "heading": "Mendoj se … und nuk mendoj se …",
+        "text": "Nach **mendoj se / besoj se** steht der Indikativ, also die normale Form. Nach der Verneinung **nuk mendoj se / nuk besoj se** setzt der gehobene Standard oft den **Konjunktiv** (të + Verb). In Gjakova sagt man meist **që** statt „se“ und bleibt auch nach der Verneinung beim Indikativ.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Ich denke, dass er recht hat.", "Mendoj që ka t'drejtë.", "Mendoj se ka të drejtë.", "Mendoj se ka të drejtë."],
+            ["Ich denke nicht, dass er recht hat.", "S'mendoj që ka t'drejtë.", "Nuk mendoj se të ketë të drejtë.", "S'mendoj se ka të drejtë."],
+            ["Ich glaube, dass sie kommt.", "Besoj që vjen.", "Besoj se vjen.", "Besoj se vjen."],
+            ["Ich glaube nicht, dass sie kommt.", "S'besoj që vjen.", "Nuk besoj se të vijë.", "S'besoj se do vijë."]
+          ]
+        },
+        "examples": [
+          { "de": "Ich denke nicht, dass das wahr ist.", "gj": "S'mendoj që kjo osht e vërtetë.", "st": "Nuk mendoj se kjo të jetë e vërtetë.", "to": "S'mendoj se kjo është e vërtetë." }
+        ],
+        "tip": "Im Gespräch ist der Indikativ nach der Verneinung völlig in Ordnung. Den Konjunktiv brauchst du vor allem beim Schreiben im Standard."
+      },
+      {
+        "heading": "Më duket se … mit Kurzpronomen",
+        "text": "**Duket** (es scheint) ändert sich nicht. Wer meint, zeigt das Kurzpronomen davor: **më, të, i, na, ju, u**. Gegisch wird „më“ und „të“ oft zu **m'** und **t'** verkürzt.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["mir scheint", "m'duket", "më duket", "më duket"],
+            ["dir scheint", "t'duket", "të duket", "të duket"],
+            ["ihm / ihr scheint", "i duket", "i duket", "i duket"],
+            ["uns scheint", "na duket", "na duket", "na duket"],
+            ["euch / Ihnen scheint", "ju duket", "ju duket", "ju duket"],
+            ["ihnen scheint", "u duket", "u duket", "u duket"]
+          ]
+        },
+        "examples": [
+          { "de": "Wie findest du das neue Café?", "gj": "Qysh t'duket kafeneja e re?", "st": "Si të duket kafeneja e re?", "to": "Si të duket kafeneja e re?" },
+          { "de": "Uns scheint, dass es zu teuer ist.", "gj": "Na duket që osht shum shtrejt.", "st": "Na duket se është shumë shtrenjtë.", "to": "Na duket se është shumë shtrenjtë." }
+        ],
+        "tip": "„Si të duket?“ ist die eleganteste Art, nach einer Meinung zu fragen."
+      },
+      {
+        "heading": "Sipas + Ablativ",
+        "text": "**Sipas** (laut, gemäß, nach) verlangt den **Ablativ**. Bei Pronomen musst du die Formen lernen, bei Nomen erkennst du ihn an der Endung, im Plural meist **-ve**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["meiner Meinung nach", "sipas meje", "sipas meje", "sipas meje"],
+            ["deiner Meinung nach", "sipas teje", "sipas teje", "sipas teje"],
+            ["laut ihm / laut ihr", "sipas tij / sipas saj", "sipas tij / sipas saj", "sipas tij / sipas saj"],
+            ["laut den Nachrichten", "sipas lajmeve", "sipas lajmeve", "sipas lajmeve"],
+            ["laut Experten", "sipas ekspertëve", "sipas ekspertëve", "sipas ekspertëve"]
+          ]
+        },
+        "examples": [
+          { "de": "Laut den Nachrichten wird es morgen kalt.", "gj": "Sipas lajmeve, nesër ka me u ba ftohtë.", "st": "Sipas lajmeve, nesër do të bëjë ftohtë.", "to": "Sipas lajmeve, nesër do bëjë ftohtë." }
+        ],
+        "tip": "Wer „sipas …“ sagt, nennt eine Quelle. Frag ruhig zurück: „Sipas kujt?“ (Laut wem?)."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Meinungen im Café und in der Familie",
+    "intro": "Im Kosovo diskutiert man gern und lange: im Café, beim Abendessen, in der Familiengruppe am Handy. Eine Meinung zu haben ist normal, sie respektvoll zu sagen ist eine Kunst.",
+    "sections": [
+      {
+        "heading": "Erst zuhören, dann reden",
+        "text": "Bei Älteren gilt: Erst ausreden lassen, dann vorsichtig widersprechen. Mit „Me leje …“ (Mit Verlaub …) oder „M'duket pak ndryshe …“ (Ich sehe das ein bisschen anders) bleibt der Respekt gewahrt. Wer Älteren hart widerspricht, verliert schnell das Gespräch, auch wenn er recht hat.",
+        "examples": [
+          { "de": "Mit Verlaub, ich sehe das ein bisschen anders.", "gj": "Me leje, unë e shoh pak ndryshe.", "st": "Me leje, unë e shoh pak ndryshe.", "to": "Me leje, unë e shoh pak ndryshe." }
+        ],
+        "tip": "Ein „Ke t'drejtë, po …“ (Du hast recht, aber …) öffnet mehr Türen als ein „Jo!“."
+      },
+      {
+        "heading": "Laut heißt nicht böse",
+        "text": "Im Café wird oft laut und mit Händen diskutiert. Das ist meist Leidenschaft, kein Streit. Am Ende zahlt trotzdem einer für alle, und alle gehen als Freunde nach Hause.",
+        "tip": "Bleib ruhig, wenn es laut wird. Wer ruhig bleibt, wirkt im Kosovo oft am überzeugendsten."
+      },
+      {
+        "heading": "Nachrichten und Quellen",
+        "text": "Viele informieren sich über Fernsehen, Nachrichtenportale und Social Media. RTK (Radio Televizioni i Kosovës) ist der öffentliche Sender des Kosovo. In Familiengruppen am Handy verbreiten sich Nachrichten schnell, auch falsche. Darum lohnt sich die Frage: „Prej kah e ke kët lajm?“",
+        "examples": [
+          { "de": "Woher hast du diese Nachricht?", "gj": "Prej kah e ke kët lajm?", "st": "Nga e ke këtë lajm?", "to": "Nga e ke këtë lajm?" }
+        ]
+      }
+    ]
+  },
+  "reading": {
+    "title": "Die Nachricht in der Familiengruppe",
+    "paragraphs": [
+      {
+        "de": "Eines Morgens schickt Tante Shpresa eine Nachricht in die Familiengruppe: „Ab nächster Woche wird Kaffee im Kosovo doppelt so teuer!“ Alle sind sofort beunruhigt.",
+        "gj": "Ni mëngjes, halla Shpresa e dërgon ni lajm n'grupin e familjes: „Prej javës tjetër kafja n'Kosovë bohet dy herë ma e shtrejtë!“ Krejt shqetësohen menjiherë.",
+        "st": "Një mëngjes, halla Shpresa dërgon një lajm në grupin e familjes: „Nga java tjetër kafeja në Kosovë bëhet dy herë më e shtrenjtë!“ Të gjithë shqetësohen menjëherë.",
+        "to": "Një mëngjes, halla Shpresa dërgon një lajm në grupin e familjes: „Nga java tjetër kafeja në Kosovë bëhet dy herë më e shtrenjtë!“ Të gjithë shqetësohen menjëherë."
+      },
+      {
+        "de": "Onkel Agim schreibt: „Das habe ich immer gesagt!“ Der Großvater meint: „Mir scheint, das ist übertrieben.“ Jeder hat eine Meinung, aber niemand fragt, woher die Nachricht kommt.",
+        "gj": "Axha Agim shkruen: „Kët e kam thanë gjithmonë!“ Gjyshi mendon: „M'duket që kjo osht e tepërt.“ Secili ka ni mendim, po kurkush s'pyet prej kah vjen lajmi.",
+        "st": "Xhaxhai Agim shkruan: „Këtë e kam thënë gjithmonë!“ Gjyshi mendon: „Më duket se kjo është e tepruar.“ Secili ka një mendim, por askush nuk pyet nga vjen lajmi.",
+        "to": "Xhaxhi Agimi shkruan: „Këtë e kam thënë gjithmonë!“ Gjyshi mendon: „Më duket se kjo është e tepruar.“ Secili ka një mendim, po askush s'pyet nga vjen lajmi."
+      },
+      {
+        "de": "Nur die sechzehnjährige Lira sucht die Quelle. Sie findet heraus, dass die Seite unbekannt ist und kein anderes Medium darüber berichtet. Auch auf der Seite von RTK steht nichts.",
+        "gj": "Veç Lira, gjashtëmbëdhjetë vjeçe, e lyp burimin. Ajo zbulon që faqja osht e panjohun dhe asnji medium tjetër s'shkruen për kët. As n'faqen e RTK-së s'ka kurgjo.",
+        "st": "Vetëm Lira, gjashtëmbëdhjetë vjeçe, e kërkon burimin. Ajo zbulon se faqja është e panjohur dhe asnjë medium tjetër nuk shkruan për këtë. As në faqen e RTK-së nuk ka asgjë.",
+        "to": "Vetëm Lira, gjashtëmbëdhjetë vjeçe, e kërkon burimin. Ajo zbulon se faqja është e panjohur dhe asnjë medium tjetër s'shkruan për këtë. As në faqen e RTK-së s'ka asgjë."
+      },
+      {
+        "de": "Lira schreibt höflich in die Gruppe: „Ich glaube nicht, dass das stimmt. Die Quelle ist nicht sicher. Lasst es uns zuerst prüfen, bevor wir es teilen.“",
+        "gj": "Lira shkruen me respekt n'grup: „S'besoj që kjo osht e vërtetë. Burimi s'osht i sigurt. Le ta kontrollojmë së pari, para se ta shpërndajmë.“",
+        "st": "Lira shkruan me respekt në grup: „Nuk besoj se kjo të jetë e vërtetë. Burimi nuk është i sigurt. Le ta kontrollojmë së pari, para se ta shpërndajmë.“",
+        "to": "Lira shkruan me respekt në grup: „S'besoj se kjo është e vërtetë. Burimi s'është i sigurt. Le ta kontrollojmë së pari, para se ta shpërndajmë.“"
+      },
+      {
+        "de": "Am Abend ruft der Großvater sie an: „Du hattest recht, und du hast es mit Respekt gesagt. So bildet man sich eine Meinung.“ Tante Shpresa schickt ein Herz und eine Tasse Kaffee.",
+        "gj": "N'mramje gjyshi e thërret: „Pate t'drejtë, dhe e the me respekt. Kështu krijohet mendimi.“ Halla Shpresa dërgon ni zemër dhe ni filxhan kafe.",
+        "st": "Në mbrëmje gjyshi e telefonon: „Pate të drejtë, dhe e the me respekt. Kështu krijohet mendimi.“ Halla Shpresa dërgon një zemër dhe një filxhan kafe.",
+        "to": "Në mbrëmje gjyshi e merr në telefon: „Pate të drejtë, dhe e the me respekt. Kështu krijohet mendimi.“ Halla Shpresa dërgon një zemër dhe një filxhan kafe."
+      }
+    ],
+    "questions": [
+      { "de": "Was steht in der Nachricht von Tante Shpresa?", "options": ["Kaffee wird doppelt so teuer", "Das Café am Basar schließt", "Tee wird verboten"], "answer": 0 },
+      { "de": "Was macht Lira anders als die anderen?", "options": ["Sie teilt die Nachricht sofort", "Sie sucht die Quelle", "Sie ruft bei RTK an"], "answer": 1 },
+      { "de": "Wie schreibt Lira in die Gruppe?", "options": ["Wütend und laut", "Höflich und mit Respekt", "Gar nicht"], "answer": 1 },
+      { "de": "Wofür lobt der Großvater Lira?", "options": ["Dass sie recht hatte und respektvoll war", "Dass sie schnell schreibt", "Dass sie viel Kaffee trinkt"], "answer": 0 }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Wo informierst du dich über Nachrichten?",
+      "gj": "Ku informohesh ti për lajme?",
+      "st": "Ku informohesh ti për lajmet?",
+      "to": "Ku informohesh ti për lajmet?"
+    },
+    {
+      "de": "Woran erkennst du eine Falschmeldung?",
+      "gj": "Qysh e njeh ni lajm t'rrejshëm?",
+      "st": "Si e njeh një lajm të rremë?",
+      "to": "Si e njeh një lajm të rremë?"
+    },
+    {
+      "de": "Fällt es dir schwer, einer älteren Person zu widersprechen?",
+      "gj": "A e ke vështirë me kundërshtue ni njeri ma t'vjetër?",
+      "st": "A e ke të vështirë të kundërshtosh një njeri më të vjetër?",
+      "to": "E ke të vështirë të kundërshtosh një njeri më të moshuar?"
+    },
+    {
+      "de": "Lebt man besser in einer kleinen oder in einer großen Stadt?",
+      "gj": "A jetohet ma mirë n'qytet t'vogël apo n'qytet t'madh?",
+      "st": "A jetohet më mirë në qytet të vogël apo në qytet të madh?",
+      "to": "Jetohet më mirë në qytet të vogël apo në qytet të madh?"
+    },
+    {
+      "de": "Wann hast du zuletzt deine Meinung über etwas geändert?",
+      "gj": "Kur e ke ndërrue mendjen për diçka për herë t'fundit?",
+      "st": "Kur e ke ndryshuar mendjen për diçka për herë të fundit?",
+      "to": "Kur e ke ndërruar mendjen për diçka për herë të fundit?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "meinungsbildung-p01",
+      "gj": "Sa koka, aq mendje.",
+      "st": "Sa koka, aq mendje.",
+      "to": "Sa koka, aq mendje.",
+      "literal": "So viele Köpfe, so viele Meinungen.",
+      "meaning": "Jeder Mensch denkt anders, und das ist normal.",
+      "german": "Viele Köpfe, viele Sinne."
+    }
+  ]
+}

@@ -1,0 +1,736 @@
+{
+  "id": "begruessung",
+  "level": 1,
+  "order": 1,
+  "title": "Begrüßung",
+  "titleSq": "Përshëndetjet",
+  "description": "Du lernst, wie man in Gjakova grüßt, nach dem Befinden und der Familie fragt, dich vorstellst und dich höflich verabschiedest.",
+  "icon": "hand",
+  "words": [
+    {
+      "id": "begruessung-001",
+      "de": "Guten Morgen",
+      "gj": "Mirëmëngjes",
+      "st": "Mirëmëngjes",
+      "to": "Mirëmëngjes",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Guten Morgen, Mama! Ist der Kaffee fertig?",
+        "gj": "Mirëmëngjes, nana! A osht kafja gadi?",
+        "st": "Mirëmëngjes, nëna! A është kafeja gati?",
+        "to": "Mirëmëngjes, mama! Është gati kafeja?"
+      },
+      "coach": "Bis etwa zehn Uhr passt „Mirëmëngjes“ überall, beim Bäcker wie bei der Oma. Gesprochen wird das erste ë fast verschluckt: „Mirmëngjes“.",
+      "pron": "gj klingt wie ein weiches dj, im Kosovo fast wie dsch: mir-mën-DJES.",
+      "register": "neutral",
+      "alt": { "gj": ["Mirmëngjes", "Mirmengjes"], "st": ["Mirmëngjes"], "to": ["Mirmëngjes"] }
+    },
+    {
+      "id": "begruessung-002",
+      "de": "Guten Tag",
+      "gj": "Mirëdita",
+      "st": "Mirëdita",
+      "to": "Mirëdita",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Guten Tag, Baca Agim! Wie geht es Ihnen heute?",
+        "gj": "Mirëdita, baca Agim! Qysh jeni sot?",
+        "st": "Mirëdita, xhaxhi Agim! Si jeni sot?",
+        "to": "Mirëdita, xhaxhi Agim! Si jeni sot?"
+      },
+      "coach": "„Mirëdita“ ist dein Allzweck-Gruß: im Laden, im Amt, beim Nachbarn, den ganzen Tag bis zum Abend. Damit liegst du nie falsch, auch nicht bei Älteren.",
+      "register": "neutral",
+      "alt": { "gj": ["Mirdita"], "st": ["Mirdita"], "to": ["Mirdita"] }
+    },
+    {
+      "id": "begruessung-003",
+      "de": "Guten Abend",
+      "gj": "Mirëmbrëma",
+      "st": "Mirëmbrëma",
+      "to": "Mirëmbrëma",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Guten Abend, ist Arben zu Hause?",
+        "gj": "Mirëmbrëma, a osht Arbeni n'shpi?",
+        "st": "Mirëmbrëma, a është Arbeni në shtëpi?",
+        "to": "Mirëmbrëma, është Arbeni në shtëpi?"
+      },
+      "coach": "Sobald es dunkel wird, wechselst du zu „Mirëmbrëma“. Den Abend nennt man in Gjakova „mramje“, darum hörst du manchmal auch „Mirëmramja“.",
+      "pron": "Das ë in der Mitte ist ganz kurz: mir-m-BRË-ma.",
+      "register": "neutral",
+      "alt": { "gj": ["Mirmbrëma", "Mirëmramja", "Mirmbrema"], "st": ["Mirmbrëma"], "to": ["Mirmbrëma"] }
+    },
+    {
+      "id": "begruessung-004",
+      "de": "Gute Nacht",
+      "gj": "Natën e mir",
+      "st": "Natën e mirë",
+      "to": "Natën e mirë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Gute Nacht, wir sehen uns morgen!",
+        "gj": "Natën e mir, shihemi nesër!",
+        "st": "Natën e mirë, shihemi nesër!",
+        "to": "Natën e mirë, shihemi nesër!"
+      },
+      "coach": "Das sagst du nur zum Abschied, wenn du schlafen gehst oder spät heimgehst. Zur Begrüßung am Abend nimmst du „Mirëmbrëma“.",
+      "register": "neutral",
+      "alt": { "gj": ["Natën e mirë", "Natën e mire"] }
+    },
+    {
+      "id": "begruessung-005",
+      "de": "Hallo / Tschüss (locker)",
+      "gj": "Tung",
+      "st": "Tung",
+      "to": "Tung",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Hallo Blerta, was machst du gerade?",
+        "gj": "Tung Blerta, çka po bon?",
+        "st": "Tung Blerta, çfarë po bën?",
+        "to": "Tung, moj Blerta! Ç'po bën?"
+      },
+      "coach": "„Tung“ ist kurz und locker, für Freunde und Gleichaltrige, zum Kommen und zum Gehen. Es kommt von „Tungjatjeta“, „Mögest du lange leben“. Bei Älteren lieber „Mirëdita“.",
+      "register": "locker",
+      "alt": { "gj": ["Tungjatjeta"], "st": ["Tungjatjeta"], "to": ["Ciao", "Tungjatjeta"] }
+    },
+    {
+      "id": "begruessung-006",
+      "de": "Was gibt's? / Hi",
+      "gj": "Ç'kemi?",
+      "st": "Ç'kemi?",
+      "to": "Ç'kemi?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Was gibt's, Bruder? Geht's dir gut?",
+        "gj": "Ç'kemi, vlla? A je mir?",
+        "st": "Ç'kemi, vëlla? A je mirë?",
+        "to": "Ç'kemi, mor vëlla? Mirë je?"
+      },
+      "coach": "Wörtlich „Was haben wir?“. So begrüßt man sich unter Freunden überall, im Kosovo wie in Albanien. Typische Antwort: „Mir, po ti?“ oder „Kurgjo, ti?“.",
+      "pron": "ç wie tsch in „Tschüss“: tsch-KE-mi.",
+      "register": "locker",
+      "alt": { "gj": ["Qkemi?", "Çkemi?", "Ç'kemi"], "st": ["Ç'kemi"], "to": ["Ç'ke?", "Ç'kemi"] }
+    },
+    {
+      "id": "begruessung-007",
+      "de": "Wie geht's dir?",
+      "gj": "Qysh je?",
+      "st": "Si je?",
+      "to": "Si je?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Hallo Dren, wie geht's dir heute?",
+        "gj": "Tung Dren, qysh je sot?",
+        "st": "Tung Dren, si je sot?",
+        "to": "Tung, mor Dren, si je sot?"
+      },
+      "coach": "„Qysh“ klingt fast wie „tschüss“, heißt aber „wie“. Das ist das Kennwort des Kosovo, in Albanien sagt man „si“. Im Süden hängt man gern „mor“ (zu Männern) oder „moj“ (zu Frauen) an.",
+      "pron": "q ist ein weiches tj, im Kosovo fast wie tsch: „tschüsch je“.",
+      "register": "locker",
+      "alt": { "gj": ["Qysh je ti?", "Si je?"], "to": ["Si je, mor?", "Si je, moj?"] }
+    },
+    {
+      "id": "begruessung-008",
+      "de": "Wie geht es Ihnen? / Wie geht's euch?",
+      "gj": "Qysh jeni?",
+      "st": "Si jeni?",
+      "to": "Si jeni?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Guten Tag, Tante, wie geht es Ihnen?",
+        "gj": "Mirëdita, teta, qysh jeni?",
+        "st": "Mirëdita, teta, si jeni?",
+        "to": "Mirëdita, teta, si jeni?"
+      },
+      "coach": "„Jeni“ ist die Sie-Form und gleichzeitig „ihr“. Damit sprichst du Ältere, Fremde und mehrere Leute an. Bei der Oma deines Freundes kommst du damit sehr gut an.",
+      "register": "formell",
+      "alt": { "gj": ["Si jeni?"] }
+    },
+    {
+      "id": "begruessung-009",
+      "de": "Mir geht's gut",
+      "gj": "Mir jam",
+      "st": "Mirë jam",
+      "to": "Mirë jam",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Mir geht's gut, danke. Und Ihnen?",
+        "gj": "Mir jam, falemnderit. Po ju?",
+        "st": "Mirë jam, faleminderit. Po ju?",
+        "to": "Mirë jam, faleminderit. Po ju?"
+      },
+      "coach": "Wörtlich „Gut bin ich“. Nach der Antwort fragt man immer zurück, sonst wirkt es kühl: „Po ti?“ oder höflich „Po ju?“.",
+      "register": "neutral",
+      "alt": { "gj": ["Mirë jam", "Jam mir"], "st": ["Jam mirë"], "to": ["Jam mirë"] }
+    },
+    {
+      "id": "begruessung-010",
+      "de": "danke",
+      "gj": "falemnderit",
+      "st": "faleminderit",
+      "to": "faleminderit",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Vielen Dank für den Kaffee!",
+        "gj": "Falemnderit shum për kafe!",
+        "st": "Faleminderit shumë për kafenë!",
+        "to": "Faleminderit shumë për kafenë!"
+      },
+      "coach": "Im Kosovo wird das i in der Mitte gern verschluckt: „falemnderit“, ältere Leute sagen auch „falemnderës“. Im Chat reicht „flm“. Im Süden Albaniens hörst du oft das herzliche „rrofsh“.",
+      "pron": "Betonung auf der vorletzten Silbe: fa-le-min-DE-rit.",
+      "register": "neutral",
+      "alt": { "gj": ["faleminderit", "falemnderës", "flm"], "st": ["flm"], "to": ["rrofsh", "flm"] }
+    },
+    {
+      "id": "begruessung-011",
+      "de": "bitte (zu einer Person, per du)",
+      "gj": "të lutem",
+      "st": "të lutem",
+      "to": "të lutem",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Sag es bitte noch einmal.",
+        "gj": "Thuje edhe njiherë, të lutem.",
+        "st": "Thuaje edhe një herë, të lutem.",
+        "to": "Thuaje edhe një herë, të lutem."
+      },
+      "coach": "Wörtlich „ich bitte dich“. Für Freunde, Familie und Gleichaltrige. Bei Älteren und Fremden nimmst du „ju lutem“.",
+      "register": "neutral",
+      "alt": { "gj": ["t'lutem"] }
+    },
+    {
+      "id": "begruessung-012",
+      "de": "bitte (höflich / zu mehreren)",
+      "gj": "ju lutem",
+      "st": "ju lutem",
+      "to": "ju lutem",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Entschuldigung, wo ist der Große Basar, bitte?",
+        "gj": "Më falni, ku o Çarshia e Madhe, ju lutem?",
+        "st": "Më falni, ku është Çarshia e Madhe, ju lutem?",
+        "to": "Më falni, ku është Çarshia e Madhe, ju lutem?"
+      },
+      "coach": "„Ju lutem“ ist die höfliche Variante: im Café beim Bestellen, im Amt, bei älteren Leuten. Eselsbrücke: ju wie „Sie“, të wie „dich“.",
+      "register": "formell"
+    },
+    {
+      "id": "begruessung-013",
+      "de": "gern geschehen / keine Ursache",
+      "gj": "S'ka përse",
+      "st": "S'ka përse",
+      "to": "S'ka përse",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Gern geschehen, mein Freund.",
+        "gj": "S'ka përse, shoku im.",
+        "st": "S'ka përse, shoku im.",
+        "to": "S'ka përse, mor shok."
+      },
+      "coach": "Die klassische Antwort auf „falemnderit“. Im Kosovo hörst du unter Freunden auch „S'ka gajle“, also „kein Problem“.",
+      "register": "neutral",
+      "alt": { "gj": ["Ska përse", "S'ka gajle"], "st": ["Ska përse"], "to": ["Ska përse"] }
+    },
+    {
+      "id": "begruessung-014",
+      "de": "Auf Wiedersehen",
+      "gj": "Mirupafshim",
+      "st": "Mirupafshim",
+      "to": "Mirupafshim",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Auf Wiedersehen und einen schönen Tag!",
+        "gj": "Mirupafshim, ditën e mir!",
+        "st": "Mirupafshim, ditën e mirë!",
+        "to": "Mirupafshim, ditën e mirë!"
+      },
+      "coach": "Wörtlich „Mögen wir uns gut wiedersehen“. Das ist der höfliche Abschied im Laden, im Amt und bei Älteren. Unter Freunden reicht „Hajt, tung!“.",
+      "pron": "In einem Zug sprechen: mi-ru-PAF-shim.",
+      "register": "formell",
+      "alt": { "gj": ["Mirupafshim!", "Mirëupafshim"], "st": ["Mirëupafshim"] }
+    },
+    {
+      "id": "begruessung-015",
+      "de": "wir sehen uns / bis dann",
+      "gj": "shihemi",
+      "st": "shihemi",
+      "to": "shihemi",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Wir sehen uns morgen im Café.",
+        "gj": "Shihemi nesër n'kafene.",
+        "st": "Shihemi nesër në kafene.",
+        "to": "Shihemi nesër në kafene."
+      },
+      "coach": "Ein lockerer Abschied unter Freunden und Kollegen. Hängst du eine Zeit an, wird eine Verabredung daraus: „Shihemi n'pes“, wir sehen uns um fünf.",
+      "register": "locker"
+    },
+    {
+      "id": "begruessung-016",
+      "de": "komm / los / tschüss",
+      "gj": "hajt",
+      "st": "hajde",
+      "to": "hajde",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Komm, wir gehen auf einen Kaffee!",
+        "gj": "Hajt, po dalim për kafe!",
+        "st": "Hajde të dalim për kafe!",
+        "to": "Hajde të dalim për një kafe!"
+      },
+      "coach": "„Hajt“ ist im Kosovo ein Wunderwort: komm, los, okay und auch tschüss, wie in „Hajt, tung!“. Es stammt aus dem Türkischen, in Albanien sagt man „hajde“.",
+      "register": "locker",
+      "alt": { "gj": ["hajde", "hajt pra"], "to": ["hajt"] }
+    },
+    {
+      "id": "begruessung-017",
+      "de": "willkommen (zu einer Person)",
+      "gj": "Mirë se vjen",
+      "st": "Mirë se vjen",
+      "to": "Mirë se vjen",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Willkommen in Gjakova, Aaron!",
+        "gj": "Mirë se vjen n'Gjakovë, Aaron!",
+        "st": "Mirë se vjen në Gjakovë, Aaron!",
+        "to": "Mirë se vjen në Gjakovë, Aaron!"
+      },
+      "coach": "Das hörst du, wenn du irgendwo ankommst, ob im Haus oder in der Stadt. Ist jemand gerade eingetroffen, sagt man auch „Mirë se erdhe!“, also „schön, dass du gekommen bist“.",
+      "register": "neutral",
+      "alt": { "gj": ["Mirësevjen", "Mirsevjen", "Mirë se erdhe"], "st": ["Mirë se erdhe"], "to": ["Mirë se erdhe"] }
+    },
+    {
+      "id": "begruessung-018",
+      "de": "Wie heißt du?",
+      "gj": "Qysh e ke emrin?",
+      "st": "Si quhesh?",
+      "to": "Si e ke emrin?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Und du, wie heißt du?",
+        "gj": "Po ti, qysh e ke emrin?",
+        "st": "Po ti, si quhesh?",
+        "to": "Po ti, si e ke emrin?"
+      },
+      "coach": "Wörtlich fragst du in Gjakova „Wie hast du den Namen?“. „Si quhesh?“ klingt eher nach Schulbuch. Beides verstehen alle.",
+      "register": "locker",
+      "alt": { "gj": ["Si e ke emrin?", "Qysh quhesh?"], "st": ["Si e ke emrin?"], "to": ["Si quhesh?"] }
+    },
+    {
+      "id": "begruessung-019",
+      "de": "ich heiße",
+      "gj": "un quhem",
+      "st": "unë quhem",
+      "to": "unë quhem",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich heiße Aaron und komme aus Deutschland.",
+        "gj": "Un quhem Aaron e jam prej Gjermanie.",
+        "st": "Unë quhem Aaron dhe jam nga Gjermania.",
+        "to": "Unë quhem Aaron dhe jam nga Gjermania."
+      },
+      "coach": "In Gjakova fällt das ë von „unë“ weg, du hörst nur „un“. Ganz locker geht auch „Jam Aaron“, ich bin Aaron.",
+      "pron": "q ist ein weiches tj: „tjuhem“, im Kosovo fast „tschuhem“.",
+      "register": "neutral",
+      "alt": { "gj": ["unë quhem", "quhem"], "st": ["quhem"], "to": ["quhem"] }
+    },
+    {
+      "id": "begruessung-020",
+      "de": "Woher kommst du?",
+      "gj": "Prej kah je?",
+      "st": "Nga je?",
+      "to": "Nga je?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Woher kommst du, aus Prishtina?",
+        "gj": "Prej kah je, prej Prishtine?",
+        "st": "Nga je, nga Prishtina?",
+        "to": "Nga je, nga Prishtina?"
+      },
+      "coach": "„Prej“ heißt „von, aus“ und „kah“ „wo, wohin“, zusammen typisch Kosovo. Im Sommer hörst du die Frage oft, weil so viele aus der Diaspora heimkommen.",
+      "register": "locker",
+      "alt": { "gj": ["Prej ku je?", "Kah je?"], "st": ["Nga jeni?"], "to": ["Nga jeni?"] }
+    },
+    {
+      "id": "begruessung-021",
+      "de": "ich komme aus Deutschland",
+      "gj": "jam prej Gjermanie",
+      "st": "jam nga Gjermania",
+      "to": "jam nga Gjermania",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich komme aus Deutschland, aus Berlin.",
+        "gj": "Jam prej Gjermanie, prej Berlinit.",
+        "st": "Jam nga Gjermania, nga Berlini.",
+        "to": "Jam nga Gjermania, nga Berlini."
+      },
+      "coach": "Deutschland ist im Kosovo bestens bekannt, fast jede Familie hat dort Verwandte. Rechne mit der Nachfrage, in welcher Stadt genau.",
+      "register": "neutral",
+      "alt": { "gj": ["jam prej Gjermanisë", "jam nga Gjermania"] }
+    },
+    {
+      "id": "begruessung-022",
+      "de": "freut mich",
+      "gj": "më vjen mir",
+      "st": "më vjen mirë",
+      "to": "më vjen mirë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Freut mich, ich bin Arta.",
+        "gj": "Më vjen mir, un jam Arta.",
+        "st": "Më vjen mirë, unë jam Arta.",
+        "to": "Gëzohem, unë jam Arta."
+      },
+      "coach": "Wörtlich „es kommt mir gut“. Jüngere sagen gern auch „Kënaqësi“ (Vergnügen), in Albanien hörst du oft „Gëzohem“.",
+      "register": "neutral",
+      "alt": { "gj": ["më vjen mirë", "kënaqësi", "gëzohem"], "st": ["gëzohem", "kënaqësi"], "to": ["gëzohem", "kënaqësi"] }
+    },
+    {
+      "id": "begruessung-023",
+      "de": "okay / in Ordnung",
+      "gj": "ani",
+      "st": "mirë",
+      "to": "mirë",
+      "pos": "partikel",
+      "example": {
+        "de": "Okay, dann sehen wir uns um fünf.",
+        "gj": "Ani, shihemi n'pes.",
+        "st": "Mirë, shihemi në pesë.",
+        "to": "Mirë, shihemi në pesë."
+      },
+      "coach": "Sagst du „ani“, weiß jeder sofort, dass du Kosovo-Albanisch gelernt hast. In Albanien sagt man „mirë“ oder „në rregull“.",
+      "register": "locker",
+      "alt": { "gj": ["ani pra", "mirë"], "st": ["në rregull"], "to": ["okej", "në rregull"] }
+    },
+    {
+      "id": "begruessung-024",
+      "de": "Entschuldigung / verzeih",
+      "gj": "më fal",
+      "st": "më fal",
+      "to": "më fal",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Entschuldige, ich habe deinen Namen vergessen.",
+        "gj": "Më fal, ta kam harrue emrin.",
+        "st": "Më fal, ta kam harruar emrin.",
+        "to": "Më fal, ta kam harruar emrin."
+      },
+      "coach": "„Më fal“ für Freunde, „më falni“ für Ältere und Fremde. Damit sprichst du auch jemanden auf der Straße an, bevor du etwas fragst.",
+      "register": "neutral",
+      "alt": { "gj": ["më falni"], "st": ["më falni"], "to": ["më falni"] }
+    },
+    {
+      "id": "begruessung-025",
+      "de": "Baca (Anrede für einen älteren Mann)",
+      "gj": "baca",
+      "st": "xhaxhi",
+      "to": "xhaxhi",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Guten Morgen, Baca! Wie geht es Ihnen heute?",
+        "gj": "Mirëmëngjes, baca! Qysh jeni sot?",
+        "st": "Mirëmëngjes, xhaxhi! Si jeni sot?",
+        "to": "Mirëmëngjes, xhaxhi! Si jeni sot?"
+      },
+      "coach": "Im Kosovo nennt man ältere Männer respektvoll „baca“, auch wenn man nicht verwandt ist. In Albanien sagt man dazu „xhaxhi“, im Süden manchmal „dajë“.",
+      "culture": "Ältere Frauen sprichst du entsprechend mit „teta“ oder „nana“ an.",
+      "register": "neutral",
+      "alt": { "gj": ["bac"], "to": ["dajë"] }
+    },
+    {
+      "id": "begruessung-026",
+      "de": "Wie geht's deiner Familie?",
+      "gj": "Qysh i ke t'shpisë?",
+      "st": "Si i ke të shtëpisë?",
+      "to": "Si i ke të shtëpisë?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Wie geht's deiner Familie? Geht es allen gut?",
+        "gj": "Qysh i ke t'shpisë? A jan mir?",
+        "st": "Si i ke të shtëpisë? A janë mirë?",
+        "to": "Si i ke të shtëpisë? Mirë janë?"
+      },
+      "coach": "Wörtlich „Wie hast du die vom Haus?“. Ohne diese Frage ist eine Begrüßung im Kosovo kaum komplett. Antworte kurz mit „Mir jan, falemnderit“ und frag zurück.",
+      "register": "neutral",
+      "alt": { "gj": ["Qysh i ke të shpisë?", "Qysh jan n'shpi?"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "begruessung-027",
+      "de": "Was machst du gerade?",
+      "gj": "Çka po bon?",
+      "st": "Çfarë po bën?",
+      "to": "Ç'po bën?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Hallo Ardit, was machst du gerade?",
+        "gj": "Ç'kemi Ardit, çka po bon?",
+        "st": "Ç'kemi Ardit, çfarë po bën?",
+        "to": "Ç'kemi, mor Ardit, ç'po bën?"
+      },
+      "coach": "Eher ein Gruß als eine echte Frage, wie „Was geht?“. Im Chat schreiben Kosovaren meist „qka po bon“.",
+      "pron": "ç wie tsch: „tschka po bon“.",
+      "register": "locker",
+      "alt": { "gj": ["Qka po bon?", "Çka bon?"], "to": ["Ç'bën?", "Çfarë po bën?"] }
+    },
+    {
+      "id": "begruessung-028",
+      "de": "nichts",
+      "gj": "kurgjo",
+      "st": "asgjë",
+      "to": "asgjë",
+      "pos": "pronomen",
+      "example": {
+        "de": "Nichts, ich trinke gerade Kaffee.",
+        "gj": "Kurgjo, po pi kafe.",
+        "st": "Asgjë, po pi kafe.",
+        "to": "Asgjë, po pi një kafe."
+      },
+      "coach": "Die Standardantwort auf „Çka po bon?“. „Kurgjo“ ist echtes Kosovo-Wort, in Albanien sagt man „asgjë“ oder kurz „gjë“.",
+      "register": "locker",
+      "alt": { "gj": ["kurrgjo", "asgjë"], "to": ["gjë"] }
+    },
+    {
+      "id": "begruessung-029",
+      "de": "Grüße (ausrichten)",
+      "gj": "të fala",
+      "st": "të fala",
+      "to": "të fala",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Viele Grüße an deine Mutter und deinen Vater!",
+        "gj": "Shum t'fala nanës e babës!",
+        "st": "Shumë të fala nënës dhe babait!",
+        "to": "Shumë të fala mamasë dhe babit!"
+      },
+      "coach": "Grüße an die Familie gehören zu jedem Abschied, besonders bei Älteren. Kurz und herzlich: „T'fala n'shpi!“, Grüße nach Hause.",
+      "register": "neutral",
+      "alt": { "gj": ["t'fala"] }
+    },
+    {
+      "id": "begruessung-030",
+      "de": "ich kann ein bisschen Albanisch",
+      "gj": "di pak shqip",
+      "st": "di pak shqip",
+      "to": "di pak shqip",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Entschuldigung, ich kann nur ein bisschen Albanisch.",
+        "gj": "Më fal, di veç pak shqip.",
+        "st": "Më fal, di vetëm pak shqip.",
+        "to": "Më fal, di vetëm pak shqip."
+      },
+      "coach": "Dieser Satz öffnet Herzen. Wer Albanisch lernt, bekommt im Kosovo sofort Lob und meistens einen Kaffee. „Veç“ ist das Kosovo-Wort für „nur“.",
+      "pron": "q in „shqip“ ist ein weiches tj: „schtjip“.",
+      "register": "neutral",
+      "alt": { "gj": ["flas pak shqip"], "st": ["flas pak shqip"], "to": ["flas pak shqip"] }
+    }
+  ],
+  "sentences": [
+    { "id": "begruessung-s01", "de": "Guten Morgen, Baca, wie geht es Ihnen heute?", "gj": "Mirëmëngjes, baca, qysh jeni sot?", "st": "Mirëmëngjes, xhaxhi, si jeni sot?", "to": "Mirëmëngjes, xhaxhi, si jeni sot?", "note": "Zu Älteren immer die Sie-Form: jeni statt je." },
+    { "id": "begruessung-s02", "de": "Mir geht's gut, danke, und dir?", "gj": "Mir jam, falemnderit, po ti?", "st": "Mirë jam, faleminderit, po ti?", "to": "Mirë jam, rrofsh, po ti?", "note": "„Po ti?“ heißt „Und du?“. Im Süden sagt man statt Danke gern „rrofsh“." },
+    { "id": "begruessung-s03", "de": "Mein Name ist Aaron.", "gj": "Emri im osht Aaron.", "st": "Emri im është Aaron.", "to": "Emri im është Aaron.", "note": "osht (Gjakova) = është (Standard) = ist." },
+    { "id": "begruessung-s04", "de": "Woher kommst du, aus Gjakova?", "gj": "Prej kah je ti, prej Gjakove?", "st": "Nga je ti, nga Gjakova?", "to": "Nga je ti, nga Gjakova?", "note": "Nach „prej“ steht der Ablativ: prej Gjakove. Nach „nga“ der Nominativ: nga Gjakova." },
+    { "id": "begruessung-s05", "de": "Ich bin Deutscher, aber ich lerne Albanisch.", "gj": "Un jam gjerman, por po mësoj shqip.", "st": "Unë jam gjerman, por po mësoj shqip.", "to": "Unë jam gjerman, por po mësoj shqip.", "note": "„po mësoj“ = ich lerne gerade, ich bin dabei zu lernen." },
+    { "id": "begruessung-s06", "de": "Wie geht es deiner Mutter und deinem Vater?", "gj": "Qysh i ke nanën e babën?", "st": "Si i ke nënën dhe babanë?", "to": "Si i ke mamanë dhe babanë?", "note": "Wörtlich „Wie hast du Mutter und Vater?“. So fragt man im Kosovo nach der Familie." },
+    { "id": "begruessung-s07", "de": "Es freut mich sehr, dich kennenzulernen.", "gj": "Më vjen shum mir që u njohëm.", "st": "Më vjen shumë mirë që u njohëm.", "to": "Gëzohem shumë që u njohëm.", "note": "Wörtlich „Es kommt mir sehr gut, dass wir uns kennengelernt haben“." },
+    { "id": "begruessung-s08", "de": "Entschuldigung, ich verstehe nicht gut Albanisch.", "gj": "Më fal, s'po kuptoj mir shqip.", "st": "Më fal, nuk kuptoj mirë shqip.", "to": "Më fal, s'kuptoj mirë shqip.", "note": "s' ist die Kurzform von nuk (nicht)." },
+    { "id": "begruessung-s09", "de": "Auf Wiedersehen, Baca, Grüße an die Familie!", "gj": "Mirupafshim, baca, t'fala n'shpi!", "st": "Mirupafshim, xhaxhi, të fala në shtëpi!", "to": "Mirupafshim, xhaxhi, të fala në shtëpi!", "note": "In Gjakova werden të und në zu t' und n' verkürzt." },
+    { "id": "begruessung-s10", "de": "Sprich bitte langsamer, ich lerne noch.", "gj": "Fol ma ngadalë, të lutem, hala po mësoj.", "st": "Fol më ngadalë, të lutem, ende po mësoj.", "to": "Fol më ngadalë, të lutem, akoma po mësoj.", "note": "Komparativ: ma (Gjakova) = më (Standard). „Hala“ heißt im Kosovo „noch“." }
+  ],
+  "cloze": [
+    {
+      "id": "begruessung-c01",
+      "de": "Ich komme aus Deutschland.",
+      "gj": { "text": "Un ___ prej Gjermanie.", "answer": "jam", "distractors": ["je", "osht"] },
+      "st": { "text": "Unë ___ nga Gjermania.", "answer": "jam", "distractors": ["je", "është"] },
+      "to": { "text": "Unë ___ nga Gjermania.", "answer": "jam", "distractors": ["je", "është"] },
+      "explanation": "Richtig ist „jam“ (ich bin), weil das Subjekt „un / unë“ ist. „Je“ heißt du bist, „osht / është“ er oder sie ist."
+    },
+    {
+      "id": "begruessung-c02",
+      "de": "Arben ist mein Freund.",
+      "gj": { "text": "Arbeni ___ shoku im.", "answer": "osht", "distractors": ["është", "jam"] },
+      "st": { "text": "Arbeni ___ shoku im.", "answer": "është", "distractors": ["osht", "jam"] },
+      "to": { "text": "Arbeni ___ shoku im.", "answer": "është", "distractors": ["osht", "jemi"] },
+      "explanation": "Für „er ist“ sagt man in Gjakova „osht“, im Standard und im Süden schreibt man „është“."
+    },
+    {
+      "id": "begruessung-c03",
+      "de": "Wie geht's dir?",
+      "gj": { "text": "___ je?", "answer": "Qysh", "distractors": ["Kah", "Çka"] },
+      "st": { "text": "___ je?", "answer": "Si", "distractors": ["Qysh", "Ku"] },
+      "to": { "text": "___ je, mor?", "answer": "Si", "distractors": ["Qysh", "Ku"] },
+      "explanation": "„Wie“ heißt im Kosovo „qysh“, im Standard und in Albanien „si“. „Kah / ku“ fragt nach dem Ort, „çka“ nach einer Sache."
+    },
+    {
+      "id": "begruessung-c04",
+      "de": "Wie geht es Ihnen, Tante?",
+      "gj": { "text": "Qysh ___, teta?", "answer": "jeni", "distractors": ["je", "jam"] },
+      "st": { "text": "Si ___, teta?", "answer": "jeni", "distractors": ["je", "jam"] },
+      "to": { "text": "Si ___, teta?", "answer": "jeni", "distractors": ["je", "jam"] },
+      "explanation": "Zu älteren Menschen nimmst du die Höflichkeitsform „ju“, darum „jeni“ statt „je“."
+    },
+    {
+      "id": "begruessung-c05",
+      "de": "Wie heißt du?",
+      "gj": { "text": "Qysh e ke ___?", "answer": "emrin", "distractors": ["emri", "emër"] },
+      "st": { "text": "Si e ke ___?", "answer": "emrin", "distractors": ["emri", "emër"] },
+      "to": { "text": "Si e ke ___?", "answer": "emrin", "distractors": ["emri", "emër"] },
+      "explanation": "Der Name ist hier Objekt von „ke“ (du hast), darum steht der bestimmte Akkusativ „emrin“. „Emri“ wäre Subjekt, „emër“ unbestimmt."
+    },
+    {
+      "id": "begruessung-c06",
+      "de": "Woher kommst du?",
+      "gj": { "text": "___ kah je?", "answer": "Prej", "distractors": ["Nga", "Me"] },
+      "st": { "text": "___ je?", "answer": "Nga", "distractors": ["Prej", "Ku"] },
+      "to": { "text": "___ je, mor?", "answer": "Nga", "distractors": ["Prej", "Ku"] },
+      "explanation": "Im Kosovo fragt man „Prej kah je?“ (von wo bist du), im Standard und in Albanien kurz „Nga je?“."
+    },
+    {
+      "id": "begruessung-c07",
+      "de": "Mir geht's gut, danke.",
+      "gj": { "text": "Mir jam, ___.", "answer": "falemnderit", "distractors": ["mirupafshim", "bujrum"] },
+      "st": { "text": "Mirë jam, ___.", "answer": "faleminderit", "distractors": ["mirupafshim", "urdhëro"] },
+      "to": { "text": "Mirë jam, ___.", "answer": "rrofsh", "distractors": ["mirupafshim", "urdhëro"] },
+      "explanation": "Auf „Wie geht's?“ antwortet man mit einem Dank: „falemnderit“ im Kosovo, „faleminderit“ im Standard, im Süden herzlich „rrofsh“. „Mirupafshim“ ist ein Abschied, „bujrum / urdhëro“ heißt „bitte sehr“."
+    },
+    {
+      "id": "begruessung-c08",
+      "de": "Und Ihnen, Baca?",
+      "gj": { "text": "Po ___, baca?", "answer": "ju", "distractors": ["ti", "ai"] },
+      "st": { "text": "Po ___, xhaxhi?", "answer": "ju", "distractors": ["ti", "ai"] },
+      "to": { "text": "Po ___, xhaxhi?", "answer": "ju", "distractors": ["ti", "ai"] },
+      "explanation": "Einen älteren Mann fragst du höflich mit „ju“ (Sie) zurück. „Ti“ ist das vertraute Du."
+    },
+    {
+      "id": "begruessung-c09",
+      "de": "Guten Abend, ist Mama zu Hause?",
+      "gj": { "text": "___, a osht nana n'shpi?", "answer": "Mirëmbrëma", "distractors": ["Mirëmëngjes", "Mirupafshim"] },
+      "st": { "text": "___, a është nëna në shtëpi?", "answer": "Mirëmbrëma", "distractors": ["Mirëmëngjes", "Mirupafshim"] },
+      "to": { "text": "___, është mamaja në shtëpi?", "answer": "Mirëmbrëma", "distractors": ["Mirëmëngjes", "Mirupafshim"] },
+      "explanation": "Am Abend grüßt man mit „Mirëmbrëma“. „Mirëmëngjes“ passt nur morgens, „Mirupafshim“ ist ein Abschied."
+    },
+    {
+      "id": "begruessung-c10",
+      "de": "Wir sind aus Gjakova.",
+      "gj": { "text": "Na ___ prej Gjakove.", "answer": "jemi", "distractors": ["jeni", "jan"] },
+      "st": { "text": "Ne ___ nga Gjakova.", "answer": "jemi", "distractors": ["jeni", "janë"] },
+      "to": { "text": "Ne ___ nga Gjakova.", "answer": "jemi", "distractors": ["jeni", "janë"] },
+      "explanation": "„Wir sind“ heißt „jemi“. In Gjakova sagt man „na“ für wir, im Standard „ne“. „Jeni“ heißt ihr seid, „jan / janë“ sie sind."
+    }
+  ],
+  "dialog": {
+    "title": "Im Basar mit Baca Agim",
+    "setting": "Du schlenderst durch die Çarshia e Madhe und triffst Baca Agim, einen älteren Nachbarn deiner Gastfamilie.",
+    "lines": [
+      { "speaker": "Baca Agim", "de": "Guten Tag, Aaron! Wie geht es dir, mein Junge?", "gj": "Mirëdita, Aaron! Qysh je, djalë?", "st": "Mirëdita, Aaron! Si je, djalë?", "to": "Mirëdita, Aaron! Si je, mor djalë?" },
+      { "speaker": "Ti", "you": true, "de": "Guten Tag, Baca! Mir geht's gut, danke. Und Ihnen?", "gj": "Mirëdita, baca! Mir jam, falemnderit. Po ju?", "st": "Mirëdita, xhaxhi! Mirë jam, faleminderit. Po ju?", "to": "Mirëdita, xhaxhi! Mirë jam, faleminderit. Po ju?" },
+      { "speaker": "Baca Agim", "de": "Gut, gut, wir werden langsam alt. Wie geht's deiner Familie?", "gj": "Mir, mir, po plakemi ngadalë. Qysh i ke t'shpisë?", "st": "Mirë, mirë, po plakemi ngadalë. Si i ke të shtëpisë?", "to": "Mirë, mirë, po plakemi ngadalë. Si i ke të shtëpisë?" },
+      { "speaker": "Ti", "you": true, "de": "Allen geht es gut. Meine Eltern lassen Sie herzlich grüßen.", "gj": "Krejt jan mir. Nana e baba ju çojnë shum t'fala.", "st": "Të gjithë janë mirë. Nëna dhe babai ju çojnë shumë të fala.", "to": "Të gjithë janë mirë. Mamaja dhe babi ju çojnë shumë të fala." },
+      { "speaker": "Baca Agim", "de": "Danke, grüß sie auch von mir. Was machst du hier im Basar?", "gj": "Falemnderit, t'fala edhe prej meje. Çka po bon qitu n'çarshi?", "st": "Faleminderit, të fala edhe nga unë. Çfarë po bën këtu në pazar?", "to": "Faleminderit, të fala edhe nga unë. Ç'po bën këtu në pazar?" },
+      { "speaker": "Ti", "you": true, "de": "Nichts Besonderes, ich trinke einen Kaffee mit einem Freund.", "gj": "Kurgjo, po pi ni kafe me ni shok.", "st": "Asgjë e veçantë, po pi një kafe me një shok.", "to": "Asgjë e veçantë, po pi një kafe me një shok." },
+      { "speaker": "Baca Agim", "de": "Bravo! Und jetzt sprichst du Albanisch?", "gj": "Bravo! E tash po flet shqip?", "st": "Bravo! Dhe tani po flet shqip?", "to": "Bravo! Tani flet shqip, mor?" },
+      { "speaker": "Ti", "you": true, "de": "Ein bisschen. Ich lerne jeden Tag.", "gj": "Pak. Po mësoj çdo ditë.", "st": "Pak. Po mësoj çdo ditë.", "to": "Pak. Mësoj çdo ditë." },
+      { "speaker": "Baca Agim", "de": "Sehr gut! Du sprichst wie ein echter Gjakovar.", "gj": "Shum mir! Po flet si gjakovar i vërtetë.", "st": "Shumë mirë! Flet si gjakovar i vërtetë.", "to": "Shumë mirë! Flet si gjakovar i vërtetë." },
+      { "speaker": "Ti", "you": true, "de": "Danke, Baca! Auf Wiedersehen, Grüße an die Familie!", "gj": "Falemnderit, baca! Mirupafshim, t'fala n'shpi!", "st": "Faleminderit, xhaxhi! Mirupafshim, të fala në shtëpi!", "to": "Faleminderit, xhaxhi! Mirupafshim, të fala në shtëpi!" },
+      { "speaker": "Baca Agim", "de": "Mach's gut, mein Junge. Wir sehen uns!", "gj": "Hajt, mirupafshim, djalë. Shihemi!", "st": "Mirupafshim, djalë. Shihemi!", "to": "Mirupafshim, mor djalë. Shihemi!" }
+    ]
+  },
+  "grammar": {
+    "title": "„sein“ (jam) und du oder Sie",
+    "intro": "Fast jede Begrüßung braucht das Verb „sein“: Mir jam, Qysh je?, Prej kah jeni? Dazu musst du entscheiden, ob du jemanden mit ti (du) oder ju (Sie) ansprichst.",
+    "sections": [
+      {
+        "heading": "Personalpronomen und „jam“ im Präsens",
+        "text": "Die Formen von **jam** (ich bin) sind in allen drei Varianten fast gleich. Der hörbare Unterschied: In Gjakova sagt man **un** statt unë, **na** statt ne, **osht** statt është und **jan** statt janë. In kurzen Fragen wird osht sogar zu **o**: Qysh o? Ku o?",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich bin", "un jam", "unë jam", "unë jam"],
+            ["du bist", "ti je", "ti je", "ti je"],
+            ["er ist", "ai osht", "ai është", "ai është"],
+            ["sie ist", "ajo osht", "ajo është", "ajo është"],
+            ["wir sind", "na jemi", "ne jemi", "ne jemi"],
+            ["ihr seid / Sie sind", "ju jeni", "ju jeni", "ju jeni"],
+            ["sie sind (Männer / gemischt)", "ata jan", "ata janë", "ata janë"],
+            ["sie sind (nur Frauen)", "ato jan", "ato janë", "ato janë"]
+          ]
+        },
+        "examples": [
+          { "de": "Ich bin aus Deutschland.", "gj": "Un jam prej Gjermanie.", "st": "Unë jam nga Gjermania.", "to": "Unë jam nga Gjermania." },
+          { "de": "Wo ist Arben?", "gj": "Ku o Arbeni?", "st": "Ku është Arbeni?", "to": "Ku është Arbeni?" },
+          { "de": "Wir sind Freunde.", "gj": "Na jemi shokë.", "st": "Ne jemi shokë.", "to": "Ne jemi shokë." }
+        ],
+        "tip": "Das Pronomen kannst du meistens weglassen, die Verbform sagt schon, wer gemeint ist: „Jam mir“ reicht."
+      },
+      {
+        "heading": "ti oder ju: du oder Sie",
+        "text": "**Ti** sagst du zu Freunden, Gleichaltrigen, Kindern und meistens in der eigenen Familie. **Ju** ist die höfliche Form für Ältere, Fremde, im Amt und im Laden. Gleichzeitig ist ju auch das „ihr“ für mehrere Personen. Viele feste Ausdrücke haben darum zwei Formen.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Wie geht's dir?", "Qysh je?", "Si je?", "Si je?"],
+            ["Wie geht es Ihnen?", "Qysh jeni?", "Si jeni?", "Si jeni?"],
+            ["bitte (du)", "të lutem", "të lutem", "të lutem"],
+            ["bitte (Sie)", "ju lutem", "ju lutem", "ju lutem"],
+            ["entschuldige", "më fal", "më fal", "më fal"],
+            ["entschuldigen Sie", "më falni", "më falni", "më falni"],
+            ["willkommen (du)", "mirë se vjen", "mirë se vjen", "mirë se vjen"],
+            ["willkommen (Sie / ihr)", "mirë se vini", "mirë se vini", "mirë se vini"]
+          ]
+        },
+        "examples": [
+          { "de": "Entschuldigen Sie, wie heißen Sie?", "gj": "Më falni, qysh e keni emrin?", "st": "Më falni, si quheni?", "to": "Më falni, si e keni emrin?" },
+          { "de": "Und du, woher kommst du?", "gj": "Po ti, prej kah je?", "st": "Po ti, nga je?", "to": "Po ti, nga je?" }
+        ],
+        "tip": "Im Zweifel nimm ju. Bietet dir jemand das Du an, hörst du es sofort, weil er selbst ti sagt."
+      },
+      {
+        "heading": "Fragen mit „a“",
+        "text": "Ja-Nein-Fragen beginnen oft mit dem kleinen Fragewort **a**, das man nicht übersetzt. Im Süden lässt man es gern weg und hebt nur die Stimme.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Geht's dir gut?", "A je mir?", "A je mirë?", "Mirë je?"],
+            ["Geht es Ihnen gut?", "A jeni mir?", "A jeni mirë?", "Mirë jeni?"],
+            ["Ist Arben zu Hause?", "A osht Arbeni n'shpi?", "A është Arbeni në shtëpi?", "Është Arbeni në shtëpi?"]
+          ]
+        },
+        "examples": [
+          { "de": "Geht es allen zu Hause gut?", "gj": "A jan mir t'shpisë?", "st": "A janë mirë të shtëpisë?", "to": "Mirë janë të shtëpisë?" }
+        ],
+        "tip": "„A“ am Satzanfang ist wie ein gesprochenes Fragezeichen."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Grüßen braucht Zeit",
+    "intro": "Im Kosovo ist eine Begrüßung kein schnelles Hallo. Man nimmt sich Zeit, fragt nach dem Befinden und nach der ganzen Familie.",
+    "sections": [
+      {
+        "heading": "Hand, Wange und Herz",
+        "text": "Bekannte begrüßen sich mit Handschlag, Freunde und Verwandte oft mit Wangenküssen. Manche Menschen geben Personen des anderen Geschlechts nicht die Hand. Dann legst du einfach die rechte Hand aufs Herz und nickst freundlich, das ist ein respektvoller Gruß.",
+        "tip": "Warte im Zweifel ab, ob dir dein Gegenüber die Hand reicht."
+      },
+      {
+        "heading": "Die Älteren zuerst",
+        "text": "Kommst du in einen Raum, grüßt du zuerst die ältesten Personen, dann die anderen. Betritt ein älterer Mensch den Raum, stehen Jüngere zur Begrüßung auf. Ältere sprichst du mit **ju** an, Männer oft mit **baca**, Frauen mit **teta** oder **nana**.",
+        "examples": [
+          { "de": "Guten Tag, Baca, wie geht es Ihnen?", "gj": "Mirëdita, baca, qysh jeni?", "st": "Mirëdita, xhaxhi, si jeni?", "to": "Mirëdita, xhaxhi, si jeni?" }
+        ]
+      },
+      {
+        "heading": "Die lange Fragerunde",
+        "text": "Nach dem Gruß folgt eine Reihe von Fragen: Wie geht's dir? Wie geht's der Familie? Den Eltern? Den Kindern? Auf jede Frage antwortet man kurz mit „Mir, falemnderit“ und fragt dann zurück. Das ist kein Smalltalk, sondern Zeichen von Respekt und Nähe.",
+        "examples": [
+          { "de": "Wie geht's dir? Geht es allen zu Hause gut?", "gj": "Qysh je? A jan mir t'shpisë?", "st": "Si je? A janë mirë të shtëpisë?", "to": "Si je? Mirë janë të shtëpisë?" },
+          { "de": "Gut, danke. Und bei euch?", "gj": "Mir, falemnderit. Po ju?", "st": "Mirë, faleminderit. Po ju?", "to": "Mirë, faleminderit. Po ju?" }
+        ],
+        "tip": "Frag nicht nur einmal zurück. Wer nach der Familie fragt, freut sich über dieselbe Frage."
+      }
+    ]
+  }
+}

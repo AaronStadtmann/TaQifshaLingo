@@ -1,0 +1,968 @@
+{
+  "id": "sprichwoerter",
+  "level": 2,
+  "order": 13,
+  "title": "Sprichwörter",
+  "titleSq": "Fjalët e urta",
+  "description": "Du lernst bekannte albanische Sprichwörter, verstehst ihren Bau und weißt, wann du sie im Gespräch mit Älteren und Freunden einsetzt.",
+  "icon": "feather",
+  "words": [
+    {
+      "id": "sprichwoerter-001",
+      "de": "Ein Versprechen hält man.",
+      "gj": "Fjala e dhanun osht besë.",
+      "st": "Fjala e dhënë është besë.",
+      "to": "Fjala e dhënë është besë.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Ich komme sicher, ein Versprechen hält man.",
+        "gj": "Kam me ardh sigurt, fjala e dhanun osht besë.",
+        "st": "Do të vij me siguri, fjala e dhënë është besë.",
+        "to": "Do vij me siguri, fjala e dhënë është besë."
+      },
+      "coach": "Wörtlich: Das gegebene Wort ist Besa. Das sagst du, wenn du etwas fest zusagst. Bei Älteren in Gjakova ist das mehr wert als jeder Vertrag.",
+      "register": "neutral",
+      "alt": { "gj": ["Fjala e dhënë osht besë."] }
+    },
+    {
+      "id": "sprichwoerter-002",
+      "de": "Freunde in der Not erkennt man.",
+      "gj": "Miku i mirë njihet n'ditë t'vështirë.",
+      "st": "Miku i mirë njihet në ditë të vështirë.",
+      "to": "Miku i mirë njihet në ditë të vështirë.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Danke, dass du gekommen bist. Den guten Freund erkennt man am schweren Tag.",
+        "gj": "Falemnderës që erdhe. Miku i mirë njihet n'ditë t'vështirë.",
+        "st": "Faleminderit që erdhe. Miku i mirë njihet në ditë të vështirë.",
+        "to": "Rrofsh që erdhe. Miku i mirë njihet në ditë të vështirë."
+      },
+      "coach": "Wörtlich: Den guten Freund erkennt man am schweren Tag. Damit dankst du jemandem, der dir geholfen hat, als es schwierig war.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-003",
+      "de": "Kleinvieh macht auch Mist.",
+      "gj": "Pika-pika mbushet pusi.",
+      "st": "Pika-pika mbushet pusi.",
+      "to": "Pika-pika mbushet pusi.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Spar jeden Monat ein bisschen, Tropfen für Tropfen.",
+        "gj": "Kurse pak çdo muej, pika-pika mbushet pusi.",
+        "st": "Kurse pak çdo muaj, pika-pika mbushet pusi.",
+        "to": "Kurse pak çdo muaj, pika-pika mbushet pusi."
+      },
+      "coach": "Wörtlich: Tropfen für Tropfen füllt sich der Brunnen. Perfekt fürs Sparen und fürs Vokabellernen. Genau so lernst du gerade Albanisch.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-004",
+      "de": "Worte können tief verletzen.",
+      "gj": "Gjuha s'ka kocka, po kocka thyen.",
+      "st": "Gjuha s'ka kocka, por kocka thyen.",
+      "to": "Gjuha s'ka kocka, por kocka thyen.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Pass auf, was du sagst: Die Zunge hat keine Knochen.",
+        "gj": "Kqyr çka thua: gjuha s'ka kocka, po kocka thyen.",
+        "st": "Shiko çfarë thua: gjuha s'ka kocka, por kocka thyen.",
+        "to": "Shiko ç'thua: gjuha s'ka kocka, por kocka thyen."
+      },
+      "coach": "Wörtlich: Die Zunge hat keine Knochen, aber sie bricht Knochen. Ältere sagen das, wenn jemand im Streit zu weit gegangen ist.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-005",
+      "de": "Ohne Fleiß kein Preis.",
+      "gj": "Kush s'punon, s'ha.",
+      "st": "Kush s'punon, s'ha.",
+      "to": "Kush s'punon, s'ha.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Steh auf, wer nicht arbeitet, isst nicht!",
+        "gj": "Çohu, kush s'punon, s'ha!",
+        "st": "Ngrihu, kush s'punon, s'ha!",
+        "to": "Ngrihu, mor, kush s'punon, s'ha!"
+      },
+      "coach": "Wörtlich: Wer nicht arbeitet, isst nicht. Das hören Kinder, wenn sie morgens nicht aus dem Bett wollen, meist halb im Scherz.",
+      "register": "locker"
+    },
+    {
+      "id": "sprichwoerter-006",
+      "de": "Menschen ändern ihre Art nicht.",
+      "gj": "Ujku qimen e ndërron, zakonin s'e harron.",
+      "st": "Ujku qimen e ndërron, zakonin s'e harron.",
+      "to": "Ujku qimen e ndërron, zakonin s'e harron.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Er kommt schon wieder zu spät. Der Wolf wechselt das Fell, nicht die Gewohnheit.",
+        "gj": "Prap ka vonue. Ujku qimen e ndërron, zakonin s'e harron.",
+        "st": "Përsëri ka vonuar. Ujku qimen e ndërron, zakonin s'e harron.",
+        "to": "Prapë u vonua. Ujku qimen e ndërron, zakonin s'e harron."
+      },
+      "coach": "Wörtlich: Der Wolf wechselt sein Fell, seine Gewohnheit vergisst er nicht. Wie das deutsche „Die Katze lässt das Mausen nicht“. Als Katze kann ich das bestätigen.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-007",
+      "de": "Freundlichkeit öffnet alle Türen.",
+      "gj": "Fjala e mirë hap dyert e hekurta.",
+      "st": "Fjala e mirë hap dyert e hekurta.",
+      "to": "Fjala e mirë hap dyert e hekurta.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Sprich höflich mit dem Beamten, ein gutes Wort öffnet eiserne Türen.",
+        "gj": "Fol me edukatë me zyrtarin, fjala e mirë hap dyert e hekurta.",
+        "st": "Fol me mirësjellje me zyrtarin, fjala e mirë hap dyert e hekurta.",
+        "to": "Fol me mirësjellje me zyrtarin, fjala e mirë hap dyert e hekurta."
+      },
+      "coach": "Wörtlich: Das gute Wort öffnet die eisernen Türen. Gut zu wissen vor dem Gang ins Amt oder zur Schwiegerfamilie.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-008",
+      "de": "Wer sucht, der findet.",
+      "gj": "Kush lyp, gjen.",
+      "st": "Kush kërkon, gjen.",
+      "to": "Kush kërkon, gjen.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Gib nicht auf, wer sucht, der findet.",
+        "gj": "Mos hiq dorë, kush lyp, gjen.",
+        "st": "Mos hiq dorë, kush kërkon, gjen.",
+        "to": "Mos hiq dorë, kush kërkon, gjen."
+      },
+      "coach": "Genau wie im Deutschen. Im Kosovo heißt suchen im Alltag oft „me lypë“, im Standard „të kërkosh“. Passt bei Wohnungs- und Jobsuche.",
+      "register": "neutral",
+      "alt": { "gj": ["Kush kërkon, gjen."] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "sprichwoerter-009",
+      "de": "Eine Hand wäscht die andere.",
+      "gj": "Dora dorën e lan, të dyja faqen.",
+      "st": "Dora dorën lan, të dyja faqen.",
+      "to": "Dora dorën lan, të dyja faqen.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Hilf mir heute, ich helfe dir morgen. Eine Hand wäscht die andere.",
+        "gj": "Ndihmom sot, t'ndihmoj nesër. Dora dorën e lan.",
+        "st": "Më ndihmo sot, të ndihmoj nesër. Dora dorën lan.",
+        "to": "Më ndihmo sot, të ndihmoj nesër. Dora dorën lan."
+      },
+      "coach": "Wörtlich: Die Hand wäscht die Hand, beide das Gesicht. Im Albanischen ist es positiv gemeint: Zusammen schafft man mehr, nicht Vetternwirtschaft.",
+      "register": "neutral",
+      "alt": { "gj": ["Dora dorën lan, të dyja faqen."] }
+    },
+    {
+      "id": "sprichwoerter-010",
+      "de": "Verschiebe nichts auf morgen.",
+      "gj": "Mos e shty punën e sotme për nesër.",
+      "st": "Mos e shty punën e sotme për nesër.",
+      "to": "Mos e shty punën e sotme për nesër.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Mach die Hausaufgaben jetzt, verschieb nichts auf morgen!",
+        "gj": "Bone detyrën tash, mos e shty punën e sotme për nesër!",
+        "st": "Bëje detyrën tani, mos e shty punën e sotme për nesër!",
+        "to": "Bëje detyrën tani, mos e shty punën e sotme për nesër!"
+      },
+      "coach": "Wörtlich: Schieb die heutige Arbeit nicht auf morgen. Lehrer und Mütter lieben diesen Satz, besonders am Sonntagabend.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-011",
+      "de": "Blut ist dicker als Wasser.",
+      "gj": "Gjaku s'bohet uj.",
+      "st": "Gjaku s'bëhet ujë.",
+      "to": "Gjaku s'bëhet ujë.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Sie haben gestritten, aber Blut ist dicker als Wasser.",
+        "gj": "U zunë, po gjaku s'bohet uj.",
+        "st": "U grindën, por gjaku s'bëhet ujë.",
+        "to": "U grindën, po gjaku s'bëhet ujë."
+      },
+      "coach": "Wörtlich: Blut wird nicht zu Wasser. Familie hält zusammen, auch nach einem Streit. Das hörst du oft bei Familienfesten.",
+      "register": "neutral",
+      "alt": { "gj": ["Gjaku s'bëhet ujë.", "Gjaku s'bohet ujë."] }
+    },
+    {
+      "id": "sprichwoerter-012",
+      "de": "Allein schafft man nichts.",
+      "gj": "Ni dorë s'duartroket.",
+      "st": "Një dorë s'duartroket.",
+      "to": "Një dorë s'duartroket.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Wir brauchen alle, eine Hand allein klatscht nicht.",
+        "gj": "Na duhen krejt, ni dorë s'duartroket.",
+        "st": "Na duhen të gjithë, një dorë s'duartroket.",
+        "to": "Na duhen të gjithë, një dorë s'duartroket."
+      },
+      "coach": "Wörtlich: Eine Hand klatscht nicht. Das sagt man, wenn alle mit anpacken sollen, beim Umzug oder bei der Hochzeitsvorbereitung.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-013",
+      "de": "Besser spät als nie.",
+      "gj": "Ma mirë vonë se kurrë.",
+      "st": "Më mirë vonë se kurrë.",
+      "to": "Më mirë vonë se kurrë.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Du hast endlich angerufen. Besser spät als nie!",
+        "gj": "N'fund m'thirre. Ma mirë vonë se kurrë!",
+        "st": "Më në fund më telefonove. Më mirë vonë se kurrë!",
+        "to": "Më në fund më more në telefon. Më mirë vonë se kurrë!"
+      },
+      "coach": "Wie im Deutschen. Achte auf das gegische „ma“ beim Vergleich, im Standard „më“. Gut für Freunde, die zu spät zum Kaffee kommen.",
+      "register": "locker"
+    },
+    {
+      "id": "sprichwoerter-014",
+      "de": "Wie man sich bettet, so liegt man.",
+      "gj": "Si t'shtrohesh, ashtu ke me fjet.",
+      "st": "Si të shtrohesh, ashtu do të flesh.",
+      "to": "Si të shtrohesh, ashtu do flesh.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Du hast nicht gelernt, jetzt trägst du die Folgen.",
+        "gj": "S'ke mësue, tash: si t'shtrohesh, ashtu ke me fjet.",
+        "st": "Nuk ke mësuar, tani: si të shtrohesh, ashtu do të flesh.",
+        "to": "S'ke mësuar, tani: si të shtrohesh, ashtu do flesh."
+      },
+      "coach": "Wörtlich wie im Deutschen. Hier siehst du schön die Zukunft: gegisch „ke me fjet“, Standard „do të flesh“, Süden „do flesh“.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-015",
+      "de": "Ein guter Tag zeigt sich schon am Morgen.",
+      "gj": "Dita e mirë duket qysh n'mëngjes.",
+      "st": "Dita e mirë duket që në mëngjes.",
+      "to": "Dita e mirë duket që në mëngjes.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Das Kind ist so fleißig, der gute Tag zeigt sich am Morgen.",
+        "gj": "Fmija osht shum i zellshëm, dita e mirë duket qysh n'mëngjes.",
+        "st": "Fëmija është shumë i zellshëm, dita e mirë duket që në mëngjes.",
+        "to": "Kalamani është shumë i zellshëm, dita e mirë duket që në mëngjes."
+      },
+      "coach": "Man sagt es über Kinder und junge Leute, bei denen man früh sieht, dass aus ihnen etwas wird. Ein schönes Lob für Eltern.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-016",
+      "de": "Einem geschenkten Gaul schaut man nicht ins Maul.",
+      "gj": "Kalit t'falun s'i shihen dhambët.",
+      "st": "Kalit të falur nuk i shihen dhëmbët.",
+      "to": "Kalit të falur s'i shihen dhëmbët.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Das Handy ist alt, aber einem geschenkten Gaul schaut man nicht ins Maul.",
+        "gj": "Telefoni osht i vjetër, po kalit t'falun s'i shihen dhambët.",
+        "st": "Telefoni është i vjetër, por kalit të falur nuk i shihen dhëmbët.",
+        "to": "Telefoni është i vjetër, po kalit të falur s'i shihen dhëmbët."
+      },
+      "coach": "Fast wörtlich wie im Deutschen: Dem geschenkten Pferd sieht man nicht die Zähne an. Gegisch heißen die Zähne „dhambë“, Standard „dhëmbë“.",
+      "pron": "dh wie das weiche englische th in „this“: DHAM-bët.",
+      "register": "neutral",
+      "alt": { "gj": ["Kalit t'falun s'i shihen dhëmbët."] }
+    },
+    {
+      "id": "sprichwoerter-017",
+      "de": "Hunde, die bellen, beißen nicht.",
+      "gj": "Qeni që leh, s'kafshon.",
+      "st": "Qeni që leh nuk kafshon.",
+      "to": "Qeni që leh s'kafshon.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Keine Angst vor ihm, Hunde, die bellen, beißen nicht.",
+        "gj": "Mos ki frikë prej tij, qeni që leh, s'kafshon.",
+        "st": "Mos ki frikë prej tij, qeni që leh nuk kafshon.",
+        "to": "Mos ki frikë prej tij, qeni që leh s'kafshon."
+      },
+      "coach": "Wie im Deutschen. Passt auf Leute, die laut drohen und dann nichts tun. Als Katze kenne ich das aus eigener Erfahrung.",
+      "pron": "q im Kosovo fast wie tsch: TSCHE-ni.",
+      "register": "locker"
+    },
+    {
+      "id": "sprichwoerter-018",
+      "de": "Wer Wind sät, wird Sturm ernten.",
+      "gj": "Kush mbjell erë, korr furtunë.",
+      "st": "Kush mbjell erë, korr furtunë.",
+      "to": "Kush mbjell erë, korr furtunë.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Er hat überall Streit angefangen, wer Wind sät, erntet Sturm.",
+        "gj": "Ai ka nis grindje gjithkah, kush mbjell erë, korr furtunë.",
+        "st": "Ai ka nisur grindje kudo, kush mbjell erë, korr furtunë.",
+        "to": "Ai ka nisur grindje kudo, kush mbjell erë, korr furtunë."
+      },
+      "coach": "Wie im Deutschen. Ernst gemeint, also eher in Diskussionen und von Älteren, nicht als Witz.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-019",
+      "de": "Was schön ist, zieht auch Ärger an.",
+      "gj": "Mollën e kuqe e ha krimbi.",
+      "st": "Mollën e kuqe e ha krimbi.",
+      "to": "Mollën e kuqe e ha krimbi.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Alle wollen das schönste Haus kaufen, den roten Apfel frisst der Wurm.",
+        "gj": "Krejt e dojnë shpinë ma t'bukur, mollën e kuqe e ha krimbi.",
+        "st": "Të gjithë duan shtëpinë më të bukur, mollën e kuqe e ha krimbi.",
+        "to": "Të gjithë duan shtëpinë më të bukur, mollën e kuqe e ha krimbi."
+      },
+      "coach": "Wörtlich: Den roten Apfel frisst der Wurm. Das Beste und Schönste zieht Neider und Probleme an. Man sagt es halb bewundernd, halb warnend.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-020",
+      "de": "Kein Rauch ohne Feuer.",
+      "gj": "S'ka tym pa zjarm.",
+      "st": "S'ka tym pa zjarr.",
+      "to": "S'ka tym pa zjarr.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Alle reden über die beiden, kein Rauch ohne Feuer.",
+        "gj": "Krejt po flasin për ata dy, s'ka tym pa zjarm.",
+        "st": "Të gjithë po flasin për ata të dy, s'ka tym pa zjarr.",
+        "to": "Të gjithë po flasin për ata të dy, s'ka tym pa zjarr."
+      },
+      "coach": "Wie im Deutschen. Typisch für Klatsch im Viertel. „Zjarm“ ist die gegische Form von „zjarr“, das hörst du im Kosovo täglich.",
+      "pron": "zj wie stimmhaftes s plus j: ZJARM.",
+      "register": "locker",
+      "alt": { "gj": ["S'ka tym pa zjarr."] }
+    },
+    {
+      "id": "sprichwoerter-021",
+      "de": "Was man nicht im Kopf hat, hat man in den Beinen.",
+      "gj": "Kush s'ka kokë, ka kambë.",
+      "st": "Kush s'ka kokë, ka këmbë.",
+      "to": "Kush s'ka kokë, ka këmbë.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Ich habe den Schlüssel vergessen und muss zurück. Wer keinen Kopf hat, hat Beine.",
+        "gj": "E harrova çelësin, duhet me u kthy. Kush s'ka kokë, ka kambë.",
+        "st": "E harrova çelësin, duhet të kthehem. Kush s'ka kokë, ka këmbë.",
+        "to": "E harrova çelësin, duhet të kthehem. Kush s'ka kokë, ka këmbë."
+      },
+      "coach": "Wörtlich: Wer keinen Kopf hat, hat Beine. Fast wie im Deutschen. Sag es über dich selbst, wenn du etwas vergessen hast, dann lachen alle mit.",
+      "register": "locker"
+    },
+    {
+      "id": "sprichwoerter-022",
+      "de": "Ein Einzelfall sagt noch nichts.",
+      "gj": "Me ni lule s'vjen pranvera.",
+      "st": "Me një lule nuk vjen pranvera.",
+      "to": "Me një lule s'vjen pranvera.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Ein gutes Spiel reicht nicht, eine Blume macht noch keinen Frühling.",
+        "gj": "Ni lojë e mirë s'mjafton, me ni lule s'vjen pranvera.",
+        "st": "Një lojë e mirë nuk mjafton, me një lule nuk vjen pranvera.",
+        "to": "Një lojë e mirë s'mjafton, me një lule s'vjen pranvera."
+      },
+      "coach": "Wörtlich: Mit einer Blume kommt der Frühling nicht. Im Deutschen ist es die Schwalbe, im Albanischen die Blume.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-023",
+      "de": "Reden ist Silber, Schweigen ist Gold.",
+      "gj": "Fjala osht argjend, heshtja osht flori.",
+      "st": "Fjala është argjend, heshtja është flori.",
+      "to": "Fjala është argjend, heshtja është flori.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Sag lieber nichts dazu, Reden ist Silber, Schweigen ist Gold.",
+        "gj": "Ma mirë mos thuj kurgjo, fjala osht argjend, heshtja osht flori.",
+        "st": "Më mirë mos thuaj asgjë, fjala është argjend, heshtja është flori.",
+        "to": "Më mirë mos thuaj gjë, fjala është argjend, heshtja është flori."
+      },
+      "coach": "Genau wie im Deutschen. „Flori“ ist Gold, besonders Goldschmuck, „argjend“ ist Silber, und davon versteht man in Gjakova etwas.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-024",
+      "de": "Gut Ding will Weile haben.",
+      "gj": "Ngadalë-ngadalë bohet kosi.",
+      "st": "Ngadalë-ngadalë bëhet kosi.",
+      "to": "Ngadalë-ngadalë bëhet kosi.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Sei geduldig mit dem Albanisch, langsam wird der Joghurt fertig.",
+        "gj": "Ki durim me shqipen, ngadalë-ngadalë bohet kosi.",
+        "st": "Ki durim me shqipen, ngadalë-ngadalë bëhet kosi.",
+        "to": "Ki durim me shqipen, ngadalë-ngadalë bëhet kosi."
+      },
+      "coach": "Wörtlich: Langsam, langsam wird der Joghurt. Kos braucht Zeit und Ruhe, sonst wird er nichts. Mein Lieblingsspruch für alle, die Sprachen lernen.",
+      "register": "locker",
+      "alt": { "gj": ["Ngadalë-ngadalë bëhet kosi.", "Ngadal-ngadal bohet kosi."] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "sprichwoerter-025",
+      "de": "Es ist nicht alles Gold, was glänzt.",
+      "gj": "S'osht flori krejt çka shkëlqen.",
+      "st": "Nuk është flori gjithçka që shkëlqen.",
+      "to": "S'është flori gjithçka që shkëlqen.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Das Auto sieht toll aus, aber es ist nicht alles Gold, was glänzt.",
+        "gj": "Vetura duket mir, po s'osht flori krejt çka shkëlqen.",
+        "st": "Makina duket bukur, por nuk është flori gjithçka që shkëlqen.",
+        "to": "Makina duket bukur, po s'është flori gjithçka që shkëlqen."
+      },
+      "coach": "Wie im Deutschen. Gegisch klingt es mit „krejt çka“ (alles, was) viel lockerer. Gut beim Autokauf und bei neuen Bekanntschaften.",
+      "register": "neutral",
+      "alt": { "gj": ["S'osht flori gjithçka që shkëlqen."] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "sprichwoerter-026",
+      "de": "Spare in der Zeit, dann hast du in der Not.",
+      "gj": "Parja e bardhë për ditë t'zezë.",
+      "st": "Paraja e bardhë për ditë të zezë.",
+      "to": "Paraja e bardhë për ditë të zezë.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Gib nicht alles aus, das weiße Geld ist für schwarze Tage.",
+        "gj": "Mos i harxho krejt, parja e bardhë për ditë t'zezë.",
+        "st": "Mos i shpenzo të gjitha, paraja e bardhë për ditë të zezë.",
+        "to": "Mos i shpenzo të gjitha, paraja e bardhë për ditë të zezë."
+      },
+      "coach": "Wörtlich: Das weiße Geld für den schwarzen Tag. Großeltern sagen das, wenn die Enkel aus der Diaspora im Sommer zu viel ausgeben.",
+      "register": "neutral",
+      "alt": { "gj": ["Paraja e bardhë për ditë t'zezë."] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "sprichwoerter-027",
+      "de": "Man sieht sich immer zweimal im Leben.",
+      "gj": "Mali me mal s'piqet, njeriu me njeri piqet.",
+      "st": "Mali me mal s'piqet, njeriu me njeri piqet.",
+      "to": "Mali me mal s'piqet, njeriu me njeri piqet.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Wir treffen uns sicher wieder, Berge begegnen sich nicht, Menschen schon.",
+        "gj": "Sigurt shihemi prap, mali me mal s'piqet, njeriu me njeri piqet.",
+        "st": "Me siguri shihemi përsëri, mali me mal s'piqet, njeriu me njeri piqet.",
+        "to": "Me siguri shihemi prapë, mali me mal s'piqet, njeriu me njeri piqet."
+      },
+      "coach": "Wörtlich: Berg trifft nicht auf Berg, Mensch trifft auf Mensch. Ein schöner Abschiedsspruch, freundlich gemeint, manchmal auch als leise Warnung.",
+      "register": "neutral"
+    },
+    {
+      "id": "sprichwoerter-028",
+      "de": "Lügen haben kurze Beine.",
+      "gj": "Rrena i ka kambët e shkurta.",
+      "st": "Gënjeshtra ka këmbë të shkurtra.",
+      "to": "Rrena ka këmbë të shkurtra.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Sag die Wahrheit, Lügen haben kurze Beine.",
+        "gj": "Thuje t'vërtetën, rrena i ka kambët e shkurta.",
+        "st": "Thuaje të vërtetën, gënjeshtra ka këmbë të shkurtra.",
+        "to": "Thuaje të vërtetën, rrena ka këmbë të shkurtra."
+      },
+      "coach": "Wie im Deutschen. Im Kosovo heißt die Lüge meist „rrena“ und lügen „me rrejt“, im Standard „gënjeshtra“ und „të gënjesh“.",
+      "pron": "rr stark gerollt: RRE-na.",
+      "register": "neutral",
+      "alt": { "gj": ["Rrena ka kambë t'shkurta.", "Rrena ka këmbë të shkurtra."], "st": ["Rrena ka këmbë të shkurtra."] }
+    },
+    {
+      "id": "sprichwoerter-029",
+      "de": "Wer satt ist, versteht den Hungrigen nicht.",
+      "gj": "I ngopuni s'i beson t'uritunit.",
+      "st": "I ngopuri s'i beson të uriturit.",
+      "to": "I ngopuri s'i beson të uriturit.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Er hat nie Geldsorgen gehabt. Der Satte glaubt dem Hungrigen nicht.",
+        "gj": "Ai kurrë s'ka pas hall për pare. I ngopuni s'i beson t'uritunit.",
+        "st": "Ai kurrë nuk ka pasur hall për para. I ngopuri s'i beson të uriturit.",
+        "to": "Ai kurrë s'ka pasur hall për lekë. I ngopuri s'i beson të uriturit."
+      },
+      "coach": "Wörtlich: Der Satte glaubt dem Hungrigen nicht. Gegisch enden die Partizipien auf -un: i ngopun, i uritun. Man sagt es in Gesprächen über Arm und Reich.",
+      "register": "neutral",
+      "alt": { "gj": ["I ngopuri s'i beson t'uriturit."] }
+    },
+    {
+      "id": "sprichwoerter-030",
+      "de": "Fragen kostet nichts.",
+      "gj": "Kush pyet, s'humb.",
+      "st": "Kush pyet, nuk humbet.",
+      "to": "Kush pyet, s'humbet.",
+      "pos": "sprichwort",
+      "example": {
+        "de": "Frag ruhig nach dem Weg, wer fragt, verirrt sich nicht.",
+        "gj": "Pyet lirisht për rrugën, kush pyet, s'humb.",
+        "st": "Pyet lirisht për rrugën, kush pyet, nuk humbet.",
+        "to": "Pyet lirisht për rrugën, kush pyet, s'humbet."
+      },
+      "coach": "Wörtlich: Wer fragt, verirrt sich nicht. Dein Freibrief als Lernender: Frag alles, Albaner erklären gern.",
+      "register": "neutral",
+      "alt": { "gj": ["Kush pyet, s'humbet."] }
+    }
+  ],
+  "sentences": [
+    { "id": "sprichwoerter-s01", "de": "Opa hat für alles ein Sprichwort.", "gj": "Gjyshi ka ni fjalë t'urtë për çdo gja.", "st": "Gjyshi ka një fjalë të urtë për çdo gjë.", "to": "Gjyshi ka një fjalë të urtë për çdo gjë." },
+    { "id": "sprichwoerter-s02", "de": "Besser spät als nie, sagt meine Mutter.", "gj": "Ma mirë vonë se kurrë, thotë nana.", "st": "Më mirë vonë se kurrë, thotë nëna.", "to": "Më mirë vonë se kurrë, thotë mamaja." },
+    { "id": "sprichwoerter-s03", "de": "Dieses Sprichwort sagt man oft in der Oda.", "gj": "Kët fjalë t'urtë e thonë shpesh n'odë.", "st": "Këtë fjalë të urtë e thonë shpesh në odë.", "to": "Këtë fjalë të urtë e thonë shpesh në odë." },
+    { "id": "sprichwoerter-s04", "de": "Ein gegebenes Wort ist bei uns heilig.", "gj": "Fjala e dhanun te na osht e shenjtë.", "st": "Fjala e dhënë te ne është e shenjtë.", "to": "Fjala e dhënë te ne është e shenjtë." },
+    { "id": "sprichwoerter-s05", "de": "Spar ein bisschen, Tropfen für Tropfen füllt sich der Brunnen.", "gj": "Kurse pak, se pika-pika mbushet pusi.", "st": "Kurse pak, se pika-pika mbushet pusi.", "to": "Kurse pak, se pika-pika mbushet pusi." },
+    { "id": "sprichwoerter-s06", "de": "Blut ist dicker als Wasser, sagte der Onkel.", "gj": "Gjaku s'bohet uj, tha axha.", "st": "Gjaku nuk bëhet ujë, tha xhaxhai.", "to": "Gjaku s'bëhet ujë, tha xhaxhi.", "note": "„Axha“ ist der Bruder des Vaters im Kosovo, im Standard „xhaxhai“." },
+    { "id": "sprichwoerter-s07", "de": "Verschieb die Arbeit nicht auf morgen.", "gj": "Mos e shty punën për nesër.", "st": "Mos e shty punën për nesër.", "to": "Mos e shty punën për nesër." },
+    { "id": "sprichwoerter-s08", "de": "Hunde, die bellen, beißen nicht.", "gj": "Qeni që leh, s'kafshon.", "st": "Qeni që leh nuk kafshon.", "to": "Qeni që leh s'kafshon." },
+    { "id": "sprichwoerter-s09", "de": "Wie man sich bettet, so liegt man.", "gj": "Si t'shtrohesh, ashtu ke me fjet.", "st": "Si të shtrohesh, ashtu do të flesh.", "to": "Si të shtrohesh, ashtu do flesh.", "note": "Zukunft: gegisch „ke me fjet“, Standard „do të flesh“, Süden „do flesh“." },
+    { "id": "sprichwoerter-s10", "de": "Lügen haben kurze Beine, das weißt du.", "gj": "Rrena i ka kambët e shkurta, e di.", "st": "Gënjeshtra ka këmbë të shkurtra, e di.", "to": "Rrena ka këmbë të shkurtra, e di." }
+  ],
+  "cloze": [
+    {
+      "id": "sprichwoerter-c01",
+      "de": "Wer nicht arbeitet, isst nicht.",
+      "gj": { "text": "Kush s'punon, s'___.", "answer": "ha", "distractors": ["pi", "flen"] },
+      "st": { "text": "Kush s'punon, s'___.", "answer": "ha", "distractors": ["pi", "fle"] },
+      "to": { "text": "Kush s'punon, s'___.", "answer": "ha", "distractors": ["pi", "fle"] },
+      "explanation": "Das Muster „Kush …, …“ (Wer …, der …) hat zwei kurze Hälften. Arbeit und Essen gehören zusammen: „s'ha“, er isst nicht."
+    },
+    {
+      "id": "sprichwoerter-c02",
+      "de": "Wie man sich bettet, so liegt man.",
+      "gj": { "text": "Si t'shtrohesh, ashtu ke ___ fjet.", "answer": "me", "distractors": ["do", "të"] },
+      "st": { "text": "Si të shtrohesh, ashtu ___ të flesh.", "answer": "do", "distractors": ["ke", "me"] },
+      "to": { "text": "Si të shtrohesh, ashtu do ___.", "answer": "flesh", "distractors": ["fjet", "fle"] },
+      "explanation": "Zukunft in Gjakova: „ke me fjet“ (haben + me + Infinitiv). Standard: „do të flesh“, im Süden ohne „të“: „do flesh“."
+    },
+    {
+      "id": "sprichwoerter-c03",
+      "de": "Blut wird nicht zu Wasser.",
+      "gj": { "text": "Gjaku s'___ uj.", "answer": "bohet", "distractors": ["bëhet", "bon"] },
+      "st": { "text": "Gjaku s'___ ujë.", "answer": "bëhet", "distractors": ["bohet", "bën"] },
+      "to": { "text": "Gjaku s'___ ujë.", "answer": "bëhet", "distractors": ["bohet", "bën"] },
+      "explanation": "„Werden“ ist hier die -het-Form von „machen“: gegisch „bohet“, Standard „bëhet“. „Bon / bën“ wäre „er macht“."
+    },
+    {
+      "id": "sprichwoerter-c04",
+      "de": "Besser spät als nie.",
+      "gj": { "text": "___ mirë vonë se kurrë.", "answer": "Ma", "distractors": ["Më", "Shum"] },
+      "st": { "text": "___ mirë vonë se kurrë.", "answer": "Më", "distractors": ["Ma", "Shumë"] },
+      "to": { "text": "___ mirë vonë se kurrë.", "answer": "Më", "distractors": ["Ma", "Shumë"] },
+      "explanation": "Den Komparativ (besser, mehr) bildet Gegisch mit „ma“, Standard und Süden mit „më“."
+    },
+    {
+      "id": "sprichwoerter-c05",
+      "de": "Der Wolf wechselt sein Fell, seine Gewohnheit vergisst er nicht.",
+      "gj": { "text": "Ujku qimen e ndërron, ___ s'e harron.", "answer": "zakonin", "distractors": ["shokun", "rrugën"] },
+      "st": { "text": "Ujku qimen e ndërron, ___ s'e harron.", "answer": "zakonin", "distractors": ["shokun", "rrugën"] },
+      "to": { "text": "Ujku qimen e ndërron, ___ s'e harron.", "answer": "zakonin", "distractors": ["shokun", "rrugën"] },
+      "explanation": "Das Sprichwort stellt Fell (qimen) und Gewohnheit (zakonin) gegenüber. Beide stehen im bestimmten Akkusativ und werden durch „e“ wieder aufgenommen."
+    },
+    {
+      "id": "sprichwoerter-c06",
+      "de": "Eine Hand allein klatscht nicht.",
+      "gj": { "text": "Ni ___ s'duartroket.", "answer": "dorë", "distractors": ["kambë", "gojë"] },
+      "st": { "text": "Një ___ s'duartroket.", "answer": "dorë", "distractors": ["këmbë", "gojë"] },
+      "to": { "text": "Një ___ s'duartroket.", "answer": "dorë", "distractors": ["këmbë", "gojë"] },
+      "explanation": "Klatschen tut man mit Händen: „duartroket“ steckt selbst schon „duar“ (Hände) in sich. Mit einer „dorë“ geht es nicht."
+    },
+    {
+      "id": "sprichwoerter-c07",
+      "de": "Den guten Freund erkennt man am schweren Tag.",
+      "gj": { "text": "Miku i mirë ___ n'ditë t'vështirë.", "answer": "njihet", "distractors": ["harrohet", "shitet"] },
+      "st": { "text": "Miku i mirë ___ në ditë të vështirë.", "answer": "njihet", "distractors": ["harrohet", "shitet"] },
+      "to": { "text": "Miku i mirë ___ në ditë të vështirë.", "answer": "njihet", "distractors": ["harrohet", "shitet"] },
+      "explanation": "Sprichwörter lieben die -het-Form für allgemeine Wahrheiten: „njihet“ = man erkennt ihn, er wird erkannt."
+    },
+    {
+      "id": "sprichwoerter-c08",
+      "de": "Kein Rauch ohne Feuer.",
+      "gj": { "text": "S'ka tym pa ___.", "answer": "zjarm", "distractors": ["zjarr", "uj"] },
+      "st": { "text": "S'ka tym pa ___.", "answer": "zjarr", "distractors": ["zjarm", "ujë"] },
+      "to": { "text": "S'ka tym pa ___.", "answer": "zjarr", "distractors": ["zjarm", "ujë"] },
+      "explanation": "Feuer heißt gegisch „zjarm“, im Standard und im Süden „zjarr“. Die Form verrät sofort, woher jemand kommt."
+    },
+    {
+      "id": "sprichwoerter-c09",
+      "de": "Was man nicht im Kopf hat, hat man in den Beinen.",
+      "gj": { "text": "Kush s'ka kokë, ka ___.", "answer": "kambë", "distractors": ["këmbë", "duar"] },
+      "st": { "text": "Kush s'ka kokë, ka ___.", "answer": "këmbë", "distractors": ["kambë", "duar"] },
+      "to": { "text": "Kush s'ka kokë, ka ___.", "answer": "këmbë", "distractors": ["kambë", "duar"] },
+      "explanation": "Bein heißt gegisch „kambë“ (mit a), im Standard „këmbë“ (mit ë). Gleiches Muster wie „dhambë / dhëmbë“."
+    },
+    {
+      "id": "sprichwoerter-c10",
+      "de": "Einem geschenkten Gaul schaut man nicht ins Maul.",
+      "gj": { "text": "Kalit t'falun s'i shihen ___.", "answer": "dhambët", "distractors": ["dhëmbët", "sytë"] },
+      "st": { "text": "Kalit të falur nuk i shihen ___.", "answer": "dhëmbët", "distractors": ["dhambët", "sytë"] },
+      "to": { "text": "Kalit të falur s'i shihen ___.", "answer": "dhëmbët", "distractors": ["dhambët", "sytë"] },
+      "explanation": "Zähne heißen gegisch „dhambët“, im Standard „dhëmbët“. Auch das Partizip unterscheidet sich: „t'falun“ gegen „të falur“."
+    }
+  ],
+  "dialog": {
+    "title": "Sprichwörter in der Oda",
+    "setting": "Du besuchst den alten Baca Isa in seiner Oda in Gjakova. Er trinkt Tee und fragt nach deinem Albanisch.",
+    "lines": [
+      { "speaker": "Baca Isa", "de": "Na, mein Sohn, wie läuft es mit dem Albanisch?", "gj": "Hë, bir, qysh po shkon me shqipen?", "st": "Hë, bir, si po shkon me shqipen?", "to": "Hë, bir, si po vete me shqipen?" },
+      { "speaker": "Ti", "you": true, "de": "Langsam, Baca. Jeden Tag lerne ich ein paar Wörter.", "gj": "Ngadalë, baca. Çdo ditë mësoj nja dy fjalë.", "st": "Ngadalë, xhaxhi. Çdo ditë mësoj disa fjalë.", "to": "Ngadalë, xhaxhi. Çdo ditë mësoj ca fjalë." },
+      { "speaker": "Baca Isa", "de": "Gut so. Tropfen für Tropfen füllt sich der Brunnen.", "gj": "Mir osht. Pika-pika mbushet pusi.", "st": "Mirë është. Pika-pika mbushet pusi.", "to": "Mirë është. Pika-pika mbushet pusi." },
+      { "speaker": "Ti", "you": true, "de": "Und langsam, langsam wird der Joghurt fertig, oder?", "gj": "E ngadalë-ngadalë bohet kosi, a?", "st": "Dhe ngadalë-ngadalë bëhet kosi, apo jo?", "to": "Dhe ngadalë-ngadalë bëhet kosi, apo jo?" },
+      { "speaker": "Baca Isa", "de": "Bravo! Wer hat dir das beigebracht?", "gj": "Aferim! Kush ta ka mësue këtë?", "st": "Të lumtë! Kush ta ka mësuar këtë?", "to": "Të lumtë! Kush ta ka mësuar këtë?" },
+      { "speaker": "Ti", "you": true, "de": "Meine Nachbarin. Aber manchmal vergesse ich die Wörter.", "gj": "Fqinja ime. Po ndonjiherë i harroj fjalët.", "st": "Fqinja ime. Por ndonjëherë i harroj fjalët.", "to": "Fqinja ime. Po ndonjëherë i harroj fjalët." },
+      { "speaker": "Baca Isa", "de": "Macht nichts. Wer fragt, verirrt sich nicht. Frag immer!", "gj": "S'ka gajle. Kush pyet, s'humb. Pyet gjithmonë!", "st": "S'ka gjë. Kush pyet, nuk humbet. Pyet gjithmonë!", "to": "S'ka gjë, mor. Kush pyet, s'humbet. Pyet gjithmonë!" },
+      { "speaker": "Ti", "you": true, "de": "Das mache ich. Und wenn ich einen Fehler mache?", "gj": "Ashtu kam me ba. E nëse gaboj?", "st": "Kështu do të bëj. Po sikur të gaboj?", "to": "Kështu do bëj. Po sikur të gaboj?" },
+      { "speaker": "Baca Isa", "de": "Dann lachen wir zusammen. Besser falsch reden als schweigen.", "gj": "Atëherë qeshim bashkë. Ma mirë me gabue se me hesht.", "st": "Atëherë qeshim bashkë. Më mirë të gabosh se të heshtësh.", "to": "Atëherë qeshim bashkë. Më mirë të gabosh se të heshtësh." },
+      { "speaker": "Ti", "you": true, "de": "Aber man sagt doch: Reden ist Silber, Schweigen ist Gold.", "gj": "Po thonë: fjala osht argjend, heshtja osht flori.", "st": "Por thonë: fjala është argjend, heshtja është flori.", "to": "Po thonë: fjala është argjend, heshtja është flori." },
+      { "speaker": "Baca Isa", "de": "Ha, du hast ja Verstand im Kopf! Aber das gilt nicht für Schüler, mein Sohn.", "gj": "Ha, paske mend n'kokë! Po kjo s'vlen për nxanës, bir.", "st": "Ha, paske mend në kokë! Por kjo nuk vlen për nxënësit, bir.", "to": "Ha, paske mend në kokë! Po kjo s'vlen për nxënësit, bir." },
+      { "speaker": "Ti", "you": true, "de": "Gut, dann rede ich. Bringst du mir noch ein Sprichwort bei?", "gj": "Mir, atëherë po flas. Ma mëson edhe ni fjalë t'urtë?", "st": "Mirë, atëherë po flas. Ma mëson edhe një fjalë të urtë?", "to": "Mirë, atëherë po flas. Ma mëson edhe një fjalë të urtë?" }
+    ]
+  },
+  "grammar": {
+    "title": "Die Sprache der Sprichwörter",
+    "intro": "Sprichwörter sind kurz, rhythmisch und leicht zu merken. Sie benutzen immer wieder dieselben Bauformen: das Muster „Kush …, …“, die -het-Form, zwei gegenübergestellte Hälften und für Segenssprüche den Optativ.",
+    "sections": [
+      {
+        "heading": "Das Muster „Kush …, …“",
+        "text": "**Kush** (wer) eröffnet die erste Hälfte, die zweite folgt ohne „der“. Beide stehen im Präsens. Die Verneinung ist kurz: **s'**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Wer nicht arbeitet, isst nicht.", "Kush s'punon, s'ha.", "Kush s'punon, s'ha.", "Kush s'punon, s'ha."],
+            ["Wer sucht, findet.", "Kush lyp, gjen.", "Kush kërkon, gjen.", "Kush kërkon, gjen."],
+            ["Wer fragt, verirrt sich nicht.", "Kush pyet, s'humb.", "Kush pyet, nuk humbet.", "Kush pyet, s'humbet."],
+            ["Wer keinen Kopf hat, hat Beine.", "Kush s'ka kokë, ka kambë.", "Kush s'ka kokë, ka këmbë.", "Kush s'ka kokë, ka këmbë."]
+          ]
+        },
+        "examples": [
+          { "de": "Wer früh aufsteht, schafft viel.", "gj": "Kush çohet herët, bon shum.", "st": "Kush ngrihet herët, bën shumë.", "to": "Kush ngrihet herët, bën shumë." }
+        ],
+        "tip": "Mit „Kush …, …“ kannst du selbst kleine Weisheiten bauen. Ältere freuen sich, wenn du damit spielst."
+      },
+      {
+        "heading": "Die -het-Form für allgemeine Wahrheiten",
+        "text": "Viele Sprichwörter sagen, was immer gilt, ohne Person. Dafür steht die **-het-Form** (Passiv/Reflexiv): **njihet** (man erkennt), **mbushet** (füllt sich), **bëhet / bohet** (wird), Plural **-hen**: **shihen** (man sieht sie).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["man erkennt (ihn)", "njihet", "njihet", "njihet"],
+            ["füllt sich", "mbushet", "mbushet", "mbushet"],
+            ["wird (gemacht)", "bohet", "bëhet", "bëhet"],
+            ["man sieht (sie, Pl.)", "shihen", "shihen", "shihen"],
+            ["trifft sich", "piqet", "piqet", "piqet"]
+          ]
+        },
+        "examples": [
+          { "de": "Tropfen für Tropfen füllt sich der Brunnen.", "gj": "Pika-pika mbushet pusi.", "st": "Pika-pika mbushet pusi.", "to": "Pika-pika mbushet pusi." }
+        ],
+        "tip": "Übersetz -het einfach mit „man“ oder „sich“, dann verstehst du fast jedes Sprichwort."
+      },
+      {
+        "heading": "Zwei Hälften, ein Gegensatz",
+        "text": "Viele Sprichwörter haben zwei gleich gebaute Hälften, die sich gegenüberstehen: Berg und Mensch, Silber und Gold, Fell und Gewohnheit. Das Objekt wird oft vorangestellt und mit einem Kurzpronomen wiederholt: **qimen e ndërron**.",
+        "examples": [
+          { "de": "Berg trifft nicht auf Berg, Mensch trifft auf Mensch.", "gj": "Mali me mal s'piqet, njeriu me njeri piqet.", "st": "Mali me mal s'piqet, njeriu me njeri piqet.", "to": "Mali me mal s'piqet, njeriu me njeri piqet." },
+          { "de": "Reden ist Silber, Schweigen ist Gold.", "gj": "Fjala osht argjend, heshtja osht flori.", "st": "Fjala është argjend, heshtja është flori.", "to": "Fjala është argjend, heshtja është flori." }
+        ]
+      },
+      {
+        "heading": "Der Optativ: Wünsche und Segen",
+        "text": "Neben den Sprichwörtern gehören feste Segenssprüche zur Weisheit der Älteren. Sie stehen im **Optativ** (Wunschform), erkennbar an **-ftë** oder **-fsh**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Guten Appetit! (es möge dir gut tun)", "Të bëft mirë!", "Të bëftë mirë!", "Të bëftë mirë!"],
+            ["Danke! (mögest du leben)", "Rrofsh!", "Rrofsh!", "Rrofsh!"],
+            ["Möge es gut gehen!", "T'shkoftë mbarë!", "Të shkoftë mbarë!", "Të shkoftë mbarë!"],
+            ["Glückwunsch zur Hochzeit! (mögt ihr Nachkommen haben)", "U trashëgofshi!", "U trashëgofshi!", "U trashëgofshi!"]
+          ]
+        },
+        "tip": "„Rrofsh“ hörst du überall, im Süden besonders oft statt „faleminderit“."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Die Weisheit der Oda",
+    "intro": "In der Oda, dem traditionellen Gästeraum, wurde früher gesprochen, gesungen und Streit geschlichtet. Wer ein passendes Sprichwort im richtigen Moment sagte, galt als weise.",
+    "sections": [
+      {
+        "heading": "Sprichwörter und Ältere",
+        "text": "Ältere Menschen in Gjakova benutzen Sprichwörter wie Argumente. Statt lange zu erklären, sagen sie einen Satz, und alle verstehen. Widersprechen tut man dann nicht direkt, sondern höchstens mit einem anderen Sprichwort.",
+        "examples": [
+          { "de": "Wie sagen die Alten? Besser spät als nie.", "gj": "Qysh thonë pleqt? Ma mirë vonë se kurrë.", "st": "Si thonë pleqtë? Më mirë vonë se kurrë.", "to": "Si thonë pleqtë? Më mirë vonë se kurrë." }
+        ],
+        "tip": "Mit „Qysh thonë pleqt …“ (Wie die Alten sagen …) leitest du jedes Sprichwort elegant ein."
+      },
+      {
+        "heading": "Familie, Ehre und das gegebene Wort",
+        "text": "Viele Sprichwörter drehen sich um Familie, Freundschaft und Besa, das gegebene Wort. „Fjala e dhënë është besë“ und „Gjaku s'bëhet ujë“ zeigen, was zählt: Verlässlichkeit und Zusammenhalt.",
+        "examples": [
+          { "de": "Das Haus des Albaners gehört Gott und dem Gast.", "gj": "Shpia e shqiptarit osht e Zotit dhe e mikut.", "st": "Shtëpia e shqiptarit është e Zotit dhe e mikut.", "to": "Shtëpia e shqiptarit është e Zotit dhe e mikut." }
+        ]
+      },
+      {
+        "heading": "Sprichwörter unter Freunden",
+        "text": "Junge Leute benutzen Sprichwörter gern mit einem Augenzwinkern. Wer beim Kaffee zu spät kommt, hört „Ma mirë vonë se kurrë“, und wer den Schlüssel vergisst, „Kush s'ka kokë, ka kambë“.",
+        "tip": "Sprichwörter sind dein Turbo: Ein einziges passendes Sprichwort, und alle denken, du sprichst schon viel besser, als du glaubst."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Das Sprichwort-Duell",
+    "paragraphs": [
+      {
+        "de": "Jeden Abend im Winter sitzen in der Oda von Baca Halil ein paar ältere Männer zusammen. Sie trinken Tee und reden über das Leben.",
+        "gj": "Çdo mramje n'dimën, n'odën e Baca Halilit rrinë bashkë disa burra t'moshuem. Pijnë çaj dhe flasin për jetën.",
+        "st": "Çdo mbrëmje në dimër, në odën e Baca Halilit rrinë bashkë disa burra të moshuar. Pinë çaj dhe flasin për jetën.",
+        "to": "Çdo mbrëmje në dimër, në odën e Baca Halilit rrinë bashkë disa burra të moshuar. Pinë çaj dhe flasin për jetën."
+      },
+      {
+        "de": "Sein Enkel Arian, der in Deutschland lebt, ist zu Besuch. Er hört zu und schreibt heimlich jedes Sprichwort auf.",
+        "gj": "Nipi i tij, Ariani, që jeton n'Gjermani, ka ardh për vizitë. Ai ndëgjon e i shkruen fshehtas krejt fjalët e urta.",
+        "st": "Nipi i tij, Ariani, që jeton në Gjermani, ka ardhur për vizitë. Ai dëgjon dhe i shkruan fshehurazi të gjitha fjalët e urta.",
+        "to": "Nipi i tij, Ariani, që jeton në Gjermani, ka ardhur për vizitë. Ai dëgjon dhe i shkruan fshehurazi të gjitha fjalët e urta."
+      },
+      {
+        "de": "Plötzlich beginnt ein Duell. Baca Halil sagt: „Wer nicht arbeitet, isst nicht.“ Sein Freund Baca Ramadan antwortet sofort: „Aber langsam, langsam wird der Joghurt fertig.“ Alle lachen.",
+        "gj": "Papritmas fillon ni duel. Baca Halili thotë: „Kush s'punon, s'ha.“ Shoku i tij, Baca Ramadani, i përgjigjet menjiherë: „Po ngadalë-ngadalë bohet kosi.“ Krejt qeshin.",
+        "st": "Papritur fillon një duel. Baca Halili thotë: „Kush s'punon, s'ha.“ Shoku i tij, Baca Ramadani, i përgjigjet menjëherë: „Por ngadalë-ngadalë bëhet kosi.“ Të gjithë qeshin.",
+        "to": "Papritur fillon një duel. Baca Halili thotë: „Kush s'punon, s'ha.“ Shoku i tij, Baca Ramadani, i përgjigjet menjëherë: „Po ngadalë-ngadalë bëhet kosi.“ Të gjithë qeshin."
+      },
+      {
+        "de": "So geht es eine Stunde weiter. Wer kein Sprichwort mehr weiß, muss den nächsten Tee machen. Am Ende verliert Baca Ramadan und steht lachend auf.",
+        "gj": "Kështu vazhdon ni orë. Kush s'di ma fjalë t'urta, duhet me ba çajin tjetër. N'fund humb Baca Ramadani dhe çohet tue qeshë.",
+        "st": "Kështu vazhdon një orë. Kush nuk di më fjalë të urta, duhet të bëjë çajin tjetër. Në fund humbet Baca Ramadani dhe ngrihet duke qeshur.",
+        "to": "Kështu vazhdon një orë. Kush s'di më fjalë të urta, duhet të bëjë çajin tjetër. Në fund humbet Baca Ramadani dhe ngrihet duke qeshur."
+      },
+      {
+        "de": "Später zeigt Arian seinem Großvater die Liste: dreißig Sprichwörter an einem Abend! Der Großvater sagt stolz: „Siehst du, der gute Tag zeigt sich am Morgen. Aus dir wird mal ein richtiger Mensch.“",
+        "gj": "Ma vonë Ariani ia tregon gjyshit listën: tridhjetë fjalë t'urta n'ni mramje! Gjyshi thotë me krenari: „E sheh, dita e mirë duket qysh n'mëngjes. Prej teje ka me dalë njeri.“",
+        "st": "Më vonë Ariani i tregon gjyshit listën: tridhjetë fjalë të urta në një mbrëmje! Gjyshi thotë me krenari: „E sheh, dita e mirë duket që në mëngjes. Prej teje do të dalë njeri.“",
+        "to": "Më vonë Ariani i tregon gjyshit listën: tridhjetë fjalë të urta në një mbrëmje! Gjyshi thotë me krenari: „E sheh, dita e mirë duket që në mëngjes. Prej teje do dalë njeri.“"
+      }
+    ],
+    "questions": [
+      { "de": "Wo treffen sich die älteren Männer?", "options": ["Im Café am Basar", "In der Oda von Baca Halil", "Auf dem Markt"], "answer": 1 },
+      { "de": "Was macht Arian während des Duells?", "options": ["Er schläft ein", "Er schreibt die Sprichwörter heimlich auf", "Er kocht Tee"], "answer": 1 },
+      { "de": "Was muss tun, wer kein Sprichwort mehr weiß?", "options": ["Den nächsten Tee machen", "Nach Hause gehen", "Ein Lied singen"], "answer": 0 },
+      { "de": "Wie viele Sprichwörter hat Arian aufgeschrieben?", "options": ["Zehn", "Zwanzig", "Dreißig"], "answer": 2 }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Welches Sprichwort passt am besten zu deinem Leben?",
+      "gj": "Cila fjalë e urtë i përshtatet ma s'miri jetës tande?",
+      "st": "Cila fjalë e urtë i përshtatet më mirë jetës sate?",
+      "to": "Cila fjalë e urtë i përshtatet më mirë jetës sate?"
+    },
+    {
+      "de": "Gibt es ein deutsches Sprichwort, das genau gleich ist wie ein albanisches?",
+      "gj": "A ka ndonji fjalë t'urtë gjermane që osht krejt njejt si ni shqipe?",
+      "st": "A ka ndonjë fjalë të urtë gjermane që është krejt njësoj si një shqipe?",
+      "to": "Ka ndonjë fjalë të urtë gjermane që është krejt njësoj si një shqipe?"
+    },
+    {
+      "de": "Sind Sprichwörter heute noch modern, oder nur etwas für Ältere?",
+      "gj": "A jan fjalët e urta ende moderne, apo veç për pleqt?",
+      "st": "A janë fjalët e urta ende moderne, apo vetëm për të moshuarit?",
+      "to": "A janë fjalët e urta ende moderne, apo vetëm për pleqtë?"
+    },
+    {
+      "de": "Welches Sprichwort hast du von deinen Eltern oder Großeltern oft gehört?",
+      "gj": "Cilën fjalë t'urtë e ke ndëgjue shpesh prej prindërve a gjyshërve?",
+      "st": "Cilën fjalë të urtë e ke dëgjuar shpesh nga prindërit ose gjyshërit?",
+      "to": "Cilën fjalë të urtë e ke dëgjuar shpesh nga prindërit ose gjyshërit?"
+    },
+    {
+      "de": "Stimmt „Reden ist Silber, Schweigen ist Gold“ für dich?",
+      "gj": "A vlen për ty „fjala osht argjend, heshtja osht flori“?",
+      "st": "A vlen për ty „fjala është argjend, heshtja është flori“?",
+      "to": "Vlen për ty „fjala është argjend, heshtja është flori“?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "sprichwoerter-p01",
+      "gj": "Shko me t'mirët, që t'bohesh si ata.",
+      "st": "Shko me të mirët, që të bëhesh si ata.",
+      "to": "Shko me të mirët, që të bëhesh si ata.",
+      "literal": "Geh mit den Guten, damit du wie sie wirst.",
+      "meaning": "Gute Gesellschaft färbt ab, such dir gute Freunde.",
+      "german": "Sage mir, mit wem du gehst, und ich sage dir, wer du bist."
+    },
+    {
+      "id": "sprichwoerter-p02",
+      "gj": "Fjala e ambël e nxjerr gjarprin prej vrimës.",
+      "st": "Fjala e ëmbël e nxjerr gjarprin nga vrima.",
+      "to": "Fjala e ëmbël e nxjerr gjarprin nga vrima.",
+      "literal": "Das süße Wort holt die Schlange aus dem Loch.",
+      "meaning": "Mit Freundlichkeit erreichst du mehr als mit Druck.",
+      "german": "Mit Speck fängt man Mäuse.",
+      "note": "„Ambël“ ist die gegische Form von „ëmbël“ (süß)."
+    },
+    {
+      "id": "sprichwoerter-p03",
+      "gj": "Shpia e shqiptarit osht e Zotit dhe e mikut.",
+      "st": "Shtëpia e shqiptarit është e Zotit dhe e mikut.",
+      "to": "Shtëpia e shqiptarit është e Zotit dhe e mikut.",
+      "literal": "Das Haus des Albaners gehört Gott und dem Gast.",
+      "meaning": "Gastfreundschaft ist heilig, der Gast hat im Haus alle Rechte.",
+      "note": "Ein Spruch aus dem Gewohnheitsrecht (Kanun), bis heute bekannt."
+    },
+    {
+      "id": "sprichwoerter-p04",
+      "gj": "Puna e bon njeriun.",
+      "st": "Puna e bën njeriun.",
+      "to": "Puna e bën njeriun.",
+      "literal": "Die Arbeit macht den Menschen.",
+      "meaning": "Durch Arbeit wird man zu einem anständigen Menschen.",
+      "german": "Arbeit adelt."
+    },
+    {
+      "id": "sprichwoerter-p05",
+      "gj": "Fjala e dhanun osht besë.",
+      "st": "Fjala e dhënë është besë.",
+      "to": "Fjala e dhënë është besë.",
+      "literal": "Das gegebene Wort ist Besa.",
+      "meaning": "Ein Versprechen hält man.",
+      "german": "Ein Mann, ein Wort."
+    },
+    {
+      "id": "sprichwoerter-p06",
+      "gj": "Miku i mirë njihet n'ditë t'vështirë.",
+      "st": "Miku i mirë njihet në ditë të vështirë.",
+      "to": "Miku i mirë njihet në ditë të vështirë.",
+      "literal": "Den guten Freund erkennt man am schweren Tag.",
+      "meaning": "Echte Freunde zeigen sich, wenn es dir schlecht geht.",
+      "german": "Freunde erkennt man in der Not."
+    },
+    {
+      "id": "sprichwoerter-p07",
+      "gj": "Pika-pika mbushet pusi.",
+      "st": "Pika-pika mbushet pusi.",
+      "to": "Pika-pika mbushet pusi.",
+      "literal": "Tropfen für Tropfen füllt sich der Brunnen.",
+      "meaning": "Viele kleine Schritte ergeben etwas Großes.",
+      "german": "Steter Tropfen höhlt den Stein."
+    },
+    {
+      "id": "sprichwoerter-p08",
+      "gj": "Ujku qimen e ndërron, zakonin s'e harron.",
+      "st": "Ujku qimen e ndërron, zakonin s'e harron.",
+      "to": "Ujku qimen e ndërron, zakonin s'e harron.",
+      "literal": "Der Wolf wechselt sein Fell, seine Gewohnheit vergisst er nicht.",
+      "meaning": "Menschen ändern ihr Äußeres, aber nicht ihren Charakter.",
+      "german": "Die Katze lässt das Mausen nicht."
+    },
+    {
+      "id": "sprichwoerter-p09",
+      "gj": "Dora dorën e lan, të dyja faqen.",
+      "st": "Dora dorën lan, të dyja faqen.",
+      "to": "Dora dorën lan, të dyja faqen.",
+      "literal": "Die Hand wäscht die Hand, beide das Gesicht.",
+      "meaning": "Wer sich gegenseitig hilft, kommt gemeinsam weiter.",
+      "german": "Eine Hand wäscht die andere."
+    },
+    {
+      "id": "sprichwoerter-p10",
+      "gj": "Gjaku s'bohet uj.",
+      "st": "Gjaku s'bëhet ujë.",
+      "to": "Gjaku s'bëhet ujë.",
+      "literal": "Blut wird nicht zu Wasser.",
+      "meaning": "Familie hält zusammen, auch nach einem Streit.",
+      "german": "Blut ist dicker als Wasser."
+    },
+    {
+      "id": "sprichwoerter-p11",
+      "gj": "Ma mirë vonë se kurrë.",
+      "st": "Më mirë vonë se kurrë.",
+      "to": "Më mirë vonë se kurrë.",
+      "literal": "Besser spät als nie.",
+      "meaning": "Es lohnt sich auch dann noch, wenn man spät dran ist.",
+      "german": "Besser spät als nie."
+    },
+    {
+      "id": "sprichwoerter-p12",
+      "gj": "Si t'shtrohesh, ashtu ke me fjet.",
+      "st": "Si të shtrohesh, ashtu do të flesh.",
+      "to": "Si të shtrohesh, ashtu do flesh.",
+      "literal": "Wie du dich bettest, so wirst du schlafen.",
+      "meaning": "Du trägst die Folgen deiner eigenen Entscheidungen.",
+      "german": "Wie man sich bettet, so liegt man."
+    },
+    {
+      "id": "sprichwoerter-p13",
+      "gj": "Kalit t'falun s'i shihen dhambët.",
+      "st": "Kalit të falur nuk i shihen dhëmbët.",
+      "to": "Kalit të falur s'i shihen dhëmbët.",
+      "literal": "Dem geschenkten Pferd sieht man nicht die Zähne an.",
+      "meaning": "Über Geschenke beschwert man sich nicht.",
+      "german": "Einem geschenkten Gaul schaut man nicht ins Maul."
+    },
+    {
+      "id": "sprichwoerter-p14",
+      "gj": "Qeni që leh, s'kafshon.",
+      "st": "Qeni që leh nuk kafshon.",
+      "to": "Qeni që leh s'kafshon.",
+      "literal": "Der Hund, der bellt, beißt nicht.",
+      "meaning": "Wer laut droht, tut meistens nichts.",
+      "german": "Hunde, die bellen, beißen nicht."
+    },
+    {
+      "id": "sprichwoerter-p15",
+      "gj": "S'ka tym pa zjarm.",
+      "st": "S'ka tym pa zjarr.",
+      "to": "S'ka tym pa zjarr.",
+      "literal": "Es gibt keinen Rauch ohne Feuer.",
+      "meaning": "An jedem Gerücht ist meist etwas Wahres dran.",
+      "german": "Wo Rauch ist, ist auch Feuer."
+    },
+    {
+      "id": "sprichwoerter-p16",
+      "gj": "Kush s'ka kokë, ka kambë.",
+      "st": "Kush s'ka kokë, ka këmbë.",
+      "to": "Kush s'ka kokë, ka këmbë.",
+      "literal": "Wer keinen Kopf hat, hat Beine.",
+      "meaning": "Wer etwas vergisst, muss zweimal laufen.",
+      "german": "Was man nicht im Kopf hat, hat man in den Beinen."
+    },
+    {
+      "id": "sprichwoerter-p17",
+      "gj": "Fjala osht argjend, heshtja osht flori.",
+      "st": "Fjala është argjend, heshtja është flori.",
+      "to": "Fjala është argjend, heshtja është flori.",
+      "literal": "Das Wort ist Silber, das Schweigen ist Gold.",
+      "meaning": "Manchmal ist es klüger, nichts zu sagen.",
+      "german": "Reden ist Silber, Schweigen ist Gold."
+    },
+    {
+      "id": "sprichwoerter-p18",
+      "gj": "Mali me mal s'piqet, njeriu me njeri piqet.",
+      "st": "Mali me mal s'piqet, njeriu me njeri piqet.",
+      "to": "Mali me mal s'piqet, njeriu me njeri piqet.",
+      "literal": "Berg trifft nicht auf Berg, Mensch trifft auf Mensch.",
+      "meaning": "Man begegnet sich im Leben immer wieder, also verhalte dich anständig.",
+      "german": "Man sieht sich immer zweimal im Leben."
+    },
+    {
+      "id": "sprichwoerter-p19",
+      "gj": "Rrena i ka kambët e shkurta.",
+      "st": "Gënjeshtra ka këmbë të shkurtra.",
+      "to": "Rrena ka këmbë të shkurtra.",
+      "literal": "Die Lüge hat kurze Beine.",
+      "meaning": "Lügen kommen schnell ans Licht.",
+      "german": "Lügen haben kurze Beine."
+    },
+    {
+      "id": "sprichwoerter-p20",
+      "gj": "Mos e shty punën e sotme për nesër.",
+      "st": "Mos e shty punën e sotme për nesër.",
+      "to": "Mos e shty punën e sotme për nesër.",
+      "literal": "Schieb die heutige Arbeit nicht auf morgen.",
+      "meaning": "Erledige Dinge sofort, statt sie aufzuschieben.",
+      "german": "Was du heute kannst besorgen, das verschiebe nicht auf morgen."
+    }
+  ]
+}

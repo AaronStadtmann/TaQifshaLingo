@@ -1,0 +1,871 @@
+{
+  "id": "vergangenheit",
+  "level": 1,
+  "order": 10,
+  "title": "Vergangenheit",
+  "titleSq": "E kaluara",
+  "description": "Du erzählst, was du gestern, am Wochenende oder früher gemacht hast, und lernst Perfekt und Aorist mit den kurzen gegischen Partizipien.",
+  "icon": "history",
+  "words": [
+    {
+      "id": "vergangenheit-001",
+      "de": "gestern",
+      "gj": "dje",
+      "st": "dje",
+      "to": "dje",
+      "pos": "adverb",
+      "example": {
+        "de": "Gestern war ich im Basar.",
+        "gj": "Dje kam kon n'çarshi.",
+        "st": "Dje isha në çarshi.",
+        "to": "Dje isha në pazar."
+      },
+      "coach": "„Dje“ ist überall gleich, ein Wort weniger zum Lernen. Merk es dir mit „Dje – die Zeit ist weg“.",
+      "pron": "dj wie in „Adjektiv“, schnell zusammen: „dje“.",
+      "register": "neutral"
+    },
+    {
+      "id": "vergangenheit-002",
+      "de": "vorgestern",
+      "gj": "pardje",
+      "st": "pardje",
+      "to": "pardje",
+      "pos": "adverb",
+      "example": {
+        "de": "Vorgestern haben wir bei Oma gegessen.",
+        "gj": "Pardje kemi hangër te gjyshja.",
+        "st": "Pardje hëngrëm te gjyshja.",
+        "to": "Pardje hëngrëm te gjyshja."
+      },
+      "coach": "„Par“ heißt so viel wie „vor“: pardje ist der Tag vor gestern. Das Gegenstück für die Zukunft ist „pasnesër“, übermorgen.",
+      "register": "neutral"
+    },
+    {
+      "id": "vergangenheit-003",
+      "de": "gestern Abend",
+      "gj": "mramë",
+      "st": "mbrëmë",
+      "to": "mbrëmë",
+      "pos": "adverb",
+      "example": {
+        "de": "Gestern Abend kam mein Bruder.",
+        "gj": "Mramë erdh vllau.",
+        "st": "Mbrëmë erdhi vëllai.",
+        "to": "Mbrëmë erdhi vëllai."
+      },
+      "coach": "Im Kosovo verschluckt man das b gern: „mramë“, wie in „mramje“ für Abend. Im Standard schreibst du „mbrëmë“.",
+      "pron": "ë wie das kurze e in „bitte“. Im Kosovo klingt es fast wie „mrame“.",
+      "register": "neutral",
+      "alt": { "gj": ["mbramë", "mbrëmë", "mrame"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "vergangenheit-004",
+      "de": "letzte Woche",
+      "gj": "javën e kaluar",
+      "st": "javën e kaluar",
+      "to": "javën e shkuar",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Letzte Woche hatte ich viel Arbeit.",
+        "gj": "Javën e kaluar kam pas shum punë.",
+        "st": "Javën e kaluar pata shumë punë.",
+        "to": "Javën e shkuar pata shumë punë."
+      },
+      "coach": "„E kaluar“ heißt „vergangen“. Im Süden hörst du oft „javën e shkuar“, die „gegangene Woche“. Beides verstehen alle.",
+      "register": "neutral",
+      "alt": { "gj": ["javën që kaloi", "javën e shkuar"], "st": ["javën e shkuar"], "to": ["javën e kaluar"] }
+    },
+    {
+      "id": "vergangenheit-005",
+      "de": "letztes Jahr",
+      "gj": "vjet",
+      "st": "vjet",
+      "to": "vjet",
+      "pos": "adverb",
+      "example": {
+        "de": "Letztes Jahr war ich in Deutschland.",
+        "gj": "Vjet kam kon n'Gjermani.",
+        "st": "Vjet isha në Gjermani.",
+        "to": "Vjet isha në Gjermani."
+      },
+      "coach": "Ein einziges kurzes Wort für „letztes Jahr“, praktisch. Pass auf: „vit“ ist das Jahr, „vjet“ allein heißt „letztes Jahr“.",
+      "register": "neutral",
+      "alt": { "gj": ["vitin e kaluar"], "st": ["vitin e kaluar"], "to": ["vitin e shkuar"] }
+    },
+    {
+      "id": "vergangenheit-006",
+      "de": "vor zwei Jahren",
+      "gj": "para dy vjetve",
+      "st": "para dy vjetësh",
+      "to": "para dy vjetësh",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Vor zwei Jahren bin ich nach Gjakova gekommen.",
+        "gj": "Para dy vjetve kam ardh n'Gjakovë.",
+        "st": "Para dy vjetësh erdha në Gjakovë.",
+        "to": "Para dy vjetësh erdha në Gjakovë."
+      },
+      "coach": "Im Kosovo hörst du auch einfach „dy vjet ma parë“, wörtlich „zwei Jahre früher“. Die Endung -ësh ist eher Schriftsprache.",
+      "register": "neutral",
+      "alt": { "gj": ["dy vjet ma parë", "para dy vjetësh", "para dy vjet"], "st": ["dy vjet më parë"], "to": ["dy vjet më parë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "vergangenheit-007",
+      "de": "früher",
+      "gj": "ma parë",
+      "st": "më parë",
+      "to": "më parë",
+      "pos": "adverb",
+      "example": {
+        "de": "Früher gab es hier viele Läden.",
+        "gj": "Ma parë kishte shum dyqane qitu.",
+        "st": "Më parë kishte shumë dyqane këtu.",
+        "to": "Më parë kishte shumë dyqane këtu."
+      },
+      "coach": "Gegisch „ma“, Standard „më“, wie beim Komparativ. Ältere Leute in Gjakova sagen auch gern „dikur“ oder „ma përpara“.",
+      "register": "neutral",
+      "alt": { "gj": ["më parë", "ma përpara", "dikur"], "st": ["dikur", "përpara"], "to": ["dikur", "përpara"] }
+    },
+    {
+      "id": "vergangenheit-008",
+      "de": "damals",
+      "gj": "atëherë",
+      "st": "atëherë",
+      "to": "atëherë",
+      "pos": "adverb",
+      "example": {
+        "de": "Damals hatten wir kein Auto.",
+        "gj": "Atëherë s'kishim veturë.",
+        "st": "Atëherë nuk kishim makinë.",
+        "to": "Atëherë s'kishim makinë."
+      },
+      "coach": "Mit „atëherë“ fangen Opa-Geschichten an. Achte im Beispiel auf das Auto: im Kosovo „veturë“, in Albanien „makinë“.",
+      "register": "neutral",
+      "alt": { "gj": ["athere", "atëhere", "atherë"] }
+    },
+    {
+      "id": "vergangenheit-009",
+      "de": "schon (bereits)",
+      "gj": "veç",
+      "st": "tashmë",
+      "to": "tashmë",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich habe schon gegessen.",
+        "gj": "Veç kam hangër.",
+        "st": "Kam ngrënë tashmë.",
+        "to": "Kam ngrënë tashmë."
+      },
+      "coach": "Typisch Kosovo: „veç“ heißt hier „schon“, im Standard bedeutet es eher „nur“. Wer in Gjakova „Veç kam hangër“ sagt, ist satt.",
+      "register": "locker",
+      "alt": { "gj": ["tashmë", "tashma"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "vergangenheit-010",
+      "de": "noch nicht",
+      "gj": "hala jo",
+      "st": "ende jo",
+      "to": "akoma jo",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Hast du gegessen? Noch nicht.",
+        "gj": "A ke hangër? Hala jo.",
+        "st": "A ke ngrënë? Ende jo.",
+        "to": "Ke ngrënë? Akoma jo."
+      },
+      "coach": "Drei Wörter für „noch“: hala im Kosovo, ende im Standard, akoma im Süden. Wer „hala“ sagt, kommt aus dem Norden.",
+      "register": "neutral",
+      "alt": { "gj": ["jo hala", "ende jo"], "st": ["akoma jo"], "to": ["ende jo"] }
+    },
+    {
+      "id": "vergangenheit-011",
+      "de": "nie, noch nie",
+      "gj": "kurr",
+      "st": "kurrë",
+      "to": "kurrë",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich war noch nie in Tirana.",
+        "gj": "S'kam kon kurr n'Tiranë.",
+        "st": "Nuk kam qenë kurrë në Tiranë.",
+        "to": "S'kam qenë kurrë në Tiranë."
+      },
+      "coach": "Im Albanischen steht trotz „kurr“ auch noch das „s'“ oder „nuk“, doppelt verneint hält besser.",
+      "register": "neutral",
+      "alt": { "gj": ["kurrë"] }
+    },
+    {
+      "id": "vergangenheit-012",
+      "de": "das Wochenende",
+      "gj": "vikend",
+      "st": "fundjavë",
+      "to": "fundjavë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Was hast du am Wochenende gemacht?",
+        "gj": "Çka ke ba n'vikend?",
+        "st": "Çfarë bëre në fundjavë?",
+        "to": "Ç'bëre në fundjavë?"
+      },
+      "coach": "Im Kosovo sagen fast alle „vikend“, wie im Englischen. „Fundjavë“, wörtlich „Wochenende“, liest du eher in Zeitungen und hörst es in Albanien.",
+      "register": "locker",
+      "alt": { "gj": ["fundjavë", "fundjav"] }
+    },
+    {
+      "id": "vergangenheit-013",
+      "de": "ich war",
+      "gj": "isha",
+      "st": "isha",
+      "to": "isha",
+      "pos": "verb",
+      "example": {
+        "de": "Ich war müde und bin früh schlafen gegangen.",
+        "gj": "Isha i lodhun e kam ra herët.",
+        "st": "Isha i lodhur dhe rashë herët.",
+        "to": "Isha i lodhur dhe rashë herët."
+      },
+      "coach": "„Isha“ beschreibt, wie etwas war: müde, krank, klein. Im Kosovo hörst du statt „isha“ oft das Perfekt „kam kon“.",
+      "register": "neutral"
+    },
+    {
+      "id": "vergangenheit-014",
+      "de": "ich bin gewesen",
+      "gj": "kam kon",
+      "st": "kam qenë",
+      "to": "kam qenë",
+      "pos": "verb",
+      "example": {
+        "de": "Ich bin den ganzen Tag zu Hause gewesen.",
+        "gj": "Krejt ditën kam kon n'shpi.",
+        "st": "Gjithë ditën kam qenë në shtëpi.",
+        "to": "Gjithë ditën kam qenë në shtëpi."
+      },
+      "coach": "„Kon“ ist das gegische „qenë“. Hörst du „kam kon“, weißt du sofort: Hier spricht jemand aus dem Kosovo.",
+      "pron": "q im Standard wie ein weiches „tj“: „tje-ne“.",
+      "register": "neutral",
+      "alt": { "gj": ["kom kon", "kam kanë", "kam qenë"] }
+    },
+    {
+      "id": "vergangenheit-015",
+      "de": "ich ging",
+      "gj": "shkova",
+      "st": "shkova",
+      "to": "vajta",
+      "pos": "verb",
+      "example": {
+        "de": "Am Samstag ging ich zum Markt.",
+        "gj": "T'shtunën shkova n'pazar.",
+        "st": "Të shtunën shkova në treg.",
+        "to": "Të shtunën vajta në pazar."
+      },
+      "coach": "Im Süden sagt man fürs Gehen „vete“ und in der Vergangenheit „vajta“. In Gjakova bleibst du bei „shkova“.",
+      "register": "neutral",
+      "alt": { "to": ["shkova"] }
+    },
+    {
+      "id": "vergangenheit-016",
+      "de": "ich bin gegangen",
+      "gj": "kam shku",
+      "st": "kam shkuar",
+      "to": "kam vajtur",
+      "pos": "verb",
+      "example": {
+        "de": "Ich bin mit Freunden nach Prizren gefahren.",
+        "gj": "Kam shku n'Prizren me shokë.",
+        "st": "Kam shkuar në Prizren me shokë.",
+        "to": "Kam vajtur në Prizren me shokë."
+      },
+      "coach": "„Shkoj“ heißt gehen und fahren, egal ob zu Fuß oder mit dem Bus. Das Partizip ist in Gjakova kurz: shku, im Standard shkuar.",
+      "register": "neutral",
+      "alt": { "gj": ["kam shkue", "kom shku"], "to": ["kam shkuar"] }
+    },
+    {
+      "id": "vergangenheit-017",
+      "de": "ich kam",
+      "gj": "erdha",
+      "st": "erdha",
+      "to": "erdha",
+      "pos": "verb",
+      "example": {
+        "de": "Ich kam spät nach Hause.",
+        "gj": "Erdha vonë n'shpi.",
+        "st": "Erdha vonë në shtëpi.",
+        "to": "Erdha vonë në shtëpi."
+      },
+      "coach": "„Vij“ (ich komme) wird in der Vergangenheit ganz anders: erdha. Du kennst es schon aus „Mirë se erdhe!“, willkommen.",
+      "pron": "dh wie das englische th in „this“.",
+      "register": "neutral"
+    },
+    {
+      "id": "vergangenheit-018",
+      "de": "ich habe gemacht",
+      "gj": "kam ba",
+      "st": "kam bërë",
+      "to": "kam bërë",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe nichts Besonderes gemacht.",
+        "gj": "S'kam ba kurgjo t'veçantë.",
+        "st": "Nuk kam bërë asgjë të veçantë.",
+        "to": "S'kam bërë gjë të veçantë."
+      },
+      "coach": "„Ba“ ist eines der kürzesten Partizipien überhaupt. Merk dir das Paar ba – bërë, es kommt jeden Tag vor.",
+      "register": "neutral",
+      "alt": { "gj": ["kam bo", "kom ba", "kam bërë"] }
+    },
+    {
+      "id": "vergangenheit-019",
+      "de": "ich aß",
+      "gj": "hongra",
+      "st": "hëngra",
+      "to": "hëngra",
+      "pos": "verb",
+      "example": {
+        "de": "Gestern aß ich Flija bei meiner Tante.",
+        "gj": "Dje hongra flija te halla.",
+        "st": "Dje hëngra flija te halla.",
+        "to": "Dje hëngra flija te halla."
+      },
+      "coach": "„Ha“ (ich esse) wird in der Vergangenheit zu hëngra, in Gjakova klingt es wie „hongra“. Das Perfekt heißt „kam hangër“.",
+      "pron": "ë in „hëngra“ wie das e in „bitte“.",
+      "register": "neutral",
+      "alt": { "gj": ["hëngra", "hangra"] }
+    },
+    {
+      "id": "vergangenheit-020",
+      "de": "ich habe gesehen",
+      "gj": "kam pa",
+      "st": "kam parë",
+      "to": "kam parë",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe den Film noch nicht gesehen.",
+        "gj": "Filmin s'e kam pa hala.",
+        "st": "Filmin nuk e kam parë ende.",
+        "to": "Filmin s'e kam parë akoma."
+      },
+      "coach": "„Pa“ heißt in Gjakova „gesehen“, aber auch „ohne“. Der Satz macht klar, was gemeint ist. Die einfache Vergangenheit ist „pashë“, ich sah.",
+      "register": "neutral",
+      "alt": { "gj": ["kom pa", "kam parë"] }
+    },
+    {
+      "id": "vergangenheit-021",
+      "de": "ich habe gekauft",
+      "gj": "kam ble",
+      "st": "kam blerë",
+      "to": "kam blerë",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe auf dem Markt Tomaten gekauft.",
+        "gj": "Kam ble domate n'pazar.",
+        "st": "Kam blerë domate në treg.",
+        "to": "Kam blerë domate në pazar."
+      },
+      "coach": "Wieder ein kurzes gegisches Partizip: ble statt blerë. Auf dem Basar fragt die Nachbarin sicher: „Çka ke ble?“",
+      "register": "neutral",
+      "alt": { "gj": ["kom ble", "kam blerë"] }
+    },
+    {
+      "id": "vergangenheit-022",
+      "de": "ich habe getroffen",
+      "gj": "kam takue",
+      "st": "kam takuar",
+      "to": "kam takuar",
+      "pos": "verb",
+      "example": {
+        "de": "Am Wochenende habe ich meine Cousins getroffen.",
+        "gj": "N'vikend i kam takue kushërinjtë.",
+        "st": "Në fundjavë i kam takuar kushërinjtë.",
+        "to": "Në fundjavë i kam takuar kushërinjtë."
+      },
+      "coach": "Gegisch -ue, Standard -uar: takue – takuar. Im Kosovo hört man im Gespräch auch nur „taku“.",
+      "register": "neutral",
+      "alt": { "gj": ["kam taku", "kom taku", "kam takuar"] }
+    },
+    {
+      "id": "vergangenheit-023",
+      "de": "ich habe vergessen",
+      "gj": "kam harrue",
+      "st": "kam harruar",
+      "to": "kam harruar",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe meinen Pass vergessen.",
+        "gj": "E kam harrue pasaportën.",
+        "st": "E kam harruar pasaportën.",
+        "to": "E kam harruar pasaportën."
+      },
+      "coach": "„E kam harrue“ rettet dich oft, wenn du ein Wort nicht mehr weißt. Sag es mit einem Lächeln, dann hilft dir jeder.",
+      "register": "neutral",
+      "alt": { "gj": ["kam harru", "kom harru", "kam harruar"] }
+    },
+    {
+      "id": "vergangenheit-024",
+      "de": "ich habe gelernt",
+      "gj": "kam mësue",
+      "st": "kam mësuar",
+      "to": "kam mësuar",
+      "pos": "verb",
+      "example": {
+        "de": "Ich habe in Gjakova Albanisch gelernt.",
+        "gj": "Shqipen e kam mësue n'Gjakovë.",
+        "st": "Shqipen e kam mësuar në Gjakovë.",
+        "to": "Shqipen e kam mësuar në Gjakovë."
+      },
+      "coach": "Mit diesem Satz machst du in der Diaspora und im Kosovo garantiert Eindruck. Die Leute fragen dann gleich, warum du so gegisch klingst.",
+      "register": "neutral",
+      "alt": { "gj": ["kam mësu", "kom mësu", "kam mësuar"] }
+    },
+    {
+      "id": "vergangenheit-025",
+      "de": "ich hatte keine Zeit",
+      "gj": "s'kam pas kohë",
+      "st": "nuk kam pasur kohë",
+      "to": "s'kisha kohë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Tut mir leid, ich hatte keine Zeit.",
+        "gj": "M'vjen keq, s'kam pas kohë.",
+        "st": "Më vjen keq, nuk kam pasur kohë.",
+        "to": "Më vjen keq, s'kisha kohë."
+      },
+      "coach": "Die perfekte Ausrede unter Freunden. „Pas“ ist das gegische Partizip von „kam“, im Standard heißt es „pasur“.",
+      "register": "locker",
+      "alt": { "gj": ["s'kam pasë kohë", "s'kisha kohë"], "st": ["s'kam pasur kohë", "nuk kisha kohë"], "to": ["s'kam pasur kohë"] }
+    },
+    {
+      "id": "vergangenheit-026",
+      "de": "ich bin geboren",
+      "gj": "kam le",
+      "st": "kam lindur",
+      "to": "kam lindur",
+      "pos": "verb",
+      "example": {
+        "de": "Ich bin in Gjakova geboren.",
+        "gj": "Unë kam le n'Gjakovë.",
+        "st": "Unë kam lindur në Gjakovë.",
+        "to": "Unë kam lindur në Gjakovë."
+      },
+      "coach": "Im Kosovo fragt man oft „Ku ke le?“, wo bist du geboren. Im Standard heißt es „Ku ke lindur?“, viele sagen auch „jam lindur“.",
+      "register": "neutral",
+      "alt": { "gj": ["kam lindë", "jam lindë", "kam lindur"], "st": ["jam lindur"], "to": ["jam lindur"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "vergangenheit-027",
+      "de": "umziehen",
+      "gj": "me ndrrue shpi",
+      "st": "të ndërrosh shtëpi",
+      "to": "të ndërrosh shtëpi",
+      "pos": "verb",
+      "example": {
+        "de": "Letztes Jahr sind wir umgezogen.",
+        "gj": "Vjet e kemi ndrrue shpinë.",
+        "st": "Vjet e kemi ndërruar shtëpinë.",
+        "to": "Vjet e ndërruam shtëpinë."
+      },
+      "coach": "Wörtlich „das Haus wechseln“. Wer in eine andere Stadt zieht, sagt auch „me u shpërngul“, das klingt etwas offizieller.",
+      "register": "neutral",
+      "alt": { "gj": ["me ndërrue shpi", "me ndrru shpi", "me u shpërngul"], "st": ["të shpërngulesh"], "to": ["të shpërngulesh"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "vergangenheit-028",
+      "de": "die Kindheit",
+      "gj": "fmijni",
+      "st": "fëmijëri",
+      "to": "fëmijëri",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich hatte eine schöne Kindheit.",
+        "gj": "Kam pas ni fmijni t'bukur.",
+        "st": "Kam pasur një fëmijëri të bukur.",
+        "to": "Pata një fëmijëri të bukur."
+      },
+      "coach": "Hier siehst du die gegische Endung -ni statt -ëri, wie bei Shqipni und Shqipëri. Mit Großeltern über ihre Kindheit zu reden, öffnet jedes Herz.",
+      "register": "neutral",
+      "alt": { "gj": ["fëmijëri", "fmijëri", "fëmijni"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "vergangenheit-029",
+      "de": "die Erinnerung",
+      "gj": "kujtim",
+      "st": "kujtim",
+      "to": "kujtim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ich habe schöne Erinnerungen an Gjakova.",
+        "gj": "Kam kujtime t'bukura prej Gjakovës.",
+        "st": "Kam kujtime të bukura nga Gjakova.",
+        "to": "Kam kujtime të bukura nga Gjakova."
+      },
+      "coach": "„Kujtim“ ist auch ein beliebter Männername im Kosovo. Fürs Souvenir sagt man ebenfalls „kujtim“, ein Andenken.",
+      "register": "neutral"
+    },
+    {
+      "id": "vergangenheit-030",
+      "de": "ich erinnere mich",
+      "gj": "m'kujtohet",
+      "st": "më kujtohet",
+      "to": "më kujtohet",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich erinnere mich gut an diesen Tag.",
+        "gj": "M'kujtohet mir ajo ditë.",
+        "st": "Më kujtohet mirë ajo ditë.",
+        "to": "Më kujtohet mirë ajo ditë."
+      },
+      "coach": "Wörtlich „es erinnert sich mir“, die Erinnerung kommt zu dir. Die Verneinung ist einfach: „S'më kujtohet“, ich weiß es nicht mehr.",
+      "register": "neutral",
+      "alt": { "gj": ["më kujtohet", "mu kujtu"] }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "vergangenheit-s01",
+      "de": "Gestern war ich im Basar.",
+      "gj": "Dje kam kon n'çarshi.",
+      "st": "Dje isha në çarshi.",
+      "to": "Dje isha në pazar.",
+      "note": "Im Kosovo nimmt man oft das Perfekt (kam kon), wo der Standard die einfache Vergangenheit (isha) benutzt."
+    },
+    {
+      "id": "vergangenheit-s02",
+      "de": "Letztes Jahr haben wir die Wohnung gewechselt.",
+      "gj": "Vjet e kemi ndrrue banesën.",
+      "st": "Vjet e kemi ndërruar banesën.",
+      "to": "Vjet e ndërruam apartamentin.",
+      "note": "Wohnung heißt im Kosovo „banesë“, in Albanien meist „apartament“."
+    },
+    {
+      "id": "vergangenheit-s03",
+      "de": "Ich habe meinen Pass vergessen.",
+      "gj": "E kam harrue pasaportën.",
+      "st": "E kam harruar pasaportën.",
+      "to": "E kam harruar pasaportën.",
+      "note": "Partizip auf -ue (Gjakova) gegen -uar (Standard): harrue – harruar."
+    },
+    {
+      "id": "vergangenheit-s04",
+      "de": "Am Wochenende habe ich meine Cousins getroffen.",
+      "gj": "N'vikend i kam takue kushërinjtë.",
+      "st": "Në fundjavë takova kushërinjtë.",
+      "to": "Në fundjavë takova kushërinjtë e mi.",
+      "note": "„i“ vor dem Verb kündigt ein bestimmtes Objekt im Plural an."
+    },
+    {
+      "id": "vergangenheit-s05",
+      "de": "Vorgestern haben wir bei Oma Flija gegessen.",
+      "gj": "Pardje kemi hangër flija te gjyshja.",
+      "st": "Pardje hëngrëm flija te gjyshja.",
+      "to": "Pardje hëngrëm flija te gjyshja.",
+      "note": "kemi hangër (Perfekt, Gjakova) – hëngrëm (Aorist, wir aßen)."
+    },
+    {
+      "id": "vergangenheit-s06",
+      "de": "Ich habe den Film noch nicht gesehen.",
+      "gj": "Filmin s'e kam pa hala.",
+      "st": "Filmin nuk e kam parë ende.",
+      "to": "Filmin s'e kam parë akoma.",
+      "note": "Kurzes Partizip pa (Gjakova) gegen parë (Standard)."
+    },
+    {
+      "id": "vergangenheit-s07",
+      "de": "Ich bin in Gjakova geboren.",
+      "gj": "Unë kam le n'Gjakovë.",
+      "st": "Unë kam lindur në Gjakovë.",
+      "to": "Unë kam lindur në Gjakovë.",
+      "note": "„me le“ ist das gegische Wort für „geboren werden“, im Standard „lind“."
+    },
+    {
+      "id": "vergangenheit-s08",
+      "de": "Als ich klein war, wohnten wir am Basar.",
+      "gj": "Kur kam kon i vogël, kemi jetue afër çarshisë.",
+      "st": "Kur isha i vogël, jetonim pranë çarshisë.",
+      "to": "Kur isha i vogël, jetonim pranë çarshisë.",
+      "note": "Für „damals immer“ steht im Standard das Imperfekt (isha, jetonim), im Kosovo oft einfach das Perfekt."
+    },
+    {
+      "id": "vergangenheit-s09",
+      "de": "Gestern Abend kam mein Bruder aus Deutschland.",
+      "gj": "Mramë erdh vllau prej Gjermanisë.",
+      "st": "Mbrëmë erdhi vëllai nga Gjermania.",
+      "to": "Mbrëmë erdhi vëllai nga Gjermania.",
+      "note": "„prej“ (Gjakova) und „nga“ (Standard) heißen beide „aus, von“."
+    },
+    {
+      "id": "vergangenheit-s10",
+      "de": "Ich habe schon gegessen, danke.",
+      "gj": "Veç kam hangër, falemnderit.",
+      "st": "Kam ngrënë tashmë, faleminderit.",
+      "to": "Kam ngrënë tashmë, rrofsh.",
+      "note": "„veç“ heißt im Kosovo „schon“. Im Standard sagst du „tashmë“."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "vergangenheit-c01",
+      "de": "Gestern habe ich viel gearbeitet.",
+      "gj": { "text": "Dje kam ___ shum.", "answer": "punue", "distractors": ["punuar", "punova"] },
+      "st": { "text": "Dje kam ___ shumë.", "answer": "punuar", "distractors": ["punue", "punova"] },
+      "to": { "text": "Dje kam ___ shumë.", "answer": "punuar", "distractors": ["punue", "punova"] },
+      "explanation": "Perfekt ist „kam“ + Partizip. In Gjakova endet das Partizip auf -ue (punue), im Standard auf -uar (punuar). „Punova“ ist schon eine fertige Vergangenheitsform und passt nicht nach „kam“."
+    },
+    {
+      "id": "vergangenheit-c02",
+      "de": "Ich habe das Buch vergessen.",
+      "gj": { "text": "E kam ___ librin.", "answer": "harrue", "distractors": ["harruar", "harrova"] },
+      "st": { "text": "E kam ___ librin.", "answer": "harruar", "distractors": ["harrue", "harrova"] },
+      "to": { "text": "E kam ___ librin.", "answer": "harruar", "distractors": ["harrue", "harrova"] },
+      "explanation": "Nach „kam“ kommt das Partizip: harrue in Gjakova, harruar im Standard und im Süden."
+    },
+    {
+      "id": "vergangenheit-c03",
+      "de": "Was hast du gemacht?",
+      "gj": { "text": "Çka ke ___?", "answer": "ba", "distractors": ["bërë", "bon"] },
+      "st": { "text": "Çfarë ke ___?", "answer": "bërë", "distractors": ["ba", "bën"] },
+      "to": { "text": "Ç'ke ___?", "answer": "bërë", "distractors": ["ba", "bën"] },
+      "explanation": "Das Partizip von „machen“ ist in Gjakova kurz: ba. Im Standard heißt es bërë. „Bon“ und „bën“ sind Präsens (er macht)."
+    },
+    {
+      "id": "vergangenheit-c04",
+      "de": "Ich habe ihn gestern gesehen.",
+      "gj": { "text": "E kam ___ dje.", "answer": "pa", "distractors": ["parë", "sheh"] },
+      "st": { "text": "E kam ___ dje.", "answer": "parë", "distractors": ["pa", "sheh"] },
+      "to": { "text": "E kam ___ dje.", "answer": "parë", "distractors": ["pa", "sheh"] },
+      "explanation": "Gegisch hat kurze Partizipien ohne -rë: pa statt parë, ba statt bërë, la statt lënë."
+    },
+    {
+      "id": "vergangenheit-c05",
+      "de": "Ich war noch nie in Tirana.",
+      "gj": { "text": "S'kam ___ kurr n'Tiranë.", "answer": "kon", "distractors": ["qenë", "isha"] },
+      "st": { "text": "Nuk kam ___ kurrë në Tiranë.", "answer": "qenë", "distractors": ["kon", "isha"] },
+      "to": { "text": "S'kam ___ kurrë në Tiranë.", "answer": "qenë", "distractors": ["kon", "isha"] },
+      "explanation": "Das Partizip von „sein“ heißt in Gjakova kon, im Standard qenë. Nach „kam“ steht nie „isha“."
+    },
+    {
+      "id": "vergangenheit-c06",
+      "de": "Gestern ging ich zum Markt.",
+      "gj": { "text": "Dje ___ n'pazar.", "answer": "shkova", "distractors": ["shkoj", "shkon"] },
+      "st": { "text": "Dje ___ në treg.", "answer": "shkova", "distractors": ["shkoj", "shkon"] },
+      "to": { "text": "Dje ___ në pazar.", "answer": "vajta", "distractors": ["vete", "shkoj"] },
+      "explanation": "Für eine abgeschlossene Handlung gestern nimmst du den Aorist: shkova (ich ging). Im Süden sagt man dafür „vajta“, von „vete“."
+    },
+    {
+      "id": "vergangenheit-c07",
+      "de": "Gestern Abend war ich zu Hause.",
+      "gj": { "text": "___ kam kon n'shpi.", "answer": "Mramë", "distractors": ["Nesër", "Tash"] },
+      "st": { "text": "___ isha në shtëpi.", "answer": "Mbrëmë", "distractors": ["Nesër", "Tani"] },
+      "to": { "text": "___ isha në shtëpi.", "answer": "Mbrëmë", "distractors": ["Nesër", "Tani"] },
+      "explanation": "Das Verb steht in der Vergangenheit, also passt nur ein Zeitwort der Vergangenheit: mramë / mbrëmë heißt „gestern Abend“."
+    },
+    {
+      "id": "vergangenheit-c08",
+      "de": "Ich habe schon gegessen.",
+      "gj": { "text": "___ kam hangër.", "answer": "Veç", "distractors": ["Hala", "Nesër"] },
+      "st": { "text": "Kam ngrënë ___.", "answer": "tashmë", "distractors": ["ende", "nesër"] },
+      "to": { "text": "Kam ngrënë ___.", "answer": "tashmë", "distractors": ["akoma", "nesër"] },
+      "explanation": "„Schon“ heißt im Kosovo „veç“, im Standard „tashmë“. „Hala“, „ende“ und „akoma“ bedeuten „noch“."
+    },
+    {
+      "id": "vergangenheit-c09",
+      "de": "Er ist noch nicht gekommen.",
+      "gj": { "text": "S'ka ardh ___.", "answer": "hala", "distractors": ["veç", "dje"] },
+      "st": { "text": "Nuk ka ardhur ___.", "answer": "ende", "distractors": ["tashmë", "dje"] },
+      "to": { "text": "S'ka ardhur ___.", "answer": "akoma", "distractors": ["tashmë", "dje"] },
+      "explanation": "„Noch nicht“ ist Verneinung + „noch“: hala im Kosovo, ende im Standard, akoma im Süden."
+    },
+    {
+      "id": "vergangenheit-c10",
+      "de": "Mein Onkel ist aus der Schweiz gekommen.",
+      "gj": { "text": "Daja ka ___ prej Zvicrës.", "answer": "ardh", "distractors": ["ardhur", "erdh"] },
+      "st": { "text": "Daja ka ___ nga Zvicra.", "answer": "ardhur", "distractors": ["ardh", "erdhi"] },
+      "to": { "text": "Daja ka ___ nga Zvicra.", "answer": "ardhur", "distractors": ["ardh", "erdhi"] },
+      "explanation": "Perfekt von „kommen“: ka ardh in Gjakova, ka ardhur im Standard. „Erdh“ / „erdhi“ ist der Aorist (er kam) und passt nicht nach „ka“."
+    }
+  ],
+  "dialog": {
+    "title": "Was hast du am Wochenende gemacht?",
+    "setting": "Montagmorgen in einem Café in Gjakova. Dein Freund Arbër will wissen, wie dein Wochenende war.",
+    "lines": [
+      {
+        "speaker": "Arbëri",
+        "de": "Hi! Was hast du am Wochenende gemacht?",
+        "gj": "Ç'kemi! Çka ke ba n'vikend?",
+        "st": "Ç'kemi! Çfarë bëre në fundjavë?",
+        "to": "Ç'kemi, mor! Ç'bëre në fundjavë?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Am Samstag bin ich mit einem Freund nach Prizren gefahren.",
+        "gj": "T'shtunën kam shku n'Prizren me ni shok.",
+        "st": "Të shtunën shkova në Prizren me një shok.",
+        "to": "Të shtunën vajta në Prizren me një shok."
+      },
+      {
+        "speaker": "Arbëri",
+        "de": "Schön! Wie war's?",
+        "gj": "Bukur! Qysh ishte?",
+        "st": "Bukur! Si ishte?",
+        "to": "Bukur! Si qe?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Sehr gut. Wir haben die Festung gesehen und Kebab gegessen.",
+        "gj": "Shum mir. E kemi pa kalanë edhe kemi hangër qebapa.",
+        "st": "Shumë mirë. E pamë kalanë dhe hëngrëm qebapë.",
+        "to": "Shumë mirë. E pamë kalanë dhe hëngrëm qebapë."
+      },
+      {
+        "speaker": "Arbëri",
+        "de": "Und am Sonntag? Bist du irgendwo hingegangen?",
+        "gj": "Po t'dielën? A ke dalë diku?",
+        "st": "Po të dielën? A dole diku?",
+        "to": "Po të dielën? Dole gjëkundi?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Nein, ich bin zu Hause geblieben. Ich habe ein bisschen Albanisch gelernt.",
+        "gj": "Jo, kam ndejt n'shpi. Kam mësue pak shqip.",
+        "st": "Jo, ndenja në shtëpi. Mësova pak shqip.",
+        "to": "Jo, ndenja në shtëpi. Mësova pak shqip."
+      },
+      {
+        "speaker": "Arbëri",
+        "de": "Bravo! Aber warum bist du gestern nicht zu Drilon gekommen? Alle waren da.",
+        "gj": "Bravo! Po pse s'ke ardh dje te Driloni? Krejt ishin aty.",
+        "st": "Bravo! Po pse nuk erdhe dje te Driloni? Të gjithë ishin aty.",
+        "to": "Bravo! Po pse s'erdhe dje te Driloni? Të gjithë ishin aty."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Oh nein, das habe ich total vergessen! Tut mir leid.",
+        "gj": "Uh, e kam harrue krejt! M'vjen keq.",
+        "st": "Oh, e harrova fare! Më vjen keq.",
+        "to": "Oh, e harrova fare! Më vjen keq."
+      },
+      {
+        "speaker": "Arbëri",
+        "de": "Kein Problem. Es war sehr schön, wir sind bis spät geblieben.",
+        "gj": "S'ka gajle. Ka kon shum bukur, kemi ndejt deri vonë.",
+        "st": "S'ka problem. Ishte shumë bukur, ndenjëm deri vonë.",
+        "to": "S'ka gjë. Qe shumë bukur, ndenjëm deri vonë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Nächstes Mal komme ich auch, ganz sicher!",
+        "gj": "Herën tjetër vij edhe unë, sigurisht!",
+        "st": "Herën tjetër vij edhe unë, me siguri!",
+        "to": "Herën tjetër vij edhe unë, patjetër!"
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Perfekt und Aorist: kam punue und punova",
+    "intro": "Für die Vergangenheit brauchst du zwei Formen: das Perfekt mit „kam“ (ich habe gearbeitet) und den Aorist, die einfache Vergangenheit (ich arbeitete). Gjakova und Standard unterscheiden sich vor allem beim Partizip.",
+    "sections": [
+      {
+        "heading": "Perfekt: kam + Partizip",
+        "text": "Das Perfekt bildest du mit **kam** (haben) und dem Partizip, fast immer auch bei Bewegung: **kam shku** (ich bin gegangen). Verben auf -oj haben in Gjakova ein Partizip auf **-ue**, im Standard auf **-uar**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich habe gearbeitet", "kam punue", "kam punuar", "kam punuar"],
+            ["du hast vergessen", "ke harrue", "ke harruar", "ke harruar"],
+            ["er hat gelernt", "ka mësue", "ka mësuar", "ka mësuar"],
+            ["wir haben getroffen", "kemi takue", "kemi takuar", "kemi takuar"],
+            ["ihr seid gegangen", "keni shku", "keni shkuar", "keni vajtur"],
+            ["sie sind gekommen", "kanë ardh", "kanë ardhur", "kanë ardhur"]
+          ]
+        },
+        "examples": [
+          { "de": "Ich habe den ganzen Tag gearbeitet.", "gj": "Krejt ditën kam punue.", "st": "Gjithë ditën kam punuar.", "to": "Gjithë ditën kam punuar." },
+          { "de": "Hast du die Hausaufgaben vergessen?", "gj": "A i ke harrue detyrat?", "st": "A i ke harruar detyrat?", "to": "I ke harruar detyrat?" }
+        ],
+        "tip": "Hörst du am Ende ein „-ue“, spricht jemand Gegisch: punue, harrue, mësue."
+      },
+      {
+        "heading": "Die kurzen Partizipien von Gjakova",
+        "text": "Viele häufige Verben haben in Gjakova ein ganz kurzes Partizip. Im Standard hängt meist **-rë**, **-në** oder **-ur** dran. Diese Paare lohnt es sich auswendig zu lernen.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["gemacht", "ba", "bërë", "bërë"],
+            ["gesehen", "pa", "parë", "parë"],
+            ["gelassen", "la", "lënë", "lënë"],
+            ["gewesen", "kon", "qenë", "qenë"],
+            ["gehabt", "pas", "pasur", "pasur"],
+            ["gekauft", "ble", "blerë", "blerë"],
+            ["gekommen", "ardh", "ardhur", "ardhur"],
+            ["gegessen", "hangër", "ngrënë", "ngrënë"]
+          ]
+        },
+        "examples": [
+          { "de": "Was hast du gemacht?", "gj": "Çka ke ba?", "st": "Çfarë ke bërë?", "to": "Ç'ke bërë?" },
+          { "de": "Ich bin noch nie in Tirana gewesen.", "gj": "S'kam kon kurr n'Tiranë.", "st": "Nuk kam qenë kurrë në Tiranë.", "to": "S'kam qenë kurrë në Tiranë." }
+        ],
+        "tip": "Eselsbrücke: Gjakova schneidet das Ende ab. Aus bërë wird ba, aus parë wird pa."
+      },
+      {
+        "heading": "Aorist: die einfache Vergangenheit",
+        "text": "Der Aorist erzählt, was einmal passiert und abgeschlossen ist: **dje shkova** (gestern ging ich). Verben auf -oj bekommen **-ova**: punoj → punova. Einige wichtige Verben sind unregelmäßig.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich arbeitete", "punova", "punova", "punova"],
+            ["du arbeitetest", "punove", "punove", "punove"],
+            ["er/sie arbeitete", "punoi", "punoi", "punoi"],
+            ["ich ging", "shkova", "shkova", "vajta"],
+            ["ich kam", "erdha", "erdha", "erdha"],
+            ["ich sah", "pash", "pashë", "pashë"],
+            ["ich aß", "hongra", "hëngra", "hëngra"],
+            ["ich war", "isha", "isha", "isha"]
+          ]
+        },
+        "examples": [
+          { "de": "Gestern ging ich zum Markt.", "gj": "Dje shkova n'pazar.", "st": "Dje shkova në treg.", "to": "Dje vajta në pazar." },
+          { "de": "Ich sah Arbër im Café.", "gj": "E pash Arbërin n'kafiq.", "st": "E pashë Arbërin në kafene.", "to": "E pashë Arbërin në kafene." }
+        ],
+        "tip": "Im Kosovo hört man im Gespräch sehr oft das Perfekt, wo der Standard den Aorist nimmt: „Dje kam shku“ statt „Dje shkova“. Beides ist richtig."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Gjakova früher: Handwerk und Basar",
+    "intro": "Wer in Gjakova nach früher fragt, landet schnell im Basar. Dort arbeiteten jahrhundertelang die Handwerker der Stadt.",
+    "sections": [
+      {
+        "heading": "Die Zünfte im Basar",
+        "text": "Gjakova war berühmt für seine Handwerker: Silberschmiede mit eigenem Gjakova-Stil im Filigran, Büchsenmacher, Schneider, Gerber und die Macher der weißen Filzkappe **qeleshe**. Jedes Handwerk war in einer Zunft organisiert, dem **esnaf**. Ihr Vorsteher hieß **qehaja**.",
+        "tip": "Das Wort für Handwerk hörst du im Kosovo oft als „zanat“. Wer ein gutes Handwerk hat, „ka zanat n'dorë“."
+      },
+      {
+        "heading": "Brand und Wiederaufbau der Çarshia e Madhe",
+        "text": "Die **Çarshia e Madhe** rund um die Hadum-Moschee gehört zu den größten alten Basaren auf dem Balkan. Im 19. Jahrhundert gab es dort über tausend Läden. 1999 brannte der Basar ab und wurde danach im alten Stil wieder aufgebaut. Heute sitzen in den Holzläden Cafés, Juweliere und kleine Geschäfte.",
+        "examples": [
+          { "de": "Wie war Gjakova früher?", "gj": "Qysh ka kon Gjakova ma parë?", "st": "Si ka qenë Gjakova më parë?", "to": "Si ka qenë Gjakova më parë?" }
+        ]
+      },
+      {
+        "heading": "Ältere erzählen gern",
+        "text": "Großeltern und Onkel erzählen gern von früher, beim Kaffee oder abends in der Familie. Geschichten beginnen oft mit **Kur kam kon i ri …** (Als ich jung war …) oder **Atëherë …** (Damals …). Zuhören und nachfragen gilt als respektvoll.",
+        "examples": [
+          { "de": "Als ich jung war, haben wir im Basar gearbeitet.", "gj": "Kur kam kon i ri, kemi punue n'çarshi.", "st": "Kur isha i ri, punonim në çarshi.", "to": "Kur isha i ri, punonim në çarshi." }
+        ],
+        "tip": "Frag ruhig nach: „E mandej?“ (Und dann?). Damit zeigst du, dass du gern weiter zuhörst."
+      }
+    ]
+  }
+}

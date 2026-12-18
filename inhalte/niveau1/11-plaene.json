@@ -1,0 +1,883 @@
+{
+  "id": "plaene",
+  "level": 1,
+  "order": 11,
+  "title": "Pläne",
+  "titleSq": "Planet",
+  "description": "Du sprichst über morgen, den Sommer und die nächste Reise, sagst, was du willst und musst, und lernst die Zukunft mit „kam me“, „do të“ und „do“.",
+  "icon": "calendar",
+  "words": [
+    {
+      "id": "plaene-001",
+      "de": "morgen",
+      "gj": "nesër",
+      "st": "nesër",
+      "to": "nesër",
+      "pos": "adverb",
+      "example": {
+        "de": "Morgen fahre ich nach Prishtina.",
+        "gj": "Nesër kam me shku n'Prishtinë.",
+        "st": "Nesër do të shkoj në Prishtinë.",
+        "to": "Nesër do shkoj në Prishtinë."
+      },
+      "coach": "„Nesër“ ist überall gleich. Hörst du danach „kam me“, ist es Gjakova, bei „do të“ eher Standard.",
+      "pron": "ë wie das kurze e in „bitte“: „NE-ser“.",
+      "register": "neutral"
+    },
+    {
+      "id": "plaene-002",
+      "de": "übermorgen",
+      "gj": "pasnesër",
+      "st": "pasnesër",
+      "to": "pasnesër",
+      "pos": "adverb",
+      "example": {
+        "de": "Übermorgen kommt mein Onkel.",
+        "gj": "Pasnesër vjen daja.",
+        "st": "Pasnesër vjen daja.",
+        "to": "Pasnesër vjen daja."
+      },
+      "coach": "„Pas“ heißt „nach“: der Tag nach morgen. Das Gegenstück ist „pardje“, vorgestern.",
+      "register": "neutral",
+      "alt": { "gj": ["mbasnesër"] }
+    },
+    {
+      "id": "plaene-003",
+      "de": "nächste Woche",
+      "gj": "javën tjetër",
+      "st": "javën tjetër",
+      "to": "javën tjetër",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Nächste Woche haben wir viel Arbeit.",
+        "gj": "Javën tjetër kemi me pas shum punë.",
+        "st": "Javën tjetër do të kemi shumë punë.",
+        "to": "Javën tjetër do kemi shumë punë."
+      },
+      "coach": "Wörtlich „die andere Woche“. Du hörst auch „javën që vjen“, die Woche, die kommt.",
+      "register": "neutral",
+      "alt": { "gj": ["javën që vjen"], "st": ["javën që vjen", "javën e ardhshme"], "to": ["javën që vjen"] }
+    },
+    {
+      "id": "plaene-004",
+      "de": "nächstes Jahr",
+      "gj": "vitin tjetër",
+      "st": "vitin tjetër",
+      "to": "vitin tjetër",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Nächstes Jahr will ich nach Albanien reisen.",
+        "gj": "Vitin tjetër du me shku n'Shqipni.",
+        "st": "Vitin tjetër dua të shkoj në Shqipëri.",
+        "to": "Vitin tjetër dua të vete në Shqipëri."
+      },
+      "coach": "Für „letztes Jahr“ hast du „vjet“ gelernt, für „nächstes Jahr“ brauchst du zwei Wörter: vitin tjetër. Achte im Beispiel auf Shqipni und Shqipëri.",
+      "register": "neutral",
+      "alt": { "gj": ["vitin që vjen"], "st": ["vitin që vjen", "vitin e ardhshëm"], "to": ["vitin që vjen"] }
+    },
+    {
+      "id": "plaene-005",
+      "de": "im Sommer",
+      "gj": "n'verë",
+      "st": "në verë",
+      "to": "në verë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Im Sommer kommen wir nach Gjakova.",
+        "gj": "N'verë kemi me ardh n'Gjakovë.",
+        "st": "Në verë do të vijmë në Gjakovë.",
+        "to": "Në verë do vijmë në Gjakovë."
+      },
+      "coach": "Für die Diaspora ist „n'verë“ fast ein Zauberwort: Dann geht es nach Hause in den Kosovo. Gjakova verkürzt „në“ zu „n'“.",
+      "register": "neutral",
+      "alt": { "gj": ["në verë", "verës"] }
+    },
+    {
+      "id": "plaene-006",
+      "de": "bald",
+      "gj": "shpejt",
+      "st": "së shpejti",
+      "to": "së shpejti",
+      "pos": "adverb",
+      "example": {
+        "de": "Wir sehen uns bald!",
+        "gj": "Shihemi shpejt!",
+        "st": "Shihemi së shpejti!",
+        "to": "Shihemi së shpejti!"
+      },
+      "coach": "„Shpejt“ heißt eigentlich „schnell“. „Shihemi shpejt“ ist ein herzlicher Abschied unter Freunden, im Kosovo wie in Albanien.",
+      "register": "neutral",
+      "alt": { "gj": ["së shpejti"], "st": ["shpejt"], "to": ["shpejt"] }
+    },
+    {
+      "id": "plaene-007",
+      "de": "der Urlaub, die Ferien",
+      "gj": "pushime",
+      "st": "pushime",
+      "to": "pushime",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Im August habe ich Urlaub.",
+        "gj": "N'gusht jam n'pushime.",
+        "st": "Në gusht jam me pushime.",
+        "to": "Në gusht jam me pushime."
+      },
+      "coach": "„Pushime“ steht fast immer im Plural, wie „Ferien“. Es kommt von „me pushue“, sich ausruhen.",
+      "register": "neutral",
+      "alt": { "gj": ["pushimet"], "st": ["pushimet"], "to": ["pushimet"] }
+    },
+    {
+      "id": "plaene-008",
+      "de": "in den Urlaub fahren",
+      "gj": "me shku n'pushime",
+      "st": "të shkosh me pushime",
+      "to": "të vesh me pushime",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Wann fährst du in den Urlaub?",
+        "gj": "Kur ki me shku n'pushime?",
+        "st": "Kur do të shkosh me pushime?",
+        "to": "Kur do vesh me pushime?"
+      },
+      "coach": "Im Süden hörst du „vete“ statt „shkoj“. In Gjakova sagt man eher „n'pushime“, im Standard „me pushime“.",
+      "register": "neutral",
+      "alt": { "gj": ["me shku me pushime"], "to": ["të shkosh me pushime"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "plaene-009",
+      "de": "die Reise",
+      "gj": "udhëtim",
+      "st": "udhëtim",
+      "to": "udhëtim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Die Reise dauert zwei Stunden.",
+        "gj": "Udhëtimi zgjat dy orë.",
+        "st": "Udhëtimi zgjat dy orë.",
+        "to": "Udhëtimi zgjat dy orë."
+      },
+      "coach": "Vor einer Reise wünscht man dir „Rrugë t'mbarë!“, gute Reise. „Udhëtim“ ist das neutrale Wort, im Gespräch sagt man oft einfach „rruga“, der Weg.",
+      "pron": "dh wie das englische th in „this“.",
+      "register": "neutral"
+    },
+    {
+      "id": "plaene-010",
+      "de": "der Plan",
+      "gj": "plan",
+      "st": "plan",
+      "to": "plan",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Was hast du vor? Hast du einen Plan?",
+        "gj": "Çka ke n'mendje? A ke ndonji plan?",
+        "st": "Çfarë ke në mendje? A ke ndonjë plan?",
+        "to": "Ç'ke në mendje? Ke ndonjë plan?"
+      },
+      "coach": "Der Plural heißt „plane“ oder bestimmt „planet“, genau wie der Titel dieses Themas.",
+      "register": "neutral"
+    },
+    {
+      "id": "plaene-011",
+      "de": "planen",
+      "gj": "me ba plan",
+      "st": "të planifikosh",
+      "to": "të planifikosh",
+      "pos": "verb",
+      "example": {
+        "de": "Wir planen eine Reise ans Meer.",
+        "gj": "Po bojmë plan me shku n'det.",
+        "st": "Po planifikojmë një udhëtim në det.",
+        "to": "Po planifikojmë një udhëtim në det."
+      },
+      "coach": "Im Alltag sagt man in Gjakova lieber „me ba plan“, einen Plan machen. „Planifikoj“ klingt nach Büro und Zeitung.",
+      "register": "locker",
+      "alt": { "gj": ["me bo plan", "me planifiku", "me planifikue"], "st": ["të bësh plan"], "to": ["të bësh plan"] }
+    },
+    {
+      "id": "plaene-012",
+      "de": "Was hast du vor?",
+      "gj": "Çka ke n'plan?",
+      "st": "Çfarë ke në plan?",
+      "to": "Ç'ke në plan?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Was hast du heute Abend vor?",
+        "gj": "Çka ke n'plan për sonte?",
+        "st": "Çfarë ke në plan për sonte?",
+        "to": "Ç'ke në plan për sonte?"
+      },
+      "coach": "Die typische Frage vor dem Wochenende. Im Chat schreiben viele „Qka ke n'plan?“.",
+      "register": "locker",
+      "alt": { "gj": ["Qka ke n'plan?", "Çka ke në plan?"] }
+    },
+    {
+      "id": "plaene-013",
+      "de": "ich will (+ Verb)",
+      "gj": "du me",
+      "st": "dua të",
+      "to": "dua të",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich will meine Großeltern besuchen.",
+        "gj": "Du me i vizitue gjyshërit.",
+        "st": "Dua t'i vizitoj gjyshërit.",
+        "to": "Dua t'i vizitoj gjyshërit."
+      },
+      "coach": "„Du me“ plus Infinitiv ist Gjakova pur. Im Standard folgt auf „dua të“ das Verb in der passenden Person: dua të shkoj.",
+      "register": "neutral",
+      "alt": { "gj": ["due me", "dua me"] }
+    },
+    {
+      "id": "plaene-014",
+      "de": "man muss, ich muss (+ Verb)",
+      "gj": "duhet me",
+      "st": "duhet të",
+      "to": "duhet të",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Ich muss morgen früh aufstehen.",
+        "gj": "Nesër duhet me u çu herët.",
+        "st": "Nesër duhet të ngrihem herët.",
+        "to": "Nesër duhet të ngrihem herët."
+      },
+      "coach": "„Duhet“ bleibt immer gleich. In Gjakova bleibt sogar das Verb danach gleich: duhet me shku, egal wer gehen muss.",
+      "register": "neutral"
+    },
+    {
+      "id": "plaene-015",
+      "de": "vielleicht",
+      "gj": "ndoshta",
+      "st": "ndoshta",
+      "to": "mbase",
+      "pos": "adverb",
+      "example": {
+        "de": "Vielleicht bleiben wir zwei Wochen.",
+        "gj": "Ndoshta kemi me ndejt dy javë.",
+        "st": "Ndoshta do të rrimë dy javë.",
+        "to": "Mbase do rrimë dy javë."
+      },
+      "coach": "„Ndoshta“ und „mbase“ heißen beide „vielleicht“. Im Süden hörst du „mbase“ besonders oft.",
+      "register": "neutral",
+      "alt": { "gj": ["mbase"], "st": ["mbase"], "to": ["ndoshta"] }
+    },
+    {
+      "id": "plaene-016",
+      "de": "sicher, bestimmt",
+      "gj": "sigurt",
+      "st": "me siguri",
+      "to": "patjetër",
+      "pos": "adverb",
+      "example": {
+        "de": "Ich komme sicher zur Hochzeit.",
+        "gj": "Sigurt kam me ardh n'dasëm.",
+        "st": "Me siguri do të vij në dasmë.",
+        "to": "Patjetër do vij në dasmë."
+      },
+      "coach": "„Patjetër“ heißt „auf jeden Fall“ und klingt sehr verbindlich. Sagst du das zu einer Einladung, rechnet man fest mit dir.",
+      "register": "neutral",
+      "alt": { "gj": ["sigurisht", "patjetër"], "st": ["sigurisht", "patjetër"], "to": ["me siguri", "sigurisht"] }
+    },
+    {
+      "id": "plaene-017",
+      "de": "ich werde gehen",
+      "gj": "kam me shku",
+      "st": "do të shkoj",
+      "to": "do shkoj",
+      "pos": "verb",
+      "example": {
+        "de": "Am Samstag werde ich zum Markt gehen.",
+        "gj": "T'shtunën kam me shku n'pazar.",
+        "st": "Të shtunën do të shkoj në treg.",
+        "to": "Të shtunën do vete në pazar."
+      },
+      "coach": "Die wichtigste Zukunftsform von Gjakova: „kam me“ plus Infinitiv. Im Süden fällt das „të“ weg, und oft heißt es „do vete“.",
+      "register": "neutral",
+      "alt": { "gj": ["kom me shku"], "to": ["do vete", "do të shkoj"] }
+    },
+    {
+      "id": "plaene-018",
+      "de": "ich werde kommen",
+      "gj": "kam me ardh",
+      "st": "do të vij",
+      "to": "do vij",
+      "pos": "verb",
+      "example": {
+        "de": "Ich werde um acht Uhr kommen.",
+        "gj": "Kam me ardh n'orën tetë.",
+        "st": "Do të vij në orën tetë.",
+        "to": "Do vij në orën tetë."
+      },
+      "coach": "„Me ardh“ ist der Infinitiv von „vij“. Im Standard bleibt das Verb „vij“ und nur „do të“ kommt davor.",
+      "pron": "dh wie das englische th in „this“.",
+      "register": "neutral",
+      "alt": { "gj": ["kom me ardh", "kam me ardhë"], "to": ["do të vij"] }
+    },
+    {
+      "id": "plaene-019",
+      "de": "ich werde bleiben",
+      "gj": "kam me ndejt",
+      "st": "do të rri",
+      "to": "do rri",
+      "pos": "verb",
+      "example": {
+        "de": "Ich werde drei Wochen in Gjakova bleiben.",
+        "gj": "Kam me ndejt tri javë n'Gjakovë.",
+        "st": "Do të rri tri javë në Gjakovë.",
+        "to": "Do rri tri javë në Gjakovë."
+      },
+      "coach": "„Me ndejt“ heißt bleiben und sitzen. Wenn dich jemand zum Kaffee einlädt, sagt er oft: „Ndejt pak!“, bleib noch ein bisschen.",
+      "register": "neutral",
+      "alt": { "gj": ["kam me ndejtë", "kom me ndejt"], "to": ["do të rri"] }
+    },
+    {
+      "id": "plaene-020",
+      "de": "besuchen",
+      "gj": "me vizitue",
+      "st": "të vizitosh",
+      "to": "të vizitosh",
+      "pos": "verb",
+      "example": {
+        "de": "Im Sommer besuchen wir die Verwandten.",
+        "gj": "N'verë kemi me i vizitue t'afërmit.",
+        "st": "Në verë do të vizitojmë të afërmit.",
+        "to": "Në verë do vizitojmë të afërmit."
+      },
+      "coach": "Verwandte besuchen ist im Sommer Pflichtprogramm. Im Gespräch sagt man auch einfach „me shku te halla“, zur Tante gehen.",
+      "register": "neutral",
+      "alt": { "gj": ["me vizitu"] }
+    },
+    {
+      "id": "plaene-021",
+      "de": "heiraten",
+      "gj": "me u martue",
+      "st": "të martohesh",
+      "to": "të martohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Meine Cousine heiratet im August.",
+        "gj": "Kushërira martohet n'gusht.",
+        "st": "Kushërira martohet në gusht.",
+        "to": "Kushërira martohet në gusht."
+      },
+      "coach": "„Me u martue“ ist reflexiv, darum das kleine „u“. Die Frage „Kur po martohesh?“ hörst du als junger Mensch auf jedem Familienfest.",
+      "register": "neutral",
+      "alt": { "gj": ["me u martu"] }
+    },
+    {
+      "id": "plaene-022",
+      "de": "die Hochzeit",
+      "gj": "dasëm",
+      "st": "dasmë",
+      "to": "dasmë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Hochzeit ist Mitte Juli.",
+        "gj": "Dasma osht n'mes t'korrikut.",
+        "st": "Dasma është në mes të korrikut.",
+        "to": "Dasma është në mes të korrikut."
+      },
+      "coach": "In der bestimmten Form sind alle gleich: dasma. Eine Dasma im Kosovo ist groß, laut und dauert oft mehrere Tage.",
+      "register": "neutral",
+      "alt": { "gj": ["dasmë", "dasma"], "st": ["dasma"], "to": ["dasma"] }
+    },
+    {
+      "id": "plaene-023",
+      "de": "das Ticket (Flug, Bus)",
+      "gj": "kartë",
+      "st": "biletë",
+      "to": "biletë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich habe das Ticket schon gekauft.",
+        "gj": "E kam ble veç kartën.",
+        "st": "E kam blerë tashmë biletën.",
+        "to": "E bleva biletën."
+      },
+      "coach": "Im Kosovo sagen viele „karta“ für das Flug- oder Busticket. In Albanien heißt es immer „bileta“, und das verstehen auch alle Kosovaren.",
+      "register": "locker",
+      "alt": { "gj": ["biletë", "karta", "bileta"], "st": ["bileta"], "to": ["bileta"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "plaene-024",
+      "de": "das Flugzeug",
+      "gj": "aeroplan",
+      "st": "avion",
+      "to": "avion",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Das Flugzeug kommt um acht Uhr an.",
+        "gj": "Aeroplani arrin n'orën tetë.",
+        "st": "Avioni arrin në orën tetë.",
+        "to": "Avioni arrin në orën tetë."
+      },
+      "coach": "Ein schöner Unterschied: Im Kosovo fliegt man mit dem „aeroplan“, in Albanien mit dem „avion“. Beide Wörter verstehen alle.",
+      "register": "neutral",
+      "alt": { "gj": ["avion", "aeroplani"], "st": ["aeroplan"], "to": ["aeroplan"] }
+    },
+    {
+      "id": "plaene-025",
+      "de": "ankommen",
+      "gj": "me arrit",
+      "st": "të arrish",
+      "to": "të arrish",
+      "pos": "verb",
+      "example": {
+        "de": "Wann kommst du in Prishtina an?",
+        "gj": "Kur ki me arrit n'Prishtinë?",
+        "st": "Kur do të arrish në Prishtinë?",
+        "to": "Kur do arrish në Prishtinë?"
+      },
+      "coach": "Wer aus Deutschland kommt, landet meist in Prishtina, und die ganze Familie fragt vorher: „Kur arrin?“",
+      "register": "neutral",
+      "alt": { "gj": ["me arritë", "me mbërrit"], "st": ["të mbërrish"], "to": ["të mbërrish"] }
+    },
+    {
+      "id": "plaene-026",
+      "de": "zurückkommen",
+      "gj": "me u kthy",
+      "st": "të kthehesh",
+      "to": "të kthehesh",
+      "pos": "verb",
+      "example": {
+        "de": "Wann kommst du aus Deutschland zurück?",
+        "gj": "Kur ki me u kthy prej Gjermanisë?",
+        "st": "Kur do të kthehesh nga Gjermania?",
+        "to": "Kur do kthehesh nga Gjermania?"
+      },
+      "coach": "„Me u kthy“ heißt zurückkommen und umkehren. Am Ende des Sommers fragt die Oma traurig: „Kur po kthehesh?“",
+      "register": "neutral",
+      "alt": { "gj": ["me u kthye", "me u kthyer"] }
+    },
+    {
+      "id": "plaene-027",
+      "de": "das Meer",
+      "gj": "det",
+      "st": "det",
+      "to": "det",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Im August fahren wir ans Meer.",
+        "gj": "N'gusht kemi me shku n'det.",
+        "st": "Në gusht do të shkojmë në det.",
+        "to": "Në gusht do vemi në det."
+      },
+      "coach": "Der Kosovo hat kein Meer, darum fahren viele im Sommer an die albanische Küste. „Me shku n'det“ heißt einfach: Strandurlaub.",
+      "register": "neutral"
+    },
+    {
+      "id": "plaene-028",
+      "de": "der Auswanderer, jemand aus der Diaspora",
+      "gj": "mërgimtar",
+      "st": "emigrant",
+      "to": "emigrant",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Im Sommer kommen die Auswanderer nach Hause.",
+        "gj": "N'verë mërgimtarët vijnë n'shpi.",
+        "st": "Në verë emigrantët vijnë në shtëpi.",
+        "to": "Në verë emigrantët vijnë në shtëpi."
+      },
+      "coach": "Im Kosovo nennt man die Leute aus der Diaspora „mërgimtarë“, in Albanien eher „emigrantë“. Wahrscheinlich bist du für deine Verwandten auch einer.",
+      "register": "neutral",
+      "alt": { "gj": ["mërgimtari", "diasporë"], "st": ["mërgimtar"], "to": ["mërgimtar"] }
+    },
+    {
+      "id": "plaene-029",
+      "de": "ich hoffe",
+      "gj": "shpresoj",
+      "st": "shpresoj",
+      "to": "shpresoj",
+      "pos": "verb",
+      "example": {
+        "de": "Ich hoffe, wir sehen uns im Sommer.",
+        "gj": "Shpresoj që shihemi n'verë.",
+        "st": "Shpresoj që të shihemi në verë.",
+        "to": "Shpresoj të shihemi në verë."
+      },
+      "coach": "Ein freundlicher Satz zum Abschied, wenn der nächste Besuch noch nicht fest ist. Passt in jede Nachricht an die Verwandten.",
+      "register": "neutral"
+    },
+    {
+      "id": "plaene-030",
+      "de": "Gute Reise!",
+      "gj": "Rrugë t'mbarë!",
+      "st": "Rrugë të mbarë!",
+      "to": "Rrugë të mbarë!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Du fährst morgen? Gute Reise!",
+        "gj": "Nesër po shkon? Rrugë t'mbarë!",
+        "st": "Nesër po ikën? Rrugë të mbarë!",
+        "to": "Nesër po ikën? Rrugë të mbarë!"
+      },
+      "coach": "Diesen Wunsch hörst du bei jedem Abschied vor einer Reise. Antworte mit „Falemnderit!“ oder herzlich „Shnet paç!“.",
+      "pron": "rr ist ein kräftig gerolltes Zungen-r.",
+      "register": "neutral",
+      "alt": { "gj": ["Rrugë të mbarë!", "Rrugë t'mbarë"] }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "plaene-s01",
+      "de": "Morgen werde ich nach Prishtina fahren.",
+      "gj": "Nesër kam me shku n'Prishtinë.",
+      "st": "Nesër do të shkoj në Prishtinë.",
+      "to": "Nesër do shkoj në Prishtinë.",
+      "note": "Zukunft: kam me + Infinitiv (Gjakova), do të + Konjunktiv (Standard), do + Konjunktiv (Süden)."
+    },
+    {
+      "id": "plaene-s02",
+      "de": "Im Sommer werden wir nach Gjakova kommen.",
+      "gj": "N'verë kemi me ardh n'Gjakovë.",
+      "st": "Në verë do të vijmë në Gjakovë.",
+      "to": "Në verë do vijmë në Gjakovë.",
+      "note": "In Gjakova ändert sich nur „kam“ (kemi), das Verb bleibt im Infinitiv."
+    },
+    {
+      "id": "plaene-s03",
+      "de": "Ich will meine Großeltern besuchen.",
+      "gj": "Du me i vizitue gjyshërit.",
+      "st": "Dua t'i vizitoj gjyshërit.",
+      "to": "Dua t'i vizitoj gjyshërit.",
+      "note": "t'i = të + i (Kurzpronomen für das Objekt im Plural)."
+    },
+    {
+      "id": "plaene-s04",
+      "de": "Mein Cousin heiratet im August.",
+      "gj": "Kushëriri jem martohet n'gusht.",
+      "st": "Kushëriri im martohet në gusht.",
+      "to": "Kushëriri im martohet në gusht.",
+      "note": "„jem“ ist die gegische Form von „im“ (mein)."
+    },
+    {
+      "id": "plaene-s05",
+      "de": "Wir müssen die Tickets kaufen.",
+      "gj": "Duhet me i ble kartat.",
+      "st": "Duhet t'i blejmë biletat.",
+      "to": "Duhet t'i blejmë biletat.",
+      "note": "Nach „duhet me“ bleibt das Verb im Infinitiv, nach „duhet të“ steht es in der Person (blejmë = wir kaufen)."
+    },
+    {
+      "id": "plaene-s06",
+      "de": "Vielleicht bleiben wir zwei Wochen.",
+      "gj": "Ndoshta kemi me ndejt dy javë.",
+      "st": "Ndoshta do të rrimë dy javë.",
+      "to": "Mbase do rrimë dy javë."
+    },
+    {
+      "id": "plaene-s07",
+      "de": "Das Flugzeug kommt um acht Uhr an.",
+      "gj": "Aeroplani arrin n'orën tetë.",
+      "st": "Avioni arrin në orën tetë.",
+      "to": "Avioni arrin në orën tetë.",
+      "note": "Für feste Fahrpläne reicht das Präsens, wie im Deutschen."
+    },
+    {
+      "id": "plaene-s08",
+      "de": "Wann wirst du aus Deutschland zurückkommen?",
+      "gj": "Kur ki me u kthy prej Gjermanisë?",
+      "st": "Kur do të kthehesh nga Gjermania?",
+      "to": "Kur do kthehesh nga Gjermania?",
+      "note": "„ki me“ ist die gegische Zukunft für „du“."
+    },
+    {
+      "id": "plaene-s09",
+      "de": "Was hast du für den Sommer vor?",
+      "gj": "Çka ke n'plan për verë?",
+      "st": "Çfarë ke në plan për verën?",
+      "to": "Ç'ke në plan për verën?"
+    },
+    {
+      "id": "plaene-s10",
+      "de": "Ich werde sicher zur Hochzeit kommen.",
+      "gj": "Sigurt kam me ardh n'dasëm.",
+      "st": "Me siguri do të vij në dasmë.",
+      "to": "Patjetër do vij në dasmë."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "plaene-c01",
+      "de": "Morgen werde ich zur Arbeit gehen.",
+      "gj": { "text": "Nesër kam ___ shku n'punë.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Nesër ___ të shkoj në punë.", "answer": "do", "distractors": ["kam", "me"] },
+      "to": { "text": "Nesër ___ shkoj në punë.", "answer": "do", "distractors": ["kam", "me"] },
+      "explanation": "Die Zukunft bildet man in Gjakova mit „kam me“ + Infinitiv, im Standard mit „do të“ + Konjunktiv, im Süden oft nur mit „do“."
+    },
+    {
+      "id": "plaene-c02",
+      "de": "Im Sommer werden wir kommen.",
+      "gj": { "text": "N'verë ___ me ardh.", "answer": "kemi", "distractors": ["kam", "kanë"] },
+      "st": { "text": "Në verë do të ___.", "answer": "vijmë", "distractors": ["vij", "vijnë"] },
+      "to": { "text": "Në verë do ___.", "answer": "vijmë", "distractors": ["vij", "vijnë"] },
+      "explanation": "In Gjakova zeigt „kam“ die Person (kemi = wir), das Verb bleibt gleich. Im Standard und im Süden steht die Person am Verb: vijmë = wir kommen."
+    },
+    {
+      "id": "plaene-c03",
+      "de": "Ich will ans Meer fahren.",
+      "gj": { "text": "Du ___ shku n'det.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Dua ___ shkoj në det.", "answer": "të", "distractors": ["me", "do"] },
+      "to": { "text": "Dua ___ vete në det.", "answer": "të", "distractors": ["me", "do"] },
+      "explanation": "Nach „wollen“ steht in Gjakova der Infinitiv mit „me“ (du me shku), im Standard „të“ + Konjunktiv (dua të shkoj)."
+    },
+    {
+      "id": "plaene-c04",
+      "de": "Du musst das Ticket kaufen.",
+      "gj": { "text": "Duhet me e ___ kartën.", "answer": "ble", "distractors": ["blesh", "blerë"] },
+      "st": { "text": "Duhet ta ___ biletën.", "answer": "blesh", "distractors": ["ble", "blerë"] },
+      "to": { "text": "Duhet ta ___ biletën.", "answer": "blesh", "distractors": ["ble", "blerë"] },
+      "explanation": "Nach „duhet me“ steht der Infinitiv, er ändert sich nie (me ble). Im Standard braucht der Konjunktiv die Person: ta blesh = dass du es kaufst."
+    },
+    {
+      "id": "plaene-c05",
+      "de": "Wann wirst du zurückkommen?",
+      "gj": { "text": "Kur ___ me u kthy?", "answer": "ki", "distractors": ["kam", "ka"] },
+      "st": { "text": "Kur do të ___?", "answer": "kthehesh", "distractors": ["kthehem", "kthehet"] },
+      "to": { "text": "Kur do ___?", "answer": "kthehesh", "distractors": ["kthehem", "kthehet"] },
+      "explanation": "Die gegische Zukunft für „du“ ist „ki me“. Im Standard trägt das Verb die Person: kthehesh = du kommst zurück."
+    },
+    {
+      "id": "plaene-c06",
+      "de": "Übermorgen fahren wir in den Urlaub.",
+      "gj": { "text": "___ kemi me shku n'pushime.", "answer": "Pasnesër", "distractors": ["Pardje", "Dje"] },
+      "st": { "text": "___ do të shkojmë me pushime.", "answer": "Pasnesër", "distractors": ["Pardje", "Dje"] },
+      "to": { "text": "___ do vemi me pushime.", "answer": "Pasnesër", "distractors": ["Pardje", "Dje"] },
+      "explanation": "Der Satz steht in der Zukunft, also passt nur ein Zeitwort der Zukunft: pasnesër (übermorgen). Pardje heißt vorgestern."
+    },
+    {
+      "id": "plaene-c07",
+      "de": "Vielleicht komme ich später.",
+      "gj": { "text": "___ vij ma vonë.", "answer": "Ndoshta", "distractors": ["Sigurt", "Dje"] },
+      "st": { "text": "___ vij më vonë.", "answer": "Ndoshta", "distractors": ["Sigurisht", "Dje"] },
+      "to": { "text": "___ vij më vonë.", "answer": "Mbase", "distractors": ["Patjetër", "Dje"] },
+      "explanation": "„Vielleicht“ heißt ndoshta, im Süden oft mbase. Sigurt, sigurisht und patjetër bedeuten das Gegenteil: sicher."
+    },
+    {
+      "id": "plaene-c08",
+      "de": "Im August gehen wir auf eine Hochzeit.",
+      "gj": { "text": "N'gusht kemi me shku n'___.", "answer": "dasëm", "distractors": ["shkollë", "punë"] },
+      "st": { "text": "Në gusht do të shkojmë në ___.", "answer": "dasmë", "distractors": ["shkollë", "punë"] },
+      "to": { "text": "Në gusht do vemi në ___.", "answer": "dasmë", "distractors": ["shkollë", "punë"] },
+      "explanation": "Die Hochzeit heißt in Gjakova „dasëm“, im Standard „dasmë“. Bestimmt ist es überall „dasma“."
+    },
+    {
+      "id": "plaene-c09",
+      "de": "Das Flugzeug kommt um neun Uhr an.",
+      "gj": { "text": "___ arrin n'orën nandë.", "answer": "Aeroplani", "distractors": ["Avioni", "Treni"] },
+      "st": { "text": "___ arrin në orën nëntë.", "answer": "Avioni", "distractors": ["Aeroplani", "Treni"] },
+      "to": { "text": "___ arrin në orën nëntë.", "answer": "Avioni", "distractors": ["Aeroplani", "Treni"] },
+      "explanation": "Im Kosovo sagt man für das Flugzeug „aeroplan“, in Albanien und im Standard „avion“. „Treni“ ist der Zug."
+    },
+    {
+      "id": "plaene-c10",
+      "de": "Er muss morgen arbeiten.",
+      "gj": { "text": "Nesër duhet ___ punue.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Nesër duhet ___ punojë.", "answer": "të", "distractors": ["me", "do"] },
+      "to": { "text": "Nesër duhet ___ punojë.", "answer": "të", "distractors": ["me", "do"] },
+      "explanation": "Nach „duhet“ folgt in Gjakova der Infinitiv mit „me“ (me punue), im Standard „të“ + Konjunktiv (të punojë)."
+    }
+  ],
+  "dialog": {
+    "title": "Sommerpläne mit dem Cousin",
+    "setting": "Du bist in Deutschland und telefonierst per Video mit deinem Cousin Blerim in Gjakova. Es geht um deinen Besuch im Sommer.",
+    "lines": [
+      {
+        "speaker": "Blerimi",
+        "de": "Hi, Cousin! Wann kommst du im Sommer?",
+        "gj": "Ç'kemi, kushëri! Kur po vjen n'verë?",
+        "st": "Ç'kemi, kushëri! Kur vjen në verë?",
+        "to": "Ç'kemi, mor kushëri! Kur vjen në verë?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ich komme Anfang Juli. Das Ticket habe ich schon gekauft.",
+        "gj": "Kam me ardh n'fillim t'korrikut. E kam ble veç kartën.",
+        "st": "Do të vij në fillim të korrikut. E kam blerë tashmë biletën.",
+        "to": "Do vij në fillim të korrikut. E bleva biletën."
+      },
+      {
+        "speaker": "Blerimi",
+        "de": "Super! Wie lange bleibst du?",
+        "gj": "Shum mir! Sa ki me ndejt?",
+        "st": "Shumë mirë! Sa do të rrish?",
+        "to": "Shumë mirë! Sa do rrish?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Vielleicht drei Wochen. Ich will alle Verwandten besuchen.",
+        "gj": "Ndoshta tri javë. Du me i vizitue krejt t'afërmit.",
+        "st": "Ndoshta tri javë. Dua t'i vizitoj të gjithë të afërmit.",
+        "to": "Mbase tri javë. Dua t'i vizitoj të gjithë të afërmit."
+      },
+      {
+        "speaker": "Blerimi",
+        "de": "Weißt du, dass Arta im Juli heiratet? Die Hochzeit ist Mitte Juli.",
+        "gj": "A e din që Arta martohet n'korrik? Dasma osht n'mes t'korrikut.",
+        "st": "A e di që Arta martohet në korrik? Dasma është në mes të korrikut.",
+        "to": "E di që Arta martohet në korrik? Dasma është në mes të korrikut."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Wirklich? Glückwunsch! Ich komme sicher zur Hochzeit.",
+        "gj": "Vërtet? Urime! Sigurt kam me ardh n'dasëm.",
+        "st": "Vërtet? Urime! Me siguri do të vij në dasmë.",
+        "to": "Vërtet? Urime! Patjetër do vij në dasmë."
+      },
+      {
+        "speaker": "Blerimi",
+        "de": "Und nach der Hochzeit, fahren wir eine Woche ans Meer?",
+        "gj": "E mbas dasmës, a po shkojmë ni javë n'det?",
+        "st": "Dhe pas dasmës, a po shkojmë një javë në det?",
+        "to": "Dhe pas dasmës, do vemi një javë në det?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ja, auf jeden Fall! Wohin fahren wir, nach Durrës oder nach Saranda?",
+        "gj": "Po, patjetër! Kah kemi me shku, n'Durrës apo n'Sarandë?",
+        "st": "Po, patjetër! Ku do të shkojmë, në Durrës apo në Sarandë?",
+        "to": "Po, patjetër! Ku do vemi, në Durrës apo në Sarandë?"
+      },
+      {
+        "speaker": "Blerimi",
+        "de": "Lieber nach Saranda, da war ich noch nie. Wir müssen früh buchen.",
+        "gj": "Ma mir n'Sarandë, aty s'kam kon kurr. Duhet me rezervue herët.",
+        "st": "Më mirë në Sarandë, atje nuk kam qenë kurrë. Duhet të rezervojmë herët.",
+        "to": "Më mirë në Sarandë, atje s'kam qenë kurrë. Duhet të rezervojmë herët."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Okay. Ich schaue heute Abend nach einem Hotel.",
+        "gj": "Ani. Kam me kqyr për hotel sonte.",
+        "st": "Mirë. Do të shikoj për hotel sonte.",
+        "to": "Mirë. Do shoh për hotel sonte."
+      },
+      {
+        "speaker": "Blerimi",
+        "de": "Also, wir sehen uns im Juli!",
+        "gj": "Hajt, shihemi n'korrik!",
+        "st": "Mirë, shihemi në korrik!",
+        "to": "Hajde, shihemi në korrik!"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Bis dann! Grüß deine Mutter von mir!",
+        "gj": "Shihemi! Të fala nanës!",
+        "st": "Shihemi! Të fala nënës!",
+        "to": "Shihemi! Të fala nënës!"
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Die Zukunft: kam me, do të, do",
+    "intro": "Für die Zukunft hat jede Form ihren eigenen Weg. Gjakova benutzt „kam“ und den Infinitiv, der Standard „do të“ und den Konjunktiv, der Süden lässt das „të“ meist weg.",
+    "sections": [
+      {
+        "heading": "Ich werde gehen: drei Wege",
+        "text": "In Gjakova konjugierst du nur **kam** (haben), das Verb bleibt als Infinitiv gleich: **kam me shku, ki me shku, ka me shku**. Im Standard bleibt **do të** gleich und das Verb ändert sich: **do të shkoj, do të shkosh**. Im Süden fällt das **të** weg: **do shkoj**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich werde gehen", "kam me shku", "do të shkoj", "do shkoj"],
+            ["du wirst gehen", "ki me shku", "do të shkosh", "do shkosh"],
+            ["er/sie wird gehen", "ka me shku", "do të shkojë", "do shkojë"],
+            ["wir werden gehen", "kemi me shku", "do të shkojmë", "do shkojmë"],
+            ["ihr werdet gehen", "keni me shku", "do të shkoni", "do shkoni"],
+            ["sie werden gehen", "kanë me shku", "do të shkojnë", "do shkojnë"]
+          ]
+        },
+        "examples": [
+          { "de": "Morgen werde ich arbeiten.", "gj": "Nesër kam me punue.", "st": "Nesër do të punoj.", "to": "Nesër do punoj." },
+          { "de": "Wann wirst du kommen?", "gj": "Kur ki me ardh?", "st": "Kur do të vish?", "to": "Kur do vish?" }
+        ],
+        "tip": "Achtung Falle: In Gjakova klingt „do të shkoj“ eher nach „ich muss gehen“. Für die Zukunft bleib im Kosovo bei „kam me“."
+      },
+      {
+        "heading": "Wollen: du me und dua të",
+        "text": "Was du willst, sagst du mit **du me** + Infinitiv (Gjakova) oder **dua të** + Konjunktiv (Standard). In Gjakova heißt „er will“ und auch „du willst“ im Gespräch **don**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich will gehen", "du me shku", "dua të shkoj", "dua të vete"],
+            ["willst du kommen?", "a don me ardh?", "a do të vish?", "do të vish?"],
+            ["er will bleiben", "don me ndejt", "do të rrijë", "do të rrijë"],
+            ["ich will nicht", "s'du", "nuk dua", "s'dua"]
+          ]
+        },
+        "examples": [
+          { "de": "Ich will ans Meer fahren.", "gj": "Du me shku n'det.", "st": "Dua të shkoj në det.", "to": "Dua të vete në det." },
+          { "de": "Willst du einen Kaffee trinken?", "gj": "A don me pi ni kafe?", "st": "A do të pish një kafe?", "to": "Do të pish një kafe?" }
+        ],
+        "tip": "„A do të vish?“ kann im Standard „Willst du kommen?“ oder „Wirst du kommen?“ heißen. Der Zusammenhang entscheidet."
+      },
+      {
+        "heading": "Müssen: duhet me und duhet të",
+        "text": "**Duhet** ändert sich nie. In Gjakova bleibt sogar das Verb danach gleich: **duhet me shku** passt für ich, du, er und wir. Im Standard steht das Verb in der Person: **duhet të shkoj, duhet të shkosh**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich muss gehen", "duhet me shku", "duhet të shkoj", "duhet të vete"],
+            ["du musst gehen", "duhet me shku", "duhet të shkosh", "duhet të vesh"],
+            ["wir müssen buchen", "duhet me rezervue", "duhet të rezervojmë", "duhet të rezervojmë"]
+          ]
+        },
+        "examples": [
+          { "de": "Wir müssen früh aufstehen.", "gj": "Duhet me u çu herët.", "st": "Duhet të ngrihemi herët.", "to": "Duhet të ngrihemi herët." }
+        ],
+        "tip": "Eselsbrücke: Gegisch ist hier faul und praktisch. Ein Infinitiv für alle Personen, fertig."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Sommer heißt Heimkommen",
+    "intro": "Im Juli und August verändert sich Gjakova. Die Diaspora kommt nach Hause, und überall wird geplant, besucht und gefeiert.",
+    "sections": [
+      {
+        "heading": "Die Diaspora kommt heim",
+        "text": "Viele Familien aus dem Kosovo leben im Ausland, vor allem in Deutschland und in der Schweiz. Im Sommer kommen sie nach Hause, und die Stadt ist plötzlich voller: Die Cafés sind bis spät besetzt, und jeden Tag stehen Besuche bei Verwandten an. Wer im Sommer kommt, plant am besten Zeit für die ganze Familie ein.",
+        "examples": [
+          { "de": "Wann kommt ihr dieses Jahr?", "gj": "Kur po vini sivjet?", "st": "Kur do të vini këtë vit?", "to": "Kur do vini këtë vit?" }
+        ],
+        "tip": "„Sivjet“ heißt „dieses Jahr“. Diese Frage hörst du in jedem Telefonat mit den Verwandten ab dem Frühling."
+      },
+      {
+        "heading": "Hochzeitszeit im Juli und August",
+        "text": "Weil dann alle da sind, feiern viele Familien ihre Hochzeiten (**dasma**) im Juli und August. Die Feste sind groß und laut, mit viel Musik, Tanz und vielen Gästen. Eine Einladung zur Dasma nimmt man ernst, und man plant seinen Besuch oft danach.",
+        "examples": [
+          { "de": "Glückwunsch! Viel Glück!", "gj": "Urime! Me fat!", "st": "Urime! Me fat!", "to": "Urime! Me fat!" }
+        ]
+      },
+      {
+        "heading": "Gute Wünsche für jeden Plan",
+        "text": "Zu Plänen gehören Wünsche. Vor einer Reise sagt man **Rrugë t'mbarë!** (Gute Reise), zu einer Hochzeit oder einem neuen Job **Urime!** (Glückwunsch), und wer etwas Neues anfängt, hört **Suksese!** (Viel Erfolg).",
+        "tip": "Auf „Rrugë t'mbarë!“ antwortest du einfach mit „Falemnderit!“. Älteren Leuten gegenüber passt auch „Shnet paç!“, bleib gesund."
+      }
+    ]
+  },
+  "proverbs": [
+    {
+      "id": "plaene-p01",
+      "gj": "Punën e sotme mos e lë për nesër.",
+      "st": "Punën e sotme mos e lër për nesër.",
+      "to": "Punën e sotme mos e lër për nesër.",
+      "literal": "Die heutige Arbeit lass nicht für morgen.",
+      "meaning": "Erledige, was ansteht, sofort, statt es zu verschieben.",
+      "german": "Was du heute kannst besorgen, das verschiebe nicht auf morgen."
+    }
+  ]
+}

@@ -1,0 +1,757 @@
+{
+  "id": "gastfreundschaft",
+  "level": 1,
+  "order": 3,
+  "title": "Gastfreundschaft",
+  "titleSq": "Mikpritja",
+  "description": "Du lernst, wie man Gäste empfängt und selbst als Gast auftritt: willkommen heißen, anbieten, höflich annehmen, sich bedanken und verabschieden.",
+  "icon": "house",
+  "words": [
+    {
+      "id": "gastfreundschaft-001",
+      "de": "der Gast",
+      "gj": "mysafir",
+      "st": "mysafir",
+      "to": "mysafir",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Heute Abend kommen Gäste zu uns.",
+        "gj": "Sonte na vijnë mysafirë.",
+        "st": "Sonte na vijnë mysafirë.",
+        "to": "Sonte na vijnë mysafirë."
+      },
+      "coach": "„Mysafir“ kommt aus dem Türkischen und ist im Alltag das normale Wort für Besuch. Der Plural ist „mysafirë“, mit Artikel „mysafiri“, der Gast.",
+      "pron": "y wie ü: „mü-sa-FIR“.",
+      "register": "neutral",
+      "alt": { "gj": ["musafir", "mysafiri"], "st": ["mysafiri"], "to": ["mysafiri"] }
+    },
+    {
+      "id": "gastfreundschaft-002",
+      "de": "der Freund / der Gast (feierlich)",
+      "gj": "mik",
+      "st": "mik",
+      "to": "mik",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ein Gast ist bei uns heilig.",
+        "gj": "Miku te na osht i shenjtë.",
+        "st": "Miku te ne është i shenjtë.",
+        "to": "Miku te ne është i shenjtë."
+      },
+      "coach": "„Mik“ ist Freund und Gast zugleich, darum heißt Gastfreundschaft „mikpritje“, wörtlich „Gast-Empfang“. In alten Sprüchen steht immer „miku“.",
+      "register": "neutral",
+      "alt": { "gj": ["miku"], "st": ["miku"], "to": ["miku"] }
+    },
+    {
+      "id": "gastfreundschaft-003",
+      "de": "die Gastfreundschaft",
+      "gj": "mikpritje",
+      "st": "mikpritje",
+      "to": "mikpritje",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Gastfreundschaft in Gjakova ist berühmt.",
+        "gj": "Mikpritja n'Gjakovë osht e njoftun.",
+        "st": "Mikpritja në Gjakovë është e njohur.",
+        "to": "Mikpritja në Gjakovë është e njohur."
+      },
+      "coach": "„Mik“ plus „pritje“ (Empfang, Warten): Gastfreundschaft ist bei Albanern fast eine Ehrensache. „E njoftun“ ist das gegische „e njohur“, bekannt.",
+      "register": "neutral",
+      "alt": { "gj": ["mikpritja"], "st": ["mikpritja"], "to": ["mikpritja"] }
+    },
+    {
+      "id": "gastfreundschaft-004",
+      "de": "der Gastgeber / der Hausherr",
+      "gj": "i zoti i shpisë",
+      "st": "i zoti i shtëpisë",
+      "to": "i zoti i shtëpisë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Der Hausherr sitzt neben dem Gast.",
+        "gj": "I zoti i shpisë rri afër mysafirit.",
+        "st": "I zoti i shtëpisë rri pranë mysafirit.",
+        "to": "I zoti i shtëpisë rri pranë mysafirit."
+      },
+      "coach": "Wörtlich „der Herr des Hauses“. Er begrüßt die Gäste zuerst und sorgt dafür, dass niemandem etwas fehlt.",
+      "register": "neutral",
+      "alt": { "gj": ["i zoti i shtëpisë", "nikoqiri"], "st": ["nikoqiri"], "to": ["nikoqiri"] }
+    },
+    {
+      "id": "gastfreundschaft-005",
+      "de": "die Gastgeberin / die Hausherrin",
+      "gj": "e zonja e shpisë",
+      "st": "e zonja e shtëpisë",
+      "to": "e zonja e shtëpisë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Die Hausherrin bringt Tee und Süßes.",
+        "gj": "E zonja e shpisë po qet çaj e ëmbëlsira.",
+        "st": "E zonja e shtëpisë sjell çaj dhe ëmbëlsira.",
+        "to": "E zonja e shtëpisë sjell çaj dhe ëmbëlsira."
+      },
+      "coach": "Lob ihr Essen und ihren Tee, das freut sie mehr als jedes Geschenk. „Po qet“ heißt hier im Kosovo „sie tischt auf“.",
+      "register": "neutral",
+      "alt": { "gj": ["e zonja e shtëpisë", "nikoqirja"], "st": ["nikoqirja"], "to": ["nikoqirja"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gastfreundschaft-006",
+      "de": "willkommen (du bist gekommen)",
+      "gj": "Mirë se erdhe",
+      "st": "Mirë se erdhe",
+      "to": "Mirë se erdhe",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Willkommen! Wie war die Reise?",
+        "gj": "Mirë se erdhe! Qysh e kalove rrugën?",
+        "st": "Mirë se erdhe! Si e kalove rrugën?",
+        "to": "Mirë se erdhe! Si e kalove rrugën?"
+      },
+      "coach": "Das sagt man, wenn der Gast gerade angekommen ist. Zu mehreren oder höflich heißt es „Mirë se erdhët“.",
+      "register": "neutral",
+      "alt": { "gj": ["Mirë se erdhët", "Mirëseerdhe", "Mirseerdhe"], "st": ["Mirë se erdhët"], "to": ["Mirë se erdhët"] }
+    },
+    {
+      "id": "gastfreundschaft-007",
+      "de": "Schön, euch anzutreffen (Antwort des Gastes)",
+      "gj": "Mirë se ju gjeta",
+      "st": "Mirë se ju gjeta",
+      "to": "Mirë se ju gjeta",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Schön, euch anzutreffen! Wie geht es euch?",
+        "gj": "Mirë se ju gjeta! Qysh jeni?",
+        "st": "Mirë se ju gjeta! Si jeni?",
+        "to": "Mirë se ju gjeta! Si jeni?"
+      },
+      "coach": "Die perfekte Antwort auf „Mirë se erdhe“, wörtlich „gut, dass ich euch angetroffen habe“. Wer das sagt, hat bei den Gastgebern sofort einen Stein im Brett.",
+      "register": "formell",
+      "alt": { "gj": ["Mirë se t'gjeta", "Mirë se të gjeta"], "st": ["Mirë se të gjeta"], "to": ["Mirë se të gjeta"] }
+    },
+    {
+      "id": "gastfreundschaft-008",
+      "de": "bitte sehr / bitte, komm / nimm",
+      "gj": "bujrum",
+      "st": "urdhëro",
+      "to": "urdhëro",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Bitte sehr, setz dich hier!",
+        "gj": "Bujrum, ulu qitu!",
+        "st": "Urdhëro, ulu këtu!",
+        "to": "Urdhëro, ulu këtu!"
+      },
+      "coach": "„Bujrum“ ist das Zauberwort jedes Gastgebers im Kosovo: Komm rein, setz dich, nimm, iss. Es kommt aus dem Türkischen. In Albanien sagt man „urdhëro“, zu mehreren „urdhëroni“.",
+      "register": "neutral",
+      "alt": { "gj": ["buyrum", "urdhno", "urdhëro"], "st": ["urdhëroni"], "to": ["urdhëroni", "ja"] }
+    },
+    {
+      "id": "gastfreundschaft-009",
+      "de": "setz dich",
+      "gj": "ulu",
+      "st": "ulu",
+      "to": "ulu",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Setz dich, ich mache Tee.",
+        "gj": "Ulu, po boj ni çaj.",
+        "st": "Ulu, po bëj një çaj.",
+        "to": "Ulu, po bëj një çaj."
+      },
+      "coach": "Das -u am Ende macht den Befehl rückbezüglich: „setz dich“. Zu mehreren oder höflich sagt man „uluni“.",
+      "register": "neutral",
+      "alt": { "gj": ["uluni"], "st": ["uluni"], "to": ["uluni"] }
+    },
+    {
+      "id": "gastfreundschaft-010",
+      "de": "komm herein",
+      "gj": "hajde mrena",
+      "st": "hyr brenda",
+      "to": "hyr brenda",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Komm herein, draußen ist es kalt!",
+        "gj": "Hajde mrena, jashtë osht ftohtë!",
+        "st": "Hyr brenda, jashtë është ftohtë!",
+        "to": "Hyr brenda, jashtë bën ftohtë!"
+      },
+      "coach": "„Mrena“ ist das gegische „brenda“, drinnen. Im Kosovo winkt man dich mit „Hajde mrena!“ ins Haus, in Albanien eher mit „Hyr brenda!“ oder „Eja brenda!“.",
+      "register": "locker",
+      "alt": { "gj": ["hyr mrena", "hajt mrena", "hyn mrena"], "st": ["eja brenda"], "to": ["hajde brenda"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gastfreundschaft-011",
+      "de": "Fühl dich wie zu Hause",
+      "gj": "Ndihu si n'shpi tande",
+      "st": "Ndihu si në shtëpinë tënde",
+      "to": "Ndjehu si në shtëpinë tënde",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Bitte sehr, fühl dich wie zu Hause!",
+        "gj": "Bujrum, ndihu si n'shpi tande!",
+        "st": "Urdhëro, ndihu si në shtëpinë tënde!",
+        "to": "Urdhëro, ndjehu si në shtëpinë tënde!"
+      },
+      "coach": "Das meinen die Gastgeber ernst. Trotzdem gilt: Ein guter Gast wartet, bis man ihm einen Platz anbietet. „Tande“ ist das Kosovo-„tënde“, deine.",
+      "register": "neutral",
+      "alt": { "gj": ["Ndihu si n'shpi tënde", "Ndihu si në shtëpinë tënde"], "to": ["Ndihu si në shtëpinë tënde"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gastfreundschaft-012",
+      "de": "bewirten / spendieren",
+      "gj": "me qerasë",
+      "st": "të qerasësh",
+      "to": "të qerasësh",
+      "pos": "verb",
+      "example": {
+        "de": "Er hat uns mit Kaffee und Lokum bewirtet.",
+        "gj": "Na ka qerasë me kafe e lokum.",
+        "st": "Na ka qerasur me kafe dhe llokum.",
+        "to": "Na ka qerasur me kafe dhe llokum."
+      },
+      "coach": "„Me qerasë“ heißt etwas anbieten oder ausgeben, zu Hause wie im Café. Gegisch ist das Partizip kurz: „qerasë“ statt „qerasur“.",
+      "pron": "q ist ein weiches tj, im Kosovo fast tsch: „tsche-RA-se“.",
+      "register": "neutral",
+      "alt": { "gj": ["me qeras", "me qerasun"], "st": ["qeras"], "to": ["qeras"] }
+    },
+    {
+      "id": "gastfreundschaft-013",
+      "de": "ablehnen",
+      "gj": "me refuzue",
+      "st": "të refuzosh",
+      "to": "të refuzosh",
+      "pos": "verb",
+      "example": {
+        "de": "Bei uns lehnt man Kaffee nicht ab.",
+        "gj": "Te na s'e refuzon kafen.",
+        "st": "Te ne nuk e refuzon kafenë.",
+        "to": "Te ne nuk e refuzon kafenë."
+      },
+      "coach": "Eine Einladung oder ein Getränk glatt abzulehnen, wirkt im Kosovo unhöflich. Nimm wenigstens einen Schluck oder ein kleines Stück.",
+      "register": "neutral",
+      "alt": { "gj": ["me refuzu"], "st": ["refuzoj"], "to": ["refuzoj"] }
+    },
+    {
+      "id": "gastfreundschaft-014",
+      "de": "nicht nötig, danke",
+      "gj": "S'ka nevojë, falemnderit",
+      "st": "S'ka nevojë, faleminderit",
+      "to": "S'ka nevojë, faleminderit",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Nicht nötig, danke, ich bin satt.",
+        "gj": "S'ka nevojë, falemnderit, jam ngi.",
+        "st": "S'ka nevojë, faleminderit, jam ngopur.",
+        "to": "S'ka nevojë, faleminderit, jam ngopur."
+      },
+      "coach": "Erwarte nicht, dass das beim ersten Mal akzeptiert wird. Die Gastgeber fragen zwei-, dreimal nach, das gehört zum Spiel. „Jam ngi“ ist Kosovo für „ich bin satt“.",
+      "register": "neutral",
+      "alt": { "gj": ["S'ka nevojë", "Ska nevojë"], "st": ["S'ka nevojë"], "to": ["S'ka nevojë", "Rrofsh, s'ka nevojë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gastfreundschaft-015",
+      "de": "die Hausschuhe",
+      "gj": "papuçe",
+      "st": "pantofla",
+      "to": "pantofla",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Hier sind Hausschuhe für dich.",
+        "gj": "Qitu i ke papuçet.",
+        "st": "Këtu i ke pantoflat.",
+        "to": "Këtu i ke pantoflat."
+      },
+      "coach": "In fast jedem Haus im Kosovo stehen am Eingang Hausschuhe für Gäste bereit. Das Wort „papuçe“ kommt aus dem Türkischen.",
+      "pron": "ç wie tsch: „pa-PU-tsche“.",
+      "register": "neutral",
+      "alt": { "gj": ["papuçet", "patofla"], "st": ["papuçe", "pantoflat"], "to": ["papuçe", "pantoflat"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gastfreundschaft-016",
+      "de": "die Schuhe ausziehen",
+      "gj": "me i hjek këpucët",
+      "st": "të heqësh këpucët",
+      "to": "të heqësh këpucët",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Soll ich die Schuhe ausziehen?",
+        "gj": "A t'i hjek këpucët?",
+        "st": "A t'i heq këpucët?",
+        "to": "T'i heq këpucët?"
+      },
+      "coach": "Frag lieber nach, auch wenn die Antwort oft „S'ka gajle“ ist. Meistens zieht man die Schuhe an der Tür aus und schlüpft in die Hausschuhe.",
+      "register": "neutral",
+      "alt": { "gj": ["me i hjekë këpucët", "me i heq këpucët"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gastfreundschaft-017",
+      "de": "die Oda (Gästeraum)",
+      "gj": "odë",
+      "st": "odë",
+      "to": "odë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Männer sitzen in der Oda.",
+        "gj": "Burrat rrinë n'odë.",
+        "st": "Burrat rrinë në odë.",
+        "to": "Burrat rrinë në odë."
+      },
+      "coach": "Die „oda“ war früher der Gästeraum der Männer, nahe am Eingang. Dort trank man Kaffee, erzählte, sang und schlichtete Streit.",
+      "culture": "Die traditionelle Oda hat Sitzkissen an den Wänden und oft eine Feuerstelle.",
+      "register": "neutral",
+      "alt": { "gj": ["oda"], "st": ["oda"], "to": ["oda"] }
+    },
+    {
+      "id": "gastfreundschaft-018",
+      "de": "das Geschenk",
+      "gj": "dhuratë",
+      "st": "dhuratë",
+      "to": "dhuratë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Das ist ein kleines Geschenk für euch.",
+        "gj": "Kjo osht ni dhuratë e vogël për ju.",
+        "st": "Kjo është një dhuratë e vogël për ju.",
+        "to": "Kjo është një dhuratë e vogël për ju."
+      },
+      "coach": "Mit leeren Händen kommt man nicht zu Besuch: Süßes, Kaffee oder Obst reichen. Ältere sagen für das Mitbringsel auch „peshqesh“.",
+      "pron": "dh wie das englische th in „this“: „dhu-RA-te“.",
+      "register": "neutral",
+      "alt": { "gj": ["dhurat", "peshqesh"], "st": ["peshqesh"], "to": ["peshqesh"] }
+    },
+    {
+      "id": "gastfreundschaft-019",
+      "de": "das Lokum",
+      "gj": "lokum",
+      "st": "llokum",
+      "to": "llokum",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Nimm ein Lokum zum Kaffee!",
+        "gj": "Merr ni lokum me kafe!",
+        "st": "Merr një llokum me kafenë!",
+        "to": "Merr një llokum me kafenë!"
+      },
+      "coach": "Zum türkischen Kaffee gibt es für Gäste oft ein Stück Lokum, die süßen Würfel mit Puderzucker. Im Kosovo sagt man „lokum“, im Standard schreibt man „llokum“.",
+      "register": "neutral",
+      "alt": { "gj": ["llokum"], "st": ["lokum"], "to": ["lokum"] }
+    },
+    {
+      "id": "gastfreundschaft-020",
+      "de": "kommen",
+      "gj": "me ardh",
+      "st": "të vish",
+      "to": "të vish",
+      "pos": "verb",
+      "example": {
+        "de": "Wann kommst du zu uns?",
+        "gj": "Kur ki me ardh te na?",
+        "st": "Kur do të vish te ne?",
+        "to": "Kur do vish te ne?"
+      },
+      "coach": "Typisch Gjakova: Infinitiv mit „me“. Fragt dich jemand „Kur ki me ardh?“, ist das eine echte Einladung, keine Floskel.",
+      "register": "neutral",
+      "alt": { "gj": ["me ardhë", "me ardhun"], "st": ["vij"], "to": ["vij"] }
+    },
+    {
+      "id": "gastfreundschaft-021",
+      "de": "hineingehen / eintreten",
+      "gj": "me hy",
+      "st": "të hysh",
+      "to": "të hysh",
+      "pos": "verb",
+      "example": {
+        "de": "Wir gehen hinein und setzen uns.",
+        "gj": "Po hyjmë mrena e po ulemi.",
+        "st": "Po hyjmë brenda dhe po ulemi.",
+        "to": "Po hyjmë brenda e po ulemi."
+      },
+      "coach": "Die Befehlsform ist „hyr“, zu mehreren „hyni“. Wer zuerst durch die Tür geht? Meist schiebt man den Gast höflich vor.",
+      "register": "neutral",
+      "alt": { "st": ["hyj"], "to": ["hyj"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "gastfreundschaft-022",
+      "de": "nehmen",
+      "gj": "me marrë",
+      "st": "të marrësh",
+      "to": "të marrësh",
+      "pos": "verb",
+      "example": {
+        "de": "Nimm noch ein Stück, bitte!",
+        "gj": "Merr edhe ni copë, të lutem!",
+        "st": "Merr edhe një copë, të lutem!",
+        "to": "Merr edhe një copë, të lutem!"
+      },
+      "coach": "„Merr!“ ist der Befehl, den du als Gast am häufigsten hörst. Höflich zu mehreren: „Merrni!“.",
+      "register": "neutral",
+      "alt": { "gj": ["me marr"], "st": ["marr"], "to": ["marr"] }
+    },
+    {
+      "id": "gastfreundschaft-023",
+      "de": "der Besuch",
+      "gj": "vizitë",
+      "st": "vizitë",
+      "to": "vizitë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Am Sonntag gehen wir zu Oma zu Besuch.",
+        "gj": "T'dielën shkojmë për vizitë te gjyshja.",
+        "st": "Të dielën shkojmë për vizitë te gjyshja.",
+        "to": "Të dielën vemi për vizitë te gjyshja."
+      },
+      "coach": "Besuche sind im Kosovo spontan und häufig, vor allem bei Familie und Nachbarn. Wer lange nicht vorbeikommt, hört bald ein vorwurfsvolles „Ku je, s'po t'shohim hiç?“.",
+      "register": "neutral",
+      "alt": { "gj": ["vizit"] }
+    },
+    {
+      "id": "gastfreundschaft-024",
+      "de": "der Plausch / die Unterhaltung",
+      "gj": "muhabet",
+      "st": "bisedë",
+      "to": "muhabet",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Wir haben bis spät geplaudert.",
+        "gj": "Kemi ba muhabet deri vonë.",
+        "st": "Kemi biseduar deri vonë.",
+        "to": "Kemi bërë muhabet deri vonë."
+      },
+      "coach": "„Me bo muhabet“ ist das gemütliche Reden beim Kaffee, das Herz jedes Besuchs. Das Wort kennt man im Kosovo und in Albanien, im Standard schreibt man eher „bisedë“.",
+      "register": "locker",
+      "alt": { "gj": ["muhabeti"], "st": ["muhabet"], "to": ["bisedë"] }
+    },
+    {
+      "id": "gastfreundschaft-025",
+      "de": "Danke für die Gastfreundschaft",
+      "gj": "Falemnderit për mikpritjen",
+      "st": "Faleminderit për mikpritjen",
+      "to": "Faleminderit për mikpritjen",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Vielen Dank für die Gastfreundschaft, es war wunderbar.",
+        "gj": "Falemnderit shum për mikpritjen, ishte mrekulli.",
+        "st": "Faleminderit shumë për mikpritjen, ishte mrekulli.",
+        "to": "Faleminderit shumë për mikpritjen, ishte mrekulli."
+      },
+      "coach": "Das sagst du beim Gehen an der Tür. Die Gastgeber antworten oft „S'ka përse, hajde prap!“.",
+      "register": "formell",
+      "alt": { "gj": ["Faleminderit për mikpritjen"], "to": ["Rrofsh për mikpritjen"] }
+    },
+    {
+      "id": "gastfreundschaft-026",
+      "de": "ich muss gehen",
+      "gj": "duhet me shku",
+      "st": "duhet të shkoj",
+      "to": "duhet të iki",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Es ist spät, ich muss jetzt gehen.",
+        "gj": "Osht vonë, tash duhet me shku.",
+        "st": "Është vonë, tani duhet të shkoj.",
+        "to": "Është vonë, tani duhet të iki."
+      },
+      "coach": "Rechne damit, dass man dich noch eine Weile aufhält. Kündige deinen Aufbruch ruhig zehn Minuten vorher an.",
+      "register": "neutral",
+      "alt": { "gj": ["duhet me ikë", "duhet me ik"], "st": ["duhet të iki"], "to": ["duhet të vete", "duhet të shkoj"] }
+    },
+    {
+      "id": "gastfreundschaft-027",
+      "de": "bleib noch ein bisschen",
+      "gj": "rri edhe pak",
+      "st": "rri edhe pak",
+      "to": "rri edhe pak",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Wohin gehst du? Bleib noch ein bisschen!",
+        "gj": "Kah po shkon? Rri edhe pak!",
+        "st": "Ku po shkon? Rri edhe pak!",
+        "to": "Ku po vete? Rri edhe pak, mor!"
+      },
+      "coach": "Das hörst du garantiert, sobald du aufstehst. Es ist ehrlich gemeint, aber nach dem zweiten oder dritten Mal darfst du freundlich gehen.",
+      "pron": "rr stark gerollt: „rri“.",
+      "register": "locker",
+      "alt": { "gj": ["ndalu edhe pak"] }
+    },
+    {
+      "id": "gastfreundschaft-028",
+      "de": "komm wieder",
+      "gj": "hajde prap",
+      "st": "eja përsëri",
+      "to": "hajde prapë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Danke, dass du gekommen bist, komm bald wieder!",
+        "gj": "Falemnderit që erdhe, hajde prap shpejt!",
+        "st": "Faleminderit që erdhe, eja përsëri shpejt!",
+        "to": "Rrofsh që erdhe, hajde prapë shpejt!"
+      },
+      "coach": "Mit diesem Satz verabschieden Gastgeber im Kosovo ihre Gäste an der Tür. „Prap“ ist die Kurzform von „prapë“, wieder.",
+      "register": "locker",
+      "alt": { "gj": ["hajde prapë", "hajt prap"], "st": ["eja prapë", "hajde përsëri"], "to": ["eja përsëri"] }
+    },
+    {
+      "id": "gastfreundschaft-029",
+      "de": "gute Reise / komm gut heim",
+      "gj": "Udha e mbarë",
+      "st": "Rrugë të mbarë",
+      "to": "Rrugë të mbarë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Komm gut heim und grüß die Familie!",
+        "gj": "Udha e mbarë e t'fala n'shpi!",
+        "st": "Rrugë të mbarë dhe të fala në shtëpi!",
+        "to": "Rrugë të mbarë dhe të fala në shtëpi!"
+      },
+      "coach": "Das wünscht man jedem Gast beim Gehen, egal ob er zwei Straßen weiter wohnt oder nach Deutschland fliegt. „Udha“ ist ein altes Wort für Weg.",
+      "register": "neutral",
+      "alt": { "gj": ["Rrugë t'mbarë", "Rrugë të mbarë"], "st": ["Udha e mbarë"], "to": ["Udha e mbarë"] }
+    },
+    {
+      "id": "gastfreundschaft-030",
+      "de": "das Haus / das Zuhause",
+      "gj": "shpi",
+      "st": "shtëpi",
+      "to": "shtëpi",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Unser Haus ist auch dein Haus.",
+        "gj": "Shpia jonë osht edhe shpia jote.",
+        "st": "Shtëpia jonë është edhe shtëpia jote.",
+        "to": "Shtëpia jonë është edhe shtëpia jote."
+      },
+      "coach": "„Shpi“ ist eines der wichtigsten Kosovo-Wörter: Haus, Zuhause und Familie zugleich. „N'shpi“ heißt zu Hause, „t'shpisë“ die Leute daheim.",
+      "register": "neutral",
+      "alt": { "gj": ["shpia", "shtëpi"], "st": ["shtëpia"], "to": ["shtëpia"] }
+    }
+  ],
+  "sentences": [
+    { "id": "gastfreundschaft-s01", "de": "Willkommen, komm herein und setz dich!", "gj": "Mirë se erdhe, hajde mrena e ulu!", "st": "Mirë se erdhe, hyr brenda dhe ulu!", "to": "Mirë se erdhe, hyr brenda e ulu!", "note": "Zwei Befehle hintereinander: hajde / hyr und ulu." },
+    { "id": "gastfreundschaft-s02", "de": "Heute haben wir Gäste zu Hause.", "gj": "Sot kemi mysafirë n'shpi.", "st": "Sot kemi mysafirë në shtëpi.", "to": "Sot kemi mysafirë në shtëpi.", "note": "kemi = wir haben, von kam (haben)." },
+    { "id": "gastfreundschaft-s03", "de": "Nimm noch ein Stück, bitte.", "gj": "Merr edhe ni copë, të lutem.", "st": "Merr edhe një copë, të lutem.", "to": "Merr edhe një copë, të lutem.", "note": "merr = nimm (Befehlsform von marr)." },
+    { "id": "gastfreundschaft-s04", "de": "Ich habe ein kleines Geschenk mitgebracht.", "gj": "Kam pru ni dhuratë t'vogël.", "st": "Kam sjellë një dhuratë të vogël.", "to": "Kam sjellë një dhuratë të vogël.", "note": "„pru“ ist das gegische Partizip für „gebracht“, im Standard „sjellë“." },
+    { "id": "gastfreundschaft-s05", "de": "Zieh die Schuhe aus und nimm die Hausschuhe.", "gj": "Hiqi këpucët e merri papuçet.", "st": "Hiqi këpucët dhe merri pantoflat.", "to": "Hiqi këpucët dhe merri pantoflat.", "note": "hiqi, merri: Befehl + kurzes „i“ für „sie“ (die Schuhe)." },
+    { "id": "gastfreundschaft-s06", "de": "Bei uns ist der Gast heilig.", "gj": "Te na mysafiri osht i shenjtë.", "st": "Te ne mysafiri është i shenjtë.", "to": "Te ne mysafiri është i shenjtë.", "note": "„te na“ (Gjakova) = „te ne“ (Standard) = bei uns." },
+    { "id": "gastfreundschaft-s07", "de": "Ich muss jetzt nach Hause gehen.", "gj": "Tash duhet me shku n'shpi.", "st": "Tani duhet të shkoj në shtëpi.", "to": "Tani duhet të vete në shtëpi.", "note": "duhet + me-Infinitiv in Gjakova, duhet të + Konjunktiv im Standard." },
+    { "id": "gastfreundschaft-s08", "de": "Mach dir keine Mühe, ich habe gerade gegessen.", "gj": "Mos u mundo, sapo kam hangër.", "st": "Mos u mundo, sapo kam ngrënë.", "to": "Mos u mundo, sapo kam ngrënë.", "note": "Verbotener Befehl mit „mos“. hangër (Gjakova) = ngrënë (Standard)." },
+    { "id": "gastfreundschaft-s09", "de": "Die Männer sitzen in der Oda und trinken Tee.", "gj": "Burrat rrinë n'odë e pijnë çaj.", "st": "Burrat rrinë në odë dhe pinë çaj.", "to": "Burrat rrinë në odë dhe pinë çaj.", "note": "„e“ heißt in Gjakova oft „und“, im Standard schreibt man meist „dhe“." },
+    { "id": "gastfreundschaft-s10", "de": "Danke für alles, komm auch du zu uns!", "gj": "Falemnderit për krejt, hajde edhe ti te na!", "st": "Faleminderit për të gjitha, eja edhe ti te ne!", "to": "Faleminderit për të gjitha, hajde edhe ti te ne!", "note": "Eine Gegeneinladung ist die schönste Art, sich zu bedanken." }
+  ],
+  "cloze": [
+    {
+      "id": "gastfreundschaft-c01",
+      "de": "Setz dich, bitte!",
+      "gj": { "text": "___, të lutem!", "answer": "Ulu", "distractors": ["Ulem", "Ulet"] },
+      "st": { "text": "___, të lutem!", "answer": "Ulu", "distractors": ["Ulem", "Ulet"] },
+      "to": { "text": "___, të lutem!", "answer": "Ulu", "distractors": ["Ulem", "Ulet"] },
+      "explanation": "Der Befehl für „setz dich“ ist „ulu“. „Ulem“ heißt ich setze mich, „ulet“ er setzt sich."
+    },
+    {
+      "id": "gastfreundschaft-c02",
+      "de": "Setzt euch bitte! / Setzen Sie sich bitte!",
+      "gj": { "text": "___, ju lutem!", "answer": "Uluni", "distractors": ["Ulu", "Ulemi"] },
+      "st": { "text": "___, ju lutem!", "answer": "Uluni", "distractors": ["Ulu", "Ulemi"] },
+      "to": { "text": "___, ju lutem!", "answer": "Uluni", "distractors": ["Ulu", "Ulemi"] },
+      "explanation": "Zu mehreren oder höflich hängt man -ni an den Befehl: ulu → uluni. „Ju lutem“ zeigt, dass die höfliche Form gemeint ist."
+    },
+    {
+      "id": "gastfreundschaft-c03",
+      "de": "Komm herein!",
+      "gj": { "text": "___ mrena!", "answer": "Hyr", "distractors": ["Dil", "Shko"] },
+      "st": { "text": "___ brenda!", "answer": "Hyr", "distractors": ["Dil", "Shko"] },
+      "to": { "text": "___ brenda!", "answer": "Hyr", "distractors": ["Dil", "Shko"] },
+      "explanation": "„Hyr“ ist der Befehl von hyj (eintreten). „Dil“ heißt geh hinaus, „shko“ geh weg. Drinnen heißt in Gjakova „mrena“, im Standard „brenda“."
+    },
+    {
+      "id": "gastfreundschaft-c04",
+      "de": "Nimm ein Lokum!",
+      "gj": { "text": "___ ni lokum!", "answer": "Merr", "distractors": ["Marr", "Merrni"] },
+      "st": { "text": "___ një llokum!", "answer": "Merr", "distractors": ["Marr", "Merrni"] },
+      "to": { "text": "___ një llokum!", "answer": "Merr", "distractors": ["Marr", "Merrni"] },
+      "explanation": "Der Befehl an eine Person ist „merr“. „Marr“ heißt ich nehme, „merrni“ ist der Befehl an mehrere."
+    },
+    {
+      "id": "gastfreundschaft-c05",
+      "de": "Heute haben wir Gäste.",
+      "gj": { "text": "Sot ___ mysafirë.", "answer": "kemi", "distractors": ["keni", "kam"] },
+      "st": { "text": "Sot ___ mysafirë.", "answer": "kemi", "distractors": ["keni", "kam"] },
+      "to": { "text": "Sot ___ mysafirë.", "answer": "kemi", "distractors": ["keni", "kam"] },
+      "explanation": "„Kemi“ heißt wir haben. „Keni“ ist ihr habt, „kam“ ich habe."
+    },
+    {
+      "id": "gastfreundschaft-c06",
+      "de": "Haben Sie Kinder?",
+      "gj": { "text": "A ___ fmijë?", "answer": "keni", "distractors": ["kemi", "kanë"] },
+      "st": { "text": "A ___ fëmijë?", "answer": "keni", "distractors": ["kemi", "kanë"] },
+      "to": { "text": "A ___ kalama?", "answer": "keni", "distractors": ["kemi", "kanë"] },
+      "explanation": "Die höfliche Sie-Form ist dieselbe wie „ihr habt“: keni. „Kemi“ heißt wir haben, „kanë“ sie haben."
+    },
+    {
+      "id": "gastfreundschaft-c07",
+      "de": "Schön, euch anzutreffen!",
+      "gj": { "text": "Mirë se ju ___!", "answer": "gjeta", "distractors": ["erdhe", "pashë"] },
+      "st": { "text": "Mirë se ju ___!", "answer": "gjeta", "distractors": ["erdhe", "pashë"] },
+      "to": { "text": "Mirë se ju ___!", "answer": "gjeta", "distractors": ["erdhe", "pashë"] },
+      "explanation": "Der Gast antwortet auf „Mirë se erdhe“ mit „Mirë se ju gjeta“ (gut, dass ich euch angetroffen habe). „Erdhe“ sagt der Gastgeber."
+    },
+    {
+      "id": "gastfreundschaft-c08",
+      "de": "Macht euch keine Mühe!",
+      "gj": { "text": "___ u mundoni!", "answer": "Mos", "distractors": ["Nuk", "S'"] },
+      "st": { "text": "___ u mundoni!", "answer": "Mos", "distractors": ["Nuk", "S'"] },
+      "to": { "text": "___ u mundoni!", "answer": "Mos", "distractors": ["Nuk", "S'"] },
+      "explanation": "Einen Befehl verneint man mit „mos“, nicht mit „nuk“ oder „s'“. Mos u mundoni = macht euch keine Mühe."
+    },
+    {
+      "id": "gastfreundschaft-c09",
+      "de": "Ich muss jetzt gehen.",
+      "gj": { "text": "Tash duhet ___ shku.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Tani duhet ___ shkoj.", "answer": "të", "distractors": ["me", "do"] },
+      "to": { "text": "Tani duhet ___ iki.", "answer": "të", "distractors": ["me", "do"] },
+      "explanation": "Nach „duhet“ (man muss) folgt in Gjakova der Infinitiv mit „me“, im Standard und im Süden „të“ + Konjunktiv."
+    },
+    {
+      "id": "gastfreundschaft-c10",
+      "de": "Bei uns ist der Gast heilig.",
+      "gj": { "text": "Te na ___ osht i shenjtë.", "answer": "mysafiri", "distractors": ["mysafir", "mysafirin"] },
+      "st": { "text": "Te ne ___ është i shenjtë.", "answer": "mysafiri", "distractors": ["mysafir", "mysafirin"] },
+      "to": { "text": "Te ne ___ është i shenjtë.", "answer": "mysafiri", "distractors": ["mysafir", "mysafirin"] },
+      "explanation": "Der Gast ist hier Subjekt und bestimmt, darum „mysafiri“ mit Artikel -i. „Mysafirin“ wäre Akkusativ."
+    }
+  ],
+  "dialog": {
+    "title": "Zu Besuch bei Familie Krasniqi",
+    "setting": "Du bist zum ersten Mal bei Baca Ilir und Teta Mimoza in Gjakova eingeladen. Du klingelst, und Baca Ilir öffnet die Tür.",
+    "lines": [
+      { "speaker": "Baca Ilir", "de": "Oh, willkommen! Komm herein!", "gj": "O, mirë se erdhe! Hajde mrena!", "st": "O, mirë se erdhe! Hyr brenda!", "to": "O, mirë se erdhe! Hyr brenda!" },
+      { "speaker": "Ti", "you": true, "de": "Schön, euch anzutreffen! Das ist für euch, eine Kleinigkeit.", "gj": "Mirë se ju gjeta! Kjo osht për ju, diçka e vogël.", "st": "Mirë se ju gjeta! Kjo është për ju, diçka e vogël.", "to": "Mirë se ju gjeta! Kjo është për ju, diçka e vogël." },
+      { "speaker": "Teta Mimoza", "de": "Ach, das war doch nicht nötig! Setz dich, fühl dich wie zu Hause.", "gj": "Oj, s'ka pas nevojë! Ulu, ndihu si n'shpi tande.", "st": "Oh, s'kishte nevojë! Ulu, ndihu si në shtëpinë tënde.", "to": "Oh, s'kishte nevojë, mor! Ulu, ndjehu si në shtëpinë tënde." },
+      { "speaker": "Ti", "you": true, "de": "Danke. Soll ich die Schuhe ausziehen?", "gj": "Falemnderit. A t'i hjek këpucët?", "st": "Faleminderit. A t'i heq këpucët?", "to": "Faleminderit. T'i heq këpucët?" },
+      { "speaker": "Baca Ilir", "de": "Wie du willst. Hier sind Hausschuhe, bitte sehr.", "gj": "Qysh t'dush. Ja papuçet, bujrum.", "st": "Si të duash. Ja pantoflat, urdhëro.", "to": "Si të duash. Ja pantoflat, urdhëro." },
+      { "speaker": "Teta Mimoza", "de": "Was trinkst du, Kaffee oder Tee?", "gj": "Çka pin, kafe a çaj?", "st": "Çfarë pi, kafe apo çaj?", "to": "Ç'pi, kafe apo çaj?" },
+      { "speaker": "Ti", "you": true, "de": "Einen Tee, bitte. Aber macht euch keine Mühe.", "gj": "Ni çaj, ju lutem. Po mos u mundoni.", "st": "Një çaj, ju lutem. Por mos u mundoni.", "to": "Një çaj, ju lutem. Por mos u mundoni." },
+      { "speaker": "Teta Mimoza", "de": "Aber nein! Bitte sehr, nimm ein Lokum.", "gj": "Jo, jo! Bujrum, merr ni lokum.", "st": "Jo, jo! Urdhëro, merr një llokum.", "to": "Jo, mor! Urdhëro, merr një llokum." },
+      { "speaker": "Ti", "you": true, "de": "Danke, das Lokum ist sehr gut.", "gj": "Falemnderit, lokumi osht shum i mirë.", "st": "Faleminderit, llokumi është shumë i mirë.", "to": "Rrofsh, llokumi është shumë i mirë." },
+      { "speaker": "Baca Ilir", "de": "Später gehen wir in die Oda und plaudern ein bisschen.", "gj": "Ma vonë kemi me hy n'odë e me bo pak muhabet.", "st": "Më vonë do të hyjmë në odë dhe do të bisedojmë pak.", "to": "Më vonë do hyjmë në odë e do bëjmë pak muhabet." },
+      { "speaker": "Ti", "you": true, "de": "Ich muss jetzt gehen. Danke für die Gastfreundschaft!", "gj": "Tash duhet me shku. Falemnderit për mikpritjen!", "st": "Tani duhet të shkoj. Faleminderit për mikpritjen!", "to": "Tani duhet të iki. Faleminderit për mikpritjen!" },
+      { "speaker": "Teta Mimoza", "de": "Bleib doch noch ein bisschen! Und komm bald wieder!", "gj": "Rri edhe pak! E hajde prap shpejt!", "st": "Rri edhe pak! Dhe eja përsëri shpejt!", "to": "Rri edhe pak, mor! Dhe hajde prapë shpejt!" }
+    ]
+  },
+  "grammar": {
+    "title": "Befehlsform und „kam“ (haben)",
+    "intro": "Als Gast hörst du ständig Befehle: ulu, merr, hajde. Das ist nicht unhöflich, sondern herzlich gemeint. Dazu brauchst du das Verb „kam“ (haben).",
+    "sections": [
+      {
+        "heading": "Der Befehl an du und ihr",
+        "text": "Die Befehlsform an **eine** Person ist meist der kurze Verbstamm: **merr** (nimm), **hyr** (komm herein), **pi** (trink). Rückbezügliche Verben bekommen **-u**: **ulu** (setz dich). Für **mehrere** Personen oder höflich hängst du **-ni** an: merrni, hyni, pini, uluni.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["setz dich! / setzt euch!", "ulu! / uluni!", "ulu! / uluni!", "ulu! / uluni!"],
+            ["komm! / kommt!", "hajde! / hajdeni!", "eja! / ejani!", "hajde! / hajdeni!"],
+            ["komm herein! / kommt herein!", "hyr mrena! / hyni mrena!", "hyr brenda! / hyni brenda!", "hyr brenda! / hyni brenda!"],
+            ["nimm! / nehmt!", "merr! / merrni!", "merr! / merrni!", "merr! / merrni!"],
+            ["trink! / trinkt!", "pi! / pini!", "pi! / pini!", "pi! / pini!"],
+            ["iss! / esst!", "ha! / hani!", "ha! / hani!", "ha! / hani!"],
+            ["bleib! / bleibt!", "rri! / rrini!", "rri! / rrini!", "rri! / rrini!"]
+          ]
+        },
+        "examples": [
+          { "de": "Kommt herein und setzt euch!", "gj": "Hyni mrena e uluni!", "st": "Hyni brenda dhe uluni!", "to": "Hyni brenda e uluni!" },
+          { "de": "Nimm noch, iss!", "gj": "Merr edhe, ha!", "st": "Merr edhe, ha!", "to": "Merr edhe, ha!" }
+        ],
+        "tip": "„Bujrum“ (Kosovo) oder „urdhëro“ (Standard) vor dem Befehl macht ihn besonders freundlich."
+      },
+      {
+        "heading": "Nicht tun: der Befehl mit „mos“",
+        "text": "Einen Befehl verneinst du mit **mos** davor, nicht mit nuk oder s'. Als Gast brauchst du das, um höflich abzuwehren: **Mos u mundo!** (Mach dir keine Mühe!). Der Gastgeber antwortet vielleicht: **Mos ik!** (Geh nicht!).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Mach dir keine Mühe!", "Mos u mundo!", "Mos u mundo!", "Mos u mundo!"],
+            ["Macht euch keine Mühe!", "Mos u mundoni!", "Mos u mundoni!", "Mos u mundoni!"],
+            ["Geh nicht!", "Mos ik!", "Mos ik!", "Mos ik!"],
+            ["Beeil dich nicht!", "Mos u ngut!", "Mos u nxito!", "Mos u nxito!"]
+          ]
+        },
+        "examples": [
+          { "de": "Geh nicht, es ist noch früh!", "gj": "Mos ik, osht hala herët!", "st": "Mos ik, është ende herët!", "to": "Mos ik, mor, është akoma herët!" }
+        ]
+      },
+      {
+        "heading": "„kam“ (haben) im Präsens",
+        "text": "Das Verb **kam** ist in allen drei Formen fast gleich. In Gjakova hörst du für „du hast“ oft **ki** statt ke.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich habe", "un kam", "unë kam", "unë kam"],
+            ["du hast", "ti ke / ki", "ti ke", "ti ke"],
+            ["er / sie hat", "ai / ajo ka", "ai / ajo ka", "ai / ajo ka"],
+            ["wir haben", "na kemi", "ne kemi", "ne kemi"],
+            ["ihr habt / Sie haben", "ju keni", "ju keni", "ju keni"],
+            ["sie haben", "ata kanë", "ata kanë", "ata kanë"]
+          ]
+        },
+        "examples": [
+          { "de": "Wir haben heute Gäste.", "gj": "Sot kemi mysafirë.", "st": "Sot kemi mysafirë.", "to": "Sot kemi mysafirë." },
+          { "de": "Hast du Zeit für einen Kaffee?", "gj": "A ki kohë për ni kafe?", "st": "A ke kohë për një kafe?", "to": "Ke kohë për një kafe?" }
+        ],
+        "tip": "„Kam“ brauchst du in Gjakova auch für die Zukunft: kam me ardh = ich werde kommen."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Das Haus gehört dem Gast",
+    "intro": "Gastfreundschaft (mikpritja) ist im Kosovo und in ganz Albanien eine Ehrensache. Ein Gast wird verwöhnt, und ein guter Gast weiß, wie er das annimmt.",
+    "sections": [
+      {
+        "heading": "Ein alter Spruch",
+        "text": "Im Kanun, dem alten albanischen Gewohnheitsrecht, steht der Satz „Das Haus des Albaners gehört Gott und dem Gast“. Bis heute gilt: Wer an die Tür klopft, wird hereingebeten, bekommt einen Platz, etwas zu trinken und meist auch zu essen.",
+        "examples": [
+          { "de": "Das Haus des Albaners gehört Gott und dem Gast.", "gj": "Shpia e shqiptarit osht e Zotit dhe e mikut.", "st": "Shtëpia e shqiptarit është e Zotit dhe e mikut.", "to": "Shtëpia e shqiptarit është e Zotit dhe e mikut." }
+        ]
+      },
+      {
+        "heading": "Die Oda",
+        "text": "In traditionellen Häusern gab es die **oda**, einen Gästeraum nahe am Eingang. Hier empfingen die Männer ihre Gäste, tranken Kaffee, erzählten Geschichten, sangen und schlichteten Streit. In Gjakova und im ganzen Kosovo kann man alte Odas noch besichtigen, und das Wort steht bis heute für Gesprächskultur.",
+        "tip": "„Muhabet“, das gemütliche Gespräch, ist das Herz jeder Oda."
+      },
+      {
+        "heading": "So bist du ein guter Gast",
+        "text": "Bring eine Kleinigkeit mit, zum Beispiel Süßes oder Kaffee. Zieh an der Tür die Schuhe aus, wenn es die anderen auch tun. Lehne nichts ganz ab: Nimm wenigstens einen Schluck oder ein kleines Stück und lobe es. Beim Gehen bedankst du dich für die Gastfreundschaft und rechnest mit einem herzlichen „Rri edhe pak!“.",
+        "examples": [
+          { "de": "Danke für die Gastfreundschaft!", "gj": "Falemnderit për mikpritjen!", "st": "Faleminderit për mikpritjen!", "to": "Faleminderit për mikpritjen!" },
+          { "de": "Komm bald wieder!", "gj": "Hajde prap shpejt!", "st": "Eja përsëri shpejt!", "to": "Hajde prapë shpejt!" }
+        ],
+        "tip": "Wird dir nachgeschenkt, obwohl du satt bist, lass einfach ein wenig im Glas oder auf dem Teller."
+      }
+    ]
+  },
+  "proverbs": [
+    {
+      "id": "gastfreundschaft-p01",
+      "gj": "Shpia e shqiptarit osht e Zotit dhe e mikut.",
+      "st": "Shtëpia e shqiptarit është e Zotit dhe e mikut.",
+      "to": "Shtëpia e shqiptarit është e Zotit dhe e mikut.",
+      "literal": "Das Haus des Albaners ist (das) Gottes und des Gastes.",
+      "meaning": "Ein Gast ist heilig und wird im Haus aufgenommen wie ein Ehrengast.",
+      "note": "Der Spruch stammt aus dem Kanun, dem alten albanischen Gewohnheitsrecht. In alter gegischer Schreibweise: „Shpia e shqiptarit âsht e Zotit dhe e mikut.“"
+    }
+  ]
+}

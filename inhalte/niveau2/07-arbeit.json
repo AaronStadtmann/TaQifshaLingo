@@ -1,0 +1,1016 @@
+{
+  "id": "arbeit",
+  "level": 2,
+  "order": 7,
+  "title": "Arbeit",
+  "titleSq": "Puna",
+  "description": "Du lernst, über Beruf, Lohn und Bewerbung zu sprechen, ein Vorstellungsgespräch zu führen und Modalverben wie müssen, können und wollen zu benutzen.",
+  "icon": "briefcase",
+  "words": [
+    {
+      "id": "arbeit-001",
+      "de": "die Arbeit",
+      "gj": "punë",
+      "st": "punë",
+      "to": "punë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Heute habe ich viel Arbeit.",
+        "gj": "Sot kam shum punë.",
+        "st": "Sot kam shumë punë.",
+        "to": "Sot kam shumë punë."
+      },
+      "coach": "„Punë“ heißt Arbeit, Job und auch Sache: „S'osht puna jote“ heißt „Das geht dich nichts an“.",
+      "register": "neutral",
+      "alt": { "gj": ["pun"] }
+    },
+    {
+      "id": "arbeit-002",
+      "de": "arbeiten",
+      "gj": "me punue",
+      "st": "të punosh",
+      "to": "të punosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich arbeite seit zwei Jahren hier.",
+        "gj": "Punoj qitu prej dy vjetësh.",
+        "st": "Punoj këtu prej dy vjetësh.",
+        "to": "Punoj këtu prej dy vjetësh."
+      },
+      "coach": "Das Musterverb für den gegischen Infinitiv: „me punue“. Die Frage nach dem Job heißt im Kosovo ganz einfach „Çka punon?“.",
+      "register": "neutral",
+      "alt": { "gj": ["me punu"] }
+    },
+    {
+      "id": "arbeit-003",
+      "de": "der Beruf",
+      "gj": "profesion",
+      "st": "profesion",
+      "to": "profesion",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Was ist dein Beruf?",
+        "gj": "Cili osht profesioni yt?",
+        "st": "Cili është profesioni yt?",
+        "to": "Cili është profesioni yt?"
+      },
+      "coach": "„Profesion“ ist eher förmlich. Im Gespräch fragst du „Çka punon?“ oder „Me çka merresh?“ (Womit beschäftigst du dich?).",
+      "register": "neutral"
+    },
+    {
+      "id": "arbeit-004",
+      "de": "der Chef",
+      "gj": "shef",
+      "st": "shef",
+      "to": "shef",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Chef ist streng, aber gerecht.",
+        "gj": "Shefi im osht i rreptë, por i drejtë.",
+        "st": "Shefi im është i rreptë, por i drejtë.",
+        "to": "Shefi im është i rreptë, por i drejtë."
+      },
+      "coach": "Die Chefin heißt „shefe“. In Ämtern und Schulen sagt man eher „drejtor“ bzw. „drejtoreshë“.",
+      "register": "neutral"
+    },
+    {
+      "id": "arbeit-005",
+      "de": "der Kollege",
+      "gj": "koleg",
+      "st": "koleg",
+      "to": "koleg",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Meine Kollegen sind sehr nett.",
+        "gj": "Kolegët e mi jan shum t'sjellshëm.",
+        "st": "Kolegët e mi janë shumë të sjellshëm.",
+        "to": "Kolegët e mi janë shumë të sjellshëm."
+      },
+      "coach": "Die Kollegin heißt „kolege“. Mit Kollegen geht man im Kosovo nach Feierabend gern noch auf einen Makiato.",
+      "register": "neutral"
+    },
+    {
+      "id": "arbeit-006",
+      "de": "die Firma",
+      "gj": "firmë",
+      "st": "firmë",
+      "to": "firmë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Firma sucht neue Mitarbeiter.",
+        "gj": "Firma po kërkon punëtorë t'ri.",
+        "st": "Firma kërkon punonjës të rinj.",
+        "to": "Firma kërkon punonjës të rinj."
+      },
+      "coach": "„Firmë“ und „kompani“ hörst du beide. Im Kosovo sagt man für Mitarbeiter oft „punëtor“, im Standard „punonjës“.",
+      "register": "neutral",
+      "alt": { "gj": ["firm", "kompani"], "st": ["kompani"], "to": ["kompani"] }
+    },
+    {
+      "id": "arbeit-007",
+      "de": "das Büro",
+      "gj": "zyrë",
+      "st": "zyrë",
+      "to": "zyrë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich arbeite in einem Büro im Zentrum.",
+        "gj": "Punoj n'ni zyrë n'qendër.",
+        "st": "Punoj në një zyrë në qendër.",
+        "to": "Punoj në një zyrë në qendër."
+      },
+      "coach": "„Zyrë“ ist auch das Amt: „zyra e gjendjes civile“ ist das Standesamt.",
+      "pron": "y wie ü: ZÜ-rë.",
+      "register": "neutral",
+      "alt": { "gj": ["zyr"] }
+    },
+    {
+      "id": "arbeit-008",
+      "de": "der Lohn, das Gehalt",
+      "gj": "rrogë",
+      "st": "rrogë",
+      "to": "rrogë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Der Lohn kommt am Ende des Monats.",
+        "gj": "Rroga vjen n'fund t'muajit.",
+        "st": "Rroga vjen në fund të muajit.",
+        "to": "Rroga vjen në fund të muajit."
+      },
+      "coach": "„Rrogë“ ist das Alltagswort, in Verträgen steht „pagë“. Nach dem Lohn fragt man nicht jeden, unter Freunden aber schon.",
+      "pron": "rr stark gerollt, wie ein spanisches rr.",
+      "register": "neutral",
+      "alt": { "gj": ["rrog", "pagë"], "st": ["pagë"], "to": ["pagë"] }
+    },
+    {
+      "id": "arbeit-009",
+      "de": "die Arbeitszeit",
+      "gj": "orari i punës",
+      "st": "orari i punës",
+      "to": "orari i punës",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Wie ist deine Arbeitszeit?",
+        "gj": "Qysh e ke orarin e punës?",
+        "st": "Si e ke orarin e punës?",
+        "to": "Si e ke orarin e punës?"
+      },
+      "coach": "„Orar“ heißt auch Stundenplan und Fahrplan. „Punoj me orar t'plotë“ heißt Vollzeit.",
+      "register": "neutral"
+    },
+    {
+      "id": "arbeit-010",
+      "de": "die Überstunden",
+      "gj": "orë shtesë",
+      "st": "orë shtesë",
+      "to": "orë shtesë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Diese Woche habe ich viele Überstunden gemacht.",
+        "gj": "Kët javë kam ba shum orë shtesë.",
+        "st": "Këtë javë kam bërë shumë orë shtesë.",
+        "to": "Këtë javë kam bërë shumë orë shtesë."
+      },
+      "coach": "Wörtlich: zusätzliche Stunden. Achte auf das gegische Partizip „ba“ statt „bërë“: kam ba, ke ba, ka ba.",
+      "register": "neutral"
+    },
+    {
+      "id": "arbeit-011",
+      "de": "kündigen (selbst gehen)",
+      "gj": "me lanë punën",
+      "st": "të lësh punën",
+      "to": "të lësh punën",
+      "pos": "verb",
+      "example": {
+        "de": "Er hat gekündigt und ist nach Deutschland gegangen.",
+        "gj": "E la punën dhe shkoi n'Gjermani.",
+        "st": "E la punën dhe shkoi në Gjermani.",
+        "to": "E la punën dhe vajti në Gjermani."
+      },
+      "coach": "Wörtlich: die Arbeit lassen. Förmlich, etwa im Amt, heißt es „me dhanë dorëheqje“ (den Rücktritt geben).",
+      "register": "neutral",
+      "alt": { "gj": ["me lënë punën", "me dhanë dorëheqje"], "st": ["të japësh dorëheqje"] }
+    },
+    {
+      "id": "arbeit-012",
+      "de": "entlassen",
+      "gj": "me pushue prej pune",
+      "st": "të pushosh nga puna",
+      "to": "të pushosh nga puna",
+      "pos": "verb",
+      "example": {
+        "de": "Die Firma hat zehn Arbeiter entlassen.",
+        "gj": "Firma pushoi prej pune dhjet punëtorë.",
+        "st": "Firma pushoi nga puna dhjetë punëtorë.",
+        "to": "Firma pushoi nga puna dhjetë punëtorë."
+      },
+      "coach": "Achtung: „pushim“ heißt Pause oder Urlaub, aber „me pushue prej pune“ heißt entlassen. Wer entlassen wurde, sagt: „M'kanë pushue.“",
+      "register": "neutral",
+      "alt": { "gj": ["me pushu prej pune"] }
+    },
+    {
+      "id": "arbeit-013",
+      "de": "einstellen (anstellen)",
+      "gj": "me punësue",
+      "st": "të punësosh",
+      "to": "të punësosh",
+      "pos": "verb",
+      "example": {
+        "de": "Nach dem Gespräch haben sie mich sofort eingestellt.",
+        "gj": "Pas intervistës m'punësuen menjëherë.",
+        "st": "Pas intervistës më punësuan menjëherë.",
+        "to": "Pas intervistës më punësuan menjëherë."
+      },
+      "coach": "„Punësue“ steckt voller „punë“. Gegisch heißt „sie haben eingestellt“ in der Vergangenheit „punësuen“, im Standard „punësuan“.",
+      "register": "neutral",
+      "alt": { "gj": ["me punësu"] }
+    },
+    {
+      "id": "arbeit-014",
+      "de": "die Bewerbung",
+      "gj": "aplikim",
+      "st": "aplikim",
+      "to": "aplikim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ich habe meine Bewerbung per E-Mail geschickt.",
+        "gj": "E kam dërgue aplikimin me imejl.",
+        "st": "E kam dërguar aplikimin me email.",
+        "to": "E kam dërguar aplikimin me email."
+      },
+      "coach": "Im Kosovo sagt man für fast jeden Antrag „aplikim“, auch für Visum oder Uni. Zur Bewerbung gehört ein „CV“, gesprochen „ce-ve“.",
+      "register": "neutral"
+    },
+    {
+      "id": "arbeit-015",
+      "de": "sich bewerben",
+      "gj": "me aplikue",
+      "st": "të aplikosh",
+      "to": "të aplikosh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich bewerbe mich für eine Stelle in Prishtina.",
+        "gj": "Po aplikoj për ni vend pune n'Prishtinë.",
+        "st": "Po aplikoj për një vend pune në Prishtinë.",
+        "to": "Po aplikoj për një vend pune në Prishtinë."
+      },
+      "coach": "Gegisches Partizip: „kam aplikue“, Standard „kam aplikuar“. Junge Leute im Kosovo bewerben sich oft gleichzeitig daheim und im Ausland.",
+      "register": "neutral",
+      "alt": { "gj": ["me aplikua", "me aplikue për punë"] }
+    },
+    {
+      "id": "arbeit-016",
+      "de": "das Vorstellungsgespräch",
+      "gj": "intervistë",
+      "st": "intervistë",
+      "to": "intervistë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Morgen habe ich ein Vorstellungsgespräch.",
+        "gj": "Nesër kam intervistë për punë.",
+        "st": "Nesër kam intervistë për punë.",
+        "to": "Nesër kam një intervistë pune."
+      },
+      "coach": "Im Gespräch siezt du mit „ju“ und sagst zur Begrüßung „Mirëdita“. Pünktlich sein ist Pflicht, auch wenn man im Café gern später kommt.",
+      "register": "formell",
+      "alt": { "gj": ["intervist"] }
+    },
+    {
+      "id": "arbeit-017",
+      "de": "arbeitslos",
+      "gj": "i papunë",
+      "st": "i papunë",
+      "to": "i papunë",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Mein Cousin ist seit einem Jahr arbeitslos.",
+        "gj": "Kushëriri im osht pa punë prej ni viti.",
+        "st": "Kushëriri im është i papunë prej një viti.",
+        "to": "Kushëriri im është pa punë prej një viti."
+      },
+      "coach": "Im Gespräch sagt man meist einfach „pa punë“ (ohne Arbeit). Die Arbeitslosigkeit heißt „papunësi“.",
+      "register": "neutral",
+      "alt": { "gj": ["pa punë", "i papun"], "st": ["pa punë"], "to": ["pa punë"] }
+    },
+    {
+      "id": "arbeit-018",
+      "de": "selbstständig sein",
+      "gj": "me punue për vete",
+      "st": "të punosh për vete",
+      "to": "të punosh për vete",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Mein Vater ist selbstständig, er hat einen Laden.",
+        "gj": "Baba punon për vete, ka ni dyqan.",
+        "st": "Babai punon për vete, ka një dyqan.",
+        "to": "Babi punon për vete, ka një dyqan."
+      },
+      "coach": "Wörtlich: für sich selbst arbeiten. Amtlich heißt es „i vetëpunësuar“. Im Kosovo haben viele Familien einen kleinen eigenen Laden.",
+      "register": "neutral",
+      "alt": { "st": ["të jesh i vetëpunësuar"] }
+    },
+    {
+      "id": "arbeit-019",
+      "de": "der Handwerker",
+      "gj": "zanatçi",
+      "st": "zejtar",
+      "to": "zanatçi",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "In Gjakova gab es viele Handwerker.",
+        "gj": "N'Gjakovë ka pas shum zanatçinj.",
+        "st": "Në Gjakovë ka pasur shumë zejtarë.",
+        "to": "Në Gjakovë ka pasur shumë zanatçinj."
+      },
+      "coach": "„Zanat“ (Handwerk) kommt aus dem Türkischen und ist im Alltag überall üblich, „zejtar“ ist das Standardwort. Den Meister sprichst du mit „usta“ an.",
+      "register": "neutral",
+      "alt": { "gj": ["zejtar", "usta"], "st": ["zanatçi"], "to": ["zejtar"] }
+    },
+    {
+      "id": "arbeit-020",
+      "de": "der Verkäufer",
+      "gj": "shitës",
+      "st": "shitës",
+      "to": "shitës",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Verkäufer im Basar ist sehr freundlich.",
+        "gj": "Shitësi n'çarshi osht shum i sjellshëm.",
+        "st": "Shitësi në pazar është shumë i sjellshëm.",
+        "to": "Shitësi në pazar është shumë i sjellshëm."
+      },
+      "coach": "Kommt von „me shitë“ (verkaufen). Die Verkäuferin heißt „shitëse“. In der Çarshia wird gern ein bisschen gehandelt.",
+      "register": "neutral"
+    },
+    {
+      "id": "arbeit-021",
+      "de": "der Lehrer",
+      "gj": "mësues",
+      "st": "mësues",
+      "to": "mësues",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Meine Schwester ist Lehrerin an einer Grundschule.",
+        "gj": "Motra osht mësuese n'ni shkollë fillore.",
+        "st": "Motra është mësuese në një shkollë fillore.",
+        "to": "Motra është mësuese në një shkollë fillore."
+      },
+      "coach": "Im Kosovo hörst du auch „arsimtar“ (Lehrer) und amtlich „mësimdhënës“. Die Lehrerin heißt „mësuese“ oder „arsimtare“.",
+      "register": "neutral",
+      "alt": { "gj": ["arsimtar", "mësimdhënës"], "st": ["mësimdhënës"] }
+    },
+    {
+      "id": "arbeit-022",
+      "de": "der Arzt",
+      "gj": "doktor",
+      "st": "mjek",
+      "to": "doktor",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Bruder arbeitet als Arzt in Deutschland.",
+        "gj": "Vllau punon si doktor n'Gjermani.",
+        "st": "Vëllai punon si mjek në Gjermani.",
+        "to": "Vëllai punon si doktor në Gjermani."
+      },
+      "coach": "Im Alltag sagen alle „doktor“, auf Schildern und im Amt steht „mjek“. Die Ärztin heißt „doktoreshë“ oder „mjeke“.",
+      "register": "neutral",
+      "alt": { "gj": ["mjek"], "st": ["doktor"], "to": ["mjek"] }
+    },
+    {
+      "id": "arbeit-023",
+      "de": "der Fahrer",
+      "gj": "shofer",
+      "st": "shofer",
+      "to": "shofer",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Fahrer holt uns um sieben ab.",
+        "gj": "Shoferi na merr n'shtatë.",
+        "st": "Shoferi na merr në orën shtatë.",
+        "to": "Shoferi na merr në orën shtatë."
+      },
+      "coach": "Aus dem Französischen „chauffeur“. Der Busfahrer ist „shoferi i autobusit“, der Taxifahrer „taksisti“.",
+      "register": "neutral"
+    },
+    {
+      "id": "arbeit-024",
+      "de": "der Programmierer",
+      "gj": "programer",
+      "st": "programer",
+      "to": "programer",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "In Prishtina gibt es viele junge Programmierer.",
+        "gj": "N'Prishtinë ka shum programerë t'ri.",
+        "st": "Në Prishtinë ka shumë programerë të rinj.",
+        "to": "Në Prishtinë ka shumë programerë të rinj."
+      },
+      "coach": "Viele junge Leute im Kosovo arbeiten in der IT, oft online für Firmen im Ausland. Die Programmiererin heißt „programere“.",
+      "register": "neutral"
+    },
+    {
+      "id": "arbeit-025",
+      "de": "die Schicht",
+      "gj": "ndërrim",
+      "st": "turn",
+      "to": "turn",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Diese Woche arbeite ich in der Nachtschicht.",
+        "gj": "Kët javë punoj n'ndërrimin e natës.",
+        "st": "Këtë javë punoj në turnin e natës.",
+        "to": "Këtë javë punoj në turnin e natës."
+      },
+      "coach": "Im Kosovo sagt man „ndërrim“, auch in der Schule: Viele Schulen haben ein erstes und ein zweites ndërrim. In Albanien heißt die Schicht „turn“.",
+      "register": "neutral",
+      "alt": { "gj": ["ndrrim", "turn"], "st": ["ndërresë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "arbeit-026",
+      "de": "die Pause",
+      "gj": "pauzë",
+      "st": "pauzë",
+      "to": "pauzë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Um zwölf machen wir Pause.",
+        "gj": "N'dymbëdhjetë bojmë pauzë.",
+        "st": "Në dymbëdhjetë bëjmë pauzë.",
+        "to": "Në dymbëdhjetë bëjmë pauzë."
+      },
+      "coach": "„Bojmë“ ist die gegische Form von „bëjmë“ (wir machen). Statt „pauzë“ hörst du auch „pushim“.",
+      "register": "neutral",
+      "alt": { "gj": ["pauz", "pushim"], "st": ["pushim"], "to": ["pushim"] }
+    },
+    {
+      "id": "arbeit-027",
+      "de": "der Urlaub",
+      "gj": "pushim",
+      "st": "pushim",
+      "to": "pushim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Im August habe ich zwei Wochen Urlaub.",
+        "gj": "N'gusht kam dy javë pushim.",
+        "st": "Në gusht kam dy javë pushim.",
+        "to": "Në gusht kam dy javë pushim."
+      },
+      "coach": "„Jam n'pushim“ heißt: Ich bin im Urlaub. Für die Diaspora sind „pushimet verore“, die Sommerferien, die Zeit in der Heimat.",
+      "register": "neutral",
+      "alt": { "gj": ["pushime"], "st": ["pushime"], "to": ["pushime"] }
+    },
+    {
+      "id": "arbeit-028",
+      "de": "die Stelle, der Arbeitsplatz",
+      "gj": "vend pune",
+      "st": "vend pune",
+      "to": "vend pune",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Er hat endlich eine gute Stelle gefunden.",
+        "gj": "Ma n'fund gjeti ni vend t'mirë pune.",
+        "st": "Më në fund gjeti një vend të mirë pune.",
+        "to": "Më në fund gjeti një vend të mirë pune."
+      },
+      "coach": "Wörtlich: Ort der Arbeit. „Ma n'fund“ ist gegisch für „më në fund“ (endlich).",
+      "register": "neutral"
+    },
+    {
+      "id": "arbeit-029",
+      "de": "die Erfahrung",
+      "gj": "përvojë",
+      "st": "përvojë",
+      "to": "përvojë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Haben Sie Berufserfahrung?",
+        "gj": "A keni përvojë pune?",
+        "st": "A keni përvojë pune?",
+        "to": "Keni përvojë pune?"
+      },
+      "coach": "Diese Frage kommt in jedem Vorstellungsgespräch. Im Kosovo hörst du auch „eksperiencë“, im Standard bleibt man bei „përvojë“.",
+      "register": "formell",
+      "alt": { "gj": ["përvoj", "eksperiencë"] }
+    },
+    {
+      "id": "arbeit-030",
+      "de": "Frohes Schaffen! (Gruß an Arbeitende)",
+      "gj": "Kolaj puna!",
+      "st": "Puna e mbarë!",
+      "to": "Puna e mbarë!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Guten Tag, Meister, frohes Schaffen!",
+        "gj": "Tungjatjeta, usta, kolaj puna!",
+        "st": "Mirëdita, mjeshtër, puna e mbarë!",
+        "to": "Mirëdita, usta, puna e mbarë!"
+      },
+      "coach": "Wer an jemandem vorbeigeht, der gerade arbeitet, grüßt im Kosovo mit „Kolaj!“ (aus dem Türkischen: möge es leicht gehen). „Puna e mbarë!“ wünscht gutes Gelingen.",
+      "register": "locker",
+      "alt": { "gj": ["Kolaj!", "Puna e mbarë!"], "to": ["Kolaj!"] },
+      "tags": ["pruefen"]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "arbeit-s01",
+      "de": "Morgen muss ich früh arbeiten.",
+      "gj": "Nesër duhet me punue herët.",
+      "st": "Nesër duhet të punoj herët.",
+      "to": "Nesër duhet të punoj herët.",
+      "note": "„Duhet“ (muss) bleibt immer gleich. Gegisch folgt der Infinitiv, im Standard der Konjunktiv in der passenden Person."
+    },
+    {
+      "id": "arbeit-s02",
+      "de": "Kannst du am Samstag arbeiten?",
+      "gj": "A ki mundësi me punue t'shtunën?",
+      "st": "A mund të punosh të shtunën?",
+      "to": "Mund të punosh të shtunën?",
+      "note": "„A ki mundësi me …?“ (Hast du die Möglichkeit …?) ist eine höfliche Kosovo-Frage."
+    },
+    {
+      "id": "arbeit-s03",
+      "de": "Ich will in einer großen Firma arbeiten.",
+      "gj": "Du me punue n'ni firmë t'madhe.",
+      "st": "Dua të punoj në një firmë të madhe.",
+      "to": "Dua të punoj në një firmë të madhe.",
+      "note": "„Du me …“ ist gegisch, „dua të …“ Standard: ich will."
+    },
+    {
+      "id": "arbeit-s04",
+      "de": "Man muss pünktlich zur Arbeit kommen.",
+      "gj": "Duhet me ardh n'kohë n'punë.",
+      "st": "Duhet të vish në kohë në punë.",
+      "to": "Duhet të vish në kohë në punë.",
+      "note": "Allgemeine Regeln drückt der Standard oft mit der Du-Form aus: „duhet të vish“."
+    },
+    {
+      "id": "arbeit-s05",
+      "de": "Mein Onkel schickt jeden Monat Geld nach Hause.",
+      "gj": "Axha çon pare n'shpi çdo muaj.",
+      "st": "Xhaxhai dërgon para në shtëpi çdo muaj.",
+      "to": "Xhaxhi dërgon lekë në shtëpi çdo muaj.",
+      "note": "Geld heißt im Kosovo oft „pare“, in Albanien „lekë“, im Standard „para“."
+    },
+    {
+      "id": "arbeit-s06",
+      "de": "Wie viel verdienst du ungefähr im Monat?",
+      "gj": "Sa fiton përafërsisht n'muaj?",
+      "st": "Sa fiton afërsisht në muaj?",
+      "to": "Sa fiton afërsisht në muaj?",
+      "note": "„Fitoj“ heißt verdienen und gewinnen."
+    },
+    {
+      "id": "arbeit-s07",
+      "de": "Nach der Schicht bin ich immer sehr müde.",
+      "gj": "Pas ndërrimit jam gjithmonë shum i lodhun.",
+      "st": "Pas turnit jam gjithmonë shumë i lodhur.",
+      "to": "Pas turnit jam gjithmonë shumë i lodhur.",
+      "note": "Kosovo „ndërrim“, Albanien „turn“: zwei Wörter für die Schicht."
+    },
+    {
+      "id": "arbeit-s08",
+      "de": "Der Chef hat mir den Lohn erhöht.",
+      "gj": "Shefi ma ka rritë rrogën.",
+      "st": "Shefi ma ka rritur rrogën.",
+      "to": "Shefi ma ka rritur rrogën.",
+      "note": "„Ma“ = „më“ (mir) + „e“ (ihn, den Lohn). Gegisches Partizip: „rritë“ statt „rritur“."
+    },
+    {
+      "id": "arbeit-s09",
+      "de": "Bei der Arbeit darf ich nicht telefonieren.",
+      "gj": "S'guxoj me fol n'telefon n'punë.",
+      "st": "Nuk më lejohet të flas në telefon në punë.",
+      "to": "S'më lejohet të flas në telefon në punë.",
+      "note": "Im Kosovo heißt „guxoj“ auch dürfen, in Albanien nur wagen. Dort sagt man „më lejohet“ (es ist mir erlaubt)."
+    },
+    {
+      "id": "arbeit-s10",
+      "de": "Er arbeitet seit zehn Jahren als Silberschmied.",
+      "gj": "Prej dhjet vjetësh punon si argjendar.",
+      "st": "Prej dhjetë vjetësh punon si argjendar.",
+      "to": "Prej dhjetë vjetësh punon si argjendar.",
+      "note": "„Argjendar“ kommt von „argjend“ (Silber). Silberschmiede haben in Gjakova eine lange Tradition."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "arbeit-c01",
+      "de": "Heute muss ich länger arbeiten.",
+      "gj": { "text": "Sot duhet ___ punue ma gjatë.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Sot duhet ___ punoj më gjatë.", "answer": "të", "distractors": ["me", "do"] },
+      "to": { "text": "Sot duhet ___ punoj më gjatë.", "answer": "të", "distractors": ["me", "do"] },
+      "explanation": "Nach „duhet“ folgt in Gjakova der Infinitiv mit „me“ (me punue), im Standard „të“ mit Konjunktiv (të punoj)."
+    },
+    {
+      "id": "arbeit-c02",
+      "de": "Morgen kann ich nicht kommen.",
+      "gj": { "text": "Nesër s'___ me ardh.", "answer": "muj", "distractors": ["mund", "du"] },
+      "st": { "text": "Nesër nuk ___ të vij.", "answer": "mund", "distractors": ["muj", "dua"] },
+      "to": { "text": "Nesër s'___ të vij.", "answer": "mund", "distractors": ["muj", "dua"] },
+      "explanation": "„Ich kann“ heißt in Gjakova „muj“ und steht vor dem Infinitiv. Im Standard steht das unveränderliche „mund“ vor „të“ + Konjunktiv."
+    },
+    {
+      "id": "arbeit-c03",
+      "de": "Er will Arzt werden.",
+      "gj": { "text": "Ai don me u bo ___.", "answer": "doktor", "distractors": ["shofer", "shitës"] },
+      "st": { "text": "Ai dëshiron të bëhet ___.", "answer": "mjek", "distractors": ["shofer", "shitës"] },
+      "to": { "text": "Ai do që të bëhet ___.", "answer": "doktor", "distractors": ["shofer", "shitës"] },
+      "explanation": "Arzt heißt im Standard „mjek“, im Alltag sagen fast alle „doktor“. „Shofer“ ist der Fahrer, „shitës“ der Verkäufer."
+    },
+    {
+      "id": "arbeit-c04",
+      "de": "Der Lohn ist zu niedrig.",
+      "gj": { "text": "___ osht shum e ulët.", "answer": "Rroga", "distractors": ["Zyra", "Pauza"] },
+      "st": { "text": "___ është shumë e ulët.", "answer": "Rroga", "distractors": ["Zyra", "Pauza"] },
+      "to": { "text": "___ është shumë e ulët.", "answer": "Rroga", "distractors": ["Zyra", "Pauza"] },
+      "explanation": "„Rroga“ ist der Lohn (mit Artikel). Weil „rrogë“ weiblich ist, heißt es „e ulët“."
+    },
+    {
+      "id": "arbeit-c05",
+      "de": "Ich habe mich bei drei Firmen beworben.",
+      "gj": { "text": "Kam ___ n'tri firma.", "answer": "aplikue", "distractors": ["aplikuar", "punue"] },
+      "st": { "text": "Kam ___ në tri firma.", "answer": "aplikuar", "distractors": ["aplikue", "punuar"] },
+      "to": { "text": "Kam ___ në tri firma.", "answer": "aplikuar", "distractors": ["aplikue", "punuar"] },
+      "explanation": "Das Partizip endet gegisch auf -ue (aplikue), im Standard auf -uar (aplikuar)."
+    },
+    {
+      "id": "arbeit-c06",
+      "de": "Darf ich hereinkommen?",
+      "gj": { "text": "A ___ me hy?", "answer": "guxoj", "distractors": ["du", "jam"] },
+      "st": { "text": "A mund të ___?", "answer": "hyj", "distractors": ["hysh", "hyn"] },
+      "to": { "text": "Mund të ___?", "answer": "hyj", "distractors": ["hysh", "hyn"] },
+      "explanation": "Im Kosovo fragt man „A guxoj me hy?“, denn „guxoj“ heißt dort auch dürfen. Im Standard heißt es „A mund të hyj?“ mit der Ich-Form."
+    },
+    {
+      "id": "arbeit-c07",
+      "de": "Morgen habe ich ein Vorstellungsgespräch.",
+      "gj": { "text": "Nesër kam ___ për punë.", "answer": "intervistë", "distractors": ["pushim", "rrogë"] },
+      "st": { "text": "Nesër kam ___ për punë.", "answer": "intervistë", "distractors": ["pushim", "rrogë"] },
+      "to": { "text": "Nesër kam një ___ pune.", "answer": "intervistë", "distractors": ["pushim", "rrogë"] },
+      "explanation": "Das Vorstellungsgespräch heißt „intervistë për punë“ oder „intervistë pune“."
+    },
+    {
+      "id": "arbeit-c08",
+      "de": "Um zwölf machen wir Pause.",
+      "gj": { "text": "N'dymbëdhjetë ___ pauzë.", "answer": "bojmë", "distractors": ["bëjmë", "bon"] },
+      "st": { "text": "Në dymbëdhjetë ___ pauzë.", "answer": "bëjmë", "distractors": ["bojmë", "bën"] },
+      "to": { "text": "Në dymbëdhjetë ___ pauzë.", "answer": "bëjmë", "distractors": ["bojmë", "bën"] },
+      "explanation": "„Wir machen“ heißt in Gjakova „bojmë“, im Standard „bëjmë“. Das ë wird gegisch oft zu o: bon, bojmë."
+    },
+    {
+      "id": "arbeit-c09",
+      "de": "Mein Vater ist selbstständig.",
+      "gj": { "text": "Baba punon për ___.", "answer": "vete", "distractors": ["ne", "ty"] },
+      "st": { "text": "Babai punon për ___.", "answer": "vete", "distractors": ["ne", "ty"] },
+      "to": { "text": "Babi punon për ___.", "answer": "vete", "distractors": ["ne", "ty"] },
+      "explanation": "„Punon për vete“ heißt wörtlich: Er arbeitet für sich selbst, also selbstständig. „Vete“ ist das Reflexivpronomen."
+    },
+    {
+      "id": "arbeit-c10",
+      "de": "Nächstes Jahr werde ich in Prishtina arbeiten.",
+      "gj": { "text": "Vitin e ardhshëm ___ me punue n'Prishtinë.", "answer": "kam", "distractors": ["do", "jam"] },
+      "st": { "text": "Vitin e ardhshëm ___ të punoj në Prishtinë.", "answer": "do", "distractors": ["kam", "jam"] },
+      "to": { "text": "Vitin që vjen ___ punoj në Prishtinë.", "answer": "do", "distractors": ["kam", "me"] },
+      "explanation": "Zukunft: in Gjakova „kam me“ + Infinitiv, im Standard „do të“ + Konjunktiv, im Süden oft nur „do“."
+    }
+  ],
+  "dialog": {
+    "title": "Das Vorstellungsgespräch",
+    "setting": "Du hast dich bei einer IT-Firma in Prishtina beworben. Frau Berisha aus der Personalabteilung empfängt dich zum Gespräch.",
+    "lines": [
+      {
+        "speaker": "Zonja Berisha",
+        "de": "Guten Tag, willkommen. Bitte, setzen Sie sich.",
+        "gj": "Mirëdita, mirë se erdhët. Bujrum, uluni.",
+        "st": "Mirëdita, mirë se erdhët. Urdhëroni, uluni.",
+        "to": "Mirëdita, mirë se erdhët. Urdhëroni, uluni."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Guten Tag, danke für die Einladung.",
+        "gj": "Mirëdita, faleminderit për ftesën.",
+        "st": "Mirëdita, faleminderit për ftesën.",
+        "to": "Mirëdita, faleminderit për ftesën."
+      },
+      {
+        "speaker": "Zonja Berisha",
+        "de": "Erzählen Sie mir ein wenig über sich.",
+        "gj": "M'tregoni pak për veten.",
+        "st": "Më tregoni pak për veten.",
+        "to": "Më tregoni pak për veten."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ich habe Informatik studiert und habe zwei Jahre Erfahrung als Programmierer.",
+        "gj": "Kam studiue informatikë dhe kam dy vjet përvojë si programer.",
+        "st": "Kam studiuar informatikë dhe kam dy vjet përvojë si programer.",
+        "to": "Kam studiuar informatikë dhe kam dy vjet përvojë si programer."
+      },
+      {
+        "speaker": "Zonja Berisha",
+        "de": "Warum wollen Sie bei uns arbeiten?",
+        "gj": "Pse doni me punue te na?",
+        "st": "Pse doni të punoni te ne?",
+        "to": "Pse doni të punoni te ne?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ihre Firma ist bekannt, und ich möchte im Team lernen und wachsen.",
+        "gj": "Firma juaj osht e njoftun, dhe du me mësue e me u rritë n'ekip.",
+        "st": "Firma juaj është e njohur, dhe dua të mësoj e të rritem në ekip.",
+        "to": "Firma juaj është e njohur, dhe dua të mësoj e të rritem në ekip."
+      },
+      {
+        "speaker": "Zonja Berisha",
+        "de": "Können Sie auch am Wochenende arbeiten, wenn es nötig ist?",
+        "gj": "A mundeni me punue edhe n'fundjavë, nëse duhet?",
+        "st": "A mund të punoni edhe në fundjavë, nëse duhet?",
+        "to": "Mund të punoni edhe në fundjavë, nëse duhet?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Ja, kein Problem. Wie ist die Arbeitszeit?",
+        "gj": "Po, s'ka problem. Qysh osht orari i punës?",
+        "st": "Po, nuk ka problem. Si është orari i punës?",
+        "to": "Po, s'ka problem. Si është orari i punës?"
+      },
+      {
+        "speaker": "Zonja Berisha",
+        "de": "Von 9 bis 17 Uhr, mit einer Stunde Pause. Über den Lohn sprechen wir beim zweiten Treffen.",
+        "gj": "Prej orës 9 deri n'17, me ni orë pauzë. Për rrogën flasim n'takimin e dytë.",
+        "st": "Nga ora 9 deri në 17, me një orë pushim. Për pagën flasim në takimin e dytë.",
+        "to": "Nga ora 9 deri në 17, me një orë pushim. Për rrogën flasim në takimin e dytë."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Einverstanden. Wann bekomme ich eine Antwort?",
+        "gj": "N'rregull. Kur kam me marrë përgjigje?",
+        "st": "Në rregull. Kur do të marr përgjigje?",
+        "to": "Në rregull. Kur do marr përgjigje?"
+      },
+      {
+        "speaker": "Zonja Berisha",
+        "de": "Bis Ende der Woche. Haben Sie noch Fragen?",
+        "gj": "Deri n'fund t'javës. A keni pyetje tjera?",
+        "st": "Deri në fund të javës. A keni pyetje të tjera?",
+        "to": "Deri në fund të javës. Keni pyetje të tjera?"
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Nein, danke. Es hat mich gefreut, Sie kennenzulernen.",
+        "gj": "Jo, faleminderit. M'vjen mir që u njoftëm.",
+        "st": "Jo, faleminderit. Më vjen mirë që u njohëm.",
+        "to": "Jo, faleminderit. Më vjen mirë që u njohëm."
+      },
+      {
+        "speaker": "Zonja Berisha",
+        "de": "Ganz meinerseits. Viel Erfolg!",
+        "gj": "Gjithashtu. Suksese!",
+        "st": "Gjithashtu. Suksese!",
+        "to": "Gjithashtu. Suksese!"
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Müssen, können, wollen: Modalverben und Konjunktiv",
+    "intro": "Nach Modalverben steht im Gegischen der Infinitiv mit „me“, der sich nie ändert. Im Standard folgt „të“ mit dem Konjunktiv, und der zeigt die Person an.",
+    "sections": [
+      {
+        "heading": "Müssen: duhet",
+        "text": "**Duhet** (es ist nötig, muss) ändert sich nie. In Gjakova folgt **me + Partizip**, im Standard **të + Konjunktiv** in der Person, die muss. Für allgemeine Regeln gibt es im Standard auch **duhet + Partizip**: duhet punuar (man muss arbeiten).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich muss arbeiten", "duhet me punue", "duhet të punoj", "duhet të punoj"],
+            ["du musst arbeiten", "duhet me punue", "duhet të punosh", "duhet të punosh"],
+            ["wir müssen arbeiten", "duhet me punue", "duhet të punojmë", "duhet të punojmë"],
+            ["man muss arbeiten", "duhet me punue", "duhet punuar", "duhet punuar"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Ich muss arbeiten, du musst dich ausruhen.",
+            "gj": "Un duhet me punue, ti duhet me pushue.",
+            "st": "Unë duhet të punoj, ti duhet të pushosh.",
+            "to": "Unë duhet të punoj, ti duhet të pushosh."
+          }
+        ],
+        "tip": "Weil der gegische Infinitiv gleich bleibt, sagt oft ein Pronomen (un, ti, na), wer muss."
+      },
+      {
+        "heading": "Können, wollen, dürfen",
+        "text": "Können: gegisch **muj, mundemi** + Infinitiv, im Standard das unveränderliche **mund** + të. Wollen: **du / don** (gegisch) und **dua / do** (Standard). Im Kosovo heißt **guxoj** auch dürfen, im Standard sagt man **më lejohet**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich kann gehen", "muj me shku", "mund të shkoj", "mund të vete"],
+            ["wir können gehen", "mundemi me shku", "mund të shkojmë", "mund të vemi"],
+            ["ich will arbeiten", "du me punue", "dua të punoj", "dua të punoj"],
+            ["er will arbeiten", "don me punue", "do të punojë", "do të punojë"],
+            ["ich darf hineingehen", "guxoj me hy", "më lejohet të hyj", "më lejohet të hyj"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Ich kann am Samstag nicht arbeiten.",
+            "gj": "S'muj me punue t'shtunën.",
+            "st": "Nuk mund të punoj të shtunën.",
+            "to": "S'mund të punoj të shtunën."
+          }
+        ],
+        "tip": "Vorsicht: „do të punojë“ kann im Standard „er will arbeiten“ oder „er wird arbeiten“ heißen. Der Zusammenhang entscheidet."
+      },
+      {
+        "heading": "Der Konjunktiv: të punoj, të punosh …",
+        "text": "Der Konjunktiv steht nach „të“ und ist fast wie das Präsens, nur die 3. Person Singular endet auf **-jë** (të punojë). Auch in Gjakova gibt es ihn, etwa nach **që** (dass) oder in Fragen wie **A don që t'ndihmoj?** (Soll ich dir helfen?).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["dass ich arbeite", "t'punoj", "të punoj", "të punoj"],
+            ["dass du arbeitest", "t'punosh", "të punosh", "të punosh"],
+            ["dass er / sie arbeitet", "t'punojë", "të punojë", "të punojë"],
+            ["dass wir arbeiten", "t'punojmë", "të punojmë", "të punojmë"],
+            ["dass ihr arbeitet", "t'punoni", "të punoni", "të punoni"],
+            ["dass sie arbeiten", "t'punojnë", "të punojnë", "të punojnë"]
+          ]
+        },
+        "examples": [
+          {
+            "de": "Der Chef will, dass wir morgen früher kommen.",
+            "gj": "Shefi don që nesër t'vijmë ma herët.",
+            "st": "Shefi do që nesër të vijmë më herët.",
+            "to": "Shefi do që nesër të vijmë më herët."
+          }
+        ],
+        "tip": "Will jemand anderes etwas von dir, brauchst du auch in Gjakova den Konjunktiv: „don që t'vijmë“, nicht „don me ardh“."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Arbeit zwischen Basar und Diaspora",
+    "intro": "Arbeit hat im Kosovo viele Gesichter: das alte Handwerk im Basar, kleine Familienläden und die vielen, die im Ausland arbeiten und die Familie zu Hause unterstützen.",
+    "sections": [
+      {
+        "heading": "Arbeit in der Fremde",
+        "text": "Viele Familien aus Gjakova haben Angehörige, die in Deutschland, der Schweiz oder anderswo arbeiten, oft im Bau, in der Pflege oder in der Gastronomie. Sie schicken regelmäßig Geld nach Hause, helfen beim Hausbau und bei Hochzeiten. Im Sommer kommen sie in die Heimat, und die Stadt ist plötzlich voll.",
+        "examples": [
+          {
+            "de": "Mein Onkel arbeitet in der Schweiz und kommt jeden Sommer.",
+            "gj": "Axha punon n'Zvicër dhe vjen çdo verë.",
+            "st": "Xhaxhai punon në Zvicër dhe vjen çdo verë.",
+            "to": "Xhaxhi punon në Zvicër dhe vjen çdo verë."
+          }
+        ],
+        "tip": "Das Leben und Arbeiten im Ausland heißt im Kosovo oft „kurbet“, im Standard „mërgim“."
+      },
+      {
+        "heading": "Das Handwerk von Gjakova",
+        "text": "Gjakova war berühmt für seine Handwerker: **Silberschmiede** mit eigenem Filigran-Stil, Büchsenmacher, Schneider, Gerber und die Macher der weißen Filzkappe **Qeleshe**. Die Handwerker waren in Zünften organisiert, den **esnaf**, mit einem Vorsteher, dem **qehaja**. In der Çarshia e Madhe gab es im 19. Jahrhundert über tausend Läden.",
+        "tip": "Wenn du im Basar einen Meister grüßt, sag „usta“ und „Kolaj!“, das kommt gut an."
+      },
+      {
+        "heading": "Familienbetriebe",
+        "text": "Viele Läden, Bäckereien und Restaurants sind Familienbetriebe. Die Kinder helfen nach der Schule mit, der Vater steht an der Kasse, die Mutter kocht. Früher lernte ein Lehrling, der **çirak**, jahrelang beim Meister, bevor er selbst einen Laden aufmachen durfte."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Vom Basar ins Internet",
+    "paragraphs": [
+      {
+        "de": "Agrons Großvater war Silberschmied in der Çarshia e Madhe. Jeden Morgen öffnete er seinen kleinen Laden und arbeitete bis zum Abend mit Silber.",
+        "gj": "Gjyshi i Agronit ka kon argjendar n'Çarshinë e Madhe. Çdo mëngjes e hapte dyqanin e vogël dhe punonte me argjend deri n'mramje.",
+        "st": "Gjyshi i Agronit ka qenë argjendar në Çarshinë e Madhe. Çdo mëngjes hapte dyqanin e vogël dhe punonte me argjend deri në mbrëmje.",
+        "to": "Gjyshi i Agronit ka qenë argjendar në Çarshinë e Madhe. Çdo mëngjes hapte dyqanin e vogël dhe punonte me argjend deri në mbrëmje."
+      },
+      {
+        "de": "Agrons Vater hat das Handwerk nicht gelernt. Er hat einen Lebensmittelladen, und die ganze Familie hilft mit: die Mutter an der Kasse, die Schwester bei der Buchhaltung.",
+        "gj": "Baba i Agronit s'e ka mësue zanatin. Ai ka ni market, dhe krejt familja ndihmon: nana n'arkë, motra me llogaritë.",
+        "st": "Babai i Agronit nuk e ka mësuar zanatin. Ai ka një dyqan ushqimor, dhe gjithë familja ndihmon: nëna në arkë, motra me llogaritë.",
+        "to": "Babai i Agronit s'e ka mësuar zanatin. Ai ka një dyqan ushqimor, dhe gjithë familja ndihmon: mamaja në arkë, motra me llogaritë."
+      },
+      {
+        "de": "Agrons Onkel arbeitet seit Jahren in Deutschland auf dem Bau. Jeden Monat schickt er Geld nach Hause. Er sagt oft: „Komm auch nach Deutschland, dort verdienst du mehr.“",
+        "gj": "Axha i Agronit punon prej vjetësh n'Gjermani n'ndërtim. Çdo muaj çon pare n'shpi. Ai shpesh i thotë: „Hajde edhe ti n'Gjermani, atje fiton ma shum.“",
+        "st": "Xhaxhai i Agronit punon prej vitesh në Gjermani në ndërtim. Çdo muaj dërgon para në shtëpi. Ai shpesh i thotë: „Eja edhe ti në Gjermani, atje fiton më shumë.“",
+        "to": "Xhaxhai i Agronit punon prej vitesh në Gjermani në ndërtim. Çdo muaj dërgon lekë në shtëpi. Ai shpesh i thotë: „Eja edhe ti në Gjermani, atje fiton më shumë.“"
+      },
+      {
+        "de": "Aber Agron ist Programmierer und arbeitet online für eine Firma in München. Sein Büro ist ein Café in Gjakova, seine Kollegen sieht er nur am Bildschirm. Die Arbeitszeit ist flexibel, nur die wöchentlichen Besprechungen darf er nicht verpassen.",
+        "gj": "Por Agroni osht programer dhe punon online për ni firmë n'Mynih. Zyra e tij osht ni lokal n'Gjakovë, kolegët i sheh veç n'ekran. Orari osht fleksibil, veç takimet javore s'guxon me i humb.",
+        "st": "Por Agroni është programer dhe punon online për një firmë në Mynih. Zyra e tij është një kafene në Gjakovë, kolegët i sheh vetëm në ekran. Orari është fleksibël, vetëm takimet javore nuk duhet t'i humbasë.",
+        "to": "Por Agroni është programer dhe punon online për një firmë në Mynih. Zyra e tij është një kafene në Gjakovë, kolegët i sheh vetëm në ekran. Orari është fleksibël, vetëm takimet javore s'duhet t'i humbasë."
+      },
+      {
+        "de": "„Ich muss nicht weggehen, um gut zu arbeiten“, sagt Agron. Nächstes Jahr will er mit seiner Schwester einen Onlineshop für Filigranschmuck eröffnen, so wie ihn der Großvater gemacht hat.",
+        "gj": "„S'duhet me ikë për me punue mir“, thotë Agroni. Vitin e ardhshëm don me hap me motrën ni dyqan online për stoli filigrani, si ato që i bonte gjyshi.",
+        "st": "„Nuk duhet të iki për të punuar mirë“, thotë Agroni. Vitin e ardhshëm do të hapë me motrën një dyqan online për stoli filigrani, si ato që bënte gjyshi.",
+        "to": "„S'duhet të iki për të punuar mirë“, thotë Agroni. Vitin që vjen do hapë me motrën një dyqan online për stoli filigrani, si ato që bënte gjyshi."
+      }
+    ],
+    "questions": [
+      {
+        "de": "Was war Agrons Großvater von Beruf?",
+        "options": ["Bäcker", "Silberschmied", "Fahrer"],
+        "answer": 1
+      },
+      {
+        "de": "Wer hilft im Laden des Vaters mit?",
+        "options": ["Niemand", "Die ganze Familie", "Nur der Onkel"],
+        "answer": 1
+      },
+      {
+        "de": "Was rät der Onkel Agron?",
+        "options": ["Nach Deutschland zu kommen", "Handwerker zu werden", "Im Laden zu helfen"],
+        "answer": 0
+      },
+      {
+        "de": "Was plant Agron für nächstes Jahr?",
+        "options": ["Nach München zu ziehen", "Einen Onlineshop für Filigranschmuck", "Ein eigenes Café"],
+        "answer": 1
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Welcher Beruf passt zu dir, und warum?",
+      "gj": "Cili profesion t'përshtatet ty, dhe pse?",
+      "st": "Cili profesion të përshtatet ty, dhe pse?",
+      "to": "Cili profesion të përshtatet ty, dhe pse?"
+    },
+    {
+      "de": "Ist es besser, im Ausland mehr zu verdienen oder in der Heimat zu bleiben?",
+      "gj": "A osht ma mir me fitue ma shum jashtë, apo me mbetë n'vendin tand?",
+      "st": "A është më mirë të fitosh më shumë jashtë, apo të mbetesh në vendin tënd?",
+      "to": "Është më mirë të fitosh më shumë jashtë, apo të mbetesh në vendin tënd?"
+    },
+    {
+      "de": "Was ist dir bei der Arbeit wichtiger: der Lohn oder die Kollegen?",
+      "gj": "Çka osht ma e randësishme për ty n'punë: rroga apo kolegët?",
+      "st": "Çfarë është më e rëndësishme për ty në punë: paga apo kolegët?",
+      "to": "Ç'është më e rëndësishme për ty në punë: rroga apo kolegët?"
+    },
+    {
+      "de": "Würdest du gern selbstständig arbeiten?",
+      "gj": "A kishe dashtë me punue për vete?",
+      "st": "A do të doje të punoje për vete?",
+      "to": "Do doje të punoje për vete?"
+    },
+    {
+      "de": "Wie bereitest du dich auf ein Vorstellungsgespräch vor?",
+      "gj": "Qysh përgatitesh për ni intervistë pune?",
+      "st": "Si përgatitesh për një intervistë pune?",
+      "to": "Si përgatitesh për një intervistë pune?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "arbeit-p01",
+      "gj": "Zanati osht flori.",
+      "st": "Zanati është flori.",
+      "to": "Zanati është flori.",
+      "literal": "Das Handwerk ist Gold.",
+      "meaning": "Wer ein Handwerk kann, findet immer Arbeit und Brot.",
+      "german": "Handwerk hat goldenen Boden."
+    },
+    {
+      "id": "arbeit-p02",
+      "gj": "Pika-pika mbushet pusi.",
+      "st": "Pika-pika mbushet pusi.",
+      "to": "Pika-pika mbushet pusi.",
+      "literal": "Tropfen für Tropfen füllt sich der Brunnen.",
+      "meaning": "Mit Geduld und kleiner, regelmäßiger Arbeit erreicht man viel, auch beim Sparen.",
+      "german": "Steter Tropfen höhlt den Stein."
+    }
+  ]
+}

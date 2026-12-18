@@ -1,0 +1,970 @@
+{
+  "id": "erzaehlen",
+  "level": 2,
+  "order": 1,
+  "title": "Erzählen",
+  "titleSq": "Tregimi",
+  "description": "Du erzählst Geschichten und Märchen von Anfang bis Ende, verbindest sie mit Wörtern wie „mandej“ und „befas“ und lernst das Imperfekt für Erinnerungen und Gewohnheiten.",
+  "icon": "book-open",
+  "words": [
+    {
+      "id": "erzaehlen-001",
+      "de": "die Geschichte, die Erzählung",
+      "gj": "tregim",
+      "st": "tregim",
+      "to": "tregim",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Großvaters Geschichten waren immer spannend.",
+        "gj": "Tregimet e gjyshit ishin gjithmonë interesante.",
+        "st": "Tregimet e gjyshit ishin gjithmonë interesante.",
+        "to": "Tregimet e gjyshit ishin gjithmonë interesante."
+      },
+      "coach": "„Tregim“ ist die erzählte Geschichte. Im Gespräch sagen viele einfach „histori“, das passt für wahre und erfundene Geschichten.",
+      "register": "neutral",
+      "alt": { "gj": ["histori", "rrëfim"], "st": ["histori", "rrëfim"], "to": ["histori"] }
+    },
+    {
+      "id": "erzaehlen-002",
+      "de": "erzählen",
+      "gj": "me tregue",
+      "st": "të tregosh",
+      "to": "të tregosh",
+      "pos": "verb",
+      "example": {
+        "de": "Opa, erzählst du uns eine Geschichte?",
+        "gj": "Gjysh, a na tregon ni histori?",
+        "st": "Gjysh, a na tregon një histori?",
+        "to": "Gjysh, na tregon një histori?"
+      },
+      "coach": "„Me tregue“ heißt erzählen und auch zeigen. Ältere Leute in Gjakova sagen manchmal „me rrëfye“, das klingt nach richtiger Erzählkunst.",
+      "register": "neutral",
+      "alt": { "gj": ["me tregu", "me rrëfye"], "st": ["të rrëfesh"] }
+    },
+    {
+      "id": "erzaehlen-003",
+      "de": "Erzähl mal!",
+      "gj": "Hajt, trego!",
+      "st": "Hajde, trego!",
+      "to": "Hajde, trego, mor!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Du warst in Tirana? Erzähl mal!",
+        "gj": "Ke kon n'Tiranë? Hajt, trego!",
+        "st": "Ke qenë në Tiranë? Hajde, trego!",
+        "to": "Ke qenë në Tiranë? Hajde, trego, mor!"
+      },
+      "coach": "So forderst du unter Freunden eine Geschichte ein. Mit „Hajt“ klingt es typisch kosovarisch und ungeduldig im guten Sinn.",
+      "register": "locker",
+      "alt": { "gj": ["Hajde, trego!", "Trego pak!"], "st": ["Trego pak!"], "to": ["Hajde, trego!"] }
+    },
+    {
+      "id": "erzaehlen-004",
+      "de": "Es war einmal …",
+      "gj": "Na ishte njiherë …",
+      "st": "Na ishte një herë …",
+      "to": "Na ishte një herë …",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Es war einmal ein armer Junge.",
+        "gj": "Na ishte njiherë ni djalë i varfër.",
+        "st": "Na ishte një herë një djalë i varfër.",
+        "to": "Na ishte një herë një djalë i varfër."
+      },
+      "coach": "Mit diesem Satz beginnt fast jedes albanische Märchen. Das kleine „na“ zieht die Zuhörer mit hinein, wörtlich „es war uns einmal“.",
+      "register": "neutral",
+      "alt": { "gj": ["Na ishte një herë", "Na ishte niherë", "Ishte njiherë"], "st": ["Ishte njëherë"], "to": ["Ishte njëherë"] }
+    },
+    {
+      "id": "erzaehlen-005",
+      "de": "vor langer Zeit",
+      "gj": "kahmot",
+      "st": "dikur",
+      "to": "dikur",
+      "pos": "adverb",
+      "example": {
+        "de": "Vor langer Zeit lebte hier ein König.",
+        "gj": "Kahmot këtu jetonte ni mbret.",
+        "st": "Dikur këtu jetonte një mbret.",
+        "to": "Dikur këtu jetonte një mbret."
+      },
+      "coach": "„Kahmot“ ist ein schönes gegisches Wort, darin steckt „mot“, die Zeit. Großeltern beginnen damit gern ihre Geschichten.",
+      "register": "neutral",
+      "alt": { "gj": ["moti", "dikur"], "st": ["moti", "shumë kohë më parë"], "to": ["moti"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "erzaehlen-006",
+      "de": "einmal, eines Tages",
+      "gj": "njiherë",
+      "st": "njëherë",
+      "to": "njëherë",
+      "pos": "adverb",
+      "example": {
+        "de": "Einmal habe ich mich im Basar verlaufen.",
+        "gj": "Njiherë kam humb rrugën n'çarshi.",
+        "st": "Njëherë humba rrugën në çarshi.",
+        "to": "Njëherë humba rrugën në çarshi."
+      },
+      "coach": "Gegisch „ni“ für „një“ steckt auch hier drin: njiherë. Damit leitest du jede kleine Anekdote ein.",
+      "register": "neutral",
+      "alt": { "gj": ["niherë", "njëherë", "ni herë"] }
+    },
+    {
+      "id": "erzaehlen-007",
+      "de": "in jener Zeit, damals",
+      "gj": "n'atë kohë",
+      "st": "në atë kohë",
+      "to": "në atë kohë",
+      "pos": "ausdruck",
+      "example": {
+        "de": "In jener Zeit gab es keinen Fernseher.",
+        "gj": "N'atë kohë s'kishte televizor.",
+        "st": "Në atë kohë nuk kishte televizor.",
+        "to": "Në atë kohë s'kishte televizor."
+      },
+      "coach": "Nach „n'atë kohë“ kommt fast immer das Imperfekt: kishte, ishte, jetonim. Es malt das Bild der Vergangenheit.",
+      "register": "neutral",
+      "alt": { "gj": ["në atë kohë"] }
+    },
+    {
+      "id": "erzaehlen-008",
+      "de": "zuerst, am Anfang",
+      "gj": "n'fillim",
+      "st": "në fillim",
+      "to": "në fillim",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Am Anfang hatte ich Angst.",
+        "gj": "N'fillim kam pas frikë.",
+        "st": "Në fillim kisha frikë.",
+        "to": "Në fillim kisha frikë."
+      },
+      "coach": "Gute Geschichten haben einen klaren Anfang. Formeller klingt „së pari“, erstens, das passt eher in eine Rede.",
+      "register": "neutral",
+      "alt": { "gj": ["në fillim", "së pari"], "st": ["së pari", "fillimisht"], "to": ["së pari"] }
+    },
+    {
+      "id": "erzaehlen-009",
+      "de": "dann, danach",
+      "gj": "mandej",
+      "st": "pastaj",
+      "to": "pastaj",
+      "pos": "adverb",
+      "example": {
+        "de": "Wir aßen, und dann gingen wir in die Stadt.",
+        "gj": "Hongrëm, e mandej dolëm n'qytet.",
+        "st": "Hëngrëm, dhe pastaj dolëm në qytet.",
+        "to": "Hëngrëm, e pastaj dolëm në qytet."
+      },
+      "coach": "„Mandej“ verrät sofort den Kosovaren, in Albanien hörst du „pastaj“. Beim Erzählen kommt es alle zwei Sätze vor.",
+      "register": "neutral",
+      "alt": { "gj": ["pastaj", "masandej"], "to": ["mandej"] }
+    },
+    {
+      "id": "erzaehlen-010",
+      "de": "später",
+      "gj": "ma vonë",
+      "st": "më vonë",
+      "to": "më pas",
+      "pos": "adverb",
+      "example": {
+        "de": "Später verstand ich, was er meinte.",
+        "gj": "Ma vonë e kuptova çka donte me thanë.",
+        "st": "Më vonë e kuptova se çfarë donte të thoshte.",
+        "to": "Më pas e kuptova ç'donte të thoshte."
+      },
+      "coach": "Wieder das gegische „ma“ statt „më“. Ein kleiner Unterschied, an dem man die Herkunft sofort hört.",
+      "register": "neutral",
+      "alt": { "gj": ["më vonë", "mbasandej"], "st": ["më pas"], "to": ["më vonë"] }
+    },
+    {
+      "id": "erzaehlen-011",
+      "de": "plötzlich",
+      "gj": "befas",
+      "st": "befas",
+      "to": "papritur",
+      "pos": "adverb",
+      "example": {
+        "de": "Plötzlich ging das Licht aus.",
+        "gj": "Befas u fik drita.",
+        "st": "Befas u fik drita.",
+        "to": "Papritur u fik drita."
+      },
+      "coach": "Mit „befas“ kommt die Spannung in die Geschichte. Mach davor eine kleine Pause, dann hören alle genau hin.",
+      "register": "neutral",
+      "alt": { "gj": ["përnjiherë", "papritmas"], "st": ["papritur", "papritmas"], "to": ["befas"] }
+    },
+    {
+      "id": "erzaehlen-012",
+      "de": "endlich, schließlich",
+      "gj": "ma n'fund",
+      "st": "më në fund",
+      "to": "më në fund",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Endlich kam der Held nach Hause zurück.",
+        "gj": "Ma n'fund heroi u kthye n'shpi.",
+        "st": "Më në fund heroi u kthye në shtëpi.",
+        "to": "Më në fund heroi u kthye në shtëpi."
+      },
+      "coach": "„Ma n'fund!“ rufst du auch, wenn der Bus nach einer Stunde endlich kommt. Erleichterung pur.",
+      "register": "neutral",
+      "alt": { "gj": ["më në fund", "ma në fund"] }
+    },
+    {
+      "id": "erzaehlen-013",
+      "de": "am Ende",
+      "gj": "n'fund",
+      "st": "në fund",
+      "to": "në fund",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Am Ende gewann der tapfere Junge.",
+        "gj": "N'fund fitoi djali trim.",
+        "st": "Në fund fitoi djali trim.",
+        "to": "Në fund fitoi djali trim."
+      },
+      "coach": "Ohne „ma“ heißt es einfach „am Ende“. Mit „ma n'fund“ betonst du, wie lange es gedauert hat.",
+      "register": "neutral",
+      "alt": { "gj": ["në fund"] }
+    },
+    {
+      "id": "erzaehlen-014",
+      "de": "passieren, geschehen",
+      "gj": "me ndodh",
+      "st": "të ndodhë",
+      "to": "të ndodhë",
+      "pos": "verb",
+      "example": {
+        "de": "Was ist dann passiert?",
+        "gj": "Çka ndodhi mandej?",
+        "st": "Çfarë ndodhi pastaj?",
+        "to": "Ç'ndodhi pastaj?"
+      },
+      "coach": "„Çka ndodhi?“ ist die Frage, die jede Geschichte am Laufen hält. Im Standard steht das Verb meist in der dritten Person: të ndodhë.",
+      "pron": "dh wie das englische th in „this“.",
+      "register": "neutral",
+      "alt": { "gj": ["me ndodhë", "me ndodhun"] }
+    },
+    {
+      "id": "erzaehlen-015",
+      "de": "sich erinnern",
+      "gj": "me u kujtue",
+      "st": "të kujtohesh",
+      "to": "të kujtohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Ich erinnere mich noch an jedes Wort.",
+        "gj": "Hala m'kujtohet çdo fjalë.",
+        "st": "Ende më kujtohet çdo fjalë.",
+        "to": "Akoma më kujtohet çdo fjalë."
+      },
+      "coach": "Meist sagt man es andersherum: „m'kujtohet“, es fällt mir ein. „Me u kujtue“ ist die Grundform dazu.",
+      "register": "neutral",
+      "alt": { "gj": ["me u kujtu"] }
+    },
+    {
+      "id": "erzaehlen-016",
+      "de": "erleben",
+      "gj": "me përjetue",
+      "st": "të përjetosh",
+      "to": "të përjetosh",
+      "pos": "verb",
+      "example": {
+        "de": "Großvater hat viel erlebt.",
+        "gj": "Gjyshi ka përjetue shum.",
+        "st": "Gjyshi ka përjetuar shumë.",
+        "to": "Gjyshi ka përjetuar shumë."
+      },
+      "coach": "Wer viel „përjetue“ hat, hat viel zu erzählen. Ein gutes Wort, um Älteren Respekt zu zeigen.",
+      "register": "neutral",
+      "alt": { "gj": ["me përjetu"] }
+    },
+    {
+      "id": "erzaehlen-017",
+      "de": "zuhören",
+      "gj": "me ndëgjue",
+      "st": "të dëgjosh",
+      "to": "të dëgjosh",
+      "pos": "verb",
+      "example": {
+        "de": "Die Kinder hörten still zu.",
+        "gj": "Fmijët ndëgjonin n'heshtje.",
+        "st": "Fëmijët dëgjonin në heshtje.",
+        "to": "Fëmijët dëgjonin në heshtje."
+      },
+      "coach": "Im Kosovo hört man oft „ndëgjoj“ mit n vorne, im Standard „dëgjoj“. „Më ndëgjo!“ heißt auch: Hör auf mich!",
+      "register": "neutral",
+      "alt": { "gj": ["me ndigjue", "me ndëgju", "me dëgjue"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "erzaehlen-018",
+      "de": "Und dann?",
+      "gj": "E mandej?",
+      "st": "Dhe pastaj?",
+      "to": "E pastaj?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Er hat die Tür geöffnet. Und dann?",
+        "gj": "E ka çelë derën. E mandej?",
+        "st": "E hapi derën. Dhe pastaj?",
+        "to": "E hapi derën. E pastaj?"
+      },
+      "coach": "Die beste Frage für Zuhörer. Wer „E mandej?“ fragt, zeigt, dass er gespannt ist, und der Erzähler freut sich.",
+      "register": "locker",
+      "alt": { "gj": ["E pastaj?", "Mandej?"], "st": ["E pastaj?"], "to": ["Dhe pastaj?"] }
+    },
+    {
+      "id": "erzaehlen-019",
+      "de": "man sagt, dass …",
+      "gj": "thonë që",
+      "st": "thuhet se",
+      "to": "thonë se",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Man sagt, dass die Geschichte wahr ist.",
+        "gj": "Thonë që historia osht e vërtetë.",
+        "st": "Thuhet se historia është e vërtetë.",
+        "to": "Thonë se historia është e vërtetë."
+      },
+      "coach": "„Thuhet se“ klingt nach Buch oder Nachrichten. Im Gespräch sagt man in Gjakova einfach „thonë që“, die Leute sagen.",
+      "register": "neutral",
+      "alt": { "gj": ["thonë se", "thojnë që"], "st": ["thonë se"], "to": ["thonë që"] }
+    },
+    {
+      "id": "erzaehlen-020",
+      "de": "das Märchen",
+      "gj": "përrallë",
+      "st": "përrallë",
+      "to": "përrallë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Oma erzählte uns jeden Abend ein Märchen.",
+        "gj": "Gjyshja na tregonte ni përrallë çdo mramje.",
+        "st": "Gjyshja na tregonte një përrallë çdo mbrëmje.",
+        "to": "Gjyshja na tregonte një përrallë çdo mbrëmje."
+      },
+      "coach": "Vorsicht: „Mos m'trego përralla!“ heißt auch „Erzähl mir keine Märchen!“, also keine Lügen. Genau wie im Deutschen.",
+      "register": "neutral",
+      "alt": { "gj": ["përrall", "prrallë"] }
+    },
+    {
+      "id": "erzaehlen-021",
+      "de": "die Legende",
+      "gj": "legjendë",
+      "st": "legjendë",
+      "to": "legjendë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Über diese Brücke gibt es eine alte Legende.",
+        "gj": "Për këtë urë ka ni legjendë t'vjetër.",
+        "st": "Për këtë urë ka një legjendë të vjetër.",
+        "to": "Për këtë urë ka një legjendë të vjetër."
+      },
+      "coach": "Zu vielen alten Brücken und Burgen in Albanien und im Kosovo erzählt man Legenden. Frag einfach: „A ka ndonji legjendë për këtë vend?“",
+      "pron": "gj klingt ähnlich wie dsch in „Dschungel“, nur weicher.",
+      "register": "neutral",
+      "alt": { "gj": ["legjend"] }
+    },
+    {
+      "id": "erzaehlen-022",
+      "de": "der Held",
+      "gj": "hero",
+      "st": "hero",
+      "to": "hero",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Held rettete das ganze Dorf.",
+        "gj": "Heroi e shpëtoi krejt katundin.",
+        "st": "Heroi e shpëtoi gjithë fshatin.",
+        "to": "Heroi e shpëtoi gjithë fshatin."
+      },
+      "coach": "„Hero“ ist überall gleich. Achte im Beispiel auf das Dorf: „katund“ im Kosovo, „fshat“ im Standard.",
+      "register": "neutral"
+    },
+    {
+      "id": "erzaehlen-023",
+      "de": "tapfer, der Tapfere",
+      "gj": "trim",
+      "st": "trim",
+      "to": "trim",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Der tapfere Junge hatte keine Angst.",
+        "gj": "Djali trim s'kishte frikë.",
+        "st": "Djali trim nuk kishte frikë.",
+        "to": "Djali trim s'kishte frikë."
+      },
+      "coach": "„Trim“ ist das Wort für die Helden in Liedern und Märchen. Wenn ein Kind mutig ist, lobt man es: „Bravo, trim!“",
+      "register": "neutral"
+    },
+    {
+      "id": "erzaehlen-024",
+      "de": "der Drache (aus Märchen)",
+      "gj": "drangue",
+      "st": "dragua",
+      "to": "dragua",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Plötzlich kam ein Drache aus dem Berg.",
+        "gj": "Befas doli ni drangue prej malit.",
+        "st": "Befas doli një dragua nga mali.",
+        "to": "Papritur doli një dragua nga mali."
+      },
+      "coach": "In albanischen Märchen ist der Drangue oft ein guter, starker Held, der gegen die böse Kulshedra kämpft. Ganz anders als der deutsche Drache.",
+      "register": "neutral",
+      "alt": { "gj": ["dragua"], "st": ["drangue"], "to": ["drangue"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "erzaehlen-025",
+      "de": "der König",
+      "gj": "mbret",
+      "st": "mbret",
+      "to": "mbret",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der König hatte drei Töchter.",
+        "gj": "Mbreti kishte tri çika.",
+        "st": "Mbreti kishte tri vajza.",
+        "to": "Mbreti kishte tri çupa."
+      },
+      "coach": "Im Märchen hat der König gern drei Kinder, wie bei uns. Achte auf die Töchter: çika in Gjakova, vajza im Standard, çupa im Süden.",
+      "register": "neutral"
+    },
+    {
+      "id": "erzaehlen-026",
+      "de": "der Großvater",
+      "gj": "gjysh",
+      "st": "gjysh",
+      "to": "gjysh",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Großvater erzählte von seiner Jugend.",
+        "gj": "Gjyshi tregonte për rininë e vet.",
+        "st": "Gjyshi tregonte për rininë e tij.",
+        "to": "Gjyshi tregonte për rininë e tij."
+      },
+      "coach": "Die Großeltern sind im Kosovo die großen Erzähler der Familie. „Gjysh!“ ist auch die liebevolle Anrede.",
+      "register": "neutral"
+    },
+    {
+      "id": "erzaehlen-027",
+      "de": "das Heldenlied (Epos)",
+      "gj": "kangë kreshnike",
+      "st": "këngë kreshnike",
+      "to": "këngë kreshnike",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Die Heldenlieder erzählen von tapferen Männern.",
+        "gj": "Kangët kreshnike tregojnë për burra trima.",
+        "st": "Këngët kreshnike tregojnë për burra trima.",
+        "to": "Këngët kreshnike tregojnë për burra trima."
+      },
+      "coach": "Die Këngë kreshnike sind alte Heldenepen aus dem Norden, gesungen zur Lahuta. „Kangë“ ist die gegische Aussprache von „këngë“.",
+      "register": "formell",
+      "alt": { "gj": ["këngë kreshnike"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "erzaehlen-028",
+      "de": "die Lahuta (einsaitiges Instrument)",
+      "gj": "lahutë",
+      "st": "lahutë",
+      "to": "lahutë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Der alte Mann sang zur Lahuta.",
+        "gj": "Plaku këndonte me lahutë.",
+        "st": "Plaku këndonte me lahutë.",
+        "to": "Plaku këndonte me lahutë."
+      },
+      "coach": "Die Lahuta hat nur eine Saite und wird mit dem Bogen gespielt. Ihr Klang begleitet die alten Heldenlieder im Norden.",
+      "register": "neutral",
+      "alt": { "gj": ["lahuta"] }
+    },
+    {
+      "id": "erzaehlen-029",
+      "de": "die Oda (Gästeraum)",
+      "gj": "odë",
+      "st": "odë",
+      "to": "odë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "In der Oda saßen die Männer und erzählten.",
+        "gj": "N'odë rrinin burrat e tregonin.",
+        "st": "Në odë rrinin burrat dhe tregonin.",
+        "to": "Në odë rrinin burrat dhe tregonin."
+      },
+      "coach": "Die Oda war früher der Raum für Gäste, Kaffee, Lieder und Geschichten. Wer dort gut erzählen konnte, war hoch angesehen.",
+      "register": "neutral",
+      "alt": { "gj": ["oda"], "st": ["oda"], "to": ["oda"] }
+    },
+    {
+      "id": "erzaehlen-030",
+      "de": "der Erzähler",
+      "gj": "tregimtar",
+      "st": "tregimtar",
+      "to": "tregimtar",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Onkel ist ein guter Erzähler.",
+        "gj": "Daja osht tregimtar i mirë.",
+        "st": "Daja është tregimtar i mirë.",
+        "to": "Daja është tregimtar i mirë."
+      },
+      "coach": "In jeder Familie gibt es einen, der am besten erzählt, oft ist es der Onkel. Gib ihm einen Kaffee und hör einfach zu.",
+      "register": "neutral"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "erzaehlen-s01",
+      "de": "Mein Großvater erzählte uns jeden Abend Märchen.",
+      "gj": "Gjyshi na tregonte përralla çdo mramje.",
+      "st": "Gjyshi na tregonte përralla çdo mbrëmje.",
+      "to": "Gjyshi na tregonte përralla çdo mbrëmje.",
+      "note": "Imperfekt (tregonte) für etwas, das sich regelmäßig wiederholte."
+    },
+    {
+      "id": "erzaehlen-s02",
+      "de": "Zuerst hörten wir zu, dann schliefen wir ein.",
+      "gj": "N'fillim ndëgjonim, mandej na zinte gjumi.",
+      "st": "Në fillim dëgjonim, pastaj na zinte gjumi.",
+      "to": "Në fillim dëgjonim, pastaj na zinte gjumi.",
+      "note": "„na zinte gjumi“ heißt wörtlich „der Schlaf packte uns“."
+    },
+    {
+      "id": "erzaehlen-s03",
+      "de": "Es war einmal ein armer Junge.",
+      "gj": "Na ishte njiherë ni djalë i varfër.",
+      "st": "Na ishte një herë një djalë i varfër.",
+      "to": "Na ishte një herë një djalë i varfër."
+    },
+    {
+      "id": "erzaehlen-s04",
+      "de": "Plötzlich kam ein Drache aus dem Berg.",
+      "gj": "Befas doli ni drangue prej malit.",
+      "st": "Befas doli një dragua nga mali.",
+      "to": "Papritur doli një dragua nga mali.",
+      "note": "Aorist (doli) für ein plötzliches, einmaliges Ereignis."
+    },
+    {
+      "id": "erzaehlen-s05",
+      "de": "Ich erinnere mich noch an jedes seiner Worte.",
+      "gj": "Hala m'kujtohet çdo fjalë e tij.",
+      "st": "Ende më kujtohet çdo fjalë e tij.",
+      "to": "Akoma më kujtohet çdo fjalë e tij."
+    },
+    {
+      "id": "erzaehlen-s06",
+      "de": "Und was ist dann mit dem Jungen passiert?",
+      "gj": "E çka ndodhi mandej me djalin?",
+      "st": "Dhe çfarë ndodhi pastaj me djalin?",
+      "to": "E ç'ndodhi pastaj me djalin?"
+    },
+    {
+      "id": "erzaehlen-s07",
+      "de": "Am Ende gewann der tapfere Junge.",
+      "gj": "N'fund fitoi djali trim.",
+      "st": "Në fund fitoi djali trim.",
+      "to": "Në fund fitoi djali trim."
+    },
+    {
+      "id": "erzaehlen-s08",
+      "de": "Man sagt, dass die Geschichte wahr ist.",
+      "gj": "Thonë që historia osht e vërtetë.",
+      "st": "Thuhet se historia është e vërtetë.",
+      "to": "Thonë se historia është e vërtetë."
+    },
+    {
+      "id": "erzaehlen-s09",
+      "de": "Während Opa erzählte, trank Oma Kaffee.",
+      "gj": "Kur tregonte gjyshi, gjyshja pinte kafe.",
+      "st": "Ndërsa gjyshi tregonte, gjyshja pinte kafe.",
+      "to": "Ndërsa gjyshi tregonte, gjyshja pinte kafe.",
+      "note": "Zwei Handlungen, die gleichzeitig andauerten: beide im Imperfekt."
+    },
+    {
+      "id": "erzaehlen-s10",
+      "de": "In jener Zeit gab es keinen Fernseher.",
+      "gj": "N'atë kohë s'kishte televizor.",
+      "st": "Në atë kohë nuk kishte televizor.",
+      "to": "Në atë kohë s'kishte televizor."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "erzaehlen-c01",
+      "de": "Großvater erzählte jeden Abend Geschichten.",
+      "gj": { "text": "Gjyshi ___ histori çdo mramje.", "answer": "tregonte", "distractors": ["tregoi", "tregon"] },
+      "st": { "text": "Gjyshi ___ histori çdo mbrëmje.", "answer": "tregonte", "distractors": ["tregoi", "tregon"] },
+      "to": { "text": "Gjyshi ___ histori çdo mbrëmje.", "answer": "tregonte", "distractors": ["tregoi", "tregon"] },
+      "explanation": "„Jeden Abend“ zeigt eine Gewohnheit in der Vergangenheit, dafür steht das Imperfekt: tregonte. „Tregoi“ (Aorist) wäre ein einmaliges Ereignis."
+    },
+    {
+      "id": "erzaehlen-c02",
+      "de": "Gestern erzählte er uns eine neue Geschichte.",
+      "gj": { "text": "Dje na ___ ni histori t're.", "answer": "tregoi", "distractors": ["tregonte", "tregon"] },
+      "st": { "text": "Dje na ___ një histori të re.", "answer": "tregoi", "distractors": ["tregonte", "tregon"] },
+      "to": { "text": "Dje na ___ një histori të re.", "answer": "tregoi", "distractors": ["tregonte", "tregon"] },
+      "explanation": "Einmal gestern, abgeschlossen: Das ist der Aorist (tregoi). Das Imperfekt (tregonte) passt zu Gewohnheiten und Hintergrund."
+    },
+    {
+      "id": "erzaehlen-c03",
+      "de": "Zuerst kam der Onkel, dann die Tante.",
+      "gj": { "text": "N'fillim erdh daja, ___ halla.", "answer": "mandej", "distractors": ["përpara", "kahmot"] },
+      "st": { "text": "Në fillim erdhi daja, ___ halla.", "answer": "pastaj", "distractors": ["përpara", "dikur"] },
+      "to": { "text": "Në fillim erdhi daja, ___ halla.", "answer": "pastaj", "distractors": ["përpara", "dikur"] },
+      "explanation": "Auf „zuerst“ folgt „dann“: mandej im Kosovo, pastaj im Standard und im Süden."
+    },
+    {
+      "id": "erzaehlen-c04",
+      "de": "Plötzlich ging das Licht aus.",
+      "gj": { "text": "___ u fik drita.", "answer": "Befas", "distractors": ["Ngadalë", "Kahmot"] },
+      "st": { "text": "___ u fik drita.", "answer": "Befas", "distractors": ["Ngadalë", "Dikur"] },
+      "to": { "text": "___ u fik drita.", "answer": "Papritur", "distractors": ["Ngadalë", "Dikur"] },
+      "explanation": "„Plötzlich“ heißt befas, im Süden oft papritur. „Ngadalë“ bedeutet langsam, „kahmot“ und „dikur“ vor langer Zeit."
+    },
+    {
+      "id": "erzaehlen-c05",
+      "de": "Es war einmal ein König.",
+      "gj": { "text": "Na ___ njiherë ni mbret.", "answer": "ishte", "distractors": ["osht", "ka"] },
+      "st": { "text": "Na ___ një herë një mbret.", "answer": "ishte", "distractors": ["është", "ka"] },
+      "to": { "text": "Na ___ një herë një mbret.", "answer": "ishte", "distractors": ["është", "ka"] },
+      "explanation": "Märchen beginnen im Imperfekt: „Na ishte njëherë …“. „Osht“ / „është“ wäre Präsens."
+    },
+    {
+      "id": "erzaehlen-c06",
+      "de": "Ich erinnere mich nicht mehr an das Ende.",
+      "gj": { "text": "S'më ___ ma fundi.", "answer": "kujtohet", "distractors": ["kujtoj", "kujton"] },
+      "st": { "text": "Nuk më ___ më fundi.", "answer": "kujtohet", "distractors": ["kujtoj", "kujton"] },
+      "to": { "text": "S'më ___ më fundi.", "answer": "kujtohet", "distractors": ["kujtoj", "kujton"] },
+      "explanation": "„Sich erinnern“ sagt man meist mit „më kujtohet“ (es fällt mir ein). Das Ende (fundi) ist dabei das Subjekt."
+    },
+    {
+      "id": "erzaehlen-c07",
+      "de": "Endlich kehrte der Held nach Hause zurück.",
+      "gj": { "text": "___ n'fund heroi u kthye n'shpi.", "answer": "Ma", "distractors": ["Më", "Mos"] },
+      "st": { "text": "___ në fund heroi u kthye në shtëpi.", "answer": "Më", "distractors": ["Ma", "Mos"] },
+      "to": { "text": "___ në fund heroi u kthye në shtëpi.", "answer": "Më", "distractors": ["Ma", "Mos"] },
+      "explanation": "„Endlich“ heißt ma n'fund (Gjakova) oder më në fund (Standard). Das gegische „ma“ entspricht dem standardsprachlichen „më“."
+    },
+    {
+      "id": "erzaehlen-c08",
+      "de": "Die Kinder hörten still zu.",
+      "gj": { "text": "Fmijët ___ n'heshtje.", "answer": "ndëgjonin", "distractors": ["ndëgjoi", "ndëgjon"] },
+      "st": { "text": "Fëmijët ___ në heshtje.", "answer": "dëgjonin", "distractors": ["dëgjoi", "dëgjon"] },
+      "to": { "text": "Fëmijët ___ në heshtje.", "answer": "dëgjonin", "distractors": ["dëgjoi", "dëgjon"] },
+      "explanation": "Mehrere Kinder, und das Zuhören dauerte an: Imperfekt Plural mit -nin. „Ndëgjoi“ / „dëgjoi“ ist Singular und einmalig."
+    },
+    {
+      "id": "erzaehlen-c09",
+      "de": "Man sagt, dass der Drache im Berg lebte.",
+      "gj": { "text": "___ që drangoi jetonte n'mal.", "answer": "Thonë", "distractors": ["Thotë", "Thashë"] },
+      "st": { "text": "___ se dragoi jetonte në mal.", "answer": "Thuhet", "distractors": ["Thotë", "Thashë"] },
+      "to": { "text": "___ se dragoi jetonte në mal.", "answer": "Thonë", "distractors": ["Thotë", "Thashë"] },
+      "explanation": "„Man sagt“ heißt im Gespräch „thonë“ (sie sagen), in der Schriftsprache gern „thuhet“. „Thotë“ wäre „er sagt“, „thashë“ „ich sagte“."
+    },
+    {
+      "id": "erzaehlen-c10",
+      "de": "Großvater schlief, als wir kamen.",
+      "gj": { "text": "Gjyshi ___ kur erdhëm na.", "answer": "flinte", "distractors": ["fjeti", "fle"] },
+      "st": { "text": "Gjyshi ___ kur erdhëm ne.", "answer": "flinte", "distractors": ["fjeti", "fle"] },
+      "to": { "text": "Gjyshi ___ kur erdhëm ne.", "answer": "flinte", "distractors": ["fjeti", "fle"] },
+      "explanation": "Die Handlung im Hintergrund (er schlief gerade) steht im Imperfekt: flinte. Das neue Ereignis (wir kamen) steht im Aorist: erdhëm."
+    }
+  ],
+  "dialog": {
+    "title": "Opa erzählt vom Basar",
+    "setting": "Ein Winterabend in Gjakova. Du sitzt mit deinem Großvater am Ofen und bittest ihn um eine Geschichte von früher.",
+    "lines": [
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Opa, erzählst du mir eine Geschichte von früher?",
+        "gj": "Gjysh, a m'tregon ni histori prej kohës s'vjetër?",
+        "st": "Gjysh, a më tregon një histori nga koha e vjetër?",
+        "to": "Gjysh, më tregon një histori nga koha e vjetër?"
+      },
+      {
+        "speaker": "Gjyshi",
+        "de": "Komm, setz dich. Vor langer Zeit, als ich jung war, arbeitete ich im Basar bei einem Silberschmied.",
+        "gj": "Hajt, ulu. Kahmot, kur isha i ri, kam punue n'çarshi te ni argjendar.",
+        "st": "Hajde, ulu. Dikur, kur isha i ri, punoja në çarshi te një argjendar.",
+        "to": "Hajde, ulu. Dikur, kur isha i ri, punoja në çarshi te një argjendar."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Wirklich? Und was hast du dort gemacht?",
+        "gj": "Vërtet? E çka ke ba atje?",
+        "st": "Vërtet? Dhe çfarë bëje atje?",
+        "to": "Vërtet? E ç'bëje atje?"
+      },
+      {
+        "speaker": "Gjyshi",
+        "de": "Zuerst habe ich nur den Laden geputzt. Dann hat mir der Meister beigebracht, Filigran zu machen.",
+        "gj": "N'fillim veç e kam pastrue dyqanin. Mandej mjeshtri m'ka mësue me punue filigran.",
+        "st": "Në fillim vetëm pastroja dyqanin. Pastaj mjeshtri më mësoi të punoja filigran.",
+        "to": "Në fillim vetëm pastroja dyqanin. Pastaj mjeshtri më mësoi të punoja filigran."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Wie spannend! Erinnerst du dich an einen besonderen Tag?",
+        "gj": "Sa interesante! A t'kujtohet ndonji ditë e veçantë?",
+        "st": "Sa interesante! A të kujtohet ndonjë ditë e veçantë?",
+        "to": "Sa interesante! Të kujtohet ndonjë ditë e veçantë?"
+      },
+      {
+        "speaker": "Gjyshi",
+        "de": "Ja. Einmal kam ein fremder Gast, und plötzlich verlor er seinen Geldbeutel im Basar.",
+        "gj": "Po. Njiherë erdh ni mysafir i huej, e befas e humbi kuletën n'çarshi.",
+        "st": "Po. Njëherë erdhi një mysafir i huaj dhe befas e humbi portofolin në çarshi.",
+        "to": "Po. Njëherë erdhi një mysafir i huaj dhe papritur e humbi portofolin në çarshi."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Oh! Und dann, was ist passiert?",
+        "gj": "Uh! E mandej, çka ndodhi?",
+        "st": "Oh! Dhe pastaj, çfarë ndodhi?",
+        "to": "Oh! E pastaj, ç'ndodhi?"
+      },
+      {
+        "speaker": "Gjyshi",
+        "de": "Der ganze Basar suchte mit. Endlich fand ihn ein kleiner Junge.",
+        "gj": "Krejt çarshia u çu me e kërkue. Ma n'fund e gjeti ni djalë i vogël.",
+        "st": "E gjithë çarshia u ngrit ta kërkonte. Më në fund e gjeti një djalë i vogël.",
+        "to": "Gjithë çarshia u ngrit ta kërkonte. Më në fund e gjeti një çun i vogël."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Und der Junge hat ihn zurückgegeben?",
+        "gj": "E djali ia ktheu kuletën?",
+        "st": "Dhe djali ia ktheu portofolin?",
+        "to": "E çuni ia ktheu portofolin?"
+      },
+      {
+        "speaker": "Gjyshi",
+        "de": "Ja, mit dem ganzen Geld. Der Gast hat Gjakova nie vergessen.",
+        "gj": "Po, me krejt paret. Mysafiri s'e harroi kurr Gjakovën.",
+        "st": "Po, me gjithë paratë. Mysafiri nuk e harroi kurrë Gjakovën.",
+        "to": "Po, me gjithë paratë. Mysafiri s'e harroi kurrë Gjakovën."
+      },
+      {
+        "speaker": "Ti",
+        "you": true,
+        "de": "Was für eine schöne Geschichte! Erzählst du mir morgen noch eine?",
+        "gj": "Sa histori e bukur! A m'tregon edhe ni nesër?",
+        "st": "Sa histori e bukur! A më tregon edhe një nesër?",
+        "to": "Sa histori e bukur! Më tregon edhe një nesër?"
+      },
+      {
+        "speaker": "Gjyshi",
+        "de": "Na gut, na gut. Aber jetzt ab ins Bett!",
+        "gj": "Ani, ani. Po tash shko e fli!",
+        "st": "Mirë, mirë. Por tani shko e fli!",
+        "to": "Mirë, mor. Po tani shko e fli!"
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Das Imperfekt und die Erzählwörter",
+    "intro": "Wer erzählt, braucht zwei Vergangenheiten: das Imperfekt für Hintergrund und Gewohnheiten (es war, er erzählte immer) und den Aorist für die Ereignisse (plötzlich kam er). Dazu kommen kleine Wörter, die die Geschichte ordnen.",
+    "sections": [
+      {
+        "heading": "So bildest du das Imperfekt",
+        "text": "Im Standard enden Verben auf -oj im Imperfekt auf **-oja, -oje, -onte, -onim, -onit, -onin**. In Gjakova hört man in der ich- und du-Form oft **-ojshe** und in der Mehrzahl **-ojshim, -ojshin**; die Formen schwanken von Familie zu Familie, die Standardformen versteht jeder.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich arbeitete (immer)", "punojshe", "punoja", "punoja"],
+            ["du arbeitetest", "punojshe", "punoje", "punoje"],
+            ["er/sie arbeitete", "punonte", "punonte", "punonte"],
+            ["wir arbeiteten", "punojshim", "punonim", "punonim"],
+            ["sie arbeiteten", "punojshin", "punonin", "punonin"],
+            ["ich war", "isha", "isha", "isha"],
+            ["es gab", "kishte", "kishte", "kishte"]
+          ]
+        },
+        "examples": [
+          { "de": "Als Kind ging ich jeden Tag in den Basar.", "gj": "Si fmijë shkojshe çdo ditë n'çarshi.", "st": "Si fëmijë shkoja çdo ditë në çarshi.", "to": "Si fëmijë shkoja çdo ditë në çarshi." },
+          { "de": "Damals gab es keinen Fernseher.", "gj": "Atëherë s'kishte televizor.", "st": "Atëherë nuk kishte televizor.", "to": "Atëherë s'kishte televizor." }
+        ],
+        "tip": "Im Kosovo nehmen viele im Gespräch statt des Imperfekts einfach das Perfekt: „Kur kam kon i vogël, kam shku …“. Beim Märchenerzählen hörst du aber das Imperfekt."
+      },
+      {
+        "heading": "Imperfekt oder Aorist?",
+        "text": "Das **Imperfekt** malt den Hintergrund: was lange dauerte, was immer wieder passierte, wie etwas war. Der **Aorist** treibt die Handlung voran: was einmal und plötzlich geschah. Oft stehen beide in einem Satz.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["er erzählte (immer)", "tregonte", "tregonte", "tregonte"],
+            ["er erzählte (einmal)", "tregoi", "tregoi", "tregoi"],
+            ["er schlief (gerade)", "flinte", "flinte", "flinte"],
+            ["er schlief ein / schlief", "fjeti", "fjeti", "fjeti"],
+            ["er kam (einmal)", "erdh", "erdhi", "erdhi"]
+          ]
+        },
+        "examples": [
+          { "de": "Großvater schlief, als das Telefon klingelte.", "gj": "Gjyshi flinte kur ra telefoni.", "st": "Gjyshi flinte kur ra telefoni.", "to": "Gjyshi flinte kur ra telefoni." },
+          { "de": "Wir saßen in der Oda, als plötzlich ein Gast kam.", "gj": "Rrinim n'odë kur befas erdh ni mysafir.", "st": "Rrinim në odë kur befas erdhi një mysafir.", "to": "Rrinim në odë kur papritur erdhi një mysafir." }
+        ],
+        "tip": "Eselsbrücke: Imperfekt ist die Bühne, Aorist ist der Auftritt."
+      },
+      {
+        "heading": "Wörter, die eine Geschichte ordnen",
+        "text": "Mit diesen Wörtern führst du deine Zuhörer durch die Geschichte. Gjakova hat hier einige eigene Formen: **mandej** statt pastaj, **ma** statt më, **kahmot** für „vor langer Zeit“.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["vor langer Zeit", "kahmot", "dikur", "dikur"],
+            ["einmal", "njiherë", "njëherë", "njëherë"],
+            ["zuerst", "n'fillim", "në fillim", "në fillim"],
+            ["dann", "mandej", "pastaj", "pastaj"],
+            ["später", "ma vonë", "më vonë", "më pas"],
+            ["plötzlich", "befas", "befas", "papritur"],
+            ["während", "kur / derisa", "ndërsa", "ndërsa"],
+            ["endlich", "ma n'fund", "më në fund", "më në fund"]
+          ]
+        },
+        "examples": [
+          { "de": "Zuerst hatte ich Angst, dann habe ich gelacht.", "gj": "N'fillim kisha frikë, mandej qesha.", "st": "Në fillim kisha frikë, pastaj qesha.", "to": "Në fillim kisha frikë, pastaj qesha." }
+        ],
+        "tip": "Erzählst du einem Kosovaren, sag „mandej“. Damit klingst du sofort nach Gjakova."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Erzählen in der Oda und am Ofen",
+    "intro": "Bevor es Fernsehen gab, waren Geschichten die Abendunterhaltung. Im Kosovo erzählt man bis heute gern und ausführlich.",
+    "sections": [
+      {
+        "heading": "Die Oda als Bühne",
+        "text": "In den traditionellen Häusern lag die **Oda** nahe am Eingang. Hier empfingen die Männer Gäste, tranken Kaffee, sangen und schlichteten Streit. Wer gut erzählen konnte, war in der Oda sehr geschätzt. Die Jüngeren hörten zu und lernten dabei, wie man spricht und sich benimmt.",
+        "tip": "Wenn Ältere erzählen, unterbricht man nicht. Zeig dein Interesse lieber mit einem leisen „E mandej?“."
+      },
+      {
+        "heading": "Märchen von Großmutter und Großvater",
+        "text": "Viele Kosovaren erinnern sich an Winterabende, an denen die Großeltern Märchen und Legenden erzählten. Darin kämpfen tapfere Helden (**trima**) gegen die **Kulshedra**, ein böses Ungeheuer, und der **Drangue** ist oft ein starker Beschützer. Märchen beginnen mit **Na ishte një herë …**",
+        "examples": [
+          { "de": "Es war einmal ein tapferer Junge.", "gj": "Na ishte njiherë ni djalë trim.", "st": "Na ishte një herë një djalë trim.", "to": "Na ishte një herë një djalë trim." }
+        ]
+      },
+      {
+        "heading": "Heldenlieder und die Lahuta",
+        "text": "Im Norden Albaniens und im Kosovo wurden lange **Këngë kreshnike** gesungen, Heldenepen, begleitet von der einsaitigen **Lahuta**. Der Dichter Gjergj Fishta schrieb das Nationalepos **Lahuta e Malcís** ganz auf Gegisch. Der Name zeigt schon, wie eng Erzählen und dieses Instrument verbunden sind.",
+        "tip": "Hörst du irgendwo eine Lahuta, bleib stehen. Diese Lieder erzählen oft eine ganze Geschichte von Anfang bis Ende."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Winterabende in der Oda",
+    "paragraphs": [
+      {
+        "de": "Wenn Besnik an seine Kindheit in Gjakova denkt, erinnert er sich vor allem an die Winterabende. Draußen war es kalt, aber in der Oda seines Großvaters brannte immer der Ofen.",
+        "gj": "Kur Besniku mendon për fmijninë e vet n'Gjakovë, i kujtohen ma s'shumti mramjet e dimnit. Jashtë ishte ftohtë, po n'odën e gjyshit gjithmonë digjej soba.",
+        "st": "Kur Besniku mendon për fëmijërinë e tij në Gjakovë, i kujtohen më së shumti mbrëmjet e dimrit. Jashtë ishte ftohtë, por në odën e gjyshit gjithmonë digjej soba.",
+        "to": "Kur Besniku mendon për fëmijërinë e tij në Gjakovë, i kujtohen më së shumti mbrëmjet e dimrit. Jashtë ishte ftohtë, por në odën e gjyshit gjithmonë digjej soba."
+      },
+      {
+        "de": "Jeden Abend kamen Nachbarn und Verwandte. Die Männer tranken Kaffee, und die Kinder saßen still in der Ecke. Dann begann der Großvater zu erzählen.",
+        "gj": "Çdo mramje vinin fqinjët e t'afërmit. Burrat pinin kafe, e fmijët rrinin urtë n'qoshe. Mandej gjyshi fillonte me tregue.",
+        "st": "Çdo mbrëmje vinin fqinjët dhe të afërmit. Burrat pinin kafe, dhe fëmijët rrinin urtë në qoshe. Pastaj gjyshi fillonte të tregonte.",
+        "to": "Çdo mbrëmje vinin fqinjët dhe të afërmit. Burrat pinin kafe, e fëmijët rrinin urtë në qoshe. Pastaj gjyshi fillonte të tregonte."
+      },
+      {
+        "de": "Er erzählte Märchen von der Kulshedra und von tapferen Helden, aber auch wahre Geschichten aus dem Basar. Seine Geschichten begannen immer gleich: „Es war einmal …“",
+        "gj": "Tregonte përralla për kulshedrën e për heronj trima, po edhe histori t'vërteta prej çarshisë. Tregimet e tij fillonin gjithmonë njisoj: „Na ishte njiherë …“",
+        "st": "Tregonte përralla për kulshedrën dhe për heronj trima, por edhe histori të vërteta nga çarshia. Tregimet e tij fillonin gjithmonë njësoj: „Na ishte një herë …“",
+        "to": "Tregonte përralla për kulshedrën dhe për heronj trima, por edhe histori të vërteta nga çarshia. Tregimet e tij fillonin gjithmonë njësoj: „Na ishte një herë …“"
+      },
+      {
+        "de": "Manchmal hörte Besnik nicht mehr zu, weil er müde war. Plötzlich war er eingeschlafen. Am nächsten Morgen wollte er dann wissen, wie die Geschichte geendet hatte.",
+        "gj": "Nganjiherë Besniku s'ndëgjonte ma, se ishte i lodhun. Befas e zinte gjumi. T'nesërmen n'mëngjes donte me dit qysh kishte përfundue historia.",
+        "st": "Nganjëherë Besniku nuk dëgjonte më, sepse ishte i lodhur. Befas e zinte gjumi. Të nesërmen në mëngjes donte të dinte si kishte përfunduar historia.",
+        "to": "Ndonjëherë Besniku s'dëgjonte më, se ishte i lodhur. Papritur e zinte gjumi. Të nesërmen në mëngjes donte të dinte si kishte mbaruar historia."
+      },
+      {
+        "de": "Heute lebt Besnik in Deutschland und hat selbst zwei Kinder. Abends erzählt er ihnen die Geschichten seines Großvaters, auf Albanisch, damit sie die Sprache nicht vergessen.",
+        "gj": "Sot Besniku jeton n'Gjermani e ka vetë dy fmijë. N'mramje ua tregon tregimet e gjyshit, n'shqip, që mos me e harrue gjuhën.",
+        "st": "Sot Besniku jeton në Gjermani dhe ka vetë dy fëmijë. Në mbrëmje ua tregon tregimet e gjyshit, në shqip, që të mos e harrojnë gjuhën.",
+        "to": "Sot Besniku jeton në Gjermani dhe ka vetë dy fëmijë. Në mbrëmje ua tregon tregimet e gjyshit, në shqip, që të mos e harrojnë gjuhën."
+      }
+    ],
+    "questions": [
+      { "de": "Wo erzählte der Großvater seine Geschichten?", "options": ["In der Schule", "In der Oda", "Im Café am Basar"], "answer": 1 },
+      { "de": "Wie begannen seine Geschichten?", "options": ["Mit „Na ishte një herë …“", "Mit einem Lied auf der Lahuta", "Mit einer Frage an die Kinder"], "answer": 0 },
+      { "de": "Was passierte manchmal mit Besnik?", "options": ["Er lief nach draußen", "Er schlief ein", "Er erzählte selbst eine Geschichte"], "answer": 1 },
+      { "de": "Warum erzählt Besnik seinen Kindern die Geschichten auf Albanisch?", "options": ["Damit sie die Sprache nicht vergessen", "Weil sie kein Deutsch verstehen", "Weil der Großvater es so wollte"], "answer": 0 }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Welche Geschichte aus deiner Kindheit erzählst du gern?",
+      "gj": "Cilën histori prej fmijnisë e tregon me qejf?",
+      "st": "Cilën histori nga fëmijëria e tregon me qejf?",
+      "to": "Cilën histori nga fëmijëria e tregon me qejf?"
+    },
+    {
+      "de": "Wer hat dir als Kind Geschichten erzählt?",
+      "gj": "Kush t'ka tregue histori kur ke kon i vogël?",
+      "st": "Kush të tregonte histori kur ishe i vogël?",
+      "to": "Kush të tregonte histori kur ishe i vogël?"
+    },
+    {
+      "de": "Sind Märchen auch für Erwachsene wichtig? Warum?",
+      "gj": "A jan përrallat t'rëndësishme edhe për t'rriturit? Pse?",
+      "st": "A janë përrallat të rëndësishme edhe për të rriturit? Pse?",
+      "to": "Janë përrallat të rëndësishme edhe për të rriturit? Pse?"
+    },
+    {
+      "de": "Wie kann die Diaspora die Sprache mit Geschichten an die Kinder weitergeben?",
+      "gj": "Qysh mundet diaspora me ua përcjellë gjuhën fmijëve me tregime?",
+      "st": "Si mund t'ua përcjellë diaspora gjuhën fëmijëve me anë të tregimeve?",
+      "to": "Si mund t'ua përcjellë diaspora gjuhën fëmijëve me anë të tregimeve?"
+    },
+    {
+      "de": "Was macht für dich einen guten Erzähler aus?",
+      "gj": "Çka e bon dikë tregimtar t'mirë për ty?",
+      "st": "Çfarë e bën dikë tregimtar të mirë për ty?",
+      "to": "Ç'e bën dikë tregimtar të mirë për ty?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "erzaehlen-p01",
+      "gj": "Rrena i ka kambët e shkurta.",
+      "st": "Gënjeshtra i ka këmbët e shkurtra.",
+      "to": "Gënjeshtra i ka këmbët e shkurtra.",
+      "literal": "Die Lüge hat kurze Beine.",
+      "meaning": "Eine erfundene Geschichte fliegt früher oder später auf.",
+      "german": "Lügen haben kurze Beine.",
+      "note": "„Rrena“ ist das gegische Wort für Lüge, im Standard heißt es „gënjeshtra“."
+    },
+    {
+      "id": "erzaehlen-p02",
+      "gj": "Kush pyet, s'humb.",
+      "st": "Kush pyet, nuk humbet.",
+      "to": "Kush pyet, s'humbet.",
+      "literal": "Wer fragt, verirrt sich nicht.",
+      "meaning": "Nachfragen hilft dir weiter, ob auf dem Weg oder beim Zuhören.",
+      "german": "Wer fragt, wird klug."
+    }
+  ]
+}

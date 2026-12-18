@@ -1,0 +1,751 @@
+{
+  "id": "cafe",
+  "level": 1,
+  "order": 4,
+  "title": "Café",
+  "titleSq": "Në kafene",
+  "description": "Du lernst, im Café zu bestellen, zu sagen, was du trinken möchtest, bis zehn zu zählen und am Ende freundlich ums Bezahlen zu streiten.",
+  "icon": "coffee",
+  "words": [
+    {
+      "id": "cafe-001",
+      "de": "der Kaffee",
+      "gj": "kafe",
+      "st": "kafe",
+      "to": "kafe",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ich trinke jeden Morgen einen Kaffee.",
+        "gj": "Çdo mëngjes pi ni kafe.",
+        "st": "Çdo mëngjes pi një kafe.",
+        "to": "Çdo mëngjes pi një kafe."
+      },
+      "coach": "„Kafe“ ist im Kosovo mehr als ein Getränk, es ist ein Treffen. Mit Artikel heißt es in Gjakova „kafja“, im Standard „kafeja“.",
+      "pron": "Betonung auf der letzten Silbe: ka-FE.",
+      "register": "neutral",
+      "alt": { "gj": ["kafja"], "st": ["kafeja"], "to": ["kafeja"] }
+    },
+    {
+      "id": "cafe-002",
+      "de": "der Macchiato",
+      "gj": "makiato",
+      "st": "makiato",
+      "to": "makiato",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Der Macchiato hier ist der beste in der Stadt.",
+        "gj": "Makiatoja qitu osht ma e mira n'qytet.",
+        "st": "Makiatoja këtu është më e mira në qytet.",
+        "to": "Makiatoja këtu është më e mira në qytet."
+      },
+      "coach": "Im Kosovo bestellt man fast immer Makiato, Espresso mit Milchschaum. Das Wort ist weiblich: „ni makiato e madhe“.",
+      "pron": "Italienisch ausgesprochen, aber mit k: ma-ki-A-to.",
+      "register": "neutral",
+      "alt": { "gj": ["makiatoja", "macchiato"], "st": ["macchiato"], "to": ["macchiato"] }
+    },
+    {
+      "id": "cafe-003",
+      "de": "großer Macchiato",
+      "gj": "makiato e madhe",
+      "st": "makiato e madhe",
+      "to": "makiato e madhe",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Einen großen Macchiato und einen kleinen, bitte.",
+        "gj": "Ni makiato t'madhe e ni t'vogël, të lutem.",
+        "st": "Një makiato të madhe dhe një të vogël, të lutem.",
+        "to": "Një makiato të madhe dhe një të vogël, të lutem."
+      },
+      "coach": "Groß heißt hier mehr Milch, klein („e vogël“) mehr Kaffee. Beim Bestellen wird „e“ zu „t'“: „ni makiato t'madhe“.",
+      "register": "neutral",
+      "alt": { "gj": ["makiato t'madhe", "makiato të madhe"], "st": ["makiato të madhe"], "to": ["makiato të madhe"] }
+    },
+    {
+      "id": "cafe-004",
+      "de": "der türkische Kaffee",
+      "gj": "kafe turke",
+      "st": "kafe turke",
+      "to": "kafe turke",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Oma trinkt nur türkischen Kaffee.",
+        "gj": "Gjyshja pi veç kafe turke.",
+        "st": "Gjyshja pi vetëm kafe turke.",
+        "to": "Gjyshja pi vetëm kafe turke."
+      },
+      "coach": "Zu Hause und bei Älteren gibt es oft türkischen Kaffee aus dem kleinen Kännchen (xhezve), dazu ein Glas Wasser. Den Satz am Boden trinkst du nicht mit.",
+      "register": "neutral",
+      "alt": { "gj": ["kafe e zezë"], "st": ["kafe e zezë"], "to": ["kafe e zezë"] }
+    },
+    {
+      "id": "cafe-005",
+      "de": "der Tee",
+      "gj": "çaj",
+      "st": "çaj",
+      "to": "çaj",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Einen Tee mit viel Zucker, bitte.",
+        "gj": "Ni çaj me shum sheqer, të lutem.",
+        "st": "Një çaj me shumë sheqer, të lutem.",
+        "to": "Një çaj me shumë sheqer, të lutem."
+      },
+      "coach": "Schwarzer Tee kommt im Kosovo im kleinen, bauchigen Glas, meistens mit viel Zucker. Mit Artikel: „çaji“.",
+      "pron": "ç wie tsch: „tschai“, fast wie im Deutschen.",
+      "register": "neutral",
+      "alt": { "gj": ["çaji", "qaj"], "st": ["çaji"], "to": ["çaji"] }
+    },
+    {
+      "id": "cafe-006",
+      "de": "der Saft",
+      "gj": "lang",
+      "st": "lëng",
+      "to": "lëng",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Für die Kinder einen Orangensaft.",
+        "gj": "Për fmijët ni lang portokalli.",
+        "st": "Për fëmijët një lëng portokalli.",
+        "to": "Për kalamajtë një lëng portokalli."
+      },
+      "coach": "Hier hörst du das gegische a statt ë: „lang“ in Gjakova, „lëng“ im Standard. Mit deutschem „lang“ hat es nichts zu tun.",
+      "pron": "ng wie in „lang“: das g wird kaum gesprochen.",
+      "register": "neutral",
+      "alt": { "gj": ["lëng", "langu"], "st": ["lëngu"], "to": ["lëngu"] }
+    },
+    {
+      "id": "cafe-007",
+      "de": "der Zucker",
+      "gj": "sheqer",
+      "st": "sheqer",
+      "to": "sheqer",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Nimmst du Zucker in den Tee?",
+        "gj": "A qet sheqer n'çaj?",
+        "st": "A hedh sheqer në çaj?",
+        "to": "Hedh sheqer në çaj?"
+      },
+      "coach": "„Me qitë sheqer“ heißt im Kosovo Zucker hineintun. Zwei Stück Zucker im Tee sind ganz normal, eher drei.",
+      "pron": "sh wie sch, q wie weiches tj: „sche-TJER“.",
+      "register": "neutral",
+      "alt": { "gj": ["sheqeri"], "st": ["sheqeri"], "to": ["sheqeri"] }
+    },
+    {
+      "id": "cafe-008",
+      "de": "die Milch",
+      "gj": "qumësht",
+      "st": "qumësht",
+      "to": "qumësht",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Einen Kaffee mit kalter Milch, bitte.",
+        "gj": "Ni kafe me qumësht t'ftohtë, të lutem.",
+        "st": "Një kafe me qumësht të ftohtë, të lutem.",
+        "to": "Një kafe me qumësht të ftohtë, të lutem."
+      },
+      "coach": "Im Café sagst du „qumësht“. Auf dem Dorf und bei Älteren im Kosovo hörst du auch das alte gegische Wort „tamël“.",
+      "pron": "q wie weiches tj, ë kurz: „tju-mescht“.",
+      "register": "neutral",
+      "alt": { "gj": ["tamël", "qumështi"], "st": ["qumështi"], "to": ["qumështi"] }
+    },
+    {
+      "id": "cafe-009",
+      "de": "der Kellner",
+      "gj": "kamarier",
+      "st": "kamarier",
+      "to": "kamarier",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Kellner bringt den Kaffee.",
+        "gj": "Kamarieri po e qet kafen.",
+        "st": "Kamarieri po e sjell kafenë.",
+        "to": "Kamarieri po e sjell kafenë."
+      },
+      "coach": "Den Kellner rufst du höflich mit „Kamarier!“ oder einfach mit Blickkontakt und erhobener Hand. Die Kellnerin heißt „kamariere“.",
+      "register": "neutral",
+      "alt": { "gj": ["kamarieri"], "st": ["kamarieri"], "to": ["kamarieri"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "cafe-010",
+      "de": "der Tisch",
+      "gj": "tavolinë",
+      "st": "tavolinë",
+      "to": "tavolinë",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ist dieser Tisch frei?",
+        "gj": "A osht e lirë kjo tavolinë?",
+        "st": "A është e lirë kjo tavolinë?",
+        "to": "Është e lirë kjo tavolinë?"
+      },
+      "coach": "Im Sommer sind die Tische draußen an der Çarshia schnell voll. Frag einfach „A osht e lirë?“, ist er frei?",
+      "register": "neutral",
+      "alt": { "gj": ["tavolina", "tavolin"], "st": ["tavolina"], "to": ["tavolina"] }
+    },
+    {
+      "id": "cafe-011",
+      "de": "die Rechnung",
+      "gj": "llogaria",
+      "st": "llogaria",
+      "to": "llogaria",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Rechnung, bitte.",
+        "gj": "Llogarinë, ju lutem.",
+        "st": "Llogarinë, ju lutem.",
+        "to": "Llogarinë, ju lutem."
+      },
+      "coach": "Beim Bezahlen sagst du „Llogarinë, ju lutem“, mit -në, weil du sie haben willst. Unter Freunden hörst du im Kosovo auch „hesapi“, aus dem Türkischen.",
+      "pron": "ll wie im englischen „well“: „llo-ga-RI-a“.",
+      "register": "neutral",
+      "alt": { "gj": ["llogari", "hesapi"], "st": ["llogari"], "to": ["llogari"] }
+    },
+    {
+      "id": "cafe-012",
+      "de": "das Café",
+      "gj": "kafene",
+      "st": "kafene",
+      "to": "kafene",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Wir treffen uns im Café am Basar.",
+        "gj": "Takohemi n'kafenenë te çarshia.",
+        "st": "Takohemi në kafenenë te pazari.",
+        "to": "Takohemi në kafenenë te pazari."
+      },
+      "coach": "Gjakova hat gefühlt mehr Cafés als Häuser. Junge Leute sagen oft auch „lokal“ oder „kafiteri“.",
+      "register": "neutral",
+      "alt": { "gj": ["kafeneja", "lokal", "kafiteri"], "st": ["kafeneja", "lokal"], "to": ["kafeneja", "lokal"] }
+    },
+    {
+      "id": "cafe-013",
+      "de": "Gehen wir einen Kaffee trinken?",
+      "gj": "A po dalim për kafe?",
+      "st": "A po dalim për kafe?",
+      "to": "Do dalim për një kafe?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Hast du Zeit? Gehen wir einen Kaffee trinken?",
+        "gj": "A ki kohë? A po dalim për kafe?",
+        "st": "A ke kohë? A po dalim për kafe?",
+        "to": "Ke kohë? Do dalim për një kafe?"
+      },
+      "coach": "Die Standard-Verabredung im Kosovo, auch wenn am Ende alle Tee oder Saft trinken. Ein Nein gibt es eigentlich nur mit sehr guter Ausrede.",
+      "register": "locker",
+      "alt": { "gj": ["A dalim për kafe?", "Po dalim për kafe?"], "st": ["A dalim për kafe?"], "to": ["A po dalim për kafe?", "Dalim për kafe?"] }
+    },
+    {
+      "id": "cafe-014",
+      "de": "ich lade ein (ich zahle)",
+      "gj": "un qes",
+      "st": "unë qeras",
+      "to": "unë qeras",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Lass es, heute lade ich ein!",
+        "gj": "Lene, sot qes un!",
+        "st": "Lëre, sot qeras unë!",
+        "to": "Lëre, sot qeras unë!"
+      },
+      "coach": "„Qes“ ist die Kosovo-Kurzform von „qeras“. Diesen Satz sagen alle am Tisch gleichzeitig, und dann beginnt der freundliche Streit ums Bezahlen.",
+      "pron": "q wie weiches tj, im Kosovo fast tsch: „tschess“.",
+      "register": "locker",
+      "alt": { "gj": ["t'qes", "un qeras", "qes un"], "st": ["të qeras", "qeras unë"], "to": ["të qeras", "qeras unë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "cafe-015",
+      "de": "Prost! / Zum Wohl!",
+      "gj": "Shnet!",
+      "st": "Gëzuar!",
+      "to": "Gëzuar!",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Zum Wohl, auf unsere Freundschaft!",
+        "gj": "Shnet, për miqësinë tonë!",
+        "st": "Gëzuar, për miqësinë tonë!",
+        "to": "Gëzuar, për miqësinë tonë!"
+      },
+      "coach": "„Shnet“ (Gesundheit) hörst du im Kosovo, oft auch „Me shnet!“. „Gëzuar“ versteht und sagt man überall, im Kosovo wie in Albanien.",
+      "register": "locker",
+      "alt": { "gj": ["Me shnet!", "Gëzuar!", "Shëndet!"], "st": ["Shëndet!", "Me shëndet!"], "to": ["Shëndet!"] }
+    },
+    {
+      "id": "cafe-016",
+      "de": "trinken",
+      "gj": "me pi",
+      "st": "të pish",
+      "to": "të pish",
+      "pos": "verb",
+      "example": {
+        "de": "Ich will einen kalten Saft trinken.",
+        "gj": "Du me pi ni lang t'ftohtë.",
+        "st": "Dua të pi një lëng të ftohtë.",
+        "to": "Dua të pi një lëng të ftohtë."
+      },
+      "coach": "Das Paradebeispiel für den Gjakova-Infinitiv: „me pi“. Im Standard gibt es keinen Infinitiv, da heißt es „të pi, të pish“.",
+      "register": "neutral",
+      "alt": { "gj": ["me pij"], "st": ["pi"], "to": ["pi"] }
+    },
+    {
+      "id": "cafe-017",
+      "de": "bestellen",
+      "gj": "me porositë",
+      "st": "të porositësh",
+      "to": "të porositësh",
+      "pos": "verb",
+      "example": {
+        "de": "Willst du jetzt bestellen?",
+        "gj": "A don me porositë tash?",
+        "st": "A do të porositësh tani?",
+        "to": "Do porositësh tani?"
+      },
+      "coach": "Im Café wartet niemand auf eine Karte, man ruft einfach, was man will. „Me porositë“ brauchst du aber, wenn du mehrere Dinge bestellst.",
+      "register": "neutral",
+      "alt": { "gj": ["me porosit", "me porositun"], "st": ["porosis"], "to": ["porosis"] }
+    },
+    {
+      "id": "cafe-018",
+      "de": "ich möchte / ich will",
+      "gj": "du",
+      "st": "dua",
+      "to": "dua",
+      "pos": "verb",
+      "example": {
+        "de": "Ich möchte einen Tee, bitte.",
+        "gj": "Du ni çaj, të lutem.",
+        "st": "Dua një çaj, të lutem.",
+        "to": "Dua një çaj, të lutem."
+      },
+      "coach": "„Du“ ist hier kein deutsches Du, sondern Gjakova für „ich will“. Er oder sie will heißt „don“, im Standard „do“. Du darfst „du“ ruhig auch als Liebeserklärung lesen: „Të du“ heißt „ich liebe dich“.",
+      "register": "neutral",
+      "alt": { "gj": ["due", "dua"], "st": ["do"], "to": ["do"] }
+    },
+    {
+      "id": "cafe-019",
+      "de": "Was möchtest du trinken?",
+      "gj": "Çka don me pi?",
+      "st": "Çfarë do të pish?",
+      "to": "Ç'do pish?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Was möchtest du trinken, Kaffee oder Tee?",
+        "gj": "Çka don me pi, kafe a çaj?",
+        "st": "Çfarë do të pish, kafe apo çaj?",
+        "to": "Ç'do pish, kafe apo çaj?"
+      },
+      "coach": "Die erste Frage in jedem Café und in jedem Haus. In Gjakova kommt „me pi“, im Süden fällt das „të“ oft weg.",
+      "register": "neutral",
+      "alt": { "gj": ["Qka don me pi?", "Çka po pi?"], "to": ["Ç'do të pish?", "Çfarë do të pish?"] }
+    },
+    {
+      "id": "cafe-020",
+      "de": "ohne Zucker",
+      "gj": "pa sheqer",
+      "st": "pa sheqer",
+      "to": "pa sheqer",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Einen türkischen Kaffee ohne Zucker, bitte.",
+        "gj": "Ni kafe turke pa sheqer, ju lutem.",
+        "st": "Një kafe turke pa sheqer, ju lutem.",
+        "to": "Një kafe turke pa sheqer, ju lutem."
+      },
+      "coach": "„Pa“ heißt ohne, „me“ heißt mit. Beim türkischen Kaffee sagst du es vorher, denn der Zucker wird mitgekocht.",
+      "register": "neutral"
+    },
+    {
+      "id": "cafe-021",
+      "de": "eins",
+      "gj": "ni",
+      "st": "një",
+      "to": "një",
+      "pos": "zahl",
+      "example": {
+        "de": "Einen Tee und einen Kaffee, bitte.",
+        "gj": "Ni çaj e ni kafe, të lutem.",
+        "st": "Një çaj dhe një kafe, të lutem.",
+        "to": "Një çaj dhe një kafe, të lutem."
+      },
+      "coach": "„Ni“ ist gleichzeitig die Zahl eins und der Artikel „ein, eine“. Ältere sagen noch „nji“.",
+      "pron": "Im Standard „nje“ mit kurzem, dumpfem e am Ende.",
+      "register": "neutral",
+      "alt": { "gj": ["nji", "një"] }
+    },
+    {
+      "id": "cafe-022",
+      "de": "zwei",
+      "gj": "dy",
+      "st": "dy",
+      "to": "dy",
+      "pos": "zahl",
+      "example": {
+        "de": "Zwei Macchiato, bitte, einen großen und einen kleinen.",
+        "gj": "Dy makiato, të lutem, ni t'madhe e ni t'vogël.",
+        "st": "Dy makiato, të lutem, një të madhe dhe një të vogël.",
+        "to": "Dy makiato, të lutem, një të madhe dhe një të vogël."
+      },
+      "coach": "„Dy“ klingt wie „dü“. Im Süden, in der Gegend von Vlora, sagen manche „di“.",
+      "pron": "y wie ü: „dü“.",
+      "register": "neutral"
+    },
+    {
+      "id": "cafe-023",
+      "de": "drei",
+      "gj": "tre",
+      "st": "tre",
+      "to": "tre",
+      "pos": "zahl",
+      "example": {
+        "de": "Wir sind zu dritt. Haben Sie einen Tisch?",
+        "gj": "Jemi tre veta. A keni tavolinë?",
+        "st": "Jemi tre veta. A keni tavolinë?",
+        "to": "Jemi tre veta. Keni tavolinë?"
+      },
+      "coach": "„Tre veta“ heißt drei Personen. Für Frauen sagt man auch „tri“: tri gra, drei Frauen.",
+      "register": "neutral",
+      "alt": { "gj": ["tri"], "st": ["tri"], "to": ["tri"] }
+    },
+    {
+      "id": "cafe-024",
+      "de": "vier",
+      "gj": "katër",
+      "st": "katër",
+      "to": "katër",
+      "pos": "zahl",
+      "example": {
+        "de": "Wir trinken vier Kaffee am Tag.",
+        "gj": "Na pijmë katër kafe n'ditë.",
+        "st": "Ne pimë katër kafe në ditë.",
+        "to": "Ne pimë katër kafe në ditë."
+      },
+      "coach": "Vier Kaffee am Tag sind in Gjakova kein Rekord. Gesprochen klingt das Wort oft wie „katr“.",
+      "register": "neutral",
+      "alt": { "gj": ["katr"] }
+    },
+    {
+      "id": "cafe-025",
+      "de": "fünf",
+      "gj": "pes",
+      "st": "pesë",
+      "to": "pesë",
+      "pos": "zahl",
+      "example": {
+        "de": "Wir sehen uns um fünf im Café.",
+        "gj": "Shihemi n'pes n'kafene.",
+        "st": "Shihemi në pesë në kafene.",
+        "to": "Shihemi në pesë në kafene."
+      },
+      "coach": "In Gjakova fällt das End-ë weg: „pes“. Wer genau hinhört, merkt, dass der Vokal leicht durch die Nase klingt.",
+      "pron": "Gegisch mit leicht nasalem e, wie im Französischen.",
+      "register": "neutral",
+      "alt": { "gj": ["pesë"] }
+    },
+    {
+      "id": "cafe-026",
+      "de": "sechs",
+      "gj": "gjasht",
+      "st": "gjashtë",
+      "to": "gjashtë",
+      "pos": "zahl",
+      "example": {
+        "de": "Zusammen macht das sechs Euro.",
+        "gj": "Krejt bojnë gjasht euro.",
+        "st": "Gjithsej bëjnë gjashtë euro.",
+        "to": "Gjithsej bëjnë gjashtë euro."
+      },
+      "coach": "Hier hilft „krejt“: alles zusammen. Bei Preisen im Kosovo hörst du fast immer Euro, in Albanien Lek.",
+      "pron": "gj wie weiches dj, im Kosovo fast dsch: „dschascht“.",
+      "register": "neutral",
+      "alt": { "gj": ["gjashtë"] }
+    },
+    {
+      "id": "cafe-027",
+      "de": "sieben",
+      "gj": "shtat",
+      "st": "shtatë",
+      "to": "shtatë",
+      "pos": "zahl",
+      "example": {
+        "de": "Das Café öffnet um sieben.",
+        "gj": "Kafeneja hapet n'shtat.",
+        "st": "Kafeneja hapet në shtatë.",
+        "to": "Kafeneja hapet në shtatë."
+      },
+      "coach": "Um sieben Uhr morgens sitzen in Gjakova schon die ersten Männer beim Kaffee. „Shtat“ ohne ë ist typisch Kosovo.",
+      "register": "neutral",
+      "alt": { "gj": ["shtatë"] }
+    },
+    {
+      "id": "cafe-028",
+      "de": "acht",
+      "gj": "tet",
+      "st": "tetë",
+      "to": "tetë",
+      "pos": "zahl",
+      "example": {
+        "de": "Acht Freunde sitzen an einem Tisch.",
+        "gj": "Tet shokë rrinë n'ni tavolinë.",
+        "st": "Tetë shokë rrinë në një tavolinë.",
+        "to": "Tetë shokë rrinë në një tavolinë."
+      },
+      "coach": "Acht Leute an einem kleinen Tisch? Im Kosovo kein Problem, man rückt einfach Stühle dazu.",
+      "register": "neutral",
+      "alt": { "gj": ["tetë"] }
+    },
+    {
+      "id": "cafe-029",
+      "de": "neun",
+      "gj": "nand",
+      "st": "nëntë",
+      "to": "nëntë",
+      "pos": "zahl",
+      "example": {
+        "de": "Um neun trinke ich den ersten Kaffee.",
+        "gj": "N'nand e pi kafen e parë.",
+        "st": "Në nëntë e pi kafenë e parë.",
+        "to": "Në nëntë e pi kafenë e parë."
+      },
+      "coach": "Hier ist der Unterschied groß: Gegisch „nand“ mit Nasal-a, Standard „nëntë“. Merk dir: Wer „nand“ sagt, kommt aus dem Norden.",
+      "pron": "Gegisch mit nasalem a, fast wie französisch „an“: „nãnd“.",
+      "register": "neutral",
+      "alt": { "gj": ["nant", "nëntë"] }
+    },
+    {
+      "id": "cafe-030",
+      "de": "zehn",
+      "gj": "dhjet",
+      "st": "dhjetë",
+      "to": "dhjetë",
+      "pos": "zahl",
+      "example": {
+        "de": "Ich gebe dir zehn Euro.",
+        "gj": "Po t'jap dhjet euro.",
+        "st": "Po të jap dhjetë euro.",
+        "to": "Po të jap dhjetë euro."
+      },
+      "coach": "Mit zehn Euro bezahlst du in Gjakova locker die Runde für mehrere Freunde. Ab elf geht es im Thema Einkaufen weiter.",
+      "pron": "dh wie das englische th in „this“: „dhjet“.",
+      "register": "neutral",
+      "alt": { "gj": ["dhjetë"] }
+    }
+  ],
+  "sentences": [
+    { "id": "cafe-s01", "de": "Ich möchte einen großen Macchiato.", "gj": "Du ni makiato t'madhe.", "st": "Dua një makiato të madhe.", "to": "Dua një makiato të madhe.", "note": "Im Kosovo bestellt man fast immer Makiato. du (Gjakova) = dua (Standard)." },
+    { "id": "cafe-s02", "de": "Gehen wir heute Abend einen Kaffee trinken?", "gj": "A po dalim sonte për kafe?", "st": "A po dalim sonte për kafe?", "to": "Do dalim sonte për një kafe?", "note": "Wörtlich „Gehen wir heute Abend für Kaffee hinaus?“." },
+    { "id": "cafe-s03", "de": "Für mich einen türkischen Kaffee mit wenig Zucker.", "gj": "Për mu ni kafe turke me pak sheqer.", "st": "Për mua një kafe turke me pak sheqer.", "to": "Për mua një kafe turke me pak sheqer.", "note": "mu (Gjakova) = mua (Standard) = mich, mir." },
+    { "id": "cafe-s04", "de": "Kellner, die Rechnung, bitte!", "gj": "Kamarier, llogarinë, ju lutem!", "st": "Kamarier, llogarinë, ju lutem!", "to": "Kamarier, llogarinë, ju lutem!", "note": "„Llogarinë“ steht im Akkusativ, weil man sie haben will." },
+    { "id": "cafe-s05", "de": "Nein, heute zahle ich, du hast gestern bezahlt.", "gj": "Jo, sot pagoj un, ti pagove dje.", "st": "Jo, sot paguaj unë, ti pagove dje.", "to": "Jo, sot paguaj unë, ti pagove dje.", "note": "pagoj (Gjakova) = paguaj (Standard) = ich zahle." },
+    { "id": "cafe-s06", "de": "Der Tee im kleinen Glas ist sehr süß.", "gj": "Çaji n'gotë t'vogël osht shum i ambël.", "st": "Çaji në gotë të vogël është shumë i ëmbël.", "to": "Çaji në gotë të vogël është shumë i ëmbël.", "note": "i ambël (Gjakova) = i ëmbël (Standard) = süß." },
+    { "id": "cafe-s07", "de": "Ein Kaffee mit Freunden dauert zwei Stunden.", "gj": "Ni kafe me shokë zgjat dy sahat.", "st": "Një kafe me shokë zgjat dy orë.", "to": "Një kafe me shokë zgjat dy orë.", "note": "sahat (Kosovo, aus dem Türkischen) = orë (Standard) = Stunde." },
+    { "id": "cafe-s08", "de": "Möchtest du Milch in den Kaffee?", "gj": "A don qumësht n'kafe?", "st": "A do qumësht në kafe?", "to": "Do qumësht në kafe?", "note": "don (Gjakova) = do (Standard) = du willst." },
+    { "id": "cafe-s09", "de": "Einen Saft und ein Wasser für die Kinder.", "gj": "Ni lang e ni uj për fmijët.", "st": "Një lëng dhe një ujë për fëmijët.", "to": "Një lëng dhe një ujë për kalamajtë.", "note": "lang, uj, fmijët: typische gegische Formen ohne ë." },
+    { "id": "cafe-s10", "de": "Ich will mit dir Kaffee trinken.", "gj": "Du me pi kafe me ty.", "st": "Dua të pi kafe me ty.", "to": "Dua të pi kafe me ty.", "note": "Gjakova: du + me pi (Infinitiv). Standard: dua + të pi (Konjunktiv)." }
+  ],
+  "cloze": [
+    {
+      "id": "cafe-c01",
+      "de": "Ich möchte einen großen Macchiato.",
+      "gj": { "text": "___ ni makiato t'madhe.", "answer": "Du", "distractors": ["Dua", "Don"] },
+      "st": { "text": "___ një makiato të madhe.", "answer": "Dua", "distractors": ["Du", "Do"] },
+      "to": { "text": "___ një makiato të madhe.", "answer": "Dua", "distractors": ["Du", "Do"] },
+      "explanation": "„Ich will“ heißt in Gjakova „du“, im Standard „dua“. „Don / do“ heißt er will oder du willst."
+    },
+    {
+      "id": "cafe-c02",
+      "de": "Was möchtest du trinken?",
+      "gj": { "text": "Çka don ___ pi?", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Çfarë do ___ pish?", "answer": "të", "distractors": ["me", "do"] },
+      "to": { "text": "Ç'do ___ pish?", "answer": "të", "distractors": ["me", "ke"] },
+      "explanation": "In Gjakova folgt auf „don“ der Infinitiv mit „me“ (me pi). Im Standard und im Süden steht „të“ + Konjunktiv (të pish)."
+    },
+    {
+      "id": "cafe-c03",
+      "de": "Er möchte einen Tee.",
+      "gj": { "text": "Ai ___ ni çaj.", "answer": "don", "distractors": ["du", "do"] },
+      "st": { "text": "Ai ___ një çaj.", "answer": "do", "distractors": ["don", "dua"] },
+      "to": { "text": "Ai ___ një çaj.", "answer": "do", "distractors": ["don", "dua"] },
+      "explanation": "„Er will“ heißt in Gjakova „don“, im Standard „do“. „Du / dua“ heißt ich will."
+    },
+    {
+      "id": "cafe-c04",
+      "de": "Ich will Kaffee trinken.",
+      "gj": { "text": "Du me ___ kafe.", "answer": "pi", "distractors": ["pish", "pimë"] },
+      "st": { "text": "Dua të ___ kafe.", "answer": "pi", "distractors": ["pish", "pimë"] },
+      "to": { "text": "Dua të ___ kafe.", "answer": "pi", "distractors": ["pish", "pimë"] },
+      "explanation": "Nach „me“ steht die unveränderliche Grundform „pi“. Im Standard passt der Konjunktiv zur Person: dua të pi (ich), do të pish (du)."
+    },
+    {
+      "id": "cafe-c05",
+      "de": "Zwei Macchiato, bitte.",
+      "gj": { "text": "___ makiato, të lutem.", "answer": "Dy", "distractors": ["Ni", "Tre"] },
+      "st": { "text": "___ makiato, të lutem.", "answer": "Dy", "distractors": ["Një", "Tre"] },
+      "to": { "text": "___ makiato, të lutem.", "answer": "Dy", "distractors": ["Një", "Tre"] },
+      "explanation": "Zwei heißt in allen Formen „dy“. „Ni / një“ ist eins, „tre“ drei."
+    },
+    {
+      "id": "cafe-c06",
+      "de": "Wir sehen uns um fünf.",
+      "gj": { "text": "Shihemi n'___.", "answer": "pes", "distractors": ["gjasht", "dhjet"] },
+      "st": { "text": "Shihemi në ___.", "answer": "pesë", "distractors": ["gjashtë", "dhjetë"] },
+      "to": { "text": "Shihemi në ___.", "answer": "pesë", "distractors": ["gjashtë", "dhjetë"] },
+      "explanation": "Fünf heißt im Standard „pesë“, in Gjakova ohne End-ë „pes“. „Gjasht / gjashtë“ ist sechs, „dhjet / dhjetë“ zehn."
+    },
+    {
+      "id": "cafe-c07",
+      "de": "Die Rechnung, bitte.",
+      "gj": { "text": "___, ju lutem.", "answer": "Llogarinë", "distractors": ["Llogaria", "Llogari"] },
+      "st": { "text": "___, ju lutem.", "answer": "Llogarinë", "distractors": ["Llogaria", "Llogari"] },
+      "to": { "text": "___, ju lutem.", "answer": "Llogarinë", "distractors": ["Llogaria", "Llogari"] },
+      "explanation": "Man will die Rechnung haben, also steht sie als bestimmtes Objekt im Akkusativ: llogaria → llogarinë."
+    },
+    {
+      "id": "cafe-c08",
+      "de": "Heute lade ich ein!",
+      "gj": { "text": "Sot ___ un!", "answer": "qes", "distractors": ["pi", "merr"] },
+      "st": { "text": "Sot ___ unë!", "answer": "qeras", "distractors": ["pi", "merr"] },
+      "to": { "text": "Sot ___ unë!", "answer": "qeras", "distractors": ["pi", "merr"] },
+      "explanation": "„Einladen, spendieren“ heißt „qeras“, im Kosovo kurz „qes“. „Pi“ heißt trinken, „merr“ nehmen."
+    },
+    {
+      "id": "cafe-c09",
+      "de": "Einen Tee ohne Zucker, bitte.",
+      "gj": { "text": "Ni çaj ___ sheqer, të lutem.", "answer": "pa", "distractors": ["me", "për"] },
+      "st": { "text": "Një çaj ___ sheqer, të lutem.", "answer": "pa", "distractors": ["me", "për"] },
+      "to": { "text": "Një çaj ___ sheqer, të lutem.", "answer": "pa", "distractors": ["me", "për"] },
+      "explanation": "„Pa“ heißt ohne, „me“ heißt mit, „për“ für."
+    },
+    {
+      "id": "cafe-c10",
+      "de": "Gehen wir einen Kaffee trinken?",
+      "gj": { "text": "A po ___ për kafe?", "answer": "dalim", "distractors": ["dalin", "dal"] },
+      "st": { "text": "A po ___ për kafe?", "answer": "dalim", "distractors": ["dalin", "dal"] },
+      "to": { "text": "Do ___ për një kafe?", "answer": "dalim", "distractors": ["dalin", "dal"] },
+      "explanation": "„Dalim“ heißt wir gehen hinaus. „Dalin“ wäre sie gehen hinaus, „dal“ ich gehe hinaus."
+    }
+  ],
+  "dialog": {
+    "title": "Im Café an der Çarshia e Madhe",
+    "setting": "Du sitzt mit deiner Freundin Arta draußen in einem Café im Großen Basar. Der Kellner kommt an euren Tisch.",
+    "lines": [
+      { "speaker": "Kamarieri", "de": "Guten Tag! Was nehmt ihr?", "gj": "Mirëdita! Çka po merrni?", "st": "Mirëdita! Çfarë do të merrni?", "to": "Mirëdita! Ç'do merrni?" },
+      { "speaker": "Arta", "de": "Für mich einen Tee, mit viel Zucker.", "gj": "Për mu ni çaj, me shum sheqer.", "st": "Për mua një çaj, me shumë sheqer.", "to": "Për mua një çaj, me shumë sheqer." },
+      { "speaker": "Ti", "you": true, "de": "Ich möchte einen großen Macchiato, bitte.", "gj": "Un du ni makiato t'madhe, ju lutem.", "st": "Unë dua një makiato të madhe, ju lutem.", "to": "Unë dua një makiato të madhe, ju lutem." },
+      { "speaker": "Kamarieri", "de": "Okay. Möchtet ihr auch Wasser?", "gj": "Ani. A doni edhe uj?", "st": "Mirë. A doni edhe ujë?", "to": "Mirë. Doni edhe ujë?" },
+      { "speaker": "Ti", "you": true, "de": "Ja, zwei Gläser Wasser, bitte.", "gj": "Po, dy gota uj, ju lutem.", "st": "Po, dy gota ujë, ju lutem.", "to": "Po, dy gota ujë, ju lutem." },
+      { "speaker": "Arta", "de": "Wie läuft es mit dem Albanisch? Du sprichst sehr gut!", "gj": "Qysh po shkon me shqipen? Po flet shum mir!", "st": "Si po shkon me shqipen? Po flet shumë mirë!", "to": "Si po vete me shqipen? Flet shumë mirë!" },
+      { "speaker": "Ti", "you": true, "de": "Danke! Ich lerne mit dir im Café.", "gj": "Falemnderit! Po mësoj me ty n'kafene.", "st": "Faleminderit! Po mësoj me ty në kafene.", "to": "Faleminderit! Po mësoj me ty në kafene." },
+      { "speaker": "Arta", "de": "Kellner, die Rechnung, bitte!", "gj": "Kamarier, llogarinë, ju lutem!", "st": "Kamarier, llogarinë, ju lutem!", "to": "Kamarier, llogarinë, ju lutem!" },
+      { "speaker": "Ti", "you": true, "de": "Nein, nein, heute lade ich ein!", "gj": "Jo, jo, sot qes un!", "st": "Jo, jo, sot qeras unë!", "to": "Jo, jo, sot qeras unë!" },
+      { "speaker": "Arta", "de": "Auf keinen Fall! Du hast letztes Mal bezahlt.", "gj": "Kurrsesi! Ti pagove herën e kaluar.", "st": "Në asnjë mënyrë! Ti pagove herën e kaluar.", "to": "Kurrsesi! Ti pagove herën e fundit." },
+      { "speaker": "Kamarieri", "de": "Zusammen macht das drei Euro.", "gj": "Krejt bojnë tre euro.", "st": "Gjithsej bëjnë tre euro.", "to": "Gjithsej bëjnë tre euro." },
+      { "speaker": "Ti", "you": true, "de": "Okay, aber nächstes Mal ich!", "gj": "Ani, po herën tjetër un!", "st": "Mirë, por herën tjetër unë!", "to": "Mirë, por herën tjetër unë!" }
+    ]
+  },
+  "grammar": {
+    "title": "„me pi“ gegen „të pi“ und die Zahlen bis zehn",
+    "intro": "Im Café sagst du ständig, was du willst. Genau hier zeigt sich der größte Unterschied zwischen Gjakova und dem Standard: der Infinitiv mit „me“.",
+    "sections": [
+      {
+        "heading": "Infinitiv mit „me“ und Konjunktiv mit „të“",
+        "text": "In Gjakova folgt auf Verben wie **du** (ich will), **don** (du willst, er will) oder **duhet** (man muss) der Infinitiv: **me** + Grundform, die sich nie ändert. Im Standard gibt es keinen Infinitiv. Dort steht **të** + Konjunktiv, und der ändert sich mit der Person.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["ich will trinken", "du me pi", "dua të pi", "dua të pi"],
+            ["du willst trinken", "don me pi", "do të pish", "do të pish"],
+            ["er / sie will trinken", "don me pi", "do të pijë", "do të pijë"],
+            ["ich will bestellen", "du me porositë", "dua të porosis", "dua të porosis"],
+            ["du willst bezahlen", "don me pague", "do të paguash", "do të paguash"],
+            ["ich muss gehen", "duhet me shku", "duhet të shkoj", "duhet të iki"]
+          ]
+        },
+        "examples": [
+          { "de": "Ich will einen Tee trinken.", "gj": "Du me pi ni çaj.", "st": "Dua të pi një çaj.", "to": "Dua të pi një çaj." },
+          { "de": "Was willst du bestellen?", "gj": "Çka don me porositë?", "st": "Çfarë do të porositësh?", "to": "Ç'do porositësh?" }
+        ],
+        "tip": "Hörst du „me“ vor einem Verb, spricht jemand Gegisch. Das Schöne für dich: me pi bleibt immer me pi, egal wer trinkt."
+      },
+      {
+        "heading": "Die Zahlen von eins bis zehn",
+        "text": "Die Zahlen sind in allen Formen ähnlich. In Gjakova fällt das End-ë weg, und manche Vokale klingen nasal: **pes**, **nand**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["1", "ni", "një", "një"],
+            ["2", "dy", "dy", "dy"],
+            ["3", "tre", "tre", "tre"],
+            ["4", "katër", "katër", "katër"],
+            ["5", "pes", "pesë", "pesë"],
+            ["6", "gjasht", "gjashtë", "gjashtë"],
+            ["7", "shtat", "shtatë", "shtatë"],
+            ["8", "tet", "tetë", "tetë"],
+            ["9", "nand", "nëntë", "nëntë"],
+            ["10", "dhjet", "dhjetë", "dhjetë"]
+          ]
+        },
+        "examples": [
+          { "de": "Drei Macchiato und zwei Kaffee, bitte.", "gj": "Tre makiato e dy kafe, të lutem.", "st": "Tre makiato dhe dy kafe, të lutem.", "to": "Tre makiato dhe dy kafe, të lutem." }
+        ],
+        "tip": "Nach einer Zahl bleibt das Nomen ohne Artikel: dy kafe, tre veta."
+      },
+      {
+        "heading": "Preise in Euro",
+        "text": "Im Kosovo zahlt man mit Euro. Die Frage nach dem Preis heißt **Sa kushton?**, die Antwort einfach Zahl + **euro**. Einen halben Euro hängst du mit **e gjysë** (Standard: e gjysmë) an.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Was kostet ein Macchiato?", "Sa kushton ni makiato?", "Sa kushton një makiato?", "Sa bën një makiato?"],
+            ["ein Euro", "ni euro", "një euro", "një euro"],
+            ["zwei Euro fünfzig", "dy euro e gjysë", "dy euro e gjysmë", "dy euro e gjysmë"],
+            ["Das macht fünf Euro.", "Bojnë pes euro.", "Bëjnë pesë euro.", "Bëjnë pesë euro."]
+          ]
+        },
+        "examples": [
+          { "de": "Zwei Macchiato, das macht zwei Euro.", "gj": "Dy makiato, bojnë dy euro.", "st": "Dy makiato, bëjnë dy euro.", "to": "Dy makiato, bëjnë dy euro." }
+        ],
+        "tip": "In Albanien zahlt man mit Lek. Dort fragt man im Süden gern „Sa bën?“."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Makiato, Tee und zwei Stunden Zeit",
+    "intro": "Kaffee ist im Kosovo das Zentrum des sozialen Lebens. Man trinkt ihn nicht schnell im Stehen, sondern in Ruhe und in Gesellschaft.",
+    "sections": [
+      {
+        "heading": "Das Land des Makiato",
+        "text": "Im Kosovo ist der **makiato** das Lieblingsgetränk: Espresso mit Milchschaum, groß oder klein. Ältere trinken zu Hause gern **kafe turke** aus dem kleinen Kännchen. Schwarzer Tee kommt im kleinen, bauchigen Glas mit viel Zucker.",
+        "examples": [
+          { "de": "Einen kleinen Macchiato, bitte.", "gj": "Ni makiato t'vogël, të lutem.", "st": "Një makiato të vogël, të lutem.", "to": "Një makiato të vogël, të lutem." }
+        ]
+      },
+      {
+        "heading": "Ein Kaffee dauert zwei Stunden",
+        "text": "„A po dalim për kafe?“ ist die Standard-Verabredung, egal ob man dann Kaffee, Tee oder Saft trinkt. Mit Freunden sitzt man gern zwei Stunden, redet, lacht und schaut auf die Straße. Niemand drängt dich, den Tisch frei zu machen.",
+        "tip": "Hast du wenig Zeit, sag es gleich am Anfang. Sonst wundert man sich, warum du nach zwanzig Minuten gehst."
+      },
+      {
+        "heading": "Der freundliche Streit ums Bezahlen",
+        "text": "Am Ende will jeder für alle zahlen. Man ruft „Qes un!“, greift nach der Rechnung oder geht heimlich zum Kellner. Wer zuletzt eingeladen wurde, ist beim nächsten Mal dran. Getrennt zahlen ist unter Freunden eher unüblich.",
+        "examples": [
+          { "de": "Lass es, heute lade ich ein!", "gj": "Lene, sot qes un!", "st": "Lëre, sot qeras unë!", "to": "Lëre, sot qeras unë!" },
+          { "de": "Okay, aber nächstes Mal ich!", "gj": "Ani, po herën tjetër un!", "st": "Mirë, por herën tjetër unë!", "to": "Mirë, por herën tjetër unë!" }
+        ],
+        "tip": "Verlierst du den Streit, merk dir, dass du das nächste Mal einlädst."
+      }
+    ]
+  }
+}

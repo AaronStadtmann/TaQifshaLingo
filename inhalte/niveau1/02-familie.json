@@ -1,0 +1,769 @@
+{
+  "id": "familie",
+  "level": 1,
+  "order": 2,
+  "title": "Familie",
+  "titleSq": "Familja",
+  "description": "Du lernst die wichtigsten Verwandten auf Albanisch, unterscheidest Onkel und Tanten von Vater- und Mutterseite und erzählst, wer zu deiner Familie gehört.",
+  "icon": "users",
+  "words": [
+    {
+      "id": "familie-001",
+      "de": "die Familie",
+      "gj": "familja",
+      "st": "familja",
+      "to": "familja",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Meine Familie ist sehr groß.",
+        "gj": "Familja ime osht shum e madhe.",
+        "st": "Familja ime është shumë e madhe.",
+        "to": "Familja ime është shumë e madhe."
+      },
+      "coach": "Familie ist im Kosovo das Wichtigste überhaupt. Wenn jemand „familja“ sagt, meint er oft nicht nur Eltern und Kinder, sondern gleich Onkel, Tanten und Cousins mit.",
+      "register": "neutral",
+      "alt": { "gj": ["familje"] }
+    },
+    {
+      "id": "familie-002",
+      "de": "die Mutter",
+      "gj": "nana",
+      "st": "nëna",
+      "to": "mamaja",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Meine Mutter kocht heute Flija.",
+        "gj": "Nana ime po bon flija sot.",
+        "st": "Nëna ime po gatuan flija sot.",
+        "to": "Mamaja ime po bën flija sot."
+      },
+      "coach": "In Gjakova sagst du „nana“, im Standard „nëna“, im Süden oft „mamaja“. Auch ältere Frauen werden im Kosovo respektvoll „nana“ genannt.",
+      "register": "neutral",
+      "alt": { "gj": ["nëna", "mama", "nanë"], "st": ["mamaja"], "to": ["nëna", "mama"] }
+    },
+    {
+      "id": "familie-003",
+      "de": "der Vater",
+      "gj": "baba",
+      "st": "babai",
+      "to": "babai",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Vater arbeitet in Deutschland.",
+        "gj": "Baba im punon n'Gjermani.",
+        "st": "Babai im punon në Gjermani.",
+        "to": "Babai im punon në Gjermani."
+      },
+      "coach": "„Baba“ ist im Kosovo der Papa, Kinder sagen auch „babi“. Im Standard heißt es mit Artikel „babai“. Achtung, „i babës“ heißt im Kosovo „des Vaters“.",
+      "register": "neutral",
+      "alt": { "gj": ["babai", "babi"], "st": ["baba"], "to": ["babi"] }
+    },
+    {
+      "id": "familie-004",
+      "de": "die Eltern",
+      "gj": "prindërit",
+      "st": "prindërit",
+      "to": "prindërit",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Meine Eltern wohnen in Gjakova.",
+        "gj": "Prindërit e mi jetojnë n'Gjakovë.",
+        "st": "Prindërit e mi jetojnë në Gjakovë.",
+        "to": "Prindërit e mi jetojnë në Gjakovë."
+      },
+      "coach": "„Prindërit“ ist Plural mit Artikel: die Eltern. Gesprochen wird es im Kosovo oft zu „prindt“ verkürzt.",
+      "register": "neutral",
+      "alt": { "gj": ["prindt"] }
+    },
+    {
+      "id": "familie-005",
+      "de": "die Schwester",
+      "gj": "motra",
+      "st": "motra",
+      "to": "motra",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Meine Schwester studiert in Prishtina.",
+        "gj": "Motra ime studion n'Prishtinë.",
+        "st": "Motra ime studion në Prishtinë.",
+        "to": "Motra ime studion në Prishtinë."
+      },
+      "coach": "Ohne Artikel heißt es „motër“, mit Artikel „motra“. Unter Freundinnen hörst du auch liebevoll „moj motër“, Schwesterherz.",
+      "register": "neutral",
+      "alt": { "gj": ["motër"], "st": ["motër"], "to": ["motër"] }
+    },
+    {
+      "id": "familie-006",
+      "de": "der Bruder",
+      "gj": "vllai",
+      "st": "vëllai",
+      "to": "vëllai",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Bruder ist älter als ich.",
+        "gj": "Vllai im osht ma i madh se un.",
+        "st": "Vëllai im është më i madh se unë.",
+        "to": "Vëllai im është më i madh se unë."
+      },
+      "coach": "In Gjakova schluckt man das ë: „vlla“ statt „vëlla“. Unter Freunden ist „vlla“ auch die Anrede für jeden Kumpel, wie „Bruder“ im Deutschen.",
+      "pron": "ll ist ein dunkles l wie im englischen „well“: „vlla-i“.",
+      "register": "neutral",
+      "alt": { "gj": ["vlla", "vllau", "vëllai"], "st": ["vëlla"], "to": ["vëlla"] }
+    },
+    {
+      "id": "familie-007",
+      "de": "Geschwister (Brüder und Schwestern)",
+      "gj": "vllazën e motra",
+      "st": "vëllezër e motra",
+      "to": "vëllezër e motra",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Hast du Geschwister?",
+        "gj": "A ki vllazën e motra?",
+        "st": "A ke vëllezër e motra?",
+        "to": "Ke vëllezër e motra?"
+      },
+      "coach": "Ein eigenes Wort für „Geschwister“ benutzt man im Alltag kaum, man sagt einfach „Brüder und Schwestern“. „Ki“ ist das Kosovo-„ke“, du hast.",
+      "register": "neutral",
+      "alt": { "gj": ["vëllezër e motra", "vllezën e motra"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "familie-008",
+      "de": "der Großvater",
+      "gj": "gjyshi",
+      "st": "gjyshi",
+      "to": "gjyshi",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Opa trinkt jeden Morgen Kaffee im Basar.",
+        "gj": "Gjyshi im pi kafe çdo mëngjes n'çarshi.",
+        "st": "Gjyshi im pi kafe çdo mëngjes në pazar.",
+        "to": "Gjyshi im pi kafe çdo mëngjes në pazar."
+      },
+      "coach": "Der Großvater hat in vielen Familien im Kosovo noch das letzte Wort. Wer ihn zuerst und respektvoll grüßt, hat schon gewonnen.",
+      "pron": "gj wie weiches dj, im Kosovo fast wie dsch: „dschü-schi“.",
+      "register": "neutral",
+      "alt": { "gj": ["gjysh"] }
+    },
+    {
+      "id": "familie-009",
+      "de": "die Großmutter",
+      "gj": "gjyshja",
+      "st": "gjyshja",
+      "to": "gjyshja",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Oma macht die beste Pite.",
+        "gj": "Gjyshja e bon piten ma t'mirë.",
+        "st": "Gjyshja e bën piten më të mirë.",
+        "to": "Gjyshja e bën piten më të mirë."
+      },
+      "coach": "Bei Oma wird nie jemand hungrig entlassen. Kinder sagen im Kosovo oft auch liebevoll „nana“ zur Großmutter.",
+      "register": "neutral",
+      "alt": { "gj": ["gjyshe"] }
+    },
+    {
+      "id": "familie-010",
+      "de": "der Onkel (Bruder des Vaters)",
+      "gj": "axha",
+      "st": "xhaxhai",
+      "to": "xhaxhai",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Onkel wohnt neben uns.",
+        "gj": "Axha jeton afër nesh.",
+        "st": "Xhaxhai jeton pranë nesh.",
+        "to": "Xhaxhai jeton pranë nesh."
+      },
+      "coach": "„Axha“ ist nur der Bruder deines Vaters, das ist im Kosovo genau geregelt. In Albanien sagt man „xhaxhai“, Kinder rufen „xhaxhi“.",
+      "pron": "xh wie dsch in „Dschungel“: „dscha-dschai“.",
+      "culture": "Traditionell wohnen Vater und seine Brüder oft nah beieinander, darum sieht man den axha besonders oft.",
+      "register": "neutral",
+      "alt": { "gj": ["xhaxhai", "axhë"], "st": ["xhaxhi"], "to": ["xhaxhi"] }
+    },
+    {
+      "id": "familie-011",
+      "de": "der Onkel (Bruder der Mutter)",
+      "gj": "daja",
+      "st": "daja",
+      "to": "daja",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Onkel mütterlicherseits lebt in der Schweiz.",
+        "gj": "Daja im jeton n'Zvicër.",
+        "st": "Daja im jeton në Zvicër.",
+        "to": "Daja im jeton në Zvicër."
+      },
+      "coach": "„Daja“ ist der Bruder deiner Mutter. Achtung: Obwohl das Wort auf -a endet, ist es männlich, darum „daja im“ und nicht „ime“.",
+      "register": "neutral",
+      "alt": { "gj": ["dajë"], "st": ["dajë"], "to": ["dajë"] }
+    },
+    {
+      "id": "familie-012",
+      "de": "die Tante (Schwester des Vaters)",
+      "gj": "halla",
+      "st": "halla",
+      "to": "halla",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Meine Tante kommt morgen zu Besuch.",
+        "gj": "Halla ka me ardh nesër për vizitë.",
+        "st": "Halla do të vijë nesër për vizitë.",
+        "to": "Halla do vijë nesër për vizitë."
+      },
+      "coach": "Eselsbrücke: hAlla und Axha gehören zum pApa. Die Schwester deiner Mutter heißt dagegen „tezja“.",
+      "pron": "ll wie im englischen „well“: „ha-lla“.",
+      "register": "neutral",
+      "alt": { "gj": ["hallë"], "st": ["hallë"], "to": ["hallë"] }
+    },
+    {
+      "id": "familie-013",
+      "de": "die Tante (Schwester der Mutter)",
+      "gj": "tezja",
+      "st": "tezja",
+      "to": "tezja",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Meine Tante und meine Mutter telefonieren jeden Tag.",
+        "gj": "Tezja e nana flasin çdo ditë n'telefon.",
+        "st": "Tezja dhe nëna flasin çdo ditë në telefon.",
+        "to": "Tezja dhe mamaja flasin çdo ditë në telefon."
+      },
+      "coach": "Daja und tezja sind die Geschwister deiner Mutter. Viele sagen, bei daja und tezja wird man als Kind am meisten verwöhnt.",
+      "register": "neutral",
+      "alt": { "gj": ["teze"], "st": ["teze"], "to": ["teze"] }
+    },
+    {
+      "id": "familie-014",
+      "de": "der Cousin",
+      "gj": "kushëriri",
+      "st": "kushëriri",
+      "to": "kushëriri",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Cousin kommt im Sommer aus Deutschland.",
+        "gj": "Kushëriri im vjen n'verë prej Gjermanie.",
+        "st": "Kushëriri im vjen në verë nga Gjermania.",
+        "to": "Kushëriri im vjen në verë nga Gjermania."
+      },
+      "coach": "Im Alltag sagt man oft genauer „djali i axhës“ (Sohn vom Onkel väterlicherseits) oder „djali i dajës“. So weiß jeder sofort, von welcher Seite er kommt.",
+      "pron": "ë in der Mitte ganz kurz: ku-schë-RI-ri.",
+      "register": "neutral",
+      "alt": { "gj": ["kusheriri", "kushëri"], "st": ["kushëri"], "to": ["kushëri"] }
+    },
+    {
+      "id": "familie-015",
+      "de": "die Cousine",
+      "gj": "kushërira",
+      "st": "kushërira",
+      "to": "kushërira",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Meine Cousine heiratet im August.",
+        "gj": "Kushërira ime martohet n'gusht.",
+        "st": "Kushërira ime martohet në gusht.",
+        "to": "Kushërira ime martohet në gusht."
+      },
+      "coach": "Im Sommer siehst du deine Cousinen bei jeder Hochzeit. Genauer sagt man auch „çika e hallës“ oder „çika e tezes“.",
+      "register": "neutral",
+      "alt": { "gj": ["kusherira", "kushërirë"], "st": ["kushërirë"], "to": ["kushërirë"] }
+    },
+    {
+      "id": "familie-016",
+      "de": "der Ehemann / der Mann",
+      "gj": "burri",
+      "st": "burri",
+      "to": "burri",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Ihr Mann ist Lehrer.",
+        "gj": "Burri i saj osht mësues.",
+        "st": "Burri i saj është mësues.",
+        "to": "Burri i saj është mësues."
+      },
+      "coach": "„Burri“ heißt sowohl „der Mann“ als auch „der Ehemann“. „Burri im“ ist also immer mein Ehemann.",
+      "pron": "rr stark gerollt wie im Bayerischen: „bu-rri“.",
+      "register": "neutral",
+      "alt": { "gj": ["burrë"], "st": ["burrë"], "to": ["burrë"] }
+    },
+    {
+      "id": "familie-017",
+      "de": "die Ehefrau / die Frau",
+      "gj": "gruja",
+      "st": "gruaja",
+      "to": "gruaja",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Meine Frau ist aus Gjakova.",
+        "gj": "Gruja ime osht prej Gjakove.",
+        "st": "Gruaja ime është nga Gjakova.",
+        "to": "Gruaja ime është nga Gjakova."
+      },
+      "coach": "Hier hörst du die gegische Lautung: „grue“ statt „grua“, mit Artikel „gruja“. Wie „burri“ heißt es Frau und Ehefrau zugleich.",
+      "register": "neutral",
+      "alt": { "gj": ["grueja", "gruaja", "grue"], "st": ["grua"], "to": ["grua"] }
+    },
+    {
+      "id": "familie-018",
+      "de": "die Kinder",
+      "gj": "fmija",
+      "st": "fëmijët",
+      "to": "kalamajtë",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Die Kinder spielen im Hof.",
+        "gj": "Fmija po luajnë n'oborr.",
+        "st": "Fëmijët po luajnë në oborr.",
+        "to": "Kalamajtë po luajnë në oborr."
+      },
+      "coach": "In Gjakova fällt das erste ë weg: „fmijë“. Im Süden Albaniens hörst du oft „kalama“, ein Wort aus dem Griechischen.",
+      "register": "neutral",
+      "alt": { "gj": ["fmijt", "fëmijët", "fmijë"], "st": ["fëmijë"], "to": ["fëmijët", "kalama"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "familie-019",
+      "de": "der Sohn / der Junge",
+      "gj": "djali",
+      "st": "djali",
+      "to": "djali",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Mein Sohn ist drei Jahre alt.",
+        "gj": "Djali im osht tre vjeç.",
+        "st": "Djali im është tre vjeç.",
+        "to": "Djali im është tre vjeç."
+      },
+      "coach": "„Djali“ ist der Junge und der Sohn. Im Süden sagt man zum Jungen auch „çuni“. Der Plural ist unregelmäßig: „djem“, die Söhne.",
+      "register": "neutral",
+      "alt": { "gj": ["djalë", "djal"], "st": ["djalë"], "to": ["çuni", "djalë"] }
+    },
+    {
+      "id": "familie-020",
+      "de": "die Tochter / das Mädchen",
+      "gj": "çika",
+      "st": "vajza",
+      "to": "vajza",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Ihre Tochter lernt Deutsch.",
+        "gj": "Çika e saj po mëson gjermanisht.",
+        "st": "Vajza e saj po mëson gjermanisht.",
+        "to": "Vajza e saj po mëson gjermanisht."
+      },
+      "coach": "Im Kosovo sagt man „çika“, in Albanien „vajza“ und im Süden auch „çupa“. Alle drei bedeuten Mädchen und Tochter.",
+      "pron": "ç wie tsch: „tschi-ka“.",
+      "register": "neutral",
+      "alt": { "gj": ["çikë", "qika", "vajza"], "st": ["vajzë"], "to": ["çupa", "vajzë"] }
+    },
+    {
+      "id": "familie-021",
+      "de": "die Braut / die Schwiegertochter",
+      "gj": "nusja",
+      "st": "nusja",
+      "to": "nusja",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Die Braut ist sehr schön.",
+        "gj": "Nusja osht shum e bukur.",
+        "st": "Nusja është shumë e bukur.",
+        "to": "Nusja është shumë e bukur."
+      },
+      "coach": "„Nusja“ ist am Hochzeitstag die Braut und danach die Schwiegertochter im Haus. Die junge Frau bleibt in der Familie des Mannes oft noch lange „nusja“.",
+      "register": "neutral",
+      "alt": { "gj": ["nuse"], "st": ["nuse"], "to": ["nuse"] }
+    },
+    {
+      "id": "familie-022",
+      "de": "der Bräutigam / der Schwiegersohn",
+      "gj": "dhëndri",
+      "st": "dhëndri",
+      "to": "dhëndri",
+      "pos": "nomen",
+      "gender": "m",
+      "example": {
+        "de": "Der Bräutigam tanzt mit seinen Freunden.",
+        "gj": "Dhëndri po kcen me shokët e vet.",
+        "st": "Dhëndri po kërcen me shokët e tij.",
+        "to": "Dhëndri po kërcen me shokët e tij."
+      },
+      "coach": "Wie bei „nusja“: am Hochzeitstag der Bräutigam, danach der Schwiegersohn. „Kcen“ ist das Kosovo-„kërcen“, er tanzt.",
+      "pron": "dh wie das englische th in „this“: „dhën-dri“.",
+      "register": "neutral",
+      "alt": { "gj": ["dhandri", "dhëndërr"], "st": ["dhëndër"], "to": ["dhëndër"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "familie-023",
+      "de": "die Schwiegermutter",
+      "gj": "vjehrra",
+      "st": "vjehrra",
+      "to": "vjehrra",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Meine Schwiegermutter wohnt bei uns.",
+        "gj": "Vjehrra jeton me ne.",
+        "st": "Vjehrra jeton me ne.",
+        "to": "Vjehrra jeton me ne."
+      },
+      "coach": "Der Schwiegervater heißt „vjehrri“. Im Kosovo wohnen Schwiegereltern und das junge Paar nicht selten unter einem Dach.",
+      "pron": "rr stark gerollt: „vjeh-rra“.",
+      "register": "neutral",
+      "alt": { "gj": ["vjehërr", "vjehrrë"] }
+    },
+    {
+      "id": "familie-024",
+      "de": "verheiratet",
+      "gj": "i martuem",
+      "st": "i martuar",
+      "to": "i martuar",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Mein Bruder ist verheiratet.",
+        "gj": "Vllai im osht i martuem.",
+        "st": "Vëllai im është i martuar.",
+        "to": "Vëllai im është i martuar."
+      },
+      "coach": "Für Frauen heißt es „e martueme“, im Standard „e martuar“. Die Frage „A je i martuem?“ wird dir im Kosovo früher oder später gestellt, sei vorbereitet.",
+      "register": "neutral",
+      "alt": { "gj": ["i martuar", "e martueme", "i martum"], "st": ["e martuar"], "to": ["e martuar"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "familie-025",
+      "de": "heiraten",
+      "gj": "me u martue",
+      "st": "të martohesh",
+      "to": "të martohesh",
+      "pos": "verb",
+      "example": {
+        "de": "Mein Bruder wird im Sommer heiraten.",
+        "gj": "Vllai im ka me u martue n'verë.",
+        "st": "Vëllai im do të martohet në verë.",
+        "to": "Vëllai im do martohet në verë."
+      },
+      "coach": "Typisch Gjakova: Infinitiv mit „me“ und Endung -ue. Die meisten Hochzeiten im Kosovo feiert man im Sommer, wenn die Diaspora zu Hause ist.",
+      "register": "neutral",
+      "alt": { "gj": ["me u martu"], "st": ["martohem"], "to": ["martohem"] }
+    },
+    {
+      "id": "familie-026",
+      "de": "Wie alt bist du?",
+      "gj": "Sa vjeç je?",
+      "st": "Sa vjeç je?",
+      "to": "Sa vjeç je?",
+      "pos": "ausdruck",
+      "example": {
+        "de": "Wie alt bist du? Ich bin dreißig.",
+        "gj": "Sa vjeç je? Jam tridhjet vjeç.",
+        "st": "Sa vjeç je? Jam tridhjetë vjeç.",
+        "to": "Sa vjeç je? Jam tridhjetë vjeç."
+      },
+      "coach": "„Vjeç“ heißt „jährig“. Im Kosovo fragt man auch „Sa vjet i ke?“, wie viele Jahre hast du. Bei Älteren lieber nicht direkt fragen.",
+      "pron": "ç wie tsch: „vjetsch“.",
+      "register": "neutral",
+      "alt": { "gj": ["Sa vjet i ke?", "Sa vjet i ki?"], "st": ["Sa vjeç jeni?"], "to": ["Sa vjeç jeni?"] }
+    },
+    {
+      "id": "familie-027",
+      "de": "älter",
+      "gj": "ma i madh",
+      "st": "më i madh",
+      "to": "më i madh",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Meine Schwester ist älter als ich.",
+        "gj": "Motra osht ma e madhe se un.",
+        "st": "Motra është më e madhe se unë.",
+        "to": "Motra është më e madhe se unë."
+      },
+      "coach": "Für „älter“ sagt man einfach „größer“. „Ma“ statt „më“ ist echtes Gegisch, bei Frauen heißt es „ma e madhe“.",
+      "register": "neutral",
+      "alt": { "gj": ["më i madh", "ma e madhe"], "st": ["më e madhe"], "to": ["më e madhe"] }
+    },
+    {
+      "id": "familie-028",
+      "de": "jünger",
+      "gj": "ma i vogël",
+      "st": "më i vogël",
+      "to": "më i vogël",
+      "pos": "adjektiv",
+      "example": {
+        "de": "Mein jüngerer Bruder ist noch in der Schule.",
+        "gj": "Vllai ma i vogël osht hala n'shkollë.",
+        "st": "Vëllai më i vogël është ende në shkollë.",
+        "to": "Vëllai më i vogël është akoma në shkollë."
+      },
+      "coach": "Wie bei „älter“: „jünger“ ist einfach „kleiner“. Das jüngste Kind ist oft der Liebling der ganzen Familie.",
+      "register": "neutral",
+      "alt": { "gj": ["më i vogël", "ma e vogël"], "st": ["më e vogël"], "to": ["më e vogël"] }
+    },
+    {
+      "id": "familie-029",
+      "de": "haben",
+      "gj": "me pasë",
+      "st": "të kesh",
+      "to": "të kesh",
+      "pos": "verb",
+      "example": {
+        "de": "Hast du Kinder?",
+        "gj": "A ki fmijë?",
+        "st": "A ke fëmijë?",
+        "to": "Ke kalama?"
+      },
+      "coach": "„Kam“ heißt ich habe. In Gjakova sagt man für „du hast“ gern „ki“ statt „ke“. Über die Familie fragt man im Kosovo ganz offen, das ist freundliches Interesse.",
+      "register": "neutral",
+      "alt": { "gj": ["me pas", "me pasun"], "st": ["kam"], "to": ["kam"] }
+    },
+    {
+      "id": "familie-030",
+      "de": "die Diaspora (Ausgewanderte)",
+      "gj": "mërgata",
+      "st": "mërgata",
+      "to": "emigrantët",
+      "pos": "nomen",
+      "gender": "f",
+      "example": {
+        "de": "Im Sommer kommt die Diaspora nach Hause.",
+        "gj": "N'verë mërgata vjen n'shpi.",
+        "st": "Në verë mërgata vjen në shtëpi.",
+        "to": "Në verë emigrantët vijnë në shtëpi."
+      },
+      "coach": "Im Kosovo sagt man „mërgata“ oder einfach „diaspora“. Fast jede Familie hat jemanden in Deutschland oder der Schweiz, und im Sommer sind sie alle da.",
+      "pron": "ë kurz und dumpf: „mër-GA-ta“.",
+      "register": "neutral",
+      "alt": { "gj": ["diaspora"], "st": ["diaspora"], "to": ["diaspora", "mërgata"] }
+    }
+  ],
+  "sentences": [
+    { "id": "familie-s01", "de": "Ich habe einen Bruder und zwei Schwestern.", "gj": "Kam ni vlla e dy motra.", "st": "Kam një vëlla dhe dy motra.", "to": "Kam një vëlla dhe dy motra.", "note": "Ohne Artikel: vlla / vëlla und motra (Plural von motër)." },
+    { "id": "familie-s02", "de": "Wie heißt deine Mutter?", "gj": "Qysh e ka emrin nana jote?", "st": "Si quhet nëna jote?", "to": "Si e ka emrin mamaja jote?", "note": "„jote“ = deine, für feminine Wörter." },
+    { "id": "familie-s03", "de": "Mein Großvater ist achtzig Jahre alt.", "gj": "Gjyshi im osht tetëdhjet vjeç.", "st": "Gjyshi im është tetëdhjetë vjeç.", "to": "Gjyshi im është tetëdhjetë vjeç.", "note": "Das Alter sagt man mit „jam … vjeç“." },
+    { "id": "familie-s04", "de": "Mein Onkel mütterlicherseits wohnt in der Schweiz.", "gj": "Daja im jeton n'Zvicër.", "st": "Daja im jeton në Zvicër.", "to": "Daja im jeton në Zvicër.", "note": "„Daja“ endet auf -a, ist aber männlich: daja im." },
+    { "id": "familie-s05", "de": "Ist deine Schwester verheiratet?", "gj": "A osht motra jote e martueme?", "st": "A është motra jote e martuar?", "to": "Është e martuar motra jote?", "note": "e martueme (Gjakova) = e martuar (Standard), für Frauen." },
+    { "id": "familie-s06", "de": "Im Sommer kommt die ganze Familie nach Hause.", "gj": "N'verë vjen krejt familja n'shpi.", "st": "Në verë vjen gjithë familja në shtëpi.", "to": "Në verë vjen gjithë familja në shtëpi.", "note": "„krejt“ heißt im Kosovo „ganz, alle“, im Standard „gjithë“." },
+    { "id": "familie-s07", "de": "Meine Tante hat drei Kinder.", "gj": "Halla ime ka tre fmijë.", "st": "Halla ime ka tre fëmijë.", "to": "Halla ime ka tre kalama.", "note": "fmijë (Gjakova), fëmijë (Standard), kalama (Süden)." },
+    { "id": "familie-s08", "de": "Mein Bruder wird nächstes Jahr heiraten.", "gj": "Vllai im ka me u martue vitin që vjen.", "st": "Vëllai im do të martohet vitin që vjen.", "to": "Vëllai im do martohet vitin që vjen.", "note": "Zukunft: ka me + Infinitiv in Gjakova, do të im Standard, do im Süden." },
+    { "id": "familie-s09", "de": "Unsere Großmutter kocht für die ganze Familie.", "gj": "Gjyshja jonë gatuan për krejt familjen.", "st": "Gjyshja jonë gatuan për gjithë familjen.", "to": "Gjyshja jonë gatuan për gjithë familjen.", "note": "„jonë“ = unsere, für feminine Wörter. Nach „për“ steht der Akkusativ: familjen." },
+    { "id": "familie-s10", "de": "Der Sohn meines Onkels ist mein Cousin.", "gj": "Djali i axhës osht kushëriri im.", "st": "Djali i xhaxhait është kushëriri im.", "to": "Djali i xhaxhait është kushëriri im.", "note": "„i axhës“ = des Onkels (Genitiv). So beschreibt man Cousins im Kosovo ganz genau." }
+  ],
+  "cloze": [
+    {
+      "id": "familie-c01",
+      "de": "Das ist meine Schwester.",
+      "gj": { "text": "Kjo osht ___ ime.", "answer": "motra", "distractors": ["motër", "motrën"] },
+      "st": { "text": "Kjo është ___ ime.", "answer": "motra", "distractors": ["motër", "motrën"] },
+      "to": { "text": "Kjo është ___ ime.", "answer": "motra", "distractors": ["motër", "motrën"] },
+      "explanation": "Vor dem Possessiv steht das Nomen mit Artikel hinten: motër → motra. „Motrën“ wäre Akkusativ (Objekt)."
+    },
+    {
+      "id": "familie-c02",
+      "de": "Das ist mein Vater.",
+      "gj": { "text": "Ky osht baba ___.", "answer": "im", "distractors": ["ime", "yt"] },
+      "st": { "text": "Ky është babai ___.", "answer": "im", "distractors": ["ime", "yt"] },
+      "to": { "text": "Ky është babai ___.", "answer": "im", "distractors": ["ime", "yt"] },
+      "explanation": "„Im“ (mein) steht bei männlichen Wörtern, „ime“ bei weiblichen. „Yt“ heißt dein."
+    },
+    {
+      "id": "familie-c03",
+      "de": "Wie geht es deiner Mutter?",
+      "gj": { "text": "Qysh osht nana ___?", "answer": "jote", "distractors": ["yt", "ime"] },
+      "st": { "text": "Si është nëna ___?", "answer": "jote", "distractors": ["yt", "ime"] },
+      "to": { "text": "Si është mamaja ___?", "answer": "jote", "distractors": ["yt", "ime"] },
+      "explanation": "„Jote“ (deine) gehört zu weiblichen Wörtern wie nana / nëna, „yt“ (dein) zu männlichen. „Ime“ hieße meine."
+    },
+    {
+      "id": "familie-c04",
+      "de": "Mein Onkel (der Bruder meiner Mutter) heißt Ilir.",
+      "gj": { "text": "___ im quhet Ilir.", "answer": "Daja", "distractors": ["Axha", "Halla"] },
+      "st": { "text": "___ im quhet Ilir.", "answer": "Daja", "distractors": ["Xhaxhai", "Halla"] },
+      "to": { "text": "___ im quhet Ilir.", "answer": "Daja", "distractors": ["Xhaxhai", "Halla"] },
+      "explanation": "Der Bruder der Mutter ist „daja“. „Axha / xhaxhai“ ist der Bruder des Vaters, „halla“ die Schwester des Vaters."
+    },
+    {
+      "id": "familie-c05",
+      "de": "Meine Tante (die Schwester meines Vaters) wohnt in Prizren.",
+      "gj": { "text": "___ ime jeton n'Prizren.", "answer": "Halla", "distractors": ["Tezja", "Nusja"] },
+      "st": { "text": "___ ime jeton në Prizren.", "answer": "Halla", "distractors": ["Tezja", "Nusja"] },
+      "to": { "text": "___ ime jeton në Prizren.", "answer": "Halla", "distractors": ["Tezja", "Nusja"] },
+      "explanation": "Die Schwester des Vaters heißt „halla“, die Schwester der Mutter „tezja“. „Nusja“ ist die Braut oder Schwiegertochter."
+    },
+    {
+      "id": "familie-c06",
+      "de": "Meine Schwester wird im Sommer heiraten.",
+      "gj": { "text": "Motra ime ka ___ u martue n'verë.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Motra ime do ___ martohet në verë.", "answer": "të", "distractors": ["me", "ka"] },
+      "to": { "text": "Motra ime ___ martohet në verë.", "answer": "do", "distractors": ["ka", "me"] },
+      "explanation": "Zukunft: In Gjakova „ka me“ + Infinitiv (ka me u martue), im Standard „do të“ + Konjunktiv, im Süden oft nur „do“."
+    },
+    {
+      "id": "familie-c07",
+      "de": "Wie alt ist dein Bruder?",
+      "gj": { "text": "Sa ___ osht vllai yt?", "answer": "vjeç", "distractors": ["vjet", "herë"] },
+      "st": { "text": "Sa ___ është vëllai yt?", "answer": "vjeç", "distractors": ["vjet", "herë"] },
+      "to": { "text": "Sa ___ është vëllai yt?", "answer": "vjeç", "distractors": ["vjet", "herë"] },
+      "explanation": "Mit „sein“ fragt man „Sa vjeç osht / është?“ (wie viel-jährig ist er). „Vjet“ passt nur mit „haben“: Sa vjet i ka?"
+    },
+    {
+      "id": "familie-c08",
+      "de": "Meine Schwester ist älter als ich.",
+      "gj": { "text": "Motra osht ___ e madhe se un.", "answer": "ma", "distractors": ["më", "shum"] },
+      "st": { "text": "Motra është ___ e madhe se unë.", "answer": "më", "distractors": ["ma", "shumë"] },
+      "to": { "text": "Motra është ___ e madhe se unë.", "answer": "më", "distractors": ["ma", "shumë"] },
+      "explanation": "Den Komparativ bildet man mit „ma“ (Gjakova) oder „më“ (Standard) vor dem Adjektiv. „Älter“ heißt wörtlich „größer“."
+    },
+    {
+      "id": "familie-c09",
+      "de": "Meine Frau ist aus Gjakova.",
+      "gj": { "text": "___ ime osht prej Gjakove.", "answer": "Gruja", "distractors": ["Gruaja", "Burri"] },
+      "st": { "text": "___ ime është nga Gjakova.", "answer": "Gruaja", "distractors": ["Gruja", "Burri"] },
+      "to": { "text": "___ ime është nga Gjakova.", "answer": "Gruaja", "distractors": ["Gruja", "Burri"] },
+      "explanation": "Gegisch „grue → gruja“, Standard „grua → gruaja“. „Burri“ ist männlich und passt nicht zu „ime“."
+    },
+    {
+      "id": "familie-c10",
+      "de": "Wir haben zwei Kinder.",
+      "gj": { "text": "Kemi dy ___.", "answer": "fmijë", "distractors": ["kalama", "motër"] },
+      "st": { "text": "Kemi dy ___.", "answer": "fëmijë", "distractors": ["fmijë", "kalama"] },
+      "to": { "text": "Kemi dy ___.", "answer": "kalama", "distractors": ["fmijë", "motër"] },
+      "explanation": "Kinder heißen in Gjakova „fmijë“, im Standard „fëmijë“ und im Süden oft „kalama“."
+    }
+  ],
+  "dialog": {
+    "title": "Fotos von Blertas Familie",
+    "setting": "Du sitzt mit deiner Freundin Blerta im Café. Sie zeigt dir auf dem Handy Fotos von ihrer Familie im Sommer.",
+    "lines": [
+      { "speaker": "Blerta", "de": "Schau, das ist meine Familie im Sommer.", "gj": "Kqyr, kjo osht familja ime n'verë.", "st": "Shiko, kjo është familja ime në verë.", "to": "Shiko, kjo është familja ime në verë." },
+      { "speaker": "Ti", "you": true, "de": "Wie schön! Wer ist der Mann mit dem Schnurrbart?", "gj": "Sa bukur! Kush osht burri me mustaqe?", "st": "Sa bukur! Kush është burri me mustaqe?", "to": "Sa bukur! Kush është burri me mustaqe?" },
+      { "speaker": "Blerta", "de": "Das ist mein Großvater. Daneben ist meine Großmutter.", "gj": "Ai osht gjyshi im. Afër tij osht gjyshja.", "st": "Ai është gjyshi im. Pranë tij është gjyshja.", "to": "Ai është gjyshi im. Pranë tij është gjyshja." },
+      { "speaker": "Ti", "you": true, "de": "Und wer sind diese zwei Männer?", "gj": "E kush jan këta dy burra?", "st": "Dhe kush janë këta dy burra?", "to": "Po kush janë këta dy burra?" },
+      { "speaker": "Blerta", "de": "Links ist mein Onkel väterlicherseits, rechts mein Onkel mütterlicherseits.", "gj": "Majtas osht axha, djathtas osht daja.", "st": "Majtas është xhaxhai, djathtas është daja.", "to": "Majtas është xhaxhai, djathtas është daja." },
+      { "speaker": "Ti", "you": true, "de": "Ah, axha ist der Bruder deines Vaters, oder?", "gj": "Aha, axha osht vllai i babës, apo jo?", "st": "Aha, xhaxhai është vëllai i babait, apo jo?", "to": "Aha, xhaxhai është vëllai i babait, apo jo?" },
+      { "speaker": "Blerta", "de": "Genau! Und daja ist der Bruder meiner Mutter. Er lebt in Deutschland.", "gj": "Bash! E daja osht vllai i nanës. Ai jeton n'Gjermani.", "st": "Pikërisht! Dhe daja është vëllai i nënës. Ai jeton në Gjermani.", "to": "Fiks! Dhe daja është vëllai i mamasë. Ai jeton në Gjermani." },
+      { "speaker": "Ti", "you": true, "de": "Und hat er Kinder?", "gj": "E a ka fmijë?", "st": "Dhe a ka fëmijë?", "to": "Po kalama ka?" },
+      { "speaker": "Blerta", "de": "Ja, zwei Söhne. Meine Cousins kommen jeden Sommer nach Gjakova.", "gj": "Po, dy djem. Kushërinjtë e mi vijnë çdo verë n'Gjakovë.", "st": "Po, dy djem. Kushërinjtë e mi vijnë çdo verë në Gjakovë.", "to": "Po, dy djem. Kushërinjtë e mi vijnë çdo verë në Gjakovë." },
+      { "speaker": "Ti", "you": true, "de": "Und du, bist du die älteste Tochter?", "gj": "E ti, a je çika ma e madhe?", "st": "Dhe ti, a je vajza më e madhe?", "to": "Po ti, je çupa më e madhe?" },
+      { "speaker": "Blerta", "de": "Nein, meine Schwester ist älter. Sie hat letztes Jahr geheiratet.", "gj": "Jo, motra osht ma e madhe. Ajo u martue vjet.", "st": "Jo, motra është më e madhe. Ajo u martua vjet.", "to": "Jo, motra është më e madhe. Ajo u martua vjet." }
+    ]
+  },
+  "grammar": {
+    "title": "Der Artikel hinten und mein, dein, sein",
+    "intro": "Im Albanischen hängt der bestimmte Artikel hinten am Wort: motër ist „eine Schwester“, motra „die Schwester“. Possessivwörter wie „mein“ stehen hinter dem Nomen mit Artikel.",
+    "sections": [
+      {
+        "heading": "Der bestimmte Artikel hängt hinten",
+        "text": "Männliche Wörter bekommen meist **-i** oder **-u** (gjysh → gjyshi, mik → miku), weibliche **-a** oder **-ja** (motër → motra, nuse → nusja). In Gjakova klingt manches anders: vlla → **vllai**, grue → **gruja**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["eine Schwester", "ni motër", "një motër", "një motër"],
+            ["die Schwester", "motra", "motra", "motra"],
+            ["ein Bruder", "ni vlla", "një vëlla", "një vëlla"],
+            ["der Bruder", "vllai", "vëllai", "vëllai"],
+            ["ein Sohn / Junge", "ni djal", "një djalë", "një djalë"],
+            ["der Sohn / Junge", "djali", "djali", "djali"],
+            ["eine Frau", "ni grue", "një grua", "një grua"],
+            ["die Frau", "gruja", "gruaja", "gruaja"],
+            ["eine Braut", "ni nuse", "një nuse", "një nuse"],
+            ["die Braut", "nusja", "nusja", "nusja"]
+          ]
+        },
+        "examples": [
+          { "de": "Ich habe eine Schwester. Die Schwester heißt Arta.", "gj": "Kam ni motër. Motra quhet Arta.", "st": "Kam një motër. Motra quhet Arta.", "to": "Kam një motër. Motra quhet Arta." },
+          { "de": "Der Bruder ist zu Hause.", "gj": "Vllai osht n'shpi.", "st": "Vëllai është në shtëpi.", "to": "Vëllai është në shtëpi." }
+        ],
+        "tip": "Bei Verwandten benutzt man fast immer die Form mit Artikel: motra, vllai, gjyshi."
+      },
+      {
+        "heading": "mein, dein, sein, ihr",
+        "text": "Das Possessiv steht **hinter** dem Nomen mit Artikel und richtet sich nach dessen Geschlecht: **im / ime** (mein / meine), **yt / jote** (dein / deine), **i tij / e tij** (sein / seine), **i saj / e saj** (ihr / ihre), **ynë / jonë** (unser / unsere).",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["mein Vater", "baba im", "babai im", "babai im"],
+            ["meine Mutter", "nana ime", "nëna ime", "mamaja ime"],
+            ["dein Bruder", "vllai yt", "vëllai yt", "vëllai yt"],
+            ["deine Schwester", "motra jote", "motra jote", "motra jote"],
+            ["sein Sohn", "djali i tij", "djali i tij", "djali i tij"],
+            ["ihre Tochter", "çika e saj", "vajza e saj", "vajza e saj"],
+            ["unser Großvater", "gjyshi ynë", "gjyshi ynë", "gjyshi ynë"],
+            ["unsere Großmutter", "gjyshja jonë", "gjyshja jonë", "gjyshja jonë"],
+            ["meine Eltern", "prindërit e mi", "prindërit e mi", "prindërit e mi"]
+          ]
+        },
+        "examples": [
+          { "de": "Meine Mutter und mein Vater sind in Gjakova.", "gj": "Nana ime e baba im jan n'Gjakovë.", "st": "Nëna ime dhe babai im janë në Gjakovë.", "to": "Mamaja ime dhe babai im janë në Gjakovë." },
+          { "de": "Wie heißt deine Schwester?", "gj": "Qysh e ka emrin motra jote?", "st": "Si quhet motra jote?", "to": "Si e ka emrin motra jote?" }
+        ],
+        "tip": "Achtung bei daja und baba: Sie enden auf -a, sind aber männlich. Also daja im, baba im."
+      },
+      {
+        "heading": "Vaterseite und Mutterseite",
+        "text": "Onkel und Tanten unterscheidet man genau. Auf der Seite des Vaters gibt es **axha** und **halla**, auf der Seite der Mutter **daja** und **tezja**.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Bruder des Vaters", "axha", "xhaxhai", "xhaxhai"],
+            ["Schwester des Vaters", "halla", "halla", "halla"],
+            ["Bruder der Mutter", "daja", "daja", "daja"],
+            ["Schwester der Mutter", "tezja", "tezja", "tezja"],
+            ["Sohn des Vaterbruders", "djali i axhës", "djali i xhaxhait", "djali i xhaxhait"],
+            ["Tochter der Mutterschwester", "çika e tezes", "vajza e tezes", "vajza e tezes"]
+          ]
+        },
+        "examples": [
+          { "de": "Die Tochter meiner Tante kommt im Sommer.", "gj": "Çika e hallës vjen n'verë.", "st": "Vajza e hallës vjen në verë.", "to": "Vajza e hallës vjen në verë." }
+        ],
+        "tip": "Eselsbrücke: hAlla und Axha gehören zum pApa."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Großfamilie und Sommer in der Heimat",
+    "intro": "Im Kosovo ist die Familie groß, eng verbunden und ständig im Gespräch. Wer zu einer Familie gehört, gehört zu vielen Menschen.",
+    "sections": [
+      {
+        "heading": "Mehrere Generationen",
+        "text": "Traditionell leben Großeltern, Eltern und Kinder unter einem Dach oder nah beieinander. Nach der Hochzeit zieht die junge Frau, die **nusja**, oft zur Familie ihres Mannes. Heute wohnen viele junge Paare auch allein, aber man besucht sich ständig und hilft sich gegenseitig.",
+        "tip": "Wirst du einer Familie vorgestellt, begrüße zuerst die Großeltern."
+      },
+      {
+        "heading": "Jeder Verwandte hat seinen Namen",
+        "text": "Wo man im Deutschen einfach „Onkel“ sagt, unterscheidet man im Albanischen genau: **axha** (Bruder des Vaters), **daja** (Bruder der Mutter), **halla** und **tezja** für die Tanten. Cousins beschreibt man oft über ihre Eltern: „djali i dajës“, der Sohn vom Onkel mütterlicherseits.",
+        "examples": [
+          { "de": "Das ist der Sohn meines Onkels mütterlicherseits.", "gj": "Ky osht djali i dajës.", "st": "Ky është djali i dajës.", "to": "Ky është djali i dajës." }
+        ]
+      },
+      {
+        "heading": "Im Sommer kommen alle heim",
+        "text": "Viele Familien aus dem Kosovo haben Angehörige in Deutschland, der Schweiz und anderen Ländern. Im Juli und August kommt die **mërgata** (Diaspora) nach Hause. Dann sind die Straßen voll, die Cafés auch, und fast jedes Wochenende wird irgendwo eine große Hochzeit (**dasma**) gefeiert.",
+        "examples": [
+          { "de": "Wann kommt ihr in den Kosovo?", "gj": "Kur po vini n'Kosovë?", "st": "Kur do të vini në Kosovë?", "to": "Kur do vini në Kosovë?" }
+        ],
+        "tip": "Sagst du, dass du aus Deutschland kommst, wird man dich bestimmt fragen, ob du jemanden aus der Familie dort kennst."
+      }
+    ]
+  }
+}

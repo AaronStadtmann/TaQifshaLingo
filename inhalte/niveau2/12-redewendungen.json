@@ -1,0 +1,885 @@
+{
+  "id": "redewendungen",
+  "level": 2,
+  "order": 12,
+  "title": "Redewendungen",
+  "titleSq": "Shprehjet frazeologjike",
+  "description": "Du lernst gängige albanische Redewendungen mit Augen, Händen, Tieren und Wasser und setzt sie im Gespräch richtig ein.",
+  "icon": "quote",
+  "words": [
+    {
+      "id": "redewendungen-001",
+      "de": "jemandem zur Last fallen",
+      "gj": "me i ra n'qafë",
+      "st": "t'i biesh në qafë",
+      "to": "t'i biesh në qafë",
+      "pos": "redewendung",
+      "example": {
+        "de": "Ich will niemandem zur Last fallen.",
+        "gj": "S'du me i ra n'qafë kurkujt.",
+        "st": "Nuk dua t'i bie në qafë askujt.",
+        "to": "S'dua t'i bie në qafë askujt."
+      },
+      "coach": "Wörtlich: jemandem auf den Nacken fallen. Das sagt man höflich, wenn man nicht zu lange als Gast bleiben will, und die Gastgeber antworten sofort: „Jo, bre, kurrë!“",
+      "register": "neutral",
+      "alt": { "gj": ["me i ra më qafë", "me i ra në qafë"] }
+    },
+    {
+      "id": "redewendungen-002",
+      "de": "vernünftig sein",
+      "gj": "me pas mend n'kokë",
+      "st": "të kesh mend në kokë",
+      "to": "të kesh mend në kokë",
+      "pos": "redewendung",
+      "example": {
+        "de": "Sei vernünftig und fahr langsam!",
+        "gj": "Ki mend n'kokë e ngas ngadalë!",
+        "st": "Ki mend në kokë dhe ngas ngadalë!",
+        "to": "Ki mend në kokë, mor, dhe ngas ngadalë!"
+      },
+      "coach": "Wörtlich: Verstand im Kopf haben. „Ki mend n'kokë!“ hörst du von Eltern und Großeltern, halb Mahnung, halb Segen.",
+      "register": "neutral",
+      "alt": { "gj": ["me pasë mend n'kokë", "me pas mend në kokë"] }
+    },
+    {
+      "id": "redewendungen-003",
+      "de": "es gehört sich nicht",
+      "gj": "s'ka lezet",
+      "st": "nuk ka hije",
+      "to": "s'ka hije",
+      "pos": "redewendung",
+      "example": {
+        "de": "Es gehört sich nicht, so spät anzurufen.",
+        "gj": "S'ka lezet me thirr kaq vonë.",
+        "st": "Nuk ka hije të telefonosh kaq vonë.",
+        "to": "S'ka hije të marrësh në telefon kaq vonë."
+      },
+      "coach": "Wörtlich: Es hat keinen Reiz. „Lezet“ kommt aus dem Türkischen und ist im Kosovo sehr lebendig. In Albanien sagt man eher „s'ka hije“, es steht einem nicht.",
+      "register": "neutral",
+      "alt": { "gj": ["s'ka hije"], "st": ["nuk ka lezet"] }
+    },
+    {
+      "id": "redewendungen-004",
+      "de": "wie seinen Augapfel (über alles lieben)",
+      "gj": "si sytë e ballit",
+      "st": "si sytë e ballit",
+      "to": "si sytë e ballit",
+      "pos": "redewendung",
+      "example": {
+        "de": "Die Mutter liebt ihre Kinder wie ihren Augapfel.",
+        "gj": "Nana i don fmijët si sytë e ballit.",
+        "st": "Nëna i do fëmijët si sytë e ballit.",
+        "to": "Nëna i do kalamajtë si sytë e ballit."
+      },
+      "coach": "Wörtlich: wie die Augen der Stirn. Damit beschreibt man, was einem am liebsten ist: Kinder, Enkel, manchmal auch das neue Auto.",
+      "register": "neutral"
+    },
+    {
+      "id": "redewendungen-005",
+      "de": "sich taub stellen",
+      "gj": "me ba veshin shurdh",
+      "st": "të bësh veshin shurdh",
+      "to": "të bësh veshin shurdh",
+      "pos": "redewendung",
+      "example": {
+        "de": "Wenn ich ihn um Geld bitte, stellt er sich taub.",
+        "gj": "Kur ia lyp pare, e bon veshin shurdh.",
+        "st": "Kur i kërkoj para, e bën veshin shurdh.",
+        "to": "Kur i kërkoj lekë, e bën veshin shurdh."
+      },
+      "coach": "Wörtlich: das Ohr taub machen. Passt perfekt auf Teenager, die beim Wort „aufräumen“ plötzlich nichts mehr hören.",
+      "register": "neutral",
+      "alt": { "gj": ["me bo veshin shurdh", "me e ba veshin shurdh"] }
+    },
+    {
+      "id": "redewendungen-006",
+      "de": "leer ausgehen, dumm dastehen",
+      "gj": "me mbetë me gisht n'gojë",
+      "st": "të mbetesh me gisht në gojë",
+      "to": "të mbetesh me gisht në gojë",
+      "pos": "redewendung",
+      "example": {
+        "de": "Alle haben gegessen, nur ich bin leer ausgegangen.",
+        "gj": "Krejt hangrën, veç unë mbeta me gisht n'gojë.",
+        "st": "Të gjithë hëngrën, vetëm unë mbeta me gisht në gojë.",
+        "to": "Të gjithë hëngrën, vetëm unë mbeta me gisht në gojë."
+      },
+      "coach": "Wörtlich: mit dem Finger im Mund bleiben, wie ein enttäuschtes Kind. Mit „me e lanë dikë me gisht n'gojë“ lässt du jemand anderen leer ausgehen.",
+      "register": "locker",
+      "alt": { "gj": ["me mbet me gisht n'gojë", "me mbetë me gisht në gojë"] }
+    },
+    {
+      "id": "redewendungen-007",
+      "de": "jemandem widersprechen, Widerworte geben",
+      "gj": "me ia kthy fjalën",
+      "st": "t'ia kthesh fjalën",
+      "to": "t'ia kthesh fjalën",
+      "pos": "redewendung",
+      "example": {
+        "de": "Ich habe meinem Vater nie widersprochen.",
+        "gj": "Babës kurrë s'ia kam kthy fjalën.",
+        "st": "Babait kurrë nuk ia kam kthyer fjalën.",
+        "to": "Babait kurrë s'ia kam kthyer fjalën."
+      },
+      "coach": "Wörtlich: jemandem das Wort zurückgeben. Älteren gibt man in Gjakova traditionell keine Widerworte, darum klingt der Satz oben wie ein Lob.",
+      "register": "neutral",
+      "alt": { "gj": ["me ia kthye fjalën"] }
+    },
+    {
+      "id": "redewendungen-008",
+      "de": "jemandem die Augen öffnen",
+      "gj": "me ia hap sytë",
+      "st": "t'ia hapësh sytë",
+      "to": "t'ia hapësh sytë",
+      "pos": "redewendung",
+      "example": {
+        "de": "Dieses Buch hat mir die Augen geöffnet.",
+        "gj": "Ky libër m'i hapi sytë.",
+        "st": "Ky libër m'i hapi sytë.",
+        "to": "Ky libër m'i hapi sytë."
+      },
+      "coach": "Wie im Deutschen. Und „Hap sytë!“ allein heißt: Pass auf! Das rufen dir Freunde zu, wenn du über die Straße läufst.",
+      "register": "neutral",
+      "alt": { "gj": ["me i hap sytë", "me ia hapë sytë"] }
+    },
+    {
+      "id": "redewendungen-009",
+      "de": "sich vergeblich abmühen",
+      "gj": "me rrah uj n'havan",
+      "st": "të rrahësh ujë në havan",
+      "to": "të rrahësh ujë në havan",
+      "pos": "redewendung",
+      "example": {
+        "de": "Mit ihm zu diskutieren ist vergebliche Mühe.",
+        "gj": "Me diskutue me të osht me rrah uj n'havan.",
+        "st": "Të diskutosh me të është si të rrahësh ujë në havan.",
+        "to": "Të diskutosh me të është si të rrahësh ujë në havan."
+      },
+      "coach": "Wörtlich: Wasser im Mörser stampfen. Ein Havan ist der Mörser, in dem früher Kaffee und Gewürze zerstoßen wurden. Wasser darin zu stampfen bringt nichts.",
+      "pron": "rr stark gerollt: rrah.",
+      "register": "neutral",
+      "alt": { "gj": ["me rrah ujë në havan", "me rrah ujë n'havan"] }
+    },
+    {
+      "id": "redewendungen-010",
+      "de": "an jemandem kleben wie eine Klette",
+      "gj": "me iu ngjit si rrodhe",
+      "st": "t'i ngjitesh si rrodhe",
+      "to": "t'i ngjitesh si rrodhe",
+      "pos": "redewendung",
+      "example": {
+        "de": "Mein kleiner Bruder klebt an mir wie eine Klette.",
+        "gj": "Vllai i vogël m'ngjitet si rrodhe.",
+        "st": "Vëllai i vogël më ngjitet si rrodhe.",
+        "to": "Vëllai i vogël më ngjitet si rrodhe."
+      },
+      "coach": "„Rrodhe“ ist die Klette, die sich an Hosen und Fell festhakt. Genau wie im Deutschen, nur mit stark gerolltem rr.",
+      "pron": "rr gerollt, dh wie das weiche englische th in „this“: RRO-dhe.",
+      "register": "locker",
+      "alt": { "gj": ["me iu ngjitë si rrodhe"] }
+    },
+    {
+      "id": "redewendungen-011",
+      "de": "die Fassung verlieren",
+      "gj": "me e humb toruan",
+      "st": "ta humbasësh toruan",
+      "to": "ta humbasësh toruan",
+      "pos": "redewendung",
+      "example": {
+        "de": "Als er die Nachricht hörte, verlor er die Fassung.",
+        "gj": "Kur e ndëgjoi lajmin, e humbi toruan.",
+        "st": "Kur e dëgjoi lajmin, e humbi toruan.",
+        "to": "Kur e dëgjoi lajmin, e humbi toruan."
+      },
+      "coach": "„Torua“ heißt so viel wie Halt oder Orientierung, das Wort kennt man fast nur aus dieser Wendung. „Mos e humb toruan!“ heißt: Bleib ruhig!",
+      "register": "neutral",
+      "alt": { "gj": ["me humb toruan", "me e humbë toruan"] }
+    },
+    {
+      "id": "redewendungen-012",
+      "de": "eine Abreibung bekommen, haushoch verlieren",
+      "gj": "me hangër dru",
+      "st": "të hash dru",
+      "to": "të hash dru",
+      "pos": "redewendung",
+      "example": {
+        "de": "Unsere Mannschaft hat heute haushoch verloren.",
+        "gj": "Ekipi jonë hangri dru sot.",
+        "st": "Skuadra jonë hëngri dru sot.",
+        "to": "Skuadra jonë hëngri dru sot."
+      },
+      "coach": "Wörtlich: Holz essen, also Prügel bekommen. Heute hörst du es fast nur noch beim Fußball, wenn die eigene Mannschaft untergeht.",
+      "register": "locker",
+      "alt": { "gj": ["me hangrë dru", "me ngranë dru"] }
+    },
+    {
+      "id": "redewendungen-013",
+      "de": "jemanden reinlegen",
+      "gj": "me ia hjedh",
+      "st": "t'ia hedhësh",
+      "to": "t'ia hedhësh",
+      "pos": "redewendung",
+      "example": {
+        "de": "Pass auf, dass der Verkäufer dich nicht reinlegt!",
+        "gj": "Kujdes, mos ta hjedh shitësi!",
+        "st": "Kujdes, mos ta hedhë shitësi!",
+        "to": "Kujdes, mos ta hedhë shitësi!"
+      },
+      "coach": "Wörtlich: es jemandem hinwerfen. „Ma hodhi“ heißt: Er hat mich reingelegt. Auf dem Basar hörst du es oft, meistens mit einem Grinsen.",
+      "register": "locker",
+      "alt": { "gj": ["me ia hedh", "me ia hjedhë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "redewendungen-014",
+      "de": "geschickte Hände haben",
+      "gj": "me pas duar t'arta",
+      "st": "të kesh duar të arta",
+      "to": "të kesh duar të arta",
+      "pos": "redewendung",
+      "example": {
+        "de": "Mein Opa hat goldene Hände, er repariert alles.",
+        "gj": "Gjyshi ka duar t'arta, i rregullon krejt.",
+        "st": "Gjyshi ka duar të arta, i rregullon të gjitha.",
+        "to": "Gjyshi ka duar të arta, i rregullon të gjitha."
+      },
+      "coach": "Wörtlich: goldene Hände haben. In Gjakova, der Stadt der Silberschmiede, ist das ein großes Kompliment für jeden Handwerker.",
+      "register": "neutral",
+      "alt": { "gj": ["me pasë duar t'arta", "me pas duar të arta"] }
+    },
+    {
+      "id": "redewendungen-015",
+      "de": "ein Haar in der Suppe suchen",
+      "gj": "me lypë qime n'vezë",
+      "st": "të kërkosh qime në vezë",
+      "to": "të kërkosh qime në vezë",
+      "pos": "redewendung",
+      "example": {
+        "de": "Such kein Haar in der Suppe, das Essen ist gut.",
+        "gj": "Mos lyp qime n'vezë, buka osht e mirë.",
+        "st": "Mos kërko qime në vezë, ushqimi është i mirë.",
+        "to": "Mos kërko qime në vezë, mor, gjella është e mirë."
+      },
+      "coach": "Wörtlich: ein Haar im Ei suchen. Im Ei gibt es keine Haare, also findet nur, wer unbedingt etwas finden will. „Me lypë“ ist das gegische Wort für suchen.",
+      "register": "locker",
+      "alt": { "gj": ["me lyp qime n'vezë", "me kërku qime n'vezë"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "redewendungen-016",
+      "de": "sich in Luft auflösen, blitzschnell verschwinden",
+      "gj": "me u ba tym",
+      "st": "të bëhesh tym",
+      "to": "të bëhesh tym",
+      "pos": "redewendung",
+      "example": {
+        "de": "Als die Rechnung kam, war er plötzlich verschwunden.",
+        "gj": "Kur erdh llogaria, ai u ba tym.",
+        "st": "Kur erdhi llogaria, ai u bë tym.",
+        "to": "Kur erdhi llogaria, ai u bë tym."
+      },
+      "coach": "Wörtlich: zu Rauch werden. Der Klassiker im Café: Wer beim Zahlen „u ba tym“, wird beim nächsten Treffen gründlich aufgezogen.",
+      "register": "locker",
+      "alt": { "gj": ["me u bo tym"] }
+    },
+    {
+      "id": "redewendungen-017",
+      "de": "sein Wort halten",
+      "gj": "me e mbajt fjalën",
+      "st": "ta mbash fjalën",
+      "to": "ta mbash fjalën",
+      "pos": "redewendung",
+      "example": {
+        "de": "Er ist ein Mann, der sein Wort hält.",
+        "gj": "Ai osht burrë që e mban fjalën.",
+        "st": "Ai është burrë që e mban fjalën.",
+        "to": "Ai është burrë që e mban fjalën."
+      },
+      "coach": "Das gegebene Wort, die Besa, ist in der albanischen Kultur heilig. „E mban fjalën“ ist eines der schönsten Komplimente, die du über jemanden sagen kannst.",
+      "register": "neutral",
+      "alt": { "gj": ["me e mbajtë fjalën", "me mbajt fjalën"] }
+    },
+    {
+      "id": "redewendungen-018",
+      "de": "unzertrennlich (ein Herz und eine Seele)",
+      "gj": "mish e thua",
+      "st": "mish e thua",
+      "to": "mish e thua",
+      "pos": "redewendung",
+      "example": {
+        "de": "Die beiden sind unzertrennlich.",
+        "gj": "Ata të dy jan mish e thua.",
+        "st": "Ata të dy janë mish e thua.",
+        "to": "Ata të dy janë mish e thua."
+      },
+      "coach": "Wörtlich: Fleisch und Fingernagel. Die beiden kann man nicht trennen, ohne dass es weh tut. Passt auf beste Freunde und Geschwister.",
+      "pron": "th wie das stimmlose englische th in „think“: thu-a.",
+      "register": "neutral"
+    },
+    {
+      "id": "redewendungen-019",
+      "de": "es ist mir eingefallen",
+      "gj": "m'ra n'mend",
+      "st": "më ra ndër mend",
+      "to": "më ra ndër mend",
+      "pos": "redewendung",
+      "example": {
+        "de": "Plötzlich fiel mir ein, dass heute dein Geburtstag ist.",
+        "gj": "Papritmas m'ra n'mend që sot e ke ditëlindjen.",
+        "st": "Papritur më ra ndër mend se sot e ke ditëlindjen.",
+        "to": "Papritur më ra ndër mend se sot e ke ditëlindjen."
+      },
+      "coach": "Wörtlich: Es fiel mir in den Verstand. Genau wie das deutsche „einfallen“. Das Gegenteil: „M'ka dalë prej mendsh“, es ist mir entfallen.",
+      "register": "neutral",
+      "alt": { "gj": ["më ra ndër mend", "m'ra ndër mend", "më ra n'mend"], "st": ["më ra në mend"], "to": ["më ra në mend"] }
+    },
+    {
+      "id": "redewendungen-020",
+      "de": "sich für jemanden einsetzen, jemanden beschützen",
+      "gj": "me i dalë zot",
+      "st": "t'i dalësh zot",
+      "to": "t'i dalësh zot",
+      "pos": "redewendung",
+      "example": {
+        "de": "Niemand hat sich für ihn eingesetzt.",
+        "gj": "Kurkush s'i doli zot.",
+        "st": "Askush nuk i doli zot.",
+        "to": "Askush s'i doli zot."
+      },
+      "coach": "Wörtlich: jemandem als Herr hervortreten. Man sagt es, wenn jemand Verantwortung übernimmt, für ein Kind, ein altes Haus oder einen Freund in Not.",
+      "register": "neutral",
+      "alt": { "gj": ["me i dal zot"] }
+    },
+    {
+      "id": "redewendungen-021",
+      "de": "wie Hund und Katze",
+      "gj": "si qeni me macen",
+      "st": "si qeni me macen",
+      "to": "si qeni me macen",
+      "pos": "redewendung",
+      "example": {
+        "de": "Die zwei Brüder sind wie Hund und Katze.",
+        "gj": "Ata dy vllazën jan si qeni me macen.",
+        "st": "Ata dy vëllezër janë si qeni me macen.",
+        "to": "Ata dy vëllezër janë si qeni me macen."
+      },
+      "coach": "Genau wie im Deutschen. Als Katze sage ich dir: Der Hund fängt immer an. „E kanë si qeni me macen“ heißt: Sie können sich nicht leiden.",
+      "pron": "q klingt im Kosovo fast wie tsch: tsche-ni.",
+      "register": "locker"
+    },
+    {
+      "id": "redewendungen-022",
+      "de": "den Klugen spielen, Besserwisser sein",
+      "gj": "me shit mend",
+      "st": "të shesësh mend",
+      "to": "të shesësh mend",
+      "pos": "redewendung",
+      "example": {
+        "de": "Spiel nicht den Klugen, du warst nicht dabei!",
+        "gj": "Mos shit mend, ti s'ke kon aty!",
+        "st": "Mos shit mend, ti nuk ishe aty!",
+        "to": "Mos shit mend, mor, ti s'ishe aty!"
+      },
+      "coach": "Wörtlich: Verstand verkaufen. Wer ungefragt Ratschläge verteilt, hört schnell „Mos na shit mend!“. Unter Freunden okay, bei Älteren lieber nicht.",
+      "register": "locker",
+      "alt": { "gj": ["me shitë mend"] }
+    },
+    {
+      "id": "redewendungen-023",
+      "de": "jemanden nicht ausstehen können",
+      "gj": "s'muj me e pa me sy",
+      "st": "s'e shoh dot me sy",
+      "to": "s'e shoh dot me sy",
+      "pos": "redewendung",
+      "example": {
+        "de": "Seit dem Streit kann sie ihn nicht ausstehen.",
+        "gj": "Prej grindjes, s'mundet me e pa me sy.",
+        "st": "Që nga grindja, nuk e sheh dot me sy.",
+        "to": "Që nga grindja, s'e sheh dot me sy."
+      },
+      "coach": "Wörtlich: Ich kann ihn nicht mit den Augen sehen. „Dot“ (können) ist typisch für Albanien, im Kosovo sagt man dafür „s'muj“ oder „s'mundem“.",
+      "register": "locker",
+      "alt": { "gj": ["s'mundem me e pa me sy", "s'e shoh me sy"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "redewendungen-024",
+      "de": "mit dem Finger auf jemanden zeigen, jemanden bloßstellen",
+      "gj": "me e tregue me gisht",
+      "st": "ta tregosh me gisht",
+      "to": "ta tregosh me gisht",
+      "pos": "redewendung",
+      "example": {
+        "de": "Im Dorf zeigen alle mit dem Finger auf ihn.",
+        "gj": "N'katund krejt e tregojnë me gisht.",
+        "st": "Në fshat të gjithë e tregojnë me gisht.",
+        "to": "Në fshat të gjithë e tregojnë me gisht."
+      },
+      "coach": "Wer „me gisht“ gezeigt wird, hat sein Ansehen verloren. In einer Gesellschaft, in der Ehre viel zählt, ist das hart. „Katund“ ist das Kosovo-Wort für Dorf.",
+      "register": "neutral",
+      "alt": { "gj": ["me e tregu me gisht"] }
+    },
+    {
+      "id": "redewendungen-025",
+      "de": "sich verlieben",
+      "gj": "me ra n'dashni",
+      "st": "të biesh në dashuri",
+      "to": "të biesh në dashuri",
+      "pos": "redewendung",
+      "example": {
+        "de": "Er hat sich auf den ersten Blick verliebt.",
+        "gj": "Ai ra n'dashni me shikim t'parë.",
+        "st": "Ai ra në dashuri me shikim të parë.",
+        "to": "Ai ra në dashuri me shikim të parë."
+      },
+      "coach": "Man fällt hinein wie im Deutschen und im Englischen. Merk dir die gegische Form: „dashni“ statt „dashuri“, wie in vielen Liebesliedern aus dem Kosovo.",
+      "register": "neutral",
+      "alt": { "gj": ["me ra në dashuri", "me ra n'dashuri", "me ra në dashni"] }
+    },
+    {
+      "id": "redewendungen-026",
+      "de": "etwas vermasseln, ein Chaos anrichten",
+      "gj": "me e ba lëmsh",
+      "st": "ta bësh lëmsh",
+      "to": "ta bësh lëmsh",
+      "pos": "redewendung",
+      "example": {
+        "de": "Ich wollte helfen, aber ich habe es vermasselt.",
+        "gj": "Desha me ndihmue, po e bona lëmsh.",
+        "st": "Desha të ndihmoja, por e bëra lëmsh.",
+        "to": "Desh të ndihmoja, po e bëra lëmsh."
+      },
+      "coach": "Wörtlich: ein Knäuel daraus machen, wie Wolle, die sich verheddert hat. Passt auf Pläne, Papiere und Familienfeste.",
+      "pron": "ë im Inneren hörbar, wie das e in „Bitte“: LËMSH.",
+      "register": "locker",
+      "alt": { "gj": ["me e bo lëmsh"] }
+    },
+    {
+      "id": "redewendungen-027",
+      "de": "ein Herz aus Stein haben",
+      "gj": "me pas zemër guri",
+      "st": "të kesh zemër guri",
+      "to": "të kesh zemër guri",
+      "pos": "redewendung",
+      "example": {
+        "de": "Sie hilft niemandem, sie hat ein Herz aus Stein.",
+        "gj": "S'i ndihmon kurkujt, ka zemër guri.",
+        "st": "Nuk i ndihmon askujt, ka zemër guri.",
+        "to": "S'i ndihmon askujt, ka zemër guri."
+      },
+      "coach": "Wie im Deutschen. Das Gegenteil ist „zemër t'madhe“, ein großes Herz. Das sagt man über Leute, die immer teilen.",
+      "register": "neutral",
+      "alt": { "gj": ["me pasë zemër guri"] }
+    },
+    {
+      "id": "redewendungen-028",
+      "de": "sich gleichen wie ein Ei dem anderen",
+      "gj": "si dy pika uji",
+      "st": "si dy pika uji",
+      "to": "si dy pika uji",
+      "pos": "redewendung",
+      "example": {
+        "de": "Die Zwillinge gleichen sich wie ein Ei dem anderen.",
+        "gj": "Binjakët ngjajnë si dy pika uji.",
+        "st": "Binjakët ngjajnë si dy pika uji.",
+        "to": "Binjakët ngjajnë si dy pika uji."
+      },
+      "coach": "Wörtlich: wie zwei Wassertropfen. Bei Hochzeiten hörst du das oft, wenn Verwandte Kinder mit ihren Eltern vergleichen.",
+      "register": "neutral"
+    },
+    {
+      "id": "redewendungen-029",
+      "de": "aufgeben",
+      "gj": "me hjek dorë",
+      "st": "të heqësh dorë",
+      "to": "të heqësh dorë",
+      "pos": "redewendung",
+      "example": {
+        "de": "Gib nicht auf, du schaffst das!",
+        "gj": "Mos hiq dorë, ti ia del!",
+        "st": "Mos hiq dorë, ti ia del!",
+        "to": "Mos hiq dorë, mor, ti ia del!"
+      },
+      "coach": "Wörtlich: die Hand wegziehen. Mit „prej“ sagst du, wovon: „Hoqa dorë prej duhanit“, ich habe mit dem Rauchen aufgehört.",
+      "register": "neutral",
+      "alt": { "gj": ["me hjekë dorë", "me hek dorë", "me hjek dor"] },
+      "tags": ["pruefen"]
+    },
+    {
+      "id": "redewendungen-030",
+      "de": "es schaffen",
+      "gj": "me ia dalë",
+      "st": "t'ia dalësh",
+      "to": "t'ia dalësh",
+      "pos": "redewendung",
+      "example": {
+        "de": "Ich habe nicht geglaubt, dass wir es schaffen.",
+        "gj": "S'e kam besue që kemi me ia dalë.",
+        "st": "Nuk e kam besuar se do t'ia dalim.",
+        "to": "S'e kam besuar se do t'ia dalim."
+      },
+      "coach": "Wörtlich: ihm herauskommen. Das kleine „ia“ gehört fest dazu. „Ia dola!“ rufst du nach der bestandenen Prüfung, und alle wissen Bescheid.",
+      "register": "neutral",
+      "alt": { "gj": ["me ia dal"] }
+    }
+  ],
+  "sentences": [
+    { "id": "redewendungen-s01", "de": "Mein Opa hat wirklich goldene Hände.", "gj": "Gjyshi im ka vërtet duar t'arta.", "st": "Gjyshi im ka vërtet duar të arta.", "to": "Gjyshi im ka vërtet duar të arta." },
+    { "id": "redewendungen-s02", "de": "Bitte spiel jetzt nicht den Klugen.", "gj": "T'lutem, tash mos shit mend.", "st": "Të lutem, tani mos shit mend.", "to": "Të lutem, mor, tani mos shit mend." },
+    { "id": "redewendungen-s03", "de": "Als die Rechnung kam, verschwand er.", "gj": "Kur erdh llogaria, ai u ba tym.", "st": "Kur erdhi llogaria, ai u bë tym.", "to": "Kur erdhi llogaria, ai u bë tym.", "note": "„U ba“ ist das gegische Aorist-Passiv von „bëhem“, im Standard „u bë“." },
+    { "id": "redewendungen-s04", "de": "Die beiden Freundinnen sind unzertrennlich.", "gj": "Dy shoqet jan mish e thua.", "st": "Dy shoqet janë mish e thua.", "to": "Dy shoqet janë mish e thua." },
+    { "id": "redewendungen-s05", "de": "Wir mühen uns hier nur vergeblich ab.", "gj": "Na po rrahim veç uj n'havan.", "st": "Ne po rrahim vetëm ujë në havan.", "to": "Ne po rrahim vetëm ujë në havan." },
+    { "id": "redewendungen-s06", "de": "Er hat seinem Vater nie widersprochen.", "gj": "Ai kurrë s'ia ka kthy fjalën babës.", "st": "Ai kurrë nuk ia ka kthyer fjalën babait.", "to": "Ai kurrë s'ia ka kthyer fjalën babait.", "note": "Gegisch hat das kurze Partizip „kthy“, Standard „kthyer“." },
+    { "id": "redewendungen-s07", "de": "Gib nicht auf, du schaffst das!", "gj": "Mos hiq dorë, ti ia del!", "st": "Mos hiq dorë, ti ia del!", "to": "Mos hiq dorë, mor, ti ia del!" },
+    { "id": "redewendungen-s08", "de": "Du und deine Schwester seid euch zum Verwechseln ähnlich.", "gj": "Ti e motra jeni si dy pika uji.", "st": "Ti dhe motra jeni si dy pika uji.", "to": "Ti dhe motra jeni si dy pika uji." },
+    { "id": "redewendungen-s09", "de": "Dieser Film hat mir die Augen geöffnet.", "gj": "Ky film m'i hapi sytë.", "st": "Ky film m'i hapi sytë.", "to": "Ky film m'i hapi sytë.", "note": "„m'i“ = më + i: mir + sie (die Augen)." },
+    { "id": "redewendungen-s10", "de": "Wenn ich um Hilfe bitte, stellt er sich taub.", "gj": "Kur lyp ndihmë, e bon veshin shurdh.", "st": "Kur kërkoj ndihmë, e bën veshin shurdh.", "to": "Kur kërkoj ndihmë, e bën veshin shurdh." }
+  ],
+  "cloze": [
+    {
+      "id": "redewendungen-c01",
+      "de": "Die Großmutter liebt ihn wie ihren Augapfel.",
+      "gj": { "text": "Gjyshja e don si sytë e ___.", "answer": "ballit", "distractors": ["kokës", "dorës"] },
+      "st": { "text": "Gjyshja e do si sytë e ___.", "answer": "ballit", "distractors": ["kokës", "dorës"] },
+      "to": { "text": "Gjyshja e do si sytë e ___.", "answer": "ballit", "distractors": ["kokës", "dorës"] },
+      "explanation": "Die Wendung ist fest: „si sytë e ballit“, wie die Augen der Stirn. Ein anderes Körperteil passt hier nicht."
+    },
+    {
+      "id": "redewendungen-c02",
+      "de": "Wenn ich ihn um Hilfe bitte, stellt er sich taub.",
+      "gj": { "text": "Kur ia lyp ndihmë, e bon ___ shurdh.", "answer": "veshin", "distractors": ["synin", "gojën"] },
+      "st": { "text": "Kur i kërkoj ndihmë, e bën ___ shurdh.", "answer": "veshin", "distractors": ["syrin", "gojën"] },
+      "to": { "text": "Kur i kërkoj ndihmë, e bën ___ shurdh.", "answer": "veshin", "distractors": ["syrin", "gojën"] },
+      "explanation": "Taub ist das Ohr: „me ba veshin shurdh“ heißt wörtlich „das Ohr taub machen“. „Veshin“ ist die bestimmte Akkusativform von „vesh“."
+    },
+    {
+      "id": "redewendungen-c03",
+      "de": "Ich will niemandem zur Last fallen.",
+      "gj": { "text": "S'du ___ i ra n'qafë kurkujt.", "answer": "me", "distractors": ["të", "do"] },
+      "st": { "text": "Nuk dua t'i ___ në qafë askujt.", "answer": "bie", "distractors": ["ra", "biesh"] },
+      "to": { "text": "S'dua t'i ___ në qafë askujt.", "answer": "bie", "distractors": ["ra", "bien"] },
+      "explanation": "Nach „wollen“ steht in Gjakova der Infinitiv „me ra“, im Standard der Konjunktiv „t'i bie“ (1. Person). Das Kurzpronomen „i“ (ihm) bleibt in beiden Formen."
+    },
+    {
+      "id": "redewendungen-c04",
+      "de": "Als die Rechnung kam, war er plötzlich verschwunden.",
+      "gj": { "text": "Kur erdh llogaria, ai u ba ___.", "answer": "tym", "distractors": ["uj", "gur"] },
+      "st": { "text": "Kur erdhi llogaria, ai u bë ___.", "answer": "tym", "distractors": ["ujë", "gur"] },
+      "to": { "text": "Kur erdhi llogaria, ai u bë ___.", "answer": "tym", "distractors": ["ujë", "gur"] },
+      "explanation": "Wer schnell verschwindet, „wird zu Rauch“: „u ba tym“ (gegisch) bzw. „u bë tym“ (Standard)."
+    },
+    {
+      "id": "redewendungen-c05",
+      "de": "Ich habe meinem Vater nie widersprochen.",
+      "gj": { "text": "Babës kurrë s'ia kam ___ fjalën.", "answer": "kthy", "distractors": ["kthyer", "kthej"] },
+      "st": { "text": "Babait kurrë nuk ia kam ___ fjalën.", "answer": "kthyer", "distractors": ["kthy", "kthej"] },
+      "to": { "text": "Babait kurrë s'ia kam ___ fjalën.", "answer": "kthyer", "distractors": ["kthy", "kthej"] },
+      "explanation": "Im Perfekt braucht man das Partizip. Gegisch ist es kurz („kthy“), im Standard und im Süden lang („kthyer“)."
+    },
+    {
+      "id": "redewendungen-c06",
+      "de": "Gib nicht auf, du schaffst das!",
+      "gj": { "text": "Mos hiq ___, ti ia del!", "answer": "dorë", "distractors": ["kambë", "kokë"] },
+      "st": { "text": "Mos hiq ___, ti ia del!", "answer": "dorë", "distractors": ["këmbë", "kokë"] },
+      "to": { "text": "Mos hiq ___, ti ia del!", "answer": "dorë", "distractors": ["këmbë", "kokë"] },
+      "explanation": "„Heq dorë“ heißt aufgeben, wörtlich „die Hand wegziehen“. Das Nomen steht ohne Artikel, weil es zur festen Wendung gehört."
+    },
+    {
+      "id": "redewendungen-c07",
+      "de": "Sie streiten sich wie Hund und Katze.",
+      "gj": { "text": "Zihen si qeni me ___.", "answer": "macen", "distractors": ["ujkun", "miun"] },
+      "st": { "text": "Grinden si qeni me ___.", "answer": "macen", "distractors": ["ujkun", "miun"] },
+      "to": { "text": "Zihen si qeni me ___.", "answer": "macen", "distractors": ["ujkun", "miun"] },
+      "explanation": "Wie im Deutschen: Hund und Katze, „qeni me macen“. Nach „me“ (mit) steht der Akkusativ, darum „macen“."
+    },
+    {
+      "id": "redewendungen-c08",
+      "de": "Die Zwillinge gleichen sich wie ein Ei dem anderen.",
+      "gj": { "text": "Binjakët ngjajnë si dy ___ uji.", "answer": "pika", "distractors": ["gota", "kova"] },
+      "st": { "text": "Binjakët ngjajnë si dy ___ uji.", "answer": "pika", "distractors": ["gota", "kova"] },
+      "to": { "text": "Binjakët ngjajnë si dy ___ uji.", "answer": "pika", "distractors": ["gota", "kova"] },
+      "explanation": "Im Albanischen gleicht man sich nicht wie Eier, sondern wie „dy pika uji“, zwei Wassertropfen."
+    },
+    {
+      "id": "redewendungen-c09",
+      "de": "Er hat sich auf den ersten Blick verliebt.",
+      "gj": { "text": "Ai ra në ___ me shikim t'parë.", "answer": "dashni", "distractors": ["dashuri", "zemër"] },
+      "st": { "text": "Ai ra në ___ me shikim të parë.", "answer": "dashuri", "distractors": ["dashni", "zemër"] },
+      "to": { "text": "Ai ra në ___ me shikim të parë.", "answer": "dashuri", "distractors": ["dashni", "zemër"] },
+      "explanation": "Gegisch endet das Wort auf „-ni“ (dashni), Standard und Süden auf „-uri“ (dashuri). Gleiches Muster wie Shqipni / Shqipëri."
+    },
+    {
+      "id": "redewendungen-c10",
+      "de": "Ich werde mein Wort halten.",
+      "gj": { "text": "Kam ___ e mbajt fjalën.", "answer": "me", "distractors": ["do", "të"] },
+      "st": { "text": "___ ta mbaj fjalën.", "answer": "Do", "distractors": ["Kam", "Me"] },
+      "to": { "text": "Do ta ___ fjalën.", "answer": "mbaj", "distractors": ["mbajt", "mban"] },
+      "explanation": "Zukunft in Gjakova: „kam me“ + Infinitiv (kam me e mbajt). Im Standard „do ta mbaj“ (do të + e = do ta), im Süden genauso."
+    }
+  ],
+  "dialog": {
+    "title": "Reingelegt beim Autokauf",
+    "setting": "Du sitzt mit deinem Freund Driton in einem Café in Gjakova. Er ist sauer auf seinen Cousin.",
+    "lines": [
+      { "speaker": "Driton", "de": "Hast du gehört? Mein Cousin hat mich beim Autokauf reingelegt.", "gj": "A ke ndëgjue? Kushëriri ma hodhi me veturën.", "st": "A ke dëgjuar? Kushëriri ma hodhi me makinën.", "to": "E dëgjove? Kushëriri ma hodhi me makinën." },
+      { "speaker": "Ti", "you": true, "de": "Wirklich? Ich dachte, ihr seid unzertrennlich.", "gj": "Seriozisht? Mendova që jeni mish e thua.", "st": "Vërtet? Mendova se jeni mish e thua.", "to": "Vërtet, mor? Mendova se jeni mish e thua." },
+      { "speaker": "Driton", "de": "Waren wir. Aber jetzt kann ich ihn nicht mehr ausstehen.", "gj": "Ishim. Po tash s'muj ma me e pa me sy.", "st": "Ishim. Por tani nuk e shoh dot më me sy.", "to": "Ishim. Po tani s'e shoh dot më me sy." },
+      { "speaker": "Ti", "you": true, "de": "Was ist passiert? Erzähl, aber verlier nicht die Fassung.", "gj": "Çka ka ndodh? Trego, po mos e humb toruan.", "st": "Çfarë ka ndodhur? Trego, por mos e humb toruan.", "to": "Ç'ka ndodhur? Trego, po mos e humb toruan." },
+      { "speaker": "Driton", "de": "Er sagte, das Auto sei wie neu. Nach einer Woche ging es kaputt.", "gj": "Tha që vetura osht si e re. Pas ni jave u prish.", "st": "Tha se makina ishte si e re. Pas një jave u prish.", "to": "Tha se makina ishte si e re. Pas një jave u prish." },
+      { "speaker": "Ti", "you": true, "de": "Und als du ihn angerufen hast?", "gj": "E kur e ke thirr?", "st": "Dhe kur e telefonove?", "to": "Po kur e more në telefon?" },
+      { "speaker": "Driton", "de": "Er hat sich taub gestellt und sich dann in Luft aufgelöst.", "gj": "E bani veshin shurdh, e mandej u ba tym.", "st": "E bëri veshin shurdh, dhe pastaj u bë tym.", "to": "E bëri veshin shurdh, dhe pastaj u bë tym." },
+      { "speaker": "Ti", "you": true, "de": "Hattest du einen Vertrag? Sonst ist das vergebliche Mühe.", "gj": "A ke pas kontratë? Përndryshe osht me rrah uj n'havan.", "st": "A kishe kontratë? Përndryshe është si të rrahësh ujë në havan.", "to": "Kishe kontratë? Përndryshe është si të rrahësh ujë në havan." },
+      { "speaker": "Driton", "de": "Ja, zum Glück. Mein Bruder hat sich für mich eingesetzt und mir die Augen geöffnet.", "gj": "Po, për fat. Vllai m'doli zot dhe m'i hapi sytë.", "st": "Po, për fat. Vëllai më doli zot dhe m'i hapi sytë.", "to": "Po, për fat. Vëllai më doli zot dhe m'i hapi sytë." },
+      { "speaker": "Ti", "you": true, "de": "Gut so. Gib nicht auf, du schaffst das.", "gj": "Mir. Mos hiq dorë, ti ia del.", "st": "Mirë. Mos hiq dorë, ti ia del.", "to": "Mirë, mor. Mos hiq dorë, ti ia del." },
+      { "speaker": "Driton", "de": "Danke. Nächstes Mal kaufe ich nicht mehr bei Verwandten!", "gj": "Falemnderës. Herën tjetër s'blej ma prej t'afërmve!", "st": "Faleminderit. Herën tjetër nuk blej më nga të afërmit!", "to": "Rrofsh. Herën tjetër s'blej më nga të afërmit!" },
+      { "speaker": "Ti", "you": true, "de": "Genau. Und jetzt verschwinde nicht, wenn die Rechnung kommt!", "gj": "Bash. E tash mos u bo tym kur t'vjen llogaria!", "st": "Pikërisht. Dhe tani mos u bëj tym kur të vijë llogaria!", "to": "Pikërisht. Dhe tani mos u bëj tym kur të vijë llogaria!" }
+    ]
+  },
+  "grammar": {
+    "title": "So sind Redewendungen gebaut",
+    "intro": "Eine Redewendung ist ein festes Bild. Das Verb wird ganz normal gebeugt, das Bild selbst bleibt unverändert. Dazu kommen oft kleine Kurzpronomen wie i, e oder ia.",
+    "sections": [
+      {
+        "heading": "Festes Bild, bewegliches Verb",
+        "text": "Du beugst nur das Verb, alles andere bleibt stehen. In Gjakova steht die Grundform mit **me** + Partizip, im Standard mit **të** + Konjunktiv.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["sich taub stellen", "me ba veshin shurdh", "të bësh veshin shurdh", "të bësh veshin shurdh"],
+            ["sein Wort halten", "me e mbajt fjalën", "ta mbash fjalën", "ta mbash fjalën"],
+            ["sich für jemanden einsetzen", "me i dalë zot", "t'i dalësh zot", "t'i dalësh zot"],
+            ["aufgeben", "me hjek dorë", "të heqësh dorë", "të heqësh dorë"],
+            ["sich in Luft auflösen", "me u ba tym", "të bëhesh tym", "të bëhesh tym"]
+          ]
+        },
+        "examples": [
+          { "de": "Er stellt sich taub.", "gj": "E bon veshin shurdh.", "st": "E bën veshin shurdh.", "to": "E bën veshin shurdh." },
+          { "de": "Gestern hat er sich taub gestellt.", "gj": "Dje e bani veshin shurdh.", "st": "Dje e bëri veshin shurdh.", "to": "Dje e bëri veshin shurdh." }
+        ],
+        "tip": "Lern jede Wendung als Block mit ihrem Verb, nicht Wort für Wort."
+      },
+      {
+        "heading": "Die kleinen Kurzpronomen",
+        "text": "Viele Wendungen brauchen ein Kurzpronomen vor dem Verb: **i** (ihm/ihr), **e** (ihn/sie/es), **ia** (ihm + es). Mit „mir“ verschmelzen sie: më + e = **ma**, më + i = **m'i**. Beim gegischen Infinitiv steht das Pronomen zwischen **me** und dem Verb.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["Er hat mich reingelegt.", "Ma hodhi.", "Ma hodhi.", "Ma hodhi."],
+            ["Er hat mir die Augen geöffnet.", "M'i hapi sytë.", "M'i hapi sytë.", "M'i hapi sytë."],
+            ["jemandem widersprechen", "me ia kthy fjalën", "t'ia kthesh fjalën", "t'ia kthesh fjalën"],
+            ["es schaffen", "me ia dalë", "t'ia dalësh", "t'ia dalësh"]
+          ]
+        },
+        "examples": [
+          { "de": "Wir haben es geschafft!", "gj": "Ia dolëm!", "st": "Ia dolëm!", "to": "Ia dolëm!" },
+          { "de": "Ich werde ihm nicht widersprechen.", "gj": "S'kam me ia kthy fjalën.", "st": "Nuk do t'ia kthej fjalën.", "to": "S'do t'ia kthej fjalën." }
+        ],
+        "tip": "Das „ia“ in „ia dola“ bedeutet nichts Konkretes mehr. Lass es trotzdem nie weg, sonst klingt die Wendung falsch."
+      },
+      {
+        "heading": "Kosovo und Albanien",
+        "text": "Die meisten Wendungen kennt man überall. Unterschiede gibt es bei einzelnen Wörtern darin: Kosovo nimmt öfter türkische Lehnwörter oder gegische Lautformen, Albanien das Standardwort.",
+        "table": {
+          "headers": ["Deutsch", "Gjakova", "Standard", "Tosk"],
+          "rows": [
+            ["es gehört sich nicht", "s'ka lezet", "nuk ka hije", "s'ka hije"],
+            ["sich verlieben", "me ra n'dashni", "të biesh në dashuri", "të biesh në dashuri"],
+            ["ein Haar in der Suppe suchen", "me lypë qime n'vezë", "të kërkosh qime në vezë", "të kërkosh qime në vezë"],
+            ["nicht ausstehen können", "s'muj me e pa me sy", "s'e shoh dot me sy", "s'e shoh dot me sy"]
+          ]
+        },
+        "examples": [
+          { "de": "Es gehört sich nicht, mit vollem Mund zu reden.", "gj": "S'ka lezet me fol me gojë plot.", "st": "Nuk ka hije të flasësh me gojë plot.", "to": "S'ka hije të flasësh me gojë plot." }
+        ],
+        "tip": "„Dot“ (können) verrät jemanden aus Albanien, „s'muj“ jemanden aus dem Kosovo."
+      }
+    ]
+  },
+  "culture": {
+    "title": "Sprechen in Bildern",
+    "intro": "Albanisch liebt bildhafte Sprache. Im Café, in der Oda und in Liedern werden Gefühle selten direkt benannt, sondern in Bildern aus Körper, Tierwelt und Alltag.",
+    "sections": [
+      {
+        "heading": "Augen, Hände, Ohren",
+        "text": "Körperteile stecken in vielen Wendungen: Wer jemanden liebt, hütet ihn „si sytë e ballit“. Wer geschickt ist, hat „duar t'arta“. Wer nicht hören will, macht „veshin shurdh“, und wer leer ausgeht, bleibt „me gisht n'gojë“.",
+        "examples": [
+          { "de": "Pass auf deine Familie auf wie auf deinen Augapfel.", "gj": "Ruaje familjen si sytë e ballit.", "st": "Ruaje familjen si sytë e ballit.", "to": "Ruaje familjen si sytë e ballit." }
+        ],
+        "tip": "Wenn du eine Wendung nicht verstehst, frag einfach: „Çka don me thanë kjo?“ Ältere erklären sie dir gern, oft mit einer Geschichte dazu."
+      },
+      {
+        "heading": "Tiere und Pflanzen",
+        "text": "Hund und Katze streiten auch auf Albanisch. Wer nervt, klebt „si rrodhe“, wie eine Klette. Viele Bilder stammen aus dem Leben auf dem Land, wo Tiere und Felder Alltag waren.",
+        "tip": "Als Katze vom Basar sage ich dir: Wendungen mit Tieren sind locker. Benutz sie unter Freunden, nicht im Amt."
+      },
+      {
+        "heading": "Das Wort und die Ehre",
+        "text": "Wendungen rund um „fjala“ (das Wort) sind ernst gemeint. „Me e mbajt fjalën“ (Wort halten) verbindet sich mit der Besa, dem Ehrenwort. Wer Älteren „fjalën ia kthen“, gilt schnell als respektlos.",
+        "examples": [
+          { "de": "Bei uns hält man sein Wort.", "gj": "Te na fjala mbahet.", "st": "Te ne fjala mbahet.", "to": "Te ne fjala mbahet." }
+        ]
+      }
+    ]
+  },
+  "reading": {
+    "title": "Jonas und die Redewendungen",
+    "paragraphs": [
+      {
+        "de": "Jonas aus Stuttgart lernt seit einem Jahr Albanisch. Im Sommer besucht er seinen Freund Blerim in Gjakova und will unbedingt Redewendungen benutzen.",
+        "gj": "Jonasi prej Shtutgartit mëson shqip prej ni viti. N'verë e viziton shokun e vet, Blerimin, n'Gjakovë dhe don patjetër me përdorë shprehje frazeologjike.",
+        "st": "Jonasi nga Shtutgarti mëson shqip prej një viti. Në verë viziton shokun e tij, Blerimin, në Gjakovë dhe do patjetër të përdorë shprehje frazeologjike.",
+        "to": "Jonasi nga Shtutgarti mëson shqip prej një viti. Në verë viziton shokun e tij, Blerimin, në Gjakovë dhe do patjetër të përdorë shprehje frazeologjike."
+      },
+      {
+        "de": "Schon am ersten Abend sagt er zu Blerims Mutter: „Ihr liebt eure Gäste wie euren Augapfel!“ Die Mutter lacht und sagt: „Du hast ja Verstand im Kopf!“",
+        "gj": "Qysh n'mramjen e parë i thotë nanës së Blerimit: „Ju i doni mysafirët si sytë e ballit!“ Nana qesh e i thotë: „Ti paske mend n'kokë!“",
+        "st": "Që në mbrëmjen e parë i thotë nënës së Blerimit: „Ju i doni mysafirët si sytë e ballit!“ Nëna qesh dhe i thotë: „Ti paske mend në kokë!“",
+        "to": "Që në mbrëmjen e parë i thotë nënës së Blerimit: „Ju i doni mysafirët si sytë e ballit!“ Nëna qesh dhe i thotë: „Ti paske mend në kokë!“"
+      },
+      {
+        "de": "Am nächsten Tag gehen sie auf den Basar. Ein Verkäufer will Jonas ein Armband zu einem hohen Preis verkaufen. Blerim flüstert: „Pass auf, er will dich reinlegen.“ Jonas antwortet laut: „Keine Sorge, ich habe kein Geld, er müht sich vergeblich ab!“",
+        "gj": "T'nesërmen shkojnë n'Çarshi. Ni shitës don me ia shitë Jonasit ni byzylyk me çmim t'naltë. Blerimi i pëshpërit: „Kujdes, don me ta hjedh.“ Jonasi përgjigjet me za: „S'ka gajle, s'kam pare, ai po rreh uj n'havan!“",
+        "st": "Të nesërmen shkojnë në Çarshi. Një shitës do t'i shesë Jonasit një byzylyk me çmim të lartë. Blerimi i pëshpërit: „Kujdes, kërkon të ta hedhë.“ Jonasi përgjigjet me zë: „Mos u shqetëso, s'kam para, ai po rreh ujë në havan!“",
+        "to": "Të nesërmen venë në pazar. Një shitës do t'i shesë Jonasit një byzylyk me çmim të lartë. Blerimi i pëshpërit: „Kujdes, kërkon të ta hedhë.“ Jonasi përgjigjet me zë: „Mos u merakos, s'kam lekë, ai po rreh ujë në havan!“"
+      },
+      {
+        "de": "Der Verkäufer lacht so sehr, dass er ihm das Armband billiger gibt. „Wer so redet, ist kein Fremder“, sagt er.",
+        "gj": "Shitësi qesh aq shum sa ia jep byzylykun ma lirë. „Kush flet kështu, s'osht i huej“, thotë ai.",
+        "st": "Shitësi qesh aq shumë sa ia jep byzylykun më lirë. „Kush flet kështu, nuk është i huaj“, thotë ai.",
+        "to": "Shitësi qesh aq shumë sa ia jep byzylykun më lirë. „Kush flet kështu, s'është i huaj“, thotë ai."
+      },
+      {
+        "de": "Am Abend erzählt Jonas alles im Café. Nur einmal macht er einen Fehler: Er sagt, Blerim und er seien „wie Hund und Katze“, obwohl er „unzertrennlich“ meint. Alle lachen, und Blerim sagt: „Macht nichts, wir sind trotzdem unzertrennlich.“",
+        "gj": "N'mramje Jonasi i tregon krejt n'kafene. Veç ni herë gabon: thotë që ai e Blerimi jan „si qeni me macen“, edhe pse don me thanë „mish e thua“. Krejt qeshin, e Blerimi thotë: „S'ka gajle, na prapë jemi mish e thua.“",
+        "st": "Në mbrëmje Jonasi tregon gjithçka në kafene. Vetëm një herë gabon: thotë se ai dhe Blerimi janë „si qeni me macen“, edhe pse do të thotë „mish e thua“. Të gjithë qeshin, dhe Blerimi thotë: „S'ka gjë, ne prapë jemi mish e thua.“",
+        "to": "Në mbrëmje Jonasi tregon gjithçka në kafene. Vetëm një herë gabon: thotë se ai dhe Blerimi janë „si qeni me macen“, edhe pse do të thotë „mish e thua“. Të gjithë qeshin, dhe Blerimi thotë: „S'ka gjë, ne prapë jemi mish e thua.“"
+      }
+    ],
+    "questions": [
+      { "de": "Was sagt Jonas zu Blerims Mutter?", "options": ["Dass sie stur ist", "Dass sie ihre Gäste wie ihren Augapfel liebt", "Dass das Essen kalt ist"], "answer": 1 },
+      { "de": "Warum gibt der Verkäufer das Armband billiger her?", "options": ["Weil Jonas so lustig redet", "Weil Blerim mit ihm streitet", "Weil der Laden gleich schließt"], "answer": 0 },
+      { "de": "Welchen Fehler macht Jonas im Café?", "options": ["Er zahlt die Rechnung nicht", "Er sagt „wie Hund und Katze“ statt „unzertrennlich“", "Er vergisst Blerims Namen"], "answer": 1 },
+      { "de": "Was bedeutet „rreh ujë në havan“?", "options": ["Kaffee mahlen", "Sich vergeblich abmühen", "Viel Geld verdienen"], "answer": 1 }
+    ]
+  },
+  "discussion": [
+    {
+      "de": "Welche albanische Redewendung gefällt dir am besten und warum?",
+      "gj": "Cila shprehje shqipe t'pëlqen ma s'shumti, e pse?",
+      "st": "Cila shprehje shqipe të pëlqen më shumë dhe pse?",
+      "to": "Cila shprehje shqipe të pëlqen më shumë dhe pse?"
+    },
+    {
+      "de": "Gibt es eine deutsche Redewendung, die man nicht wörtlich übersetzen kann?",
+      "gj": "A ka ndonji shprehje gjermane që s'mundesh me e përkthy fjalë për fjalë?",
+      "st": "A ka ndonjë shprehje gjermane që nuk mund ta përkthesh fjalë për fjalë?",
+      "to": "Ka ndonjë shprehje gjermane që s'mund ta përkthesh fjalë për fjalë?"
+    },
+    {
+      "de": "Warum kommen in Redewendungen so oft Körperteile und Tiere vor?",
+      "gj": "Pse n'shprehje dalin aq shpesh pjesë t'trupit dhe kafshë?",
+      "st": "Pse në shprehje dalin kaq shpesh pjesë të trupit dhe kafshë?",
+      "to": "Pse në shprehje dalin kaq shpesh pjesë të trupit dhe kafshë?"
+    },
+    {
+      "de": "Ist es dir wichtig, dein Wort zu halten, auch wenn es schwer ist?",
+      "gj": "A osht e rëndësishme për ty me e mbajt fjalën, edhe kur osht vështirë?",
+      "st": "A është e rëndësishme për ty ta mbash fjalën, edhe kur është e vështirë?",
+      "to": "Është e rëndësishme për ty ta mbash fjalën, edhe kur është e vështirë?"
+    }
+  ],
+  "proverbs": [
+    {
+      "id": "redewendungen-p01",
+      "gj": "Ka le me këmishë.",
+      "st": "Ka lindur me këmishë.",
+      "to": "Ka lindur me këmishë.",
+      "literal": "Er ist mit einem Hemd geboren.",
+      "meaning": "Er ist ein Glückskind, ihm gelingt einfach alles.",
+      "german": "Er ist ein Glückspilz.",
+      "note": "„Le“ ist das gegische Partizip von „lind“ (geboren werden)."
+    },
+    {
+      "id": "redewendungen-p02",
+      "gj": "Flet n'erë.",
+      "st": "Flet në erë.",
+      "to": "Flet në erë.",
+      "literal": "Er redet in den Wind.",
+      "meaning": "Er redet ohne Grundlage, seine Worte haben kein Gewicht.",
+      "german": "Er redet ins Blaue hinein."
+    },
+    {
+      "id": "redewendungen-p03",
+      "gj": "Ba sytë katër!",
+      "st": "Bëj sytë katër!",
+      "to": "Bëj sytë katër!",
+      "literal": "Mach die Augen zu vier!",
+      "meaning": "Pass sehr gut auf, sei wachsam.",
+      "german": "Augen auf!",
+      "note": "„Ba“ ist die gegische Befehlsform von „bëj“; im Kosovo hörst du auch „Bo sytë katër!“."
+    },
+    {
+      "id": "redewendungen-p04",
+      "gj": "Iku prej shiut e ra n'breshër.",
+      "st": "Iku nga shiu e ra në breshër.",
+      "to": "Iku nga shiu e ra në breshër.",
+      "literal": "Er floh vor dem Regen und geriet in den Hagel.",
+      "meaning": "Aus einer schlechten Lage in eine noch schlimmere geraten.",
+      "german": "Vom Regen in die Traufe."
+    },
+    {
+      "id": "redewendungen-p05",
+      "gj": "Ka gjuhë t'gjatë.",
+      "st": "Ka gjuhë të gjatë.",
+      "to": "Ka gjuhë të gjatë.",
+      "literal": "Er hat eine lange Zunge.",
+      "meaning": "Er redet zu viel oder ist frech.",
+      "german": "Er hat ein loses Mundwerk."
+    },
+    {
+      "id": "redewendungen-p06",
+      "gj": "E preu shkurt.",
+      "st": "E preu shkurt.",
+      "to": "E preu shkurt.",
+      "literal": "Er schnitt es kurz.",
+      "meaning": "Er hat nicht lange geredet und klar entschieden.",
+      "german": "Er hat kurzen Prozess gemacht."
+    },
+    {
+      "id": "redewendungen-p07",
+      "gj": "Ia doli mbanë.",
+      "st": "Ia doli mbanë.",
+      "to": "Ia doli mbanë.",
+      "literal": "Er brachte es auf die (richtige) Seite.",
+      "meaning": "Er hat eine schwierige Sache erfolgreich zu Ende gebracht.",
+      "german": "Er hat es unter Dach und Fach gebracht."
+    },
+    {
+      "id": "redewendungen-p08",
+      "gj": "Mori zemër.",
+      "st": "Mori zemër.",
+      "to": "Mori zemër.",
+      "literal": "Er nahm Herz.",
+      "meaning": "Er fasste Mut.",
+      "german": "Er fasste sich ein Herz."
+    },
+    {
+      "id": "redewendungen-p09",
+      "gj": "M'plasi shpirti.",
+      "st": "Më plasi shpirti.",
+      "to": "Më plasi shpirti.",
+      "literal": "Mir ist die Seele geplatzt.",
+      "meaning": "Ich bin völlig genervt und am Ende meiner Geduld.",
+      "german": "Mir reicht's endgültig."
+    },
+    {
+      "id": "redewendungen-p10",
+      "gj": "I ra n'të.",
+      "st": "I ra në të.",
+      "to": "I ra në të.",
+      "literal": "Er fiel hinein.",
+      "meaning": "Er hat es endlich verstanden oder richtig erraten.",
+      "german": "Der Groschen ist gefallen."
+    }
+  ]
+}
