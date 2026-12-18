@@ -50,7 +50,7 @@ export function CafeScene({ guest, mood }: { guest: number; mood: 'idle' | 'happ
   const g = GUESTS[guest % GUESTS.length];
   const stripes = Array.from({ length: 10 }, (_, i) => i);
   return (
-    <svg viewBox="0 0 400 170" className="block h-full w-full" role="img" aria-label="Das Café im Basar: Baca steht hinter dem Tresen, links wartet ein Gast.">
+    <svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" className="block h-full w-full" role="img" aria-label="Das Café im Basar: Baca steht hinter dem Tresen, links wartet ein Gast.">
       <defs>
         <linearGradient id="cafe-wall" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#f6e6c8" />

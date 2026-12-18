@@ -97,7 +97,7 @@ export function SprichwortPuzzle({ dialect, proverbs, onDone }: GameProps) {
 
   return (
     <GameFrame
-      title="Sprichwort-Puzzle"
+      title="Sprichwörter"
       right={
         <>
           <Stat label="Runde" value={`${round + 1}/${rounds}`} />

@@ -161,7 +161,7 @@ function Game({ gameId }: { gameId: GameId }) {
           )}
         </div>
         <div className="flex flex-col gap-3">
-          <Button size="lg" block disabled={!!blocked || !Comp} onClick={start} autoFocus>
+          <Button size="lg" block disabled={!!blocked || !Comp} onClick={start}>
             Los
           </Button>
           <Link to="/spiele" className="grid h-11 place-items-center text-[15px] font-bold text-ink-2 hover:text-ink">
@@ -203,8 +203,8 @@ function ResultCard({
           )}
         </div>
         <motion.p
-          initial={reduce ? { opacity: 0 } : { y: 12, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
+          initial={reduce ? false : { y: 10, scale: 0.9 }}
+          animate={{ y: 0, scale: 1 }}
           className="mt-2 text-[72px] font-extrabold leading-none tracking-[-0.04em] text-ink tabular"
           aria-label={`${result.score} ${meta.unit(result.score)}`}
         >
@@ -237,7 +237,7 @@ function ResultCard({
         )}
       </div>
       <div className="flex flex-col gap-3">
-        <Button size="lg" block onClick={onAgain} autoFocus>
+        <Button size="lg" block onClick={onAgain}>
           Nochmal
         </Button>
         <Link

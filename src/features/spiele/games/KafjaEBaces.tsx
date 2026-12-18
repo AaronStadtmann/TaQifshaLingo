@@ -92,7 +92,7 @@ export function KafjaEBaces({ dialect, words, onDone }: GameProps) {
       <div className="relative h-[170px] overflow-hidden rounded-3xl border border-line shadow-[var(--shadow-card)] dark:brightness-[0.8]">
         <CafeScene guest={order.guest} mood={mood} />
       </div>
-      <div className="relative -mt-3 mb-1 flex min-h-[72px] items-start px-1">
+      <div className="relative mb-1 mt-3 flex min-h-[64px] items-start pl-14">
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={order.guest}
@@ -100,8 +100,9 @@ export function KafjaEBaces({ dialect, words, onDone }: GameProps) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.18 }}
-            className="relative z-10 mt-0 max-w-[88%] rounded-2xl rounded-tl-md border border-line-strong bg-surface px-4 py-2.5 shadow-[var(--shadow-card)]"
+            className="relative z-10 max-w-[92%] rounded-2xl border border-line-strong bg-surface px-4 py-2.5 shadow-[var(--shadow-card)]"
           >
+            <span aria-hidden className="absolute -top-[7px] left-6 h-3 w-3 rotate-45 border-l border-t border-line-strong bg-surface" />
             <p lang="sq" className="text-[19px] font-extrabold leading-snug text-ink">
               {order.text}
             </p>
