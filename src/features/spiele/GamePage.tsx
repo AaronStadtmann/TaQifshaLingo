@@ -16,6 +16,8 @@ import { isGameId, xpForGame, type GameId } from './logic/scoring';
 import { Blitzrunde } from './games/Blitzrunde';
 import { Memory } from './games/Memory';
 import { BlauOderRot } from './games/BlauOderRot';
+import { Wortbaumeister } from './games/Wortbaumeister';
+import { KafjaEBaces } from './games/KafjaEBaces';
 import { GameFrame } from './ui/GameFrame';
 import { useGameWords } from './ui/useGameWords';
 import { useWeekly } from './ui/useWeekly';
@@ -25,6 +27,8 @@ const GAME_COMPONENTS: Partial<Record<GameId, ComponentType<GameProps>>> = {
   blitzrunde: Blitzrunde,
   memory: Memory,
   'blau-oder-rot': BlauOderRot,
+  wortbaumeister: Wortbaumeister,
+  'kafja-e-baces': KafjaEBaces,
 };
 
 type Phase = 'start' | 'play' | 'result';
