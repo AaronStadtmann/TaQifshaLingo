@@ -18,6 +18,7 @@ import { Memory } from './games/Memory';
 import { BlauOderRot } from './games/BlauOderRot';
 import { Wortbaumeister } from './games/Wortbaumeister';
 import { KafjaEBaces } from './games/KafjaEBaces';
+import { SprichwortPuzzle } from './games/SprichwortPuzzle';
 import { GameFrame } from './ui/GameFrame';
 import { useGameWords } from './ui/useGameWords';
 import { useWeekly } from './ui/useWeekly';
@@ -29,6 +30,7 @@ const GAME_COMPONENTS: Partial<Record<GameId, ComponentType<GameProps>>> = {
   'blau-oder-rot': BlauOderRot,
   wortbaumeister: Wortbaumeister,
   'kafja-e-baces': KafjaEBaces,
+  'sprichwort-puzzle': SprichwortPuzzle,
 };
 
 type Phase = 'start' | 'play' | 'result';
