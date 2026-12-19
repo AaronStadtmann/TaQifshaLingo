@@ -34,4 +34,4 @@ Bewegung erst ab 48 px, ohne „Bewegung reduzieren“ und nur solange Foffelli 
 - `src/components/illustrations/StageIllustration.tsx`: zehn Banner-Motive für die Etappen (Oda, Kafe, Basar,
   Uhrturm, Brücke, Berge, Qeleshe, Filigran, Buch, Platz).
 - `src/components/Logo.tsx`: Foffelli im rosa Quadrat plus Schriftzug.
-- `public/icons/*`: favicon.svg und PNG-Symbole, erzeugt mit `python3 scripts/foffelli-icons.py`.
+- `public/icons/bulldogge-*`: favicon und PNG-Symbole (neuer Dateiname, wenn sich das Symbol ändert, damit Browser es neu laden), erzeugt mit `python3 scripts/foffelli-icons.py`.
