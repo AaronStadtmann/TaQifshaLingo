@@ -69,7 +69,7 @@ export function AboutSection() {
         </div>
         <p className="text-[15px] leading-snug text-ink-2">
           Albanisch aus Gjakova lernen, mit Standard und Tosk. Ohne Konto und ohne Server: alles bleibt auf deinem
-          Gerät. Coach Foffelli ist die Katze aus dem Logo und erklärt dir beim Kaffee im Basar von Gjakova, wo und wie
+          Gerät. Coach Foffelli ist die Französische Bulldogge aus dem Logo und erklärt dir beim Kaffee im Basar von Gjakova, wo und wie
           man ein Wort benutzt.
         </p>
 

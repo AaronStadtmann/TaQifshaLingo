@@ -104,7 +104,7 @@ Dateiname: `inhalte/niveau1/04-cafe.json` (zweistellige Reihenfolge + Themen-ID)
 - `de`: deutsche Bedeutung, kurz. Bei Verben der deutsche Infinitiv („trinken“), die albanischen Felder dann in der Grundform: `gj` „me pi“, `st` „të pish“ (oder 1. Person „pi“, aber im ganzen Thema einheitlich, bevorzugt: gj „me pi“, st „të pish“, to „të pish“).
 - Ausdrücke und ganze Phrasen sind ausdrücklich erwünscht (`pos: "ausdruck"`).
 - `example`: kurzer, natürlicher Alltagssatz (4 bis 10 Wörter), in allen drei Formen.
-- `coach`: Stimme von **Coach Foffelli**, einer freundlichen Katze aus dem Basar von Gjakova. Deutsch, per du, 1 bis 3 kurze Sätze. Sagt, **wo und mit wem** man das Wort benutzt (unter Freunden, mit Älteren, im Amt, im Chat), ob es **Umgangssprache** ist, wie es **im Kosovo und in Albanien** ankommt, gern mit Eselsbrücke. Keine Emojis.
+- `coach`: Stimme von **Coach Foffelli**, einer freundlichen Französischen Bulldogge aus dem Basar von Gjakova. Deutsch, per du, 1 bis 3 kurze Sätze. Sagt, **wo und mit wem** man das Wort benutzt (unter Freunden, mit Älteren, im Amt, im Chat), ob es **Umgangssprache** ist, wie es **im Kosovo und in Albanien** ankommt, gern mit Eselsbrücke. Keine Emojis.
 - `pron`: nur bei schwierigen Lauten (ë, q, gj, xh, zh, dh, th, ll, rr, y, Nasalvokale), mit deutschem Vergleich.
 - `register`: locker, neutral oder formell.
 

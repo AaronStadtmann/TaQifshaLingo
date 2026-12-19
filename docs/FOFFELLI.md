@@ -1,27 +1,28 @@
 # Coach Foffelli
 
-Foffelli ist der Coach von TaqifshaLingo: eine kompakte, ruhige Katze aus dem Logo. Er begleitet Aaron beim Lernen,
-ohne zu nerven. Er ist freundlich und klein, nie kindisch.
+Foffelli ist der Coach von TaqifshaLingo: eine Französische Bulldogge (schwarz mit lohfarbenen Abzeichen, weißer
+Brustfleck, große Fledermausohren). Er begleitet Aaron beim Lernen, ohne zu nerven. Freundlich, nie kindisch.
 
-## Aussehen
-- Fell in Weinrot (`--brand`), weiße Blesse über Stirn und Nase, weißer Latz und weiße Pfoten.
-- Spitze Ohren mit rosa Innenseite, kurze Beine, kleiner Schwanz, Schnurrhaare (erst ab 44 px).
-- Sitzt leicht seitlich: Kopf zum Betrachter, Körper nach rechts.
-- Dark Mode: das Weinrot ist dunkler (`#7A2540`), deshalb bekommt die Silhouette einen hellen Rand (`--brand-ink`).
-- Komponente: `src/components/coach/Foffelli.tsx`, Props `mood` und `size` (lesbar von 32 bis 160 px und mehr).
+## Aussehen und Dateien
+- Vorlage: `docs/foffelli-vorlage.png` (von Aaron).
+- `scripts/foffelli-art.py` teilt die Vorlage in drei Ebenen (`src/components/coach/art/body.webp`, `ear-l.webp`,
+  `ear-r.webp`) plus `full.webp` für kleine Größen. Neue Vorlage: Datei ersetzen und
+  `python3 scripts/foffelli-art.py docs/foffelli-vorlage.png src/components/coach/art` ausführen.
+- `scripts/foffelli-icons.py` erzeugt App-Symbole und favicon aus derselben Vorlage.
+- Komponente: `src/components/coach/Foffelli.tsx`, Props `mood` und `size`.
+- Dark Mode: heller, weicher Rand um die Silhouette, damit das schwarze Fell auf dunklem Grund lesbar bleibt.
 
-## Stimmungen
-| mood | Ausdruck | Einsatz |
+## Stimmungen und Bewegungen
+| mood | Bewegung | Einsatz |
 |---|---|---|
-| happy | lächelt | Standard, neue Wörter, Begrüßung |
-| thinking | Pfote am Kinn, Blick nach oben | Hinweis, Eselsbrücke, Erklärung |
-| sad | hängende Ohren, mitfühlend | nach Fehlern, verlorene Serie |
-| cheer | Augen-Bögen, Pfoten hoch, Funkeln | Lektionsende, Meilenstein, neuer Rekord |
-| sleep | eingerollt, Augen zu, „z“ | leere Zustände, Pause, Offline-Hinweis |
-| wave | winkt | Begrüßung, Onboarding, Wiedersehen |
+| happy | atmet ruhig, blinzelt, zuckt ab und zu mit einem Ohr | Standard, neue Wörter |
+| wave | wackelt mit dem Kopf, Ohren flattern | Begrüßung, Onboarding |
+| cheer | hüpft mit Stauchen, Ohren wippen, Funkeln | Lektionsende, Rekord |
+| thinking | Kopf schief, ein Ohr geknickt, Fragezeichen | Hinweis, Erklärung |
+| sad | Kopf gesenkt, Ohren hängen seitlich, Lider halb zu | nach Fehlern, verlorene Serie |
+| sleep | Augen zu, langsames Atmen, „Zz“ steigt auf | leere Zustände, Pause |
 
-Ab 48 px und ohne „Bewegung reduzieren“ gibt es eine ruhige Leerlauf-Bewegung (Blinzeln, Schwanz, Winken, Atmen),
-nur solange Foffelli im sichtbaren Bereich ist.
+Bewegung erst ab 48 px, ohne „Bewegung reduzieren“ und nur solange Foffelli sichtbar ist. Darunter ein Standbild.
 
 ## Wann er spricht
 - Bei neuen Wörtern (kurze Einführung, Merkhilfe).
@@ -33,4 +34,4 @@ nur solange Foffelli im sichtbaren Bereich ist.
 - `src/components/illustrations/StageIllustration.tsx`: zehn Banner-Motive für die Etappen (Oda, Kafe, Basar,
   Uhrturm, Brücke, Berge, Qeleshe, Filigran, Buch, Platz).
 - `src/components/Logo.tsx`: Foffelli im rosa Quadrat plus Schriftzug.
-- `public/icons/*`: favicon.svg und PNG-Symbole, erzeugt mit `npx tsx scripts/render-icons.ts`.
+- `public/icons/*`: favicon.svg und PNG-Symbole, erzeugt mit `python3 scripts/foffelli-icons.py`.

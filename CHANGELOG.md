@@ -3,6 +3,13 @@
 Alle Versionen von TaqifshaLingo. Vor jeder größeren Änderung wird eine Kopie gesichert
 (`pnpm version:snapshot`, Git-Tag + ZIP in `versionen/`).
 
+## v0.3.0 – Foffelli ist jetzt eine Bulldogge (19.12.2026)
+
+- Neuer Coach Foffelli: die Französische Bulldogge aus deiner Vorlage
+- Passende Bewegungen: Ohren zucken, hängen oder flattern, Kopf schief beim Nachdenken, Hüpfer beim Jubeln, Augen zu beim Schlafen
+- Neues Logo und neue App-Symbole mit Foffelli
+- App online unter aaronstadtmann.github.io/TaQifshaLingo
+
 ## v0.2.0 – Erste vollständige Version (18.12.2026)
 
 - Lernpfad mit 10 Etappen und 29 Themen, die sich nacheinander öffnen
