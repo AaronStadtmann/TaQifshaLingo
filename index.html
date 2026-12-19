@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>TaqifshaLingo</title>
+    <meta name="claude:search" content="TaqifshaLingo ist eine Lern-App für Albanisch aus Gjakova im Kosovo. Man lernt auf einem Lernpfad mit kurzen Lektionen, Karteikarten, Spielen und Vokabeltabellen, jedes Wort in Gegisch, Standard und Tosk. Sie erinnert an Sprach-Apps mit Streaks und Tageszielen." />
+    <meta name="description" content="Albanisch aus Gjakova lernen: Gegisch, Standard und Tosk." />
+    <meta name="theme-color" content="#FBF9FA" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#120D10" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="TaqifshaLingo" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/bulldogge-favicon-32.png" />
+    <link rel="icon" type="image/svg+xml" href="./icons/bulldogge-favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/bulldogge-apple-touch-icon.png" />
+    <script>
+      // Theme vor dem ersten Zeichnen setzen, damit nichts aufblitzt
+      (function () {
+        try {
+          var raw = localStorage.getItem('taqifshalingo-theme');
+          var t = raw || 'system';
+          var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-C2XfzSjk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BCe_4NG5.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
